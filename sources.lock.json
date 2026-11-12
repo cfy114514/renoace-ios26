@@ -1,6 +1,33 @@
 {
   "research_date": "2026-11-06",
+  "last_upstream_sync": "2026-11-13",
+  "current_reproduction_baseline": "community_pclm10_ios_sweet",
   "sources": [
+    {
+      "purpose": "community_pclm10_ios_sweet",
+      "path": "references/community-pclm10",
+      "url": "https://github.com/shmilylee409-a11y/UniXNU-pclm10",
+      "upstream_ref": "main",
+      "commit": "4e9214d6571c670d73e73478fbfb4cf58624d0e8",
+      "local_patch": "device/renoace/community-portable-build.patch",
+      "runtime_route": "sweet-16k.yml: iOS 16.7.16 (20H392), XNU 8796",
+      "local_patch_sha256": "9fdc87fc2f62b377bd1845f83f3147ee66725b376a22666785e8d19dc23957ba"
+    },
+    {
+      "purpose": "community_framework",
+      "path": "references/UniXNU-community",
+      "url": "https://github.com/UniXNU/UniXNU",
+      "upstream_ref": "community sweet-16k pinned framework",
+      "commit": "95ad78129203442c3c14c02336303adbddf8d0a3"
+    },
+    {
+      "purpose": "community_adt_helper",
+      "path": "out/community-pclm10/ios-sweet-45263bee",
+      "url": "https://github.com/dipa-studio/ios-sweet",
+      "commit": "45263bee51df4a0f55cdf9c649af886399488ddb",
+      "checkout": "tools/adt.py and LICENSE only",
+      "adt_py_sha256": "ebb7a858835fc7acf5da1e543a05b9561e70c6fd4f9328f4d52c009465573bdd"
+    },
     {
       "purpose": "framework",
       "path": "worktrees/UniXNU-renoace",
@@ -126,6 +153,32 @@
       "checkout": "sparse Reno Ace target and build references"
     }
   ],
+  "upstream_observations": {
+    "canonical_framework_main": "2b545eae50733c62a18f175214c34e7122f82422",
+    "zeta_main": "eb489285a1d9153872f00c93ebb519a269b249b5",
+    "aloha_main": "cf5dcae4d15ee9e01faae69e03a2a279bf97e832",
+    "note": "Fetched and inspected; known iOS 26 source checkouts remain pinned above."
+  },
+  "community_probe_artifact": {
+    "repo": "shmilylee409-a11y/UniXNU-pclm10",
+    "kernel_run_id": 43144689220,
+    "kernel_commit": "1088bedef03e4325f72809533c6b449bdde303d8",
+    "kernel_sha256": "eeb9535181c786e1ba2f0db4c1a94f9311ddf3ef97856297aec734d5c42da0a1",
+    "uefi_run_id": 42990234376,
+    "uefi_boot_sha256": "3fbb3f75b4ba019e447d430d3dca04a1f9c2179aa5459d3038275ee276fee932",
+    "local_image": "out/community-pclm10/probe-43144689220/boot-sweet.img",
+    "local_image_bytes": 80257024,
+    "local_image_sha256": "0fd8fd7a38c1432f6e30e52432bc3698c1ff66ab1bdf46b49d06ccd9eff1db20",
+    "purpose": "Minimal kernel/USB probe without iOS userland or a persistent root filesystem",
+    "hardware_validation": {
+      "date": "2026-11-12",
+      "evidence_directory": "local-device/community-probe-20261112T141246Z",
+      "xnu_usb_hello_verified": true,
+      "android_restored": true,
+      "full_ios_boot": false,
+      "console_sha256": "3b6a4edf06d16ab6148b280e33ffdf566957b51bc657f8022014c545eda19ef2"
+    }
+  },
   "device_overrides": [
     {
       "module": "ArmCpu",
@@ -141,5 +194,90 @@
     "commit": "7f981f88ca0388079af5f0ff01d9eb544b96a5cb",
     "kernel_sha256": "c973fe6cf1f039781972b580a9423613effd08806e66bd88ac5a2d2a9e3ef0fb",
     "purpose": "unmodified early-entry control only, not selected full-userland baseline"
+  },
+  "community_ios16_userland": {
+    "ios_sweet_commit": "45263bee51df4a0f55cdf9c649af886399488ddb",
+    "version": "16.7.16",
+    "build": "20H392",
+    "ipsw_bytes": 6171035648,
+    "ipsw_sha256": "ece1194f7e233e9109c5790a8d23a4564a10a254e15ec5b09978a343265568fb",
+    "d22ap_adt_sha256": "9e670987c80493bd69aba7be62e3179c04663324d9249b0973675baac175dbf1",
+    "root_builder_patch": "device/renoace/rootfs-builder/mkiosroot-block.patch",
+    "root_builder_patch_sha256": "792eb1ea6edfd9bc3e0bbb762e755b6e1e7ca36b3f5f56c89427fe5659c3d9c4",
+    "apfs_fuse_commit": "66b86bd525e8cb90f9012543be89b1f092b75cf3",
+    "root_target": "userdata",
+    "gpt_change_planned": false,
+    "data_loss_authorized": true,
+    "rootfs_validation_complete": true,
+    "rootfs_bytes": 17179869184,
+    "rootfs_sha256": "a29b3b4ee7f367d414e8ae81bdf5dbaa0ff2ce2fbd2af4b06b67393bbe581e0f",
+    "rootfs_validation_log": "out/community-pclm10/ios16-inputs/rootfs-validation.log",
+    "rootfs_validation_date": "2026-11-13",
+    "sparse_tools_package": "android-sdk-libsparse-utils 1:10.0.0+r36-9",
+    "rootfs_builder_image": "sha256:77fc84407ed1f56b61a99cdcfc34eca12a24497dfd09c81e6d30672f0269dd84",
+    "rootfs_flash_complete": true,
+    "rootfs_flash_date": "2026-11-13",
+    "rootfs_flash_parts": 65,
+    "rootfs_flash_evidence": "local-device/ios16-direct-flash-20261112T164357Z"
+  },
+  "community_ios16_boot_candidate": {
+    "path": "out/community-pclm10/ios16-network-identity-43144689220/boot-sweet.img",
+    "sha256": "f3967de852c8e34f87910afa80719a4c9aba904c62bb0fc11e23e02865235a93",
+    "bytes": 80257024,
+    "offline_validation": true,
+    "hardware_tested": true,
+    "full_ios_boot": true,
+    "hardware_validation": {
+      "date": "2026-11-13",
+      "cpus_initialized": 8,
+      "ram_mb": 2816,
+      "usb_hello_verified": true,
+      "ufs_root_device_registered": true,
+      "stop": "User confirmed SpringBoard/UI visible; GPU acceleration and radios not yet verified",
+      "evidence_directories": [
+        "local-device/ios16-firstboot-20261112T153502Z",
+        "local-device/ios16-firstboot-20261112T153627Z"
+      ],
+      "console_sha256": [
+        "3c5d18e18c161ffdaae3dbc0f37bf4ddb0caf89c6810a7fae67398bcedb7b24d",
+        "0c98335576e95a0434edd8eafebcd806212809d333116950b90a597b7ccbdf4f"
+      ],
+      "returned_to_fastboot": false,
+      "ui_confirmation": "user",
+      "ufs_hfs_root_mounted": true,
+      "current_evidence": "local-device/ios16-firstboot-20261112T173201Z"
+    },
+    "network_identity_note": "Locally administered bring-up MACs unblock MobileGestalt/LaunchServices; not factory MACs or radio support"
+  },
+  "community_ios16_gpu": {
+    "preparer": "tools/prepare_renoace_gpu.py",
+    "flame_commit": "745c4341af86089efb0df851fa8a27fb8face624",
+    "community_commit": "4e9214d6571c670d73e73478fbfb4cf58624d0e8",
+    "builder_commit": "663906528d1cd5ea8fde7de6f16de73db9511549",
+    "firmware_repo": "ArrowOS-Devices/android_vendor_oppo_op4a89",
+    "firmware_commit": "6db9c79be8d27ab19b8a8f2fb3733402b22f564d",
+    "gpu_chip_id": "0x06040001",
+    "zap_base": "0x99515000",
+    "external_pool_base": "0x180000000",
+    "external_pool_bytes": 536870912,
+    "required_selftests": [
+      "CP_MEM_WRITE readback",
+      "16x16 BGRA blit readback"
+    ],
+    "kernel_compiled": false,
+    "hardware_tested": false,
+    "metal_verified": false,
+    "wifi_verified": false,
+    "bluetooth_verified": false,
+    "ci_status": "not_published_automatic_review_requires_explicit_public_upload_permission",
+    "wifi_preparer": "tools/prepare_renoace_wifi.py",
+    "wifi_kernel_bridge": "flame 0123 station/en0/Apple80211, opt-in sweetwifid=1",
+    "wifi_source_prepared": true,
+    "wifi_dma_pool_allocator_test": "passed in offline local Linux container, native C compilation and execution",
+    "wifi_ios_daemon_compiled": false,
+    "bluetooth_dt_compatible": "qca,wcn3990",
+    "bluetooth_uart_base": "0x00c8c000",
+    "bluetooth_uart_port": "QUPv3 SE13",
+    "radio_calibration_partitions_modified": false
   }
 }

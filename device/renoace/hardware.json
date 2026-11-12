@@ -1,5 +1,5 @@
 {
-  "status": "measured-in-Android; XNU and iOS not boot-tested",
+  "status": "hardware measured in Android; iOS16 UI user-confirmed 2026-11-13; GPU/Wi-Fi/Bluetooth not runtime-verified",
   "evidence": {
     "capture": "local-device/20261106T115059Z",
     "fdt_sha256": "1503f2b63781e634735f14ecd659abb40c70a2be3fe3e7820ac451a5bb912800"

@@ -1,0 +1,143 @@
+diff --git a/scripts/build-sweet-boot.py b/scripts/build-sweet-boot.py
+index 9224ac1..e86f384 100644
+--- a/scripts/build-sweet-boot.py
++++ b/scripts/build-sweet-boot.py
+@@ -7,6 +7,7 @@ import hashlib
+ import shutil
+ import struct
+ import subprocess
++import sys
+ import tempfile
+ from pathlib import Path
+ 
+@@ -148,10 +149,10 @@ def recompute_bootimg_id(buf: bytearray) -> None:
+     h.update(struct.pack("<I", rsize))
+     h.update(buf[s_off : s_off + ssize])
+     h.update(struct.pack("<I", ssize))
+-    if hdr_ver >= 1 and rec_size:
++    if hdr_ver >= 1:
+         h.update(buf[rec_off : rec_off + rec_size])
+         h.update(struct.pack("<I", rec_size))
+-    if hdr_ver >= 2 and dtb_size:
++    if hdr_ver >= 2:
+         h.update(buf[dtb_off : dtb_off + dtb_size])
+         h.update(struct.pack("<I", dtb_size))
+     buf[576:608] = h.digest() + b"\x00" * 12
+@@ -204,6 +205,30 @@ def build_fat32_payload(
+         raw = tmp / "payload.img"
+         use_template_fat = template_payload is not None and len(template_payload) == size_bytes
+         raw.write_bytes(template_payload if use_template_fat else (b"\x00" * size_bytes))
++        if not shutil.which("hdiutil"):
++            try:
++                from pyfatfs.PyFat import PyFat
++                from pyfatfs.PyFatFS import PyFatFS
++            except ImportError as exc:
++                raise SystemExit("Portable FAT32 packaging requires pyfatfs==1.1.0") from exc
++            fat = PyFat()
++            try:
++                fat.mkfs(str(raw), fat_type=PyFat.FAT_TYPE_FAT32,
++                         size=size_bytes, label="UNIXNU")
++            finally:
++                fat.close()
++            with PyFatFS(str(raw)) as filesystem:
++                filesystem.makedirs("EFI/UniXNU/Payloads")
++                filesystem.writetext("EFI/UniXNU/unixnu.toml", toml)
++                filesystem.writebytes("EFI/UniXNU/Payloads/kernel.macho",
++                                      rebased_kernel.read_bytes())
++                filesystem.writebytes("EFI/UniXNU/Payloads/kernel.macho.adt",
++                                      adt.read_bytes())
++                if ramdisk:
++                    filesystem.writebytes("EFI/UniXNU/Payloads/ramdisk.macho",
++                                          ramdisk.read_bytes())
++            shutil.copy2(raw, out_img)
++            return
+         dev = (
+             subprocess.check_output(
+                 ["hdiutil", "attach", "-imagekey", "diskimage-class=CRawDiskImage", "-nomount", str(raw)],
+@@ -254,6 +279,8 @@ def main() -> int:
+     p.add_argument("--template", type=Path, default=ROOT / "build_artifacts_run_42935363935/boot_qud_v3_probe0.img")
+     p.add_argument("--uefi-bootimg", type=Path, required=True, help="CI boot-uefi-32m.img containing updated SIZE_32MB UEFI+BootShim")
+     p.add_argument("--kernel", type=Path, required=True, help="xnu-8796 kernel.development.sweet Mach-O")
++    p.add_argument("--identity-seed", required=True, help="Private stable device seed for MobileGestalt bring-up MACs")
++    p.add_argument("--gpu-firmware", type=Path, help="Embed A640 GMU/SQE/ZAP firmware in the Apple device tree")
+     p.add_argument("--d22ap-adt", type=Path, default=ROOT / "sweet_work/d22ap.adt")
+     p.add_argument("--ramdisk", type=Path, default=None, help="Optional ramdisk (e.g. sweet_work/ramdisk.macho for rd=md0)")
+     p.add_argument("--bootargs", default="debug=0xc serial=3 cpus=1 keepsyms=1 -enable_kprintf_spam rd=md0 sweetusb=2 pclm10-autoreset=45 pclm10-panic-reset=8")
+@@ -265,14 +292,18 @@ def main() -> int:
+     args.out_dir.mkdir(parents=True, exist_ok=True)
+     adt_path = args.out_dir / "pclm10-sweet.adt"
+     mkadt_cmd = [
+-        "python3",
++        sys.executable,
+         str(SCRIPTS_DIR / "mkadt-sweet-pclm10.py"),
+         str(adt_path),
++        "--identity-seed",
++        args.identity_seed,
+         "--d22ap-adt",
+         str(args.d22ap_adt),
+         "--owned-memory-size",
+         hex(args.owned_memory_size),
+     ]
++    if args.gpu_firmware is not None:
++        mkadt_cmd.extend(["--gpu-firmware", str(args.gpu_firmware)])
+     if args.ramdisk:
+         mkadt_cmd.append("--ramdisk")
+     subprocess.run(mkadt_cmd, check=True)
+diff --git a/scripts/mkadt-sweet-pclm10.py b/scripts/mkadt-sweet-pclm10.py
+index 3b31ab6..91100be 100644
+--- a/scripts/mkadt-sweet-pclm10.py
++++ b/scripts/mkadt-sweet-pclm10.py
+@@ -52,12 +52,16 @@ def d22ap_product(path: Path | None):
+ def build(
+     *,
+     d22ap_adt: Path | None,
++    identity_seed: str,
++    gpu_firmware: Path | None = None,
+     dram_base: int = 0xc0000000,
+     dram_size: int = 0x10000000,
+     owned_memory_size: int | None = 0x10000000,
+     has_ramdisk: bool = False,
+     cpus_count: int = 8,
+ ):
++    if not identity_seed:
++        raise ValueError("identity-seed must not be empty")
+     if owned_memory_size is not None:
+         if not 0x10000000 <= owned_memory_size <= 0x200000000 or (owned_memory_size & 0x1fffff):
+             raise SystemExit("owned-memory-size must be 256 MiB..8 GiB in 2 MiB steps")
+@@ -88,6 +92,18 @@ def build(
+         ("certificate-security-mode", u32(1)),
+         ("effective-security-mode-sep", u32(1)),
+     ]
++    # MobileGestalt otherwise waits for a missing IONetworkController during lsd startup.
++    for kind in ("wifi0", "bluetooth0"):
++        digest = hashlib.sha256(("renoace-ios16/" + kind + "/" + identity_seed).encode()).digest()
++        address = bytes([(digest[0] & 0xfc) | 2]) + digest[1:6]
++        chosen_props.append(("mac-address-" + kind, address))
++    if gpu_firmware is not None:
++        for name in ("a640_gmu.bin", "a630_sqe.fw", "a640_zap.mdt", "a640_zap.b02"):
++            data = (gpu_firmware / name).read_bytes()
++            limit = 0x2000 if name.endswith(".b02") else 0x40000
++            if not data or len(data) > limit:
++                raise ValueError(f"invalid GPU firmware size: {name}: {len(data)}")
++            chosen_props.append(("gpufw," + name, data))
+     if owned_memory_size is not None:
+         chosen_props.append(("darwinboot-memory-size", u64(owned_memory_size)))
+ 
+@@ -229,6 +245,8 @@ def build(
+ def main() -> int:
+     p = argparse.ArgumentParser(description=__doc__)
+     p.add_argument("out", type=Path)
++    p.add_argument("--identity-seed", required=True, help="Private stable device seed for bring-up MACs; not factory radio calibration")
++    p.add_argument("--gpu-firmware", type=Path, help="Private directory containing the four A640 GMU/SQE/ZAP inputs")
+     p.add_argument("--d22ap-adt", type=Path, default=SCRIPTS_DIR.parent / "sweet_work" / "d22ap.adt")
+     p.add_argument("--owned-memory-size", type=lambda s: int(s, 0), default=0x10000000)
+     p.add_argument("--ramdisk", action="store_true", help="Include empty /chosen/memory-map/RAMDisk placeholder")
+@@ -236,6 +254,8 @@ def main() -> int:
+     args = p.parse_args()
+ 
+     root = build(
++        identity_seed=args.identity_seed,
++        gpu_firmware=args.gpu_firmware,
+         d22ap_adt=args.d22ap_adt if args.d22ap_adt.is_file() else None,
+         owned_memory_size=args.owned_memory_size,
+         has_ramdisk=args.ramdisk,

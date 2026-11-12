@@ -1,0 +1,120 @@
+name: Reno Ace iOS16 GPU
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/renoace-bringup]
+    paths:
+      - .github/workflows/renoace-ios16-gpu.yml
+      - tools/prepare_renoace_gpu.py
+      - tools/prepare_renoace_wifi.py
+      - tools/tests/test_renoace_wifi.py
+      - device/renoace/community-portable-build.patch
+
+permissions:
+  contents: read
+
+concurrency:
+  group: renoace-ios16-gpu-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  kernel:
+    runs-on: macos-15-intel
+    timeout-minutes: 120
+    env:
+      MACOS_VERSION: '13.5'
+      MACHINE_CONFIG: SWEET
+      KERNEL_CONFIG: DEVELOPMENT
+      MAKEFLAGS: -k
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+      HOMEBREW_NO_INSTALL_CLEANUP: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Fetch fixed community and A640 sources
+        run: |
+          python3 - <<'PY'
+          import subprocess
+          sources = [
+              ('community', 'shmilylee409-a11y/UniXNU-pclm10', '4e9214d6571c670d73e73478fbfb4cf58624d0e8'),
+              ('sweet', 'dipa-studio/ios-sweet', '45263bee51df4a0f55cdf9c649af886399488ddb'),
+              ('flame', 'NWylynko/ios-flame', '745c4341af86089efb0df851fa8a27fb8face624'),
+              ('dxb', 'blacktop/darwin-xnu-build', '663906528d1cd5ea8fde7de6f16de73db9511549'),
+          ]
+          for path, repo, pin in sources:
+              subprocess.run(['git', 'init', '-q', path], check=True)
+              subprocess.run(['git', '-C', path, 'fetch', '-q', '--depth', '1', 'https://github.com/' + repo, pin], check=True)
+              subprocess.run(['git', '-C', path, 'checkout', '-q', 'FETCH_HEAD'], check=True)
+              assert subprocess.check_output(['git', '-C', path, 'rev-parse', 'HEAD'], text=True).strip() == pin
+          PY
+          git -C community apply ../device/renoace/community-portable-build.patch
+          mkdir -p references
+          ln -s ../community references/community-pclm10
+          ln -s ../sweet references/ios-sweet
+          ln -s ../flame references/ios-flame
+          cp sweet/xnu/patches/*.patch sweet/xnu/patches/*.sh dxb/patches/
+          python3 community/scripts/build-pclm10-usb-debug.py --prepare-only build_qud
+          python3 - <<'PY'
+          from pathlib import Path
+          import os
+          path = Path('dxb/build.sh')
+          text = path.read_text()
+          old = 'ARCHS="x86_64 arm64e" VALID_ARCHS="x86_64 arm64e"'
+          assert text.count(old) == 1
+          text = text.replace(old, 'ARCHS="x86_64 arm64e arm64" VALID_ARCHS="x86_64 arm64e arm64"')
+          anchor = '            fi\n        done\n        cd "${WORK_DIR}"\n    fi'
+          assert text.count(anchor) == 1
+          root = Path(os.environ['GITHUB_WORKSPACE'])
+          command = ('        python3 "' + str(root / 'tools/prepare_renoace_gpu.py') + '"'
+                     ' --xnu "${WORK_DIR}/xnu"'
+                     ' --community "' + str(root / 'community') + '"'
+                     ' --flame "' + str(root / 'flame') + '"'
+                     ' --qud-dir "' + str(root / 'build_qud') + '"\n')
+          text = text.replace(anchor, '            fi\n        done\n' + command + '        cd "${WORK_DIR}"\n    fi')
+          path.write_text(text)
+          PY
+
+      - name: Set up build dependencies and Xcode
+        run: |
+          brew install jq gum bash cmake ninja
+          printf '#!/bin/sh\nexit 0\n' | sudo tee /usr/local/bin/xcodes >/dev/null
+          sudo chmod +x /usr/local/bin/xcodes
+          XC=$(ls -d /Applications/Xcode_*.app | sort -V | head -1)
+          echo "DEVELOPER_DIR=$XC/Contents/Developer" >> "$GITHUB_ENV"
+          sudo xcode-select -s "$XC"
+          xcodebuild -version
+          xcrun --find iig
+
+      - name: Check WLAN source preparation and DMA allocator
+        run: python3 -m unittest tools.tests.test_renoace_wifi -v
+
+      - name: Compile WLAN daemon against the iOS SDK
+        run: |
+          python3 tools/prepare_renoace_wifi.py --flame flame --out wifi-compile --identity-seed ci-compilation-fixture
+          sh wifi-compile/build.sh
+          file wifi-compile/out/wland
+
+      - name: Build iOS16 kernel with PCLM10 A640 self-tests
+        working-directory: dxb
+        run: bash build.sh 2>&1 | tee "$GITHUB_WORKSPACE/kernel-build.log"
+
+      - name: Collect built kernel
+        run: |
+          mkdir -p out-xnu
+          cp dxb/fakeroot/System/Library/Kernels/kernel.development.sweet out-xnu/
+          shasum -a 256 out-xnu/kernel.development.sweet > out-xnu/SHA256SUMS
+          git rev-parse HEAD > out-xnu/device-source-commit.txt
+
+      - name: Upload kernel and build log
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: renoace-ios16-gpu-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            out-xnu/
+            kernel-build.log
+          if-no-files-found: warn
+          retention-days: 14

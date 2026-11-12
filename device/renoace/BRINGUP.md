@@ -1,6 +1,12 @@
 # Reno Ace 适配起点
 
-本文件对应 PCLM10 / OP4A89 / OPPO project 19081，实机硬件事实见 `hardware.json`。这里只把已测量的事实用于配置。已在本机受控执行 XNU 的完整 `arm_vm_init` 并返回 Linux；这仍不是完整内核或 iOS 开机。
+2026-11-13 当前入口：[STAGE25.md](STAGE25.md)，前一步实机证据见 [STAGE24.md](STAGE24.md)。已同步社区 `shmilylee409-a11y/UniXNU-pclm10` 的 ios-sweet / iOS 16.7.16 路线，补上 Windows 打包。本机已验证 XNU 8796 八核、2816 MiB 内存、USB HELLO 和 UFS 根设备。匹配的 Apple 用户态已形成 16 GiB HFS+ 镜像，通过内容断言和最终 fsck，并以 65 个 sparse 分段实际刷入 userdata 后重启。用户明确允许清空手机数据，不改变 GPT。2026-11-13 用户已实机确认 SpringBoard/UI 成功启动；已定位并修复 MobileGestalt 缺少 DT MAC 导致的 LaunchServices 等待。接下来移植 Adreno 640 GPU、Wi-Fi 和蓝牙。当前显示仍是软件 framebuffer，尚无硬件加速或无线联网证明。下文保留此前 iOS 26 研究线的实测边界和执行顺序，不应当作社区实现仍全部缺失的结论。
+
+当前 GPU / 无线接入、构建与实测边界见 [STAGE26.md](STAGE26.md)。
+
+## 历史 iOS26 实验线（截至 2026-11-07）
+
+以下记录对应 PCLM10 / OP4A89 / OPPO project 19081，硬件事实见 `hardware.json`。当时已在本机受控执行 XNU 的完整 `arm_vm_init` 并返回 Linux，尚未实现完整内核或 iOS 开机；不代表当前 iOS16 路线的状态。
 
 最新结果见 [STAGE15.md](STAGE15.md)：P10 SMMU-only 已在实机完成 GR0 双轮只读观察，读取 94 个 SMR/S2CR 行并恢复原 recovery；没有 USB reset/传输、DMA 或电脑握手。P09 的 DWC3 条件只读结果仍见 [STAGE12.md](STAGE12.md)。当前 ABL 不支持 `fastboot boot`；受控诊断沿用临时 recovery 覆盖和恢复流程。回交后 ADB 可用不等于 XNU 运行期连接已建立。
 

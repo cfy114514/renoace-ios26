@@ -1,13 +1,16 @@
 # iOS on OPPO Reno Ace — research workspace
 
-2026-11-07：以 **UniXNU 的 iOS 26 / 普通 arm64 兼容分支**作为研究主线，结合 `UniXNU-zeta` 的转换方案、`ios-flame` 的 SM8150 驱动及 OPPO 官方 19081 源码交叉适配。
+2026-11-13：当前采用社区 **`shmilylee409-a11y/UniXNU-pclm10@4e9214d` 的 ios-sweet / iOS 16.7.16 路线**。**用户已在本机确认 SpringBoard/UI 启动**；XNU 8796 八核、2816 MiB、HFS+ 根读写挂载和 USB CDC 日志/控制已经观察到。当前手机运行 iOS，未恢复 YAAP。启动卡点修复、工作镜像哈希及回退基线见 [STAGE25](device/renoace/STAGE25.md)。下一步是 Adreno 640、Wi-Fi、蓝牙；当前显示为软件 framebuffer，硬件加速和无线尚未实测通过，源码接入与待执行构建见 [STAGE26](device/renoace/STAGE26.md)。
 
-当前完成：专用 XNU 云编译、正式零基址源码修复，以及 P04–P08 实机 MMU、真实异常、早期 C、完整 VM 和 Device 映射。**P09 已在实机有条件地读到 Synopsys DWC3.1 控制器身份与状态，P10 又完成了纯 SMMU-only GR0 双轮/94 行只读观察并恢复 YAAP**；原 recovery 和清理核验通过。**USB 枚举/DMA及 XNU 运行期电脑连接仍未实现，完整 iOS 尚未开机；完整中断、调度、IOKit及驱动仍待验证。**
+此前 iOS 26 实验线的本机实测包括专用 XNU 云编译、正式零基址源码修复，以及 P04–P08 的 MMU、真实异常、早期 C、完整 VM 和 Device 映射。P09 条件读取 DWC3.1 身份与状态，P10 完成纯 SMMU-only GR0 双轮/94 行只读观察并恢复 YAAP。这些历史测试自身未实现 USB 枚举/DMA或完整 iOS；当前 iOS16 启动和 USB 结果属于后续独立路线，不能互相混用证明。
 
 离线验证：P01 实际 ARM64 指令模型17项、XNU 装载布局/ADT/boot_args 校验10项、P03 完整装载模型9项和独立内存操作190项通过。模型与布局检查不等于手机启动证明。
 
 - [研究结论和项目比较](RESEARCH.md)
 - [Reno Ace 适配顺序](device/renoace/BRINGUP.md)
+- [社区 PCLM10 同步与 Windows 复现记录](device/renoace/STAGE24.md)
+- [真实 iOS 16 输入、根镜像与 userdata 安装进度](device/renoace/STAGE25.md)
+- [A640 GPU、Wi-Fi 与蓝牙接入进度](device/renoace/STAGE26.md)
 - [第二阶段记录与待执行方案](device/renoace/STAGE2.md)
 - [P01 实机结果与恢复记录](device/renoace/STAGE3.md)
 - [P02 实机日志桥接成功](device/renoace/STAGE4.md)
@@ -34,7 +37,8 @@
 - [设备配置](device/renoace/board.toml)
 - [源码版本记录](sources.lock.json)
 
-主工作树：`worktrees/UniXNU-renoace`，本地分支 `codex/renoace-ios26`。
+当前社区源位于 `references/community-pclm10`；项目分支为 `codex/renoace-bringup`。
+历史 iOS26 框架工作树为 `worktrees/UniXNU-renoace`，其分支为 `codex/renoace-ios26`。
 设备配置放在 `device/renoace`，遵循 UniXNU 将单机适配独立于通用框架的结构。
 
 `references/` 保存上游参考源码；`local-device/` 保存原始硬件资料、boot/dtbo/recovery/vbmeta，以及 ABL/XBL、persist/modemst1/modemst2/fsg/fsc 的核验副本。二者及构建输出均已排除出根仓库的版本管理。这仍不是 Android 用户数据备份或所有分区的完整镜像。
@@ -55,4 +59,4 @@ python (Join-Path $src "unixnu") defconfig renoace_research_defconfig -D device/
 python (Join-Path $src "unixnu") status -D device/renoace --out out/unixnu
 ```
 
-`board.example=true` 表示资料尚未足以构建实机镜像，沿用上游的构建拒绝机制。不要只移除此标志就运行构建或上游其他设备的启动脚本。
+历史 iOS26 研究配置的 `board.example=true` 保留上游构建拒绝机制；不能据此判断当前 iOS16 社区路线未启动，也不要只移除此标志就运行其他设备的启动脚本。

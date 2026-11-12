@@ -1,0 +1,32 @@
+diff --git a/tools/mkiosroot.sh b/tools/mkiosroot.sh
+index 2a24e0e..0becc97 100755
+--- a/tools/mkiosroot.sh
++++ b/tools/mkiosroot.sh
+@@ -20,7 +20,10 @@ set -euo pipefail
+ 
+ [[ $# -ge 4 ]] || { sed -n '2,12p' "$0"; exit 2; }
+ os=$(realpath "$1") sysos=$(realpath "$2") appos=$(realpath "$3") out=$4 size=${5:-16G}
+-[[ ! -e $out ]] || { echo "refusing to overwrite $out" >&2; exit 1; }
++[[ -b $out || ! -e $out ]] || { echo "refusing to overwrite $out" >&2; exit 1; }
++if [[ -b $out ]]; then
++	[[ $(blkid -s TYPE -o value "$out") == hfsplus && $(blkid -s LABEL -o value "$out") == iOSRoot ]] || exit 1
++fi
+ 
+ # Pre-flight tool check
+ missing_tools=()
+@@ -71,10 +74,12 @@ apfs_mount "$os" os
+ apfs_mount "$sysos" sysos
+ apfs_mount "$appos" appos
+ 
+-truncate -s "$size" "$out"
+-mkfs.hfsplus -s -J -v iOSRoot "$out"
++if [[ ! -b $out ]]; then
++	truncate -s "$size" "$out"
++	mkfs.hfsplus -s -J -v iOSRoot "$out"
++fi
+ mkdir "$work/root"
+-sudo mount -t hfsplus -o loop,force "$out" "$work/root"
++sudo mount -t hfsplus -o force "$out" "$work/root"
+ mounts=("$work/root" "${mounts[@]}")
+ 
+ copy() {
