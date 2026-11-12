@@ -74,6 +74,21 @@ GitHub CI 发布也被自动审批拒绝，两次尝试均未执行 push。
 
 ## 实测边界
 
+### 本地 Linux 编译路线（2026-11-13）
+
+公开 CI 上传受审批限制后，改为本地编译，不再尝试公开推送。
+`device/renoace/kernel-builder/` 复用固定 UniXNU Linux 工具链；本地 Docker
+镜像正在编译带 XNU 类型内建函数的 LLVM，日志为私有
+`out/community-pclm10/linux-toolchain-build.log`。源码准备阶段已成功运行：
+固定 macOS13.5 对应 Apple 开源依赖，补齐 libpthread/BearSSL，应用 Linux
+awk、汇编语法、kextsymboltool 兼容修正；结果在 `kernel-linux-gpu/inputs.json`。
+这不代表完整内核已经编译。Windows 熄屏期间只运行后台 CLI，不使用桌面交互。
+
+Wi-Fi 输入方面，已从本机旧 persist 备份只读提取 `bdwlan.bin` 与
+`bdwlan_19081.bin`，均为 26328 字节，但内容不同。私有来源记录为
+`out/community-pclm10/radio-persist/manifest.json`。尚待核对 stock 的选择逻辑，
+不能仅因文件名包含 19081 就丢弃当前板级数据。备份及手机校准分区未修改。
+
 已确认：用户可见 UI、XNU 八核、2816 MiB、HFS+ 根、USB 日志和认证重启控制。
 待确认：新 GPU 内核编译/刷入、GPU 自检、面板 GPU present、Metal 应用渲染、
 Wi-Fi 扫描/关联/DHCP/实际流量、蓝牙控制器通信/扫描/配对/实际传输与长期稳定性。
