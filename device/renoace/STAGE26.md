@@ -43,15 +43,16 @@
 live DT 的 `/vendor/bt_wcn3990` 明确声明 `qca,wcn3990`；UART 为 QUPv3 SE13，
 active 引脚为 GPIO 43/46（CTS/RX）、44（RTS）、45（TX），复用功能 `qup13`。
 BT 电源为 ldoa7 1800 mV、ldoc2 1304 mV、ldoc11 3312 mV；WLAN 共用这些电源。
-WLAN 初始 ldoc11 为 3000 mV、允许上限 3312 mV，后续蓝牙同时启用时必须处理共享电源投票，
-不能让 WLAN 重启把蓝牙电压降回初始值。`bt_en_active` 的 GPIO172 也出现在 DT，
+WLAN DT 初始 ldoc11 为 3000 mV、允许上限 3312 mV；现有准备器与蓝牙后端暂统一请求
+3312 mV，避免 WLAN 重启把蓝牙电压降回初始值，后续由统一资源所有者实现省电投票。
+`bt_en_active` 的 GPIO172 也出现在 DT，
 但未据此认定它就是实际 BT 使能控制链。
 固件加载、GENI UART/HCI 传输、校准和 iOS 蓝牙协议栈接入尚待实现与验证。
 flame 提供 Wi-Fi 的 wland/en0 参考，但其蓝牙未实现，不能当成已有可用蓝牙驱动。
 
 `tools/prepare_renoace_wifi.py` 复用同一固定 flame 提交的用户态 wland，生成独立输出树：
 MSA 改为本机 `0x9b000000`、大小仍按 live DT 的 1 MiB；modem 区限制为本机 160 MiB；
-ldoc11 使用本机 DT 初始值 3000 mV；仅引用 `bdwlan-pclm10.bin`，不回退 Pixel 板级数据。
+ldoc11 使用本机 DT 允许且满足 BT 的 3312 mV；仅引用 `bdwlan-pclm10.bin`，不回退 Pixel 板级数据。
 WLFW 和 WMI 共用与 ADT 相同种子生成的 MAC。参考固定 DMA 池 `0xe0000000` 在本机属于
 XNU，已删除；改为 `/dev/pmem` 分配并维护缓存。内核 PMEM 分配限定在 4 GiB 以下，
 用户态再次检查 32 位上界。失败的 daemon 重启可能保留内存至重启，不能提前释放仍可能被 DMA 使用的池。
@@ -62,7 +63,7 @@ XNU，已删除；改为 `/dev/pmem` 分配并维护缓存。内核 PMEM 分配�
 再编译、安装 wland，并显式启用接口；不会把其他设备校准写入本机校准分区。
 无线源码生成/ADT 身份一致性测试通过；DMA 分配器使用现有离线 Linux 构建容器真实编译并运行，
 验证零长度/溢出请求、池耗尽、超过 4 GiB 地址与分配失败路径。完整 wland 的 iOS SDK 编译
-已接入 CI，但尚未执行；CI 测试身份不用于实际手机安装，也不上传该测试 daemon。
+已在本地完成，229408 字节，使用本机私有身份；尚未安装或启动，不作为无线工作的证明。
 
 尝试临时用备份 recovery 覆盖 boot 来读取本机固件时被自动审批拒绝，操作未执行；
 改为从上述固定 vendor 来源获取输入，手机仍保留用户确认可启动的 iOS boot。
@@ -78,16 +79,31 @@ GitHub CI 发布也被自动审批拒绝，两次尝试均未执行 push。
 
 公开 CI 上传受审批限制后，改为本地编译，不再尝试公开推送。
 `device/renoace/kernel-builder/` 复用固定 UniXNU Linux 工具链；本地 Docker
-镜像正在编译带 XNU 类型内建函数的 LLVM，日志为私有
+镜像已完成带 XNU 类型内建函数的 LLVM 编译，日志为私有
 `out/community-pclm10/linux-toolchain-build.log`。源码准备阶段已成功运行：
 固定 macOS13.5 对应 Apple 开源依赖，补齐 libpthread/BearSSL，应用 Linux
 awk、汇编语法、kextsymboltool 兼容修正；结果在 `kernel-linux-gpu/inputs.json`。
+已补齐 Availability 公共声明，完成 libcc_kext，正在编译 XNU 主体；新 Clang 的
+void 指针兼容修复保留原有类型签名校验，并通过实际定制编译器的正反用例。
 这不代表完整内核已经编译。Windows 熄屏期间只运行后台 CLI，不使用桌面交互。
 
 Wi-Fi 输入方面，已从本机旧 persist 备份只读提取 `bdwlan.bin` 与
-`bdwlan_19081.bin`，均为 26328 字节，但内容不同。私有来源记录为
-`out/community-pclm10/radio-persist/manifest.json`。尚待核对 stock 的选择逻辑，
-不能仅因文件名包含 19081 就丢弃当前板级数据。备份及手机校准分区未修改。
+`bdwlan_19081.bin`，均为 26328 字节，只差两个字节，两者的 16 位字异或校验均为
+`0xffff`。原厂 `Art-Chen/android_device_oppo_OP4A89` 的
+`rootdir/bin/init.oppo.wifi.sh`（Git blob
+`4b3e46e5218a811202d3b47d36d9c30595c16982`）明确按项目 19081 选择
+`bdwlan_19081.bin`，再复制到活动路径 `bdwlan.bin`。首次 bring-up 保留本机备份中
+已有的活动文件，避免丢弃两字节差异；模板另存，不覆盖活动文件。
+活动文件已暂存为私有 `radio-firmware-stage/var/local/fw/modem/bdwlan-pclm10.bin`，
+长度、校验及逐字节读回通过。来源记录为
+`out/community-pclm10/radio-persist/manifest.json`，未装入手机或验证无线加载。
+modem 固件及 PD 元数据仍待补齐。备份及手机校准分区未修改。
+
+蓝牙已新增 [UART/HCI 后端](bluetooth/README.md)，复用现有 PMEM，配置本机 GPIO43–46、
+GCC S1 时钟、FIFO 收发和 WCN3990 上电脉冲，再查询真实 EDL 版本。
+Linux 宿主编译与模拟 MMIO/响应测试通过；完整 iOS arm64 交叉编译也已完成，68256 字节。
+它仍待安装和实机运行，
+不是已验证的蓝牙控制器驱动或 iOS 协议栈接入。
 
 已确认：用户可见 UI、XNU 八核、2816 MiB、HFS+ 根、USB 日志和认证重启控制。
 待确认：新 GPU 内核编译/刷入、GPU 自检、面板 GPU present、Metal 应用渲染、

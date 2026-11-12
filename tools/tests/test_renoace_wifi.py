@@ -32,12 +32,14 @@ class RenoAceWifiTests(unittest.TestCase):
         tree = builder.build(d22ap_adt=None, identity_seed="fixture-wifi")
         chosen = next(node for node in tree.children if node.name == "chosen")
         radio = (self.output / "radio.c").read_text()
+        self.assertNotIn("POOL_PA", radio)
         match = re.search(r"const uint8_t radio_mac\[6\] = \{([^}]+)\}", radio)
         address = bytes(int(byte.strip(), 0) for byte in match[1].split(","))
         self.assertEqual(address, chosen.prop("mac-address-wifi0"))
         wlfw = (self.output / "wlfw.c").read_text()
         self.assertIn("qmi_tlv(&q, 0x10, radio_mac, 6)", wlfw)
         self.assertNotIn("bdwlan-flame", wlfw)
+        self.assertIn('{ "ldoc11", 3312 }', (self.output / "wland.c").read_text())
         with self.assertRaises(FileExistsError):
             prepare(ROOT / "references/ios-flame", self.output, "fixture-wifi")
         with self.assertRaises(ValueError):

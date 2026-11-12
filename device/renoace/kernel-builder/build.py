@@ -13,6 +13,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[3]
 UNIXNU = ROOT / "references/UniXNU-community"
 UNIXNU_PIN = "95ad78129203442c3c14c02336303adbddf8d0a3"
+SDK_PIN = "0222fd5413cf4b9af096f37b4621afa2688572f7"
 DEPS = {
     "AvailabilityVersions": "f3b52ca75ee842a8ac593bd7b03f9f4768c15755",
     "libplatform": "c7b97b198e8329813fd9ca7fe122a82c2cffc109",
@@ -48,6 +49,48 @@ def replace_once(path, old, new):
     path.write_text(text.replace(old, new, 1))
 
 
+def normalize_scripts(root):
+    for directory, children, files in os.walk(root):
+        children[:] = [name for name in children if name != ".git"]
+        for name in files:
+            path = Path(directory) / name
+            if path.suffix not in (".sh", ".py", ".pl", ".awk", ".rb"):
+                continue
+            data = path.read_bytes()
+            if b"\r\n" in data:
+                path.write_bytes(data.replace(b"\r\n", b"\n"))
+            if data.startswith(b"#!"):
+                path.chmod(path.stat().st_mode | 0o100)
+
+
+def normalize_checkout(root):
+    entries = subprocess.check_output(["git", "-C", str(root), "ls-files", "--eol", "-z"], text=True)
+    for entry in entries.split("\0"):
+        if not entry:
+            continue
+        attributes, name = entry.split("\t", 1)
+        fields = attributes.split()
+        if fields[0] == "i/lf" and fields[1] in ("w/crlf", "w/mixed"):
+            path = root / name
+            path.write_bytes(path.read_bytes().replace(b"\r\n", b"\n"))
+
+
+def fix_pointee_check(xnu):
+    path = xnu / "osfmk/kern/kalloc.h"
+    text = path.read_text()
+    if "#define KALLOC_POINTEE_TYPE(ptr)" in text:
+        return
+    anchor = "#define KALLOC_TYPE_IS_COMPATIBLE_PTR(ptr, type)"
+    if text.count(anchor) != 1 or text.count("__typeof__(*(ptr))") != 2:
+        raise ValueError("unexpected kalloc pointer compatibility macro")
+    # Clang 24 rejects even unevaluated void dereferences in C++; keep the same pointee type.
+    helper = ("#if defined(__cplusplus)\n"
+              "#define KALLOC_POINTEE_TYPE(ptr) __remove_pointer(__typeof__(ptr))\n"
+              "#else\n#define KALLOC_POINTEE_TYPE(ptr) __typeof__(*(ptr))\n#endif\n")
+    path.write_text(text.replace("__typeof__(*(ptr))", "KALLOC_POINTEE_TYPE(ptr)")
+                    .replace(anchor, helper + anchor))
+
+
 def load_linux_helper(xnu, output):
     if head(UNIXNU) != UNIXNU_PIN:
         raise ValueError("unexpected UniXNU Linux toolchain revision")
@@ -60,9 +103,11 @@ def load_linux_helper(xnu, output):
     return helper
 
 
-def prepare(xnu, output):
+def prepare(xnu, output, ios_sdk):
     if head(xnu) != "1b191cb58250d0705d8a51287127505aa4bc0789":
         raise ValueError("expected XNU 8796.141.3")
+    normalize_checkout(xnu)
+    fix_pointee_check(xnu)
     for relative, marker in (
         ("bsd/dev/sweet_gpu.c", "PCLM10 GPU SELFTEST: BLIT PASS"),
         ("bsd/dev/sweet_gpu.c", "0x180000000ULL"),
@@ -75,9 +120,16 @@ def prepare(xnu, output):
     deps.mkdir(exist_ok=True)
     for name, pin in DEPS.items():
         fetch(deps / name, name, pin)
+    replace_once(deps / "AvailabilityVersions/Makefile",
+                 "ln -s ../../../../../../../usr/include/AvailabilityVersions.h",
+                 "ln -sf ../../../../../../../usr/include/AvailabilityVersions.h")
     helper = load_linux_helper(xnu, output)
     helper.rewrite_sources()
     sdk = helper.FAKEROOT
+    if ios_sdk.name != "iPhoneOS16.5.sdk" or head(ios_sdk.parent) != SDK_PIN:
+        raise ValueError("unexpected iOS SDK revision")
+    for name in ("Availability.h", "AvailabilityInternal.h", "AvailabilityMacros.h"):
+        shutil.copyfile(ios_sdk / "usr/include" / name, sdk / "usr/include" / name)
     os.environ.update(UNIXNU_SDKROOT=str(sdk), UNIXNU_SDK_VERSION="16.7",
                       UNIXNU_SDK_BUILD="20H392", GIT_TERMINAL_PROMPT="0")
     os.environ.update(MACHINE_CONFIG="SWEET", MACOS_VERSION="13.5")
@@ -87,6 +139,7 @@ def prepare(xnu, output):
         if not (xnu / target).is_dir():
             script, = (ROOT / "references/ios-sweet/xnu/patches").glob(number + "-*.sh")
             run("bash", cwd=xnu, input=script.read_text(), text=True)
+    normalize_scripts(xnu)
     shutil.copyfile(sdk / "usr/include/TargetConditionals.h",
                     xnu / "bsd/sweet_hfs/TargetConditionals.h")
     # Linux has no Apple SDK. All SDK paths point at the installed open-source headers.
@@ -107,7 +160,7 @@ def prepare(xnu, output):
         if result.returncode not in (0, 1):
             raise RuntimeError(result.stderr.decode())
         (headers / header.name).write_bytes(result.stdout)
-    inputs = {"xnu": head(xnu), "linux_toolchain": UNIXNU_PIN, **DEPS}
+    inputs = {"xnu": head(xnu), "linux_toolchain": UNIXNU_PIN, "availability_sdk": SDK_PIN, **DEPS}
     inputs["drivers"] = {name: hashlib.sha256((xnu / name).read_bytes()).hexdigest()
                          for name in ("bsd/dev/sweet_gpu.c", "bsd/dev/sweet_a6xx.c",
                                       "bsd/dev/sweet_pmem.c", "bsd/dev/flame_wlan.c")}
@@ -143,7 +196,8 @@ def build(xnu, output, helper, jobs):
         *["-I" + str(path) for path in (dispatch,
           sdk / "System/Library/Frameworks/Kernel.framework/PrivateHeaders",
           sdk / "System/Library/Frameworks/Kernel.framework/Headers", sdk / "usr/include",
-          sdk / "usr/local/include", sdk / "usr/local/include/os", xnu / "EXTERNAL_HEADERS")],
+          sdk / "usr/local/include", sdk / "usr/local/include/os",
+          sdk / "usr/local/include/firehose", xnu / "EXTERNAL_HEADERS")],
         "-c", dispatch / "src/firehose/firehose_buffer.c", "-o", obj)
     run("xcrun", "libtool", "-static", "-o", libdir / "libfirehose_kernel.a", obj)
     private = sdk / "usr/local/include/kernel/os/firehose_buffer_private.h"
@@ -160,12 +214,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--xnu", type=lambda p: Path(p).resolve(), required=True)
     parser.add_argument("--out", type=lambda p: Path(p).resolve(), required=True)
+    parser.add_argument("--ios-sdk", type=lambda p: Path(p).resolve(), required=True)
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument("--prepare-only", action="store_true")
     args = parser.parse_args()
     if args.jobs < 1:
         parser.error("--jobs must be positive")
-    helper = prepare(args.xnu, args.out)
+    helper = prepare(args.xnu, args.out, args.ios_sdk)
     if not args.prepare_only:
         build(args.xnu, args.out, helper, args.jobs)
 

@@ -36,6 +36,7 @@ def prepare(flame, output, identity_seed):
             "\t\tLOG(\"PCLM10 WLAN: allocated DMA pool at %llx\", (unsigned long long)pool_pa);\n"
             "\t}\n\tsize = (size + 0xfff) & ~0xfffull;\n"
             "\tif (size > pool_pa + POOL_SIZE - pool_next)")
+    replace(radio, "(unsigned long long)POOL_PA", "(unsigned long long)pool_pa")
     replace(radio,
             " *  - copy engines at 0x18800000 + 0x240000, polled (no interrupts); rings and buffers in RAM below\n"
             " *    4 GB that XNU does not manage (0xE0000000: /dev/pmem maps it as device memory, so no cache\n"
@@ -53,7 +54,8 @@ def prepare(flame, output, identity_seed):
             "\t\tqmi_tlv(&q, 0x10, mac, 6);", "\t\tqmi_tlv(&q, 0x10, radio_mac, 6);")
     wland = output / "wland.c"
     replace(wland, "#define MPSS_SIZE\t0x0b400000ull", "#define MPSS_SIZE\t0x0a000000ull")
-    replace(wland, '{ "ldoc11", 3104 }', '{ "ldoc11", 3000 }')
+    # shortcut: keep the shared rail at BT's DT voltage until a common vote owner exists.
+    replace(wland, '{ "ldoc11", 3104 }', '{ "ldoc11", 3312 }')
     replace(output / "build.sh",
             "../../work/userland/bin/ios-cc -O2",
             "xcrun --sdk iphoneos clang -arch arm64 -miphoneos-version-min=16.0 -O2")
