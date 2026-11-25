@@ -1,0 +1,29 @@
+{
+  "attempt": 256,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native256-from255-linux-20261119/boot-sweet.img",
+  "boot_sha256": "5004ca89f4bcf0f100367f97d24a617d31fa86df46390ee4b0f3502909b7b052",
+  "kernel_sha256": "b8ca823ca26a3b5f0257670b276988229f39c3e0b8485ca31f95d24bea03d16b",
+  "previous_runtime": "device/renoace/runtime255-20261119.json",
+  "rollback_image": "out/community-pclm10/ios16-native255-from252-linux-20261119/boot-sweet.img",
+  "rollback_sha256": "31137c1b591fecc050e20a32a03021123d395f4bd0dcc0d9b7ad66648a9b4b5c",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-256-20261118T160804Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T160806Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "gpu": {
+    "external_pool_mib": 1024,
+    "scene_capture": "local-device/ios16-scene-capture-20261118T160943Z",
+    "capture_physical_touch_events": 0,
+    "logged_present_lock_retries": 3,
+    "longest_present_in_scene_capture_us": 1488,
+    "longest_display_tick_gap_in_scene_capture_us": 17677,
+    "longest_gpu_submit_in_scene_capture_us": 226073,
+    "webkit_submits_in_busy_window": 48,
+    "webkit_gpu_busy_in_same_window_ms": 3361,
+    "longest_submit_owner_verified": false,
+    "user_reported_safari_transition_improvement": false
+  }
+}

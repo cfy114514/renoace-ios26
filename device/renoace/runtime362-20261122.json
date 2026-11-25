@@ -1,0 +1,3436 @@
+{
+  "attempt": 362,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime361-20261122.json",
+  "runtime_record": "device/renoace/runtime362-20261122.json",
+  "receipt_mirror": "out/community-pclm10/combined-native362/runtime362-20261122.json",
+  "boot_image": "out/community-pclm10/combined-native362/boot-native-362.img",
+  "boot_sha256": "0513c0235ec3bb494e74281f445d1e689013718246aefd989e3fb7dd20cb37f6",
+  "source_boot_sha256": "967235f6af774f733c95947af5c7a691b3e54cf8123737801545171e36555511",
+  "rollback_image": "out/community-pclm10/combined-native362/rollback-361-from-362.img",
+  "rollback_sha256": "9663ff721b1d3d4b37cf7e40bfa9433974a5ef150c49d8eeb66fd865f15942b6",
+  "kernel_sha256": "0bd6db0d79bed9dbd40aaf67dba955288a70a369d5516b54024603bfbccfa035",
+  "parent_kernel_sha256": "2454243e30c9fb4e08a88bc0bb34fb7b21c9bf43bd398bbf45b851d448160a0d",
+  "kernel_changed": false,
+  "bluetoothd_sha256": "d7ccfd6b19909c8f7b98cb308b0a7504a3ff303f02fa1a0e147c33e821c5ca20",
+  "bluetooth359_installed_preserved": true,
+  "bluetooth_build_record": "out/community-pclm10/bt-type0-native359/build359.json",
+  "metal_sha256": "a88eb5ba5d865bb061b96f80e4898d40d0386b0351f16c173bb26e6ee2d544d3",
+  "metal_uuid": "4c4c446e55553144a1a93b80e415bd60",
+  "turnip_sha256": "8819fe5c4b390cb2025810d45865ba9d270cbdc3638fde07e7f0fc6bca63fe41",
+  "metal_seal_sha256": "87b13bf26004800a2119fb65df971d1cc2ee817909b0d8f181de4c3128a532e3",
+  "launchd_cache_sha256": "9577f057014bdbfd6fa7cd54ddb97c1402afc3c52d7c7a11489734982938f6f6",
+  "launchd_daemons_count": 533,
+  "autojoin_status56_sha256": "ddb2ff457c222e8a844afcc7e28b0b24dc7d28c92341f845f0880a0af3e9e183",
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "bootargs_changed": false,
+  "bootargs_sha256": "42301dcd6497c15b1d76ed218dbdaca83eee177761210988b4e796c3e7eb31de",
+  "rollback_bootargs_sha256": "42301dcd6497c15b1d76ed218dbdaca83eee177761210988b4e796c3e7eb31de",
+  "changed_bootfiles": [
+    "bootfile,autojoin-status56",
+    "bootfile,launchd-cache",
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "changed_kernel_inputs": [],
+  "apps_launchd_build": "out/community-pclm10/apps-launchd362/build.json",
+  "apps_probe_build": "out/community-pclm10/apps-probe362/build.json",
+  "gpu_build_record": "out/community-pclm10/gpu-fix362/build.json",
+  "installer_files": 28,
+  "carrier_slots_preserved": 23,
+  "flash_record": "local-device/ios16-native-362-20261122T022435Z/result.json",
+  "validate_log": "out/community-pclm10/combined-native362/validate-native362.log",
+  "flash_log": "out/community-pclm10/combined-native362/flash362-run.log",
+  "flash_live_log": "out/community-pclm10/combined-native362/flash362-live.log",
+  "ui_steps_log": "out/community-pclm10/combined-native362/ui362-steps.log",
+  "observer": "local-device/ios16-firstboot-20261122T022438Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "startup_elapsed_seconds": 61.1,
+  "elapsed_seconds": 81.1,
+  "firstboot_console_bytes": 137051,
+  "firstboot_session": "fdf5e8802bae3051",
+  "bootargs_sweetgpufreq_6_observed": true,
+  "installer_commits_observed": true,
+  "installer_commit_note": "firstboot:L215-220 directly recorded SweetMetal2 (23,366,352 B), libvulkan_freedreno.dylib (18,131,456 B), CodeResources (2,042 B), autojoin-status56 (114,320 B), launchd.plist (795,300 B) installs (all result=0) and 'PCLM10 INSTALL: COMMITTED 28 files; calibration/GPT untouched' (COMMITTED_28=true), preserving rootfs bluetoothd359 and 23 carrier slots.",
+  "gpu_ready_observed": true,
+  "gpu352_firstboot_lines": [
+    "SWEET GPU: [GPU352] perf_lvl=6 khz=675000 hfi_rc=0 gx_gdsc=0xf8222800 pc_eco=0x200200 gfx_max=416"
+  ],
+  "gpu352_hardware_state": {
+    "perf_lvl": 6,
+    "khz": 675000,
+    "hfi_rc": 0,
+    "gx_gdsc": "0xf8222800",
+    "pc_eco": "0x200200",
+    "gfx_max": 416
+  },
+  "gpu352_pc_eco_firstboot_observed": true,
+  "a640_pc_dbg_eco_lines": [],
+  "panic_marker_observed": false,
+  "cpu_probe_build": "out/community-pclm10/cpu-owners328/build.json",
+  "kernel_build": "out/community-pclm10/wireless-kernel361/build.json",
+  "package_validation": "out/community-pclm10/combined-native362/package-validation.json",
+  "stage362_apps_and_gpu": {
+    "vmd_elimination": {
+      "removed_plist": "/System/Library/LaunchDaemons/com.apple.voicemail.vmd.plist",
+      "launchdaemons_count": "534 -> 533",
+      "vmd_console_lines_count": 0,
+      "vmd_console_lines": [],
+      "burning_cpu_lines_count": 0,
+      "cpu317_busy_pcts": [
+        26.02,
+        15.89,
+        32.27,
+        1.26
+      ],
+      "cpu323_lines": [
+        "|autojoin-status56| CPU323 listed=164 first=163 paired=163 err=0 cores=nehelper/0.442,UserEventAgent/0.346,cfprefsd/0.126",
+        "|autojoin-status56| CPU323 listed=217 first=216 paired=216 err=0 cores=aggregated/0.993,trustd/0.043,autojoin-status5/0.023",
+        "|autojoin-status56| CPU323 listed=223 first=222 paired=222 err=0 cores=aggregated/0.940,backboardd/0.649,Preferences/0.220",
+        "|autojoin-status56| CPU323 listed=244 first=243 paired=243 err=0 cores=autojoin-status5/0.023,wifid/0.009,wland/0.008"
+      ],
+      "vmd_absent_from_cpu323": true
+    },
+    "apps_probe362": {
+      "binary_sha256": "ddb2ff457c222e8a844afcc7e28b0b24dc7d28c92341f845f0880a0af3e9e183",
+      "binary_bytes": 114320,
+      "app362_total_lines": 270,
+      "app362_counts_by_step": {
+        "firstboot": 90,
+        "unlock": 45,
+        "open_settings": 45,
+        "safari_scroll2": 45,
+        "recovery": 45
+      },
+      "firstboot_unique_app362_lines": [
+        "|autojoin-status56| APP362 apps ok=1 ents=143 count=141 plist=140 bid=140 bex=140",
+        "|autojoin-status56| APP362 app_names[0]: AAUIViewService,AMSEngagementViewService,AXRemoteViewService,AXUIViewService,AccountAuthenticationDialog",
+        "|autojoin-status56| APP362 app_names[1]: ActivityMessagesApp,AirDropUI,AirPlayReceiver,AnimojiStickers,AppSSOUIService",
+        "|autojoin-status56| APP362 app_names[2]: AppStore,Apple TV Remote,AskPermissionUI,AuthKitUIService,AuthenticationServicesUI",
+        "|autojoin-status56| APP362 app_names[3]: BacklinkIndicator,BarcodeScanner,Batteries,BusinessChatViewService,BusinessExtensionsWrapper",
+        "|autojoin-status56| APP362 app_names[4]: CTCarrierSpaceAuth,CTKUIService,CTNotifyUIService,Camera,CarPlaySettings",
+        "|autojoin-status56| APP362 app_names[5]: CarPlaySplashScreen,CarPlayWallpaper,CheckerBoard,CheckerBoardRemoteSetup,ClarityCamera",
+        "|autojoin-status56| APP362 app_names[6]: ClarityPhotos,ClipViewService,ClockAngel,CompanionAuthViewService,CompassCalibrationViewService",
+        "|autojoin-status56| APP362 app_names[7]: ContactlessReaderUIService,CoreAuthUI,Coverage Details,CredentialSharingUIViewService,DDActionsService",
+        "|autojoin-status56| APP362 app_names[8]: DataActivation,DemoApp,Diagnostics,DiagnosticsReporter,DiagnosticsService",
+        "|autojoin-status56| APP362 app_names[9]: DisplayCal,EventViewService,ExposureNotificationRemoteViewService,FMDMagSafeSetupRemoteUI,FTMInternal-4",
+        "|autojoin-status56| APP362 app_names[10]: FaceTimeLinkTrampoline,Family,FamilyControlsAuthenticationUI,Feedback Assistant iOS,FieldTest",
+        "|autojoin-status56| APP362 app_meta[0]: AAUIViewService=com.apple.AAUIViewService/AAUIViewService; AMSEngagementViewService=com.apple.AMSEngagementViewService/AMSEngagementViewService",
+        "|autojoin-status56| APP362 app_meta[1]: AXRemoteViewService=com.apple.AXRemoteViewService/AXRemoteViewService; AXUIViewService=com.apple.AXUIViewService/AXUIViewService",
+        "|autojoin-status56| APP362 app_meta[2]: AccountAuthenticationDialog=com.apple.AccountAuthenticationDialog/AccountAuthenticationDialog",
+        "|autojoin-status56| APP362 app_meta[3]: ActivityMessagesApp=com.apple.ActivityMessagesApp/ActivityMessagesApp; AirDropUI=com.apple.Sharing.AirDropUI/AirDropUI",
+        "|autojoin-status56| APP362 app_meta[4]: AirPlayReceiver=com.apple.airplayreceiver/AirPlayReceiver; AnimojiStickers=com.apple.Animoji.StickersApp/AnimojiStickers",
+        "|autojoin-status56| APP362 app_meta[5]: AppSSOUIService=com.apple.AppSSOUIService/AppSSOUIService; AppStore=com.apple.AppStore/AppStore",
+        "|autojoin-status56| APP362 app_meta[6]: Apple TV Remote=com.apple.TVRemoteUIService/Apple TV Remote; AskPermissionUI=com.apple.AskPermissionUI/AskPermissionUI",
+        "|autojoin-status56| APP362 app_meta[7]: AuthKitUIService=com.apple.AuthKitUIService/AuthKitUIService",
+        "|autojoin-status56| APP362 app_meta[8]: AuthenticationServicesUI=com.apple.AuthenticationServicesUI/AuthenticationServicesUI",
+        "|autojoin-status56| APP362 app_meta[9]: BacklinkIndicator=com.apple.BacklinkIndicator/BacklinkIndicator; BarcodeScanner=com.apple.BarcodeScanner/BarcodeScanner",
+        "|autojoin-status56| APP362 app_meta[10]: Batteries=com.apple.Batteries/Batteries; BusinessChatViewService=com.apple.BusinessChatViewService/BusinessChatViewService",
+        "|autojoin-status56| APP362 app_meta[11]: BusinessExtensionsWrapper=com.apple.icloud.apps.messages.business/BusinessExtensionsWrapper",
+        "|autojoin-status56| APP362 app_meta[12]: CTCarrierSpaceAuth=com.apple.CTCarrierSpaceAuth/CTCarrierSpaceAuth; CTKUIService=com.apple.ctkui/CTKUIService",
+        "|autojoin-status56| APP362 app_meta[13]: CTNotifyUIService=com.apple.CTNotifyUIService/CTNotifyUIService; Camera=com.apple.camera/Camera",
+        "|autojoin-status56| APP362 app_meta[14]: CarPlaySettings=com.apple.CarPlaySettings/CarPlaySettings; CarPlaySplashScreen=com.apple.CarPlaySplashScreen/CarPlaySplashScreen",
+        "|autojoin-status56| APP362 app_meta[15]: CarPlayWallpaper=com.apple.CarPlayWallpaper/CarPlayWallpaper; CheckerBoard=com.apple.CheckerBoard/CheckerBoard",
+        "|autojoin-status56| APP362 app_meta[16]: CheckerBoardRemoteSetup=com.apple.CBRemoteSetup/CheckerBoardRemoteSetup; ClarityCamera=com.apple.ClarityCamera/ClarityCamera",
+        "|autojoin-status56| APP362 app_meta_trunc shown=30 total=141",
+        "|autojoin-status56| APP362 cont=BundleApp ok=0 err=2 ents=0 uuid=0 apps=0",
+        "|autojoin-status56| APP362 cont=StagedSys ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "|autojoin-status56| APP362 cont=Placeholders ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "|autojoin-status56| APP362 lsws cls=1 ws=1 inst=131 all=140 sys=131 usr=0 oth=0 exc=0",
+        "|autojoin-status56| APP362 lsws_core pref=1 safari=1 photos=1 appstore=1 phone=1 sms=1 cam=1 chronod=0",
+        "|autojoin-status56| APP362 hal=HAL ok=1 ents=0",
+        "|autojoin-status56| APP362 hal=HAL.disabled ok=1 ents=1 list=VirtualAudio.plugin",
+        "|autojoin-status56| APP362 mediatb ok=1 cfgs=3 D22:0,D221:0,Default:0",
+        "|autojoin-status56| APP362 mtl2_cfg=var_local_mtl2_clients exists=0 err=2",
+        "|autojoin-status56| APP362 hostuuid sym=1 rc=0 err=0 nonzero=1",
+        "|autojoin-status56| APP362 stat=Prefs exists=1 size=12206 uid=501 mode=40755",
+        "|autojoin-status56| APP362 stat=ByHost exists=0 err=2",
+        "|autojoin-status56| APP362 stat=Ax exists=1 size=530 uid=501 mode=100600",
+        "|autojoin-status56| APP362 stat=UIKit exists=0 err=2",
+        "|autojoin-status56| APP362 stat=SB exists=1 size=2272 uid=501 mode=100600"
+      ],
+      "app362_tagged_lines": [
+        "firstboot:L911: |autojoin-status56| APP362 apps ok=1 ents=143 count=141 plist=140 bid=140 bex=140",
+        "firstboot:L912: |autojoin-status56| APP362 app_names[0]: AAUIViewService,AMSEngagementViewService,AXRemoteViewService,AXUIViewService,AccountAuthenticationDialog",
+        "firstboot:L913: |autojoin-status56| APP362 app_names[1]: ActivityMessagesApp,AirDropUI,AirPlayReceiver,AnimojiStickers,AppSSOUIService",
+        "firstboot:L914: |autojoin-status56| APP362 app_names[2]: AppStore,Apple TV Remote,AskPermissionUI,AuthKitUIService,AuthenticationServicesUI",
+        "firstboot:L915: |autojoin-status56| APP362 app_names[3]: BacklinkIndicator,BarcodeScanner,Batteries,BusinessChatViewService,BusinessExtensionsWrapper",
+        "firstboot:L916: |autojoin-status56| APP362 app_names[4]: CTCarrierSpaceAuth,CTKUIService,CTNotifyUIService,Camera,CarPlaySettings",
+        "firstboot:L917: |autojoin-status56| APP362 app_names[5]: CarPlaySplashScreen,CarPlayWallpaper,CheckerBoard,CheckerBoardRemoteSetup,ClarityCamera",
+        "firstboot:L918: |autojoin-status56| APP362 app_names[6]: ClarityPhotos,ClipViewService,ClockAngel,CompanionAuthViewService,CompassCalibrationViewService",
+        "firstboot:L919: |autojoin-status56| APP362 app_names[7]: ContactlessReaderUIService,CoreAuthUI,Coverage Details,CredentialSharingUIViewService,DDActionsService",
+        "firstboot:L920: |autojoin-status56| APP362 app_names[8]: DataActivation,DemoApp,Diagnostics,DiagnosticsReporter,DiagnosticsService",
+        "firstboot:L921: |autojoin-status56| APP362 app_names[9]: DisplayCal,EventViewService,ExposureNotificationRemoteViewService,FMDMagSafeSetupRemoteUI,FTMInternal-4",
+        "firstboot:L922: |autojoin-status56| APP362 app_names[10]: FaceTimeLinkTrampoline,Family,FamilyControlsAuthenticationUI,Feedback Assistant iOS,FieldTest",
+        "firstboot:L923: |autojoin-status56| APP362 app_meta[0]: AAUIViewService=com.apple.AAUIViewService/AAUIViewService; AMSEngagementViewService=com.apple.AMSEngagementViewService/AMSEngagementViewService",
+        "firstboot:L924: |autojoin-status56| APP362 app_meta[1]: AXRemoteViewService=com.apple.AXRemoteViewService/AXRemoteViewService; AXUIViewService=com.apple.AXUIViewService/AXUIViewService",
+        "firstboot:L925: |autojoin-status56| APP362 app_meta[2]: AccountAuthenticationDialog=com.apple.AccountAuthenticationDialog/AccountAuthenticationDialog",
+        "firstboot:L926: |autojoin-status56| APP362 app_meta[3]: ActivityMessagesApp=com.apple.ActivityMessagesApp/ActivityMessagesApp; AirDropUI=com.apple.Sharing.AirDropUI/AirDropUI",
+        "firstboot:L927: |autojoin-status56| APP362 app_meta[4]: AirPlayReceiver=com.apple.airplayreceiver/AirPlayReceiver; AnimojiStickers=com.apple.Animoji.StickersApp/AnimojiStickers",
+        "firstboot:L928: |autojoin-status56| APP362 app_meta[5]: AppSSOUIService=com.apple.AppSSOUIService/AppSSOUIService; AppStore=com.apple.AppStore/AppStore",
+        "firstboot:L929: |autojoin-status56| APP362 app_meta[6]: Apple TV Remote=com.apple.TVRemoteUIService/Apple TV Remote; AskPermissionUI=com.apple.AskPermissionUI/AskPermissionUI",
+        "firstboot:L930: |autojoin-status56| APP362 app_meta[7]: AuthKitUIService=com.apple.AuthKitUIService/AuthKitUIService",
+        "firstboot:L931: |autojoin-status56| APP362 app_meta[8]: AuthenticationServicesUI=com.apple.AuthenticationServicesUI/AuthenticationServicesUI",
+        "firstboot:L932: |autojoin-status56| APP362 app_meta[9]: BacklinkIndicator=com.apple.BacklinkIndicator/BacklinkIndicator; BarcodeScanner=com.apple.BarcodeScanner/BarcodeScanner",
+        "firstboot:L933: |autojoin-status56| APP362 app_meta[10]: Batteries=com.apple.Batteries/Batteries; BusinessChatViewService=com.apple.BusinessChatViewService/BusinessChatViewService",
+        "firstboot:L934: |autojoin-status56| APP362 app_meta[11]: BusinessExtensionsWrapper=com.apple.icloud.apps.messages.business/BusinessExtensionsWrapper",
+        "firstboot:L935: |autojoin-status56| APP362 app_meta[12]: CTCarrierSpaceAuth=com.apple.CTCarrierSpaceAuth/CTCarrierSpaceAuth; CTKUIService=com.apple.ctkui/CTKUIService",
+        "firstboot:L936: |autojoin-status56| APP362 app_meta[13]: CTNotifyUIService=com.apple.CTNotifyUIService/CTNotifyUIService; Camera=com.apple.camera/Camera",
+        "firstboot:L937: |autojoin-status56| APP362 app_meta[14]: CarPlaySettings=com.apple.CarPlaySettings/CarPlaySettings; CarPlaySplashScreen=com.apple.CarPlaySplashScreen/CarPlaySplashScreen",
+        "firstboot:L938: |autojoin-status56| APP362 app_meta[15]: CarPlayWallpaper=com.apple.CarPlayWallpaper/CarPlayWallpaper; CheckerBoard=com.apple.CheckerBoard/CheckerBoard",
+        "firstboot:L939: |autojoin-status56| APP362 app_meta[16]: CheckerBoardRemoteSetup=com.apple.CBRemoteSetup/CheckerBoardRemoteSetup; ClarityCamera=com.apple.ClarityCamera/ClarityCamera",
+        "firstboot:L940: |autojoin-status56| APP362 app_meta_trunc shown=30 total=141",
+        "firstboot:L941: |autojoin-status56| APP362 cont=BundleApp ok=0 err=2 ents=0 uuid=0 apps=0",
+        "firstboot:L942: |autojoin-status56| APP362 cont=StagedSys ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "firstboot:L943: |autojoin-status56| APP362 cont=Placeholders ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "firstboot:L1083: |autojoin-status56| APP362 apps ok=1 ents=143 count=141 plist=140 bid=140 bex=140",
+        "firstboot:L1084: |autojoin-status56| APP362 app_names[0]: AAUIViewService,AMSEngagementViewService,AXRemoteViewService,AXUIViewService,AccountAuthenticationDialog",
+        "firstboot:L1085: |autojoin-status56| APP362 app_names[1]: ActivityMessagesApp,AirDropUI,AirPlayReceiver,AnimojiStickers,AppSSOUIService",
+        "firstboot:L1087: |autojoin-status56| APP362 app_names[2]: AppStore,Apple TV Remote,AskPermissionUI,AuthKitUIService,AuthenticationServicesUI",
+        "firstboot:L1088: |autojoin-status56| APP362 app_names[3]: BacklinkIndicator,BarcodeScanner,Batteries,BusinessChatViewService,BusinessExtensionsWrapper",
+        "firstboot:L1089: |autojoin-status56| APP362 app_names[4]: CTCarrierSpaceAuth,CTKUIService,CTNotifyUIService,Camera,CarPlaySettings",
+        "firstboot:L1090: |autojoin-status56| APP362 app_names[5]: CarPlaySplashScreen,CarPlayWallpaper,CheckerBoard,CheckerBoardRemoteSetup,ClarityCamera",
+        "firstboot:L1091: |autojoin-status56| APP362 app_names[6]: ClarityPhotos,ClipViewService,ClockAngel,CompanionAuthViewService,CompassCalibrationViewService",
+        "firstboot:L1092: |autojoin-status56| APP362 app_names[7]: ContactlessReaderUIService,CoreAuthUI,Coverage Details,CredentialSharingUIViewService,DDActionsService",
+        "firstboot:L1120: |autojoin-status56| APP362 lsws cls=1 ws=1 inst=131 all=140 sys=131 usr=0 oth=0 exc=0",
+        "firstboot:L1121: |autojoin-status56| APP362 lsws_core pref=1 safari=1 photos=1 appstore=1 phone=1 sms=1 cam=1 chronod=0",
+        "firstboot:L1123: |autojoin-status56| APP362 hal=HAL ok=1 ents=0",
+        "firstboot:L1124: |autojoin-status56| APP362 hal=HAL.disabled ok=1 ents=1 list=VirtualAudio.plugin",
+        "firstboot:L1125: |autojoin-status56| APP362 mediatb ok=1 cfgs=3 D22:0,D221:0,Default:0",
+        "firstboot:L1126: |autojoin-status56| APP362 mtl2_cfg=var_local_mtl2_clients exists=0 err=2",
+        "firstboot:L1127: |autojoin-status56| APP362 hostuuid sym=1 rc=0 err=0 nonzero=1",
+        "firstboot:L1128: |autojoin-status56| APP362 stat=Prefs exists=1 size=12206 uid=501 mode=40755",
+        "firstboot:L1129: |autojoin-status56| APP362 stat=ByHost exists=0 err=2",
+        "firstboot:L1130: |autojoin-status56| APP362 stat=Ax exists=1 size=530 uid=501 mode=100600",
+        "firstboot:L1131: |autojoin-status56| APP362 stat=UIKit exists=0 err=2",
+        "firstboot:L1132: |autojoin-status56| APP362 stat=SB exists=1 size=2272 uid=501 mode=100600",
+        "firstboot:L1470: |autojoin-status56| APP362 app_names[8]: DataActivation,DemoApp,Diagnostics,DiagnosticsReporter,DiagnosticsService",
+        "firstboot:L1471: |autojoin-status56| APP362 app_names[9]: DisplayCal,EventViewService,ExposureNotificationRemoteViewService,FMDMagSafeSetupRemoteUI,FTMInternal-4",
+        "firstboot:L1472: |autojoin-status56| APP362 app_names[10]: FaceTimeLinkTrampoline,Family,FamilyControlsAuthenticationUI,Feedback Assistant iOS,FieldTest",
+        "firstboot:L1473: |autojoin-status56| APP362 app_meta[0]: AAUIViewService=com.apple.AAUIViewService/AAUIViewService; AMSEngagementViewService=com.apple.AMSEngagementViewService/AMSEngagementViewService",
+        "firstboot:L1474: |autojoin-status56| APP362 app_meta[1]: AXRemoteViewService=com.apple.AXRemoteViewService/AXRemoteViewService; AXUIViewService=com.apple.AXUIViewService/AXUIViewService",
+        "firstboot:L1475: |autojoin-status56| APP362 app_meta[2]: AccountAuthenticationDialog=com.apple.AccountAuthenticationDialog/AccountAuthenticationDialog",
+        "firstboot:L1476: |autojoin-status56| APP362 app_meta[3]: ActivityMessagesApp=com.apple.ActivityMessagesApp/ActivityMessagesApp; AirDropUI=com.apple.Sharing.AirDropUI/AirDropUI",
+        "firstboot:L1477: |autojoin-status56| APP362 app_meta[4]: AirPlayReceiver=com.apple.airplayreceiver/AirPlayReceiver; AnimojiStickers=com.apple.Animoji.StickersApp/AnimojiStickers",
+        "firstboot:L1478: |autojoin-status56| APP362 app_meta[5]: AppSSOUIService=com.apple.AppSSOUIService/AppSSOUIService; AppStore=com.apple.AppStore/AppStore",
+        "firstboot:L1479: |autojoin-status56| APP362 app_meta[6]: Apple TV Remote=com.apple.TVRemoteUIService/Apple TV Remote; AskPermissionUI=com.apple.AskPermissionUI/AskPermissionUI",
+        "firstboot:L1480: |autojoin-status56| APP362 app_meta[7]: AuthKitUIService=com.apple.AuthKitUIService/AuthKitUIService",
+        "firstboot:L1481: |autojoin-status56| APP362 app_meta[8]: AuthenticationServicesUI=com.apple.AuthenticationServicesUI/AuthenticationServicesUI",
+        "firstboot:L1482: |autojoin-status56| APP362 app_meta[9]: BacklinkIndicator=com.apple.BacklinkIndicator/BacklinkIndicator; BarcodeScanner=com.apple.BarcodeScanner/BarcodeScanner",
+        "firstboot:L1483: |autojoin-status56| APP362 app_meta[10]: Batteries=com.apple.Batteries/Batteries; BusinessChatViewService=com.apple.BusinessChatViewService/BusinessChatViewService",
+        "firstboot:L1484: |autojoin-status56| APP362 app_meta[11]: BusinessExtensionsWrapper=com.apple.icloud.apps.messages.business/BusinessExtensionsWrapper",
+        "firstboot:L1485: |autojoin-status56| APP362 app_meta[12]: CTCarrierSpaceAuth=com.apple.CTCarrierSpaceAuth/CTCarrierSpaceAuth; CTKUIService=com.apple.ctkui/CTKUIService",
+        "firstboot:L1486: |autojoin-status56| APP362 app_meta[13]: CTNotifyUIService=com.apple.CTNotifyUIService/CTNotifyUIService; Camera=com.apple.camera/Camera",
+        "firstboot:L1487: |autojoin-status56| APP362 app_meta[14]: CarPlaySettings=com.apple.CarPlaySettings/CarPlaySettings; CarPlaySplashScreen=com.apple.CarPlaySplashScreen/CarPlaySplashScreen",
+        "firstboot:L1488: |autojoin-status56| APP362 app_meta[15]: CarPlayWallpaper=com.apple.CarPlayWallpaper/CarPlayWallpaper; CheckerBoard=com.apple.CheckerBoard/CheckerBoard",
+        "firstboot:L1489: |autojoin-status56| APP362 app_meta[16]: CheckerBoardRemoteSetup=com.apple.CBRemoteSetup/CheckerBoardRemoteSetup; ClarityCamera=com.apple.ClarityCamera/ClarityCamera",
+        "firstboot:L1490: |autojoin-status56| APP362 app_meta_trunc shown=30 total=141",
+        "firstboot:L1491: |autojoin-status56| APP362 cont=BundleApp ok=0 err=2 ents=0 uuid=0 apps=0",
+        "firstboot:L1492: |autojoin-status56| APP362 cont=StagedSys ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "firstboot:L1493: |autojoin-status56| APP362 cont=Placeholders ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "firstboot:L1505: |autojoin-status56| APP362 lsws cls=1 ws=1 inst=131 all=140 sys=131 usr=0 oth=0 exc=0",
+        "firstboot:L1506: |autojoin-status56| APP362 lsws_core pref=1 safari=1 photos=1 appstore=1 phone=1 sms=1 cam=1 chronod=0",
+        "firstboot:L1507: |autojoin-status56| APP362 hal=HAL ok=1 ents=0",
+        "firstboot:L1508: |autojoin-status56| APP362 hal=HAL.disabled ok=1 ents=1 list=VirtualAudio.plugin",
+        "firstboot:L1520: |autojoin-status56| APP362 mediatb ok=1 cfgs=3 D22:0,D221:0,Default:0",
+        "firstboot:L1521: |autojoin-status56| APP362 mtl2_cfg=var_local_mtl2_clients exists=0 err=2",
+        "firstboot:L1522: |autojoin-status56| APP362 hostuuid sym=1 rc=0 err=0 nonzero=1",
+        "firstboot:L1523: |autojoin-status56| APP362 stat=Prefs exists=1 size=12206 uid=501 mode=40755",
+        "firstboot:L1524: |autojoin-status56| APP362 stat=ByHost exists=0 err=2",
+        "firstboot:L1525: |autojoin-status56| APP362 stat=Ax exists=1 size=530 uid=501 mode=100600",
+        "firstboot:L1526: |autojoin-status56| APP362 stat=UIKit exists=0 err=2",
+        "firstboot:L1527: |autojoin-status56| APP362 stat=SB exists=1 size=2272 uid=501 mode=100600",
+        "unlock:L541: |autojoin-status56| APP362 apps ok=1 ents=143 count=141 plist=140 bid=140 bex=140",
+        "unlock:L542: |autojoin-status56| APP362 app_names[0]: AAUIViewService,AMSEngagementViewService,AXRemoteViewService,AXUIViewService,AccountAuthenticationDialog",
+        "unlock:L543: |autojoin-status56| APP362 app_names[1]: ActivityMessagesApp,AirDropUI,AirPlayReceiver,AnimojiStickers,AppSSOUIService",
+        "unlock:L544: |autojoin-status56| APP362 app_names[2]: AppStore,Apple TV Remote,AskPermissionUI,AuthKitUIService,AuthenticationServicesUI",
+        "unlock:L545: |autojoin-status56| APP362 app_names[3]: BacklinkIndicator,BarcodeScanner,Batteries,BusinessChatViewService,BusinessExtensionsWrapper",
+        "unlock:L546: |autojoin-status56| APP362 app_names[4]: CTCarrierSpaceAuth,CTKUIService,CTNotifyUIService,Camera,CarPlaySettings",
+        "unlock:L547: |autojoin-status56| APP362 app_names[5]: CarPlaySplashScreen,CarPlayWallpaper,CheckerBoard,CheckerBoardRemoteSetup,ClarityCamera",
+        "unlock:L548: |autojoin-status56| APP362 app_names[6]: ClarityPhotos,ClipViewService,ClockAngel,CompanionAuthViewService,CompassCalibrationViewService",
+        "unlock:L549: |autojoin-status56| APP362 app_names[7]: ContactlessReaderUIService,CoreAuthUI,Coverage Details,CredentialSharingUIViewService,DDActionsService",
+        "unlock:L550: |autojoin-status56| APP362 app_names[8]: DataActivation,DemoApp,Diagnostics,DiagnosticsReporter,DiagnosticsService",
+        "unlock:L551: |autojoin-status56| APP362 app_names[9]: DisplayCal,EventViewService,ExposureNotificationRemoteViewService,FMDMagSafeSetupRemoteUI,FTMInternal-4",
+        "unlock:L552: |autojoin-status56| APP362 app_names[10]: FaceTimeLinkTrampoline,Family,FamilyControlsAuthenticationUI,Feedback Assistant iOS,FieldTest",
+        "unlock:L553: |autojoin-status56| APP362 app_meta[0]: AAUIViewService=com.apple.AAUIViewService/AAUIViewService; AMSEngagementViewService=com.apple.AMSEngagementViewService/AMSEngagementViewService",
+        "unlock:L554: |autojoin-status56| APP362 app_meta[1]: AXRemoteViewService=com.apple.AXRemoteViewService/AXRemoteViewService; AXUIViewService=com.apple.AXUIViewService/AXUIViewService",
+        "unlock:L555: |autojoin-status56| APP362 app_meta[2]: AccountAuthenticationDialog=com.apple.AccountAuthenticationDialog/AccountAuthenticationDialog",
+        "unlock:L556: |autojoin-status56| APP362 app_meta[3]: ActivityMessagesApp=com.apple.ActivityMessagesApp/ActivityMessagesApp; AirDropUI=com.apple.Sharing.AirDropUI/AirDropUI",
+        "unlock:L557: |autojoin-status56| APP362 app_meta[4]: AirPlayReceiver=com.apple.airplayreceiver/AirPlayReceiver; AnimojiStickers=com.apple.Animoji.StickersApp/AnimojiStickers",
+        "unlock:L558: |autojoin-status56| APP362 app_meta[5]: AppSSOUIService=com.apple.AppSSOUIService/AppSSOUIService; AppStore=com.apple.AppStore/AppStore",
+        "unlock:L559: |autojoin-status56| APP362 app_meta[6]: Apple TV Remote=com.apple.TVRemoteUIService/Apple TV Remote; AskPermissionUI=com.apple.AskPermissionUI/AskPermissionUI",
+        "unlock:L560: |autojoin-status56| APP362 app_meta[7]: AuthKitUIService=com.apple.AuthKitUIService/AuthKitUIService",
+        "unlock:L561: |autojoin-status56| APP362 app_meta[8]: AuthenticationServicesUI=com.apple.AuthenticationServicesUI/AuthenticationServicesUI",
+        "unlock:L562: |autojoin-status56| APP362 app_meta[9]: BacklinkIndicator=com.apple.BacklinkIndicator/BacklinkIndicator; BarcodeScanner=com.apple.BarcodeScanner/BarcodeScanner",
+        "unlock:L563: |autojoin-status56| APP362 app_meta[10]: Batteries=com.apple.Batteries/Batteries; BusinessChatViewService=com.apple.BusinessChatViewService/BusinessChatViewService",
+        "unlock:L564: |autojoin-status56| APP362 app_meta[11]: BusinessExtensionsWrapper=com.apple.icloud.apps.messages.business/BusinessExtensionsWrapper",
+        "unlock:L565: |autojoin-status56| APP362 app_meta[12]: CTCarrierSpaceAuth=com.apple.CTCarrierSpaceAuth/CTCarrierSpaceAuth; CTKUIService=com.apple.ctkui/CTKUIService",
+        "unlock:L566: |autojoin-status56| APP362 app_meta[13]: CTNotifyUIService=com.apple.CTNotifyUIService/CTNotifyUIService; Camera=com.apple.camera/Camera",
+        "unlock:L567: |autojoin-status56| APP362 app_meta[14]: CarPlaySettings=com.apple.CarPlaySettings/CarPlaySettings; CarPlaySplashScreen=com.apple.CarPlaySplashScreen/CarPlaySplashScreen",
+        "unlock:L568: |autojoin-status56| APP362 app_meta[15]: CarPlayWallpaper=com.apple.CarPlayWallpaper/CarPlayWallpaper; CheckerBoard=com.apple.CheckerBoard/CheckerBoard",
+        "unlock:L569: |autojoin-status56| APP362 app_meta[16]: CheckerBoardRemoteSetup=com.apple.CBRemoteSetup/CheckerBoardRemoteSetup; ClarityCamera=com.apple.ClarityCamera/ClarityCamera",
+        "unlock:L570: |autojoin-status56| APP362 app_meta_trunc shown=30 total=141",
+        "unlock:L571: |autojoin-status56| APP362 cont=BundleApp ok=0 err=2 ents=0 uuid=0 apps=0",
+        "unlock:L572: |autojoin-status56| APP362 cont=StagedSys ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "unlock:L573: |autojoin-status56| APP362 cont=Placeholders ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "unlock:L574: |autojoin-status56| APP362 lsws cls=1 ws=1 inst=131 all=140 sys=131 usr=0 oth=0 exc=0",
+        "unlock:L575: |autojoin-status56| APP362 lsws_core pref=1 safari=1 photos=1 appstore=1 phone=1 sms=1 cam=1 chronod=0",
+        "unlock:L576: |autojoin-status56| APP362 hal=HAL ok=1 ents=0",
+        "unlock:L577: |autojoin-status56| APP362 hal=HAL.disabled ok=1 ents=1 list=VirtualAudio.plugin",
+        "unlock:L578: |autojoin-status56| APP362 mediatb ok=1 cfgs=3 D22:0,D221:0,Default:0",
+        "unlock:L579: |autojoin-status56| APP362 mtl2_cfg=var_local_mtl2_clients exists=0 err=2",
+        "unlock:L580: |autojoin-status56| APP362 hostuuid sym=1 rc=0 err=0 nonzero=1",
+        "unlock:L581: |autojoin-status56| APP362 stat=Prefs exists=1 size=12206 uid=501 mode=40755",
+        "unlock:L582: |autojoin-status56| APP362 stat=ByHost exists=0 err=2",
+        "unlock:L583: |autojoin-status56| APP362 stat=Ax exists=1 size=530 uid=501 mode=100600",
+        "unlock:L584: |autojoin-status56| APP362 stat=UIKit exists=0 err=2",
+        "unlock:L585: |autojoin-status56| APP362 stat=SB exists=1 size=2272 uid=501 mode=100600",
+        "open_settings:L7: |autojoin-status56| APP362 apps ok=1 ents=143 count=141 plist=140 bid=140 bex=140",
+        "open_settings:L8: |autojoin-status56| APP362 app_names[0]: AAUIViewService,AMSEngagementViewService,AXRemoteViewService,AXUIViewService,AccountAuthenticationDialog",
+        "open_settings:L9: |autojoin-status56| APP362 app_names[1]: ActivityMessagesApp,AirDropUI,AirPlayReceiver,AnimojiStickers,AppSSOUIService",
+        "open_settings:L10: |autojoin-status56| APP362 app_names[2]: AppStore,Apple TV Remote,AskPermissionUI,AuthKitUIService,AuthenticationServicesUI",
+        "open_settings:L11: |autojoin-status56| APP362 app_names[3]: BacklinkIndicator,BarcodeScanner,Batteries,BusinessChatViewService,BusinessExtensionsWrapper",
+        "open_settings:L12: |autojoin-status56| APP362 app_names[4]: CTCarrierSpaceAuth,CTKUIService,CTNotifyUIService,Camera,CarPlaySettings",
+        "open_settings:L13: |autojoin-status56| APP362 app_names[5]: CarPlaySplashScreen,CarPlayWallpaper,CheckerBoard,CheckerBoardRemoteSetup,ClarityCamera",
+        "open_settings:L14: |autojoin-status56| APP362 app_names[6]: ClarityPhotos,ClipViewService,ClockAngel,CompanionAuthViewService,CompassCalibrationViewService",
+        "open_settings:L15: |autojoin-status56| APP362 app_names[7]: ContactlessReaderUIService,CoreAuthUI,Coverage Details,CredentialSharingUIViewService,DDActionsService",
+        "open_settings:L16: |autojoin-status56| APP362 app_names[8]: DataActivation,DemoApp,Diagnostics,DiagnosticsReporter,DiagnosticsService",
+        "open_settings:L17: |autojoin-status56| APP362 app_names[9]: DisplayCal,EventViewService,ExposureNotificationRemoteViewService,FMDMagSafeSetupRemoteUI,FTMInternal-4",
+        "open_settings:L18: |autojoin-status56| APP362 app_names[10]: FaceTimeLinkTrampoline,Family,FamilyControlsAuthenticationUI,Feedback Assistant iOS,FieldTest",
+        "open_settings:L19: |autojoin-status56| APP362 app_meta[0]: AAUIViewService=com.apple.AAUIViewService/AAUIViewService; AMSEngagementViewService=com.apple.AMSEngagementViewService/AMSEngagementViewService",
+        "open_settings:L20: |autojoin-status56| APP362 app_meta[1]: AXRemoteViewService=com.apple.AXRemoteViewService/AXRemoteViewService; AXUIViewService=com.apple.AXUIViewService/AXUIViewService",
+        "open_settings:L21: |autojoin-status56| APP362 app_meta[2]: AccountAuthenticationDialog=com.apple.AccountAuthenticationDialog/AccountAuthenticationDialog",
+        "open_settings:L22: |autojoin-status56| APP362 app_meta[3]: ActivityMessagesApp=com.apple.ActivityMessagesApp/ActivityMessagesApp; AirDropUI=com.apple.Sharing.AirDropUI/AirDropUI",
+        "open_settings:L23: |autojoin-status56| APP362 app_meta[4]: AirPlayReceiver=com.apple.airplayreceiver/AirPlayReceiver; AnimojiStickers=com.apple.Animoji.StickersApp/AnimojiStickers",
+        "open_settings:L24: |autojoin-status56| APP362 app_meta[5]: AppSSOUIService=com.apple.AppSSOUIService/AppSSOUIService; AppStore=com.apple.AppStore/AppStore",
+        "open_settings:L25: |autojoin-status56| APP362 app_meta[6]: Apple TV Remote=com.apple.TVRemoteUIService/Apple TV Remote; AskPermissionUI=com.apple.AskPermissionUI/AskPermissionUI",
+        "open_settings:L26: |autojoin-status56| APP362 app_meta[7]: AuthKitUIService=com.apple.AuthKitUIService/AuthKitUIService",
+        "open_settings:L27: |autojoin-status56| APP362 app_meta[8]: AuthenticationServicesUI=com.apple.AuthenticationServicesUI/AuthenticationServicesUI",
+        "open_settings:L28: |autojoin-status56| APP362 app_meta[9]: BacklinkIndicator=com.apple.BacklinkIndicator/BacklinkIndicator; BarcodeScanner=com.apple.BarcodeScanner/BarcodeScanner",
+        "open_settings:L29: |autojoin-status56| APP362 app_meta[10]: Batteries=com.apple.Batteries/Batteries; BusinessChatViewService=com.apple.BusinessChatViewService/BusinessChatViewService",
+        "open_settings:L30: |autojoin-status56| APP362 app_meta[11]: BusinessExtensionsWrapper=com.apple.icloud.apps.messages.business/BusinessExtensionsWrapper",
+        "open_settings:L31: |autojoin-status56| APP362 app_meta[12]: CTCarrierSpaceAuth=com.apple.CTCarrierSpaceAuth/CTCarrierSpaceAuth; CTKUIService=com.apple.ctkui/CTKUIService",
+        "open_settings:L32: |autojoin-status56| APP362 app_meta[13]: CTNotifyUIService=com.apple.CTNotifyUIService/CTNotifyUIService; Camera=com.apple.camera/Camera",
+        "open_settings:L33: |autojoin-status56| APP362 app_meta[14]: CarPlaySettings=com.apple.CarPlaySettings/CarPlaySettings; CarPlaySplashScreen=com.apple.CarPlaySplashScreen/CarPlaySplashScreen",
+        "open_settings:L34: |autojoin-status56| APP362 app_meta[15]: CarPlayWallpaper=com.apple.CarPlayWallpaper/CarPlayWallpaper; CheckerBoard=com.apple.CheckerBoard/CheckerBoard",
+        "open_settings:L35: |autojoin-status56| APP362 app_meta[16]: CheckerBoardRemoteSetup=com.apple.CBRemoteSetup/CheckerBoardRemoteSetup; ClarityCamera=com.apple.ClarityCamera/ClarityCamera",
+        "open_settings:L36: |autojoin-status56| APP362 app_meta_trunc shown=30 total=141",
+        "open_settings:L37: |autojoin-status56| APP362 cont=BundleApp ok=0 err=2 ents=0 uuid=0 apps=0",
+        "open_settings:L38: |autojoin-status56| APP362 cont=StagedSys ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "open_settings:L39: |autojoin-status56| APP362 cont=Placeholders ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "open_settings:L90: |autojoin-status56| APP362 lsws cls=1 ws=1 inst=131 all=140 sys=131 usr=0 oth=0 exc=0",
+        "open_settings:L91: |autojoin-status56| APP362 lsws_core pref=1 safari=1 photos=1 appstore=1 phone=1 sms=1 cam=1 chronod=0",
+        "open_settings:L92: |autojoin-status56| APP362 hal=HAL ok=1 ents=0",
+        "open_settings:L93: |autojoin-status56| APP362 hal=HAL.disabled ok=1 ents=1 list=VirtualAudio.plugin",
+        "open_settings:L94: |autojoin-status56| APP362 mediatb ok=1 cfgs=3 D22:0,D221:0,Default:0",
+        "open_settings:L95: |autojoin-status56| APP362 mtl2_cfg=var_local_mtl2_clients exists=0 err=2",
+        "open_settings:L96: |autojoin-status56| APP362 hostuuid sym=1 rc=0 err=0 nonzero=1",
+        "open_settings:L97: |autojoin-status56| APP362 stat=Prefs exists=1 size=12206 uid=501 mode=40755",
+        "open_settings:L98: |autojoin-status56| APP362 stat=ByHost exists=0 err=2",
+        "open_settings:L99: |autojoin-status56| APP362 stat=Ax exists=1 size=530 uid=501 mode=100600",
+        "open_settings:L100: |autojoin-status56| APP362 stat=UIKit exists=0 err=2",
+        "open_settings:L101: |autojoin-status56| APP362 stat=SB exists=1 size=2272 uid=501 mode=100600",
+        "safari_scroll2:L84: |autojoin-status56| APP362 apps ok=1 ents=143 count=141 plist=140 bid=140 bex=140",
+        "safari_scroll2:L85: |autojoin-status56| APP362 app_names[0]: AAUIViewService,AMSEngagementViewService,AXRemoteViewService,AXUIViewService,AccountAuthenticationDialog",
+        "safari_scroll2:L86: |autojoin-status56| APP362 app_names[1]: ActivityMessagesApp,AirDropUI,AirPlayReceiver,AnimojiStickers,AppSSOUIService",
+        "safari_scroll2:L87: |autojoin-status56| APP362 app_names[2]: AppStore,Apple TV Remote,AskPermissionUI,AuthKitUIService,AuthenticationServicesUI",
+        "safari_scroll2:L88: |autojoin-status56| APP362 app_names[3]: BacklinkIndicator,BarcodeScanner,Batteries,BusinessChatViewService,BusinessExtensionsWrapper",
+        "safari_scroll2:L89: |autojoin-status56| APP362 app_names[4]: CTCarrierSpaceAuth,CTKUIService,CTNotifyUIService,Camera,CarPlaySettings",
+        "safari_scroll2:L90: |autojoin-status56| APP362 app_names[5]: CarPlaySplashScreen,CarPlayWallpaper,CheckerBoard,CheckerBoardRemoteSetup,ClarityCamera",
+        "safari_scroll2:L91: |autojoin-status56| APP362 app_names[6]: ClarityPhotos,ClipViewService,ClockAngel,CompanionAuthViewService,CompassCalibrationViewService",
+        "safari_scroll2:L92: |autojoin-status56| APP362 app_names[7]: ContactlessReaderUIService,CoreAuthUI,Coverage Details,CredentialSharingUIViewService,DDActionsService",
+        "safari_scroll2:L93: |autojoin-status56| APP362 app_names[8]: DataActivation,DemoApp,Diagnostics,DiagnosticsReporter,DiagnosticsService",
+        "safari_scroll2:L94: |autojoin-status56| APP362 app_names[9]: DisplayCal,EventViewService,ExposureNotificationRemoteViewService,FMDMagSafeSetupRemoteUI,FTMInternal-4",
+        "safari_scroll2:L95: |autojoin-status56| APP362 app_names[10]: FaceTimeLinkTrampoline,Family,FamilyControlsAuthenticationUI,Feedback Assistant iOS,FieldTest",
+        "safari_scroll2:L96: |autojoin-status56| APP362 app_meta[0]: AAUIViewService=com.apple.AAUIViewService/AAUIViewService; AMSEngagementViewService=com.apple.AMSEngagementViewService/AMSEngagementViewService",
+        "safari_scroll2:L97: |autojoin-status56| APP362 app_meta[1]: AXRemoteViewService=com.apple.AXRemoteViewService/AXRemoteViewService; AXUIViewService=com.apple.AXUIViewService/AXUIViewService",
+        "safari_scroll2:L98: |autojoin-status56| APP362 app_meta[2]: AccountAuthenticationDialog=com.apple.AccountAuthenticationDialog/AccountAuthenticationDialog",
+        "safari_scroll2:L99: |autojoin-status56| APP362 app_meta[3]: ActivityMessagesApp=com.apple.ActivityMessagesApp/ActivityMessagesApp; AirDropUI=com.apple.Sharing.AirDropUI/AirDropUI",
+        "safari_scroll2:L100: |autojoin-status56| APP362 app_meta[4]: AirPlayReceiver=com.apple.airplayreceiver/AirPlayReceiver; AnimojiStickers=com.apple.Animoji.StickersApp/AnimojiStickers",
+        "safari_scroll2:L101: |autojoin-status56| APP362 app_meta[5]: AppSSOUIService=com.apple.AppSSOUIService/AppSSOUIService; AppStore=com.apple.AppStore/AppStore",
+        "safari_scroll2:L102: |autojoin-status56| APP362 app_meta[6]: Apple TV Remote=com.apple.TVRemoteUIService/Apple TV Remote; AskPermissionUI=com.apple.AskPermissionUI/AskPermissionUI",
+        "safari_scroll2:L103: |autojoin-status56| APP362 app_meta[7]: AuthKitUIService=com.apple.AuthKitUIService/AuthKitUIService",
+        "safari_scroll2:L104: |autojoin-status56| APP362 app_meta[8]: AuthenticationServicesUI=com.apple.AuthenticationServicesUI/AuthenticationServicesUI",
+        "safari_scroll2:L105: |autojoin-status56| APP362 app_meta[9]: BacklinkIndicator=com.apple.BacklinkIndicator/BacklinkIndicator; BarcodeScanner=com.apple.BarcodeScanner/BarcodeScanner",
+        "safari_scroll2:L106: |autojoin-status56| APP362 app_meta[10]: Batteries=com.apple.Batteries/Batteries; BusinessChatViewService=com.apple.BusinessChatViewService/BusinessChatViewService",
+        "safari_scroll2:L107: |autojoin-status56| APP362 app_meta[11]: BusinessExtensionsWrapper=com.apple.icloud.apps.messages.business/BusinessExtensionsWrapper",
+        "safari_scroll2:L108: |autojoin-status56| APP362 app_meta[12]: CTCarrierSpaceAuth=com.apple.CTCarrierSpaceAuth/CTCarrierSpaceAuth; CTKUIService=com.apple.ctkui/CTKUIService",
+        "safari_scroll2:L109: |autojoin-status56| APP362 app_meta[13]: CTNotifyUIService=com.apple.CTNotifyUIService/CTNotifyUIService; Camera=com.apple.camera/Camera",
+        "safari_scroll2:L110: |autojoin-status56| APP362 app_meta[14]: CarPlaySettings=com.apple.CarPlaySettings/CarPlaySettings; CarPlaySplashScreen=com.apple.CarPlaySplashScreen/CarPlaySplashScreen",
+        "safari_scroll2:L111: |autojoin-status56| APP362 app_meta[15]: CarPlayWallpaper=com.apple.CarPlayWallpaper/CarPlayWallpaper; CheckerBoard=com.apple.CheckerBoard/CheckerBoard",
+        "safari_scroll2:L112: |autojoin-status56| APP362 app_meta[16]: CheckerBoardRemoteSetup=com.apple.CBRemoteSetup/CheckerBoardRemoteSetup; ClarityCamera=com.apple.ClarityCamera/ClarityCamera",
+        "safari_scroll2:L113: |autojoin-status56| APP362 app_meta_trunc shown=30 total=141",
+        "safari_scroll2:L114: |autojoin-status56| APP362 cont=BundleApp ok=0 err=2 ents=0 uuid=0 apps=0",
+        "safari_scroll2:L115: |autojoin-status56| APP362 cont=StagedSys ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "safari_scroll2:L116: |autojoin-status56| APP362 cont=Placeholders ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "safari_scroll2:L118: |autojoin-status56| APP362 lsws cls=1 ws=1 inst=131 all=140 sys=131 usr=0 oth=0 exc=0",
+        "safari_scroll2:L119: |autojoin-status56| APP362 lsws_core pref=1 safari=1 photos=1 appstore=1 phone=1 sms=1 cam=1 chronod=0",
+        "safari_scroll2:L120: |autojoin-status56| APP362 hal=HAL ok=1 ents=0",
+        "safari_scroll2:L121: |autojoin-status56| APP362 hal=HAL.disabled ok=1 ents=1 list=VirtualAudio.plugin",
+        "safari_scroll2:L122: |autojoin-status56| APP362 mediatb ok=1 cfgs=3 D22:0,D221:0,Default:0",
+        "safari_scroll2:L123: |autojoin-status56| APP362 mtl2_cfg=var_local_mtl2_clients exists=0 err=2",
+        "safari_scroll2:L124: |autojoin-status56| APP362 hostuuid sym=1 rc=0 err=0 nonzero=1",
+        "safari_scroll2:L125: |autojoin-status56| APP362 stat=Prefs exists=1 size=12206 uid=501 mode=40755",
+        "safari_scroll2:L126: |autojoin-status56| APP362 stat=ByHost exists=0 err=2",
+        "safari_scroll2:L127: |autojoin-status56| APP362 stat=Ax exists=1 size=530 uid=501 mode=100600",
+        "safari_scroll2:L128: |autojoin-status56| APP362 stat=UIKit exists=0 err=2",
+        "safari_scroll2:L129: |autojoin-status56| APP362 stat=SB exists=1 size=2272 uid=501 mode=100600",
+        "recovery:L9: |autojoin-status56| APP362 apps ok=1 ents=143 count=141 plist=140 bid=140 bex=140",
+        "recovery:L10: |autojoin-status56| APP362 app_names[0]: AAUIViewService,AMSEngagementViewService,AXRemoteViewService,AXUIViewService,AccountAuthenticationDialog",
+        "recovery:L11: |autojoin-status56| APP362 app_names[1]: ActivityMessagesApp,AirDropUI,AirPlayReceiver,AnimojiStickers,AppSSOUIService",
+        "recovery:L12: |autojoin-status56| APP362 app_names[2]: AppStore,Apple TV Remote,AskPermissionUI,AuthKitUIService,AuthenticationServicesUI",
+        "recovery:L13: |autojoin-status56| APP362 app_names[3]: BacklinkIndicator,BarcodeScanner,Batteries,BusinessChatViewService,BusinessExtensionsWrapper",
+        "recovery:L14: |autojoin-status56| APP362 app_names[4]: CTCarrierSpaceAuth,CTKUIService,CTNotifyUIService,Camera,CarPlaySettings",
+        "recovery:L15: |autojoin-status56| APP362 app_names[5]: CarPlaySplashScreen,CarPlayWallpaper,CheckerBoard,CheckerBoardRemoteSetup,ClarityCamera",
+        "recovery:L16: |autojoin-status56| APP362 app_names[6]: ClarityPhotos,ClipViewService,ClockAngel,CompanionAuthViewService,CompassCalibrationViewService",
+        "recovery:L17: |autojoin-status56| APP362 app_names[7]: ContactlessReaderUIService,CoreAuthUI,Coverage Details,CredentialSharingUIViewService,DDActionsService",
+        "recovery:L18: |autojoin-status56| APP362 app_names[8]: DataActivation,DemoApp,Diagnostics,DiagnosticsReporter,DiagnosticsService",
+        "recovery:L19: |autojoin-status56| APP362 app_names[9]: DisplayCal,EventViewService,ExposureNotificationRemoteViewService,FMDMagSafeSetupRemoteUI,FTMInternal-4",
+        "recovery:L20: |autojoin-status56| APP362 app_names[10]: FaceTimeLinkTrampoline,Family,FamilyControlsAuthenticationUI,Feedback Assistant iOS,FieldTest",
+        "recovery:L21: |autojoin-status56| APP362 app_meta[0]: AAUIViewService=com.apple.AAUIViewService/AAUIViewService; AMSEngagementViewService=com.apple.AMSEngagementViewService/AMSEngagementViewService",
+        "recovery:L22: |autojoin-status56| APP362 app_meta[1]: AXRemoteViewService=com.apple.AXRemoteViewService/AXRemoteViewService; AXUIViewService=com.apple.AXUIViewService/AXUIViewService",
+        "recovery:L23: |autojoin-status56| APP362 app_meta[2]: AccountAuthenticationDialog=com.apple.AccountAuthenticationDialog/AccountAuthenticationDialog",
+        "recovery:L24: |autojoin-status56| APP362 app_meta[3]: ActivityMessagesApp=com.apple.ActivityMessagesApp/ActivityMessagesApp; AirDropUI=com.apple.Sharing.AirDropUI/AirDropUI",
+        "recovery:L25: |autojoin-status56| APP362 app_meta[4]: AirPlayReceiver=com.apple.airplayreceiver/AirPlayReceiver; AnimojiStickers=com.apple.Animoji.StickersApp/AnimojiStickers",
+        "recovery:L26: |autojoin-status56| APP362 app_meta[5]: AppSSOUIService=com.apple.AppSSOUIService/AppSSOUIService; AppStore=com.apple.AppStore/AppStore",
+        "recovery:L27: |autojoin-status56| APP362 app_meta[6]: Apple TV Remote=com.apple.TVRemoteUIService/Apple TV Remote; AskPermissionUI=com.apple.AskPermissionUI/AskPermissionUI",
+        "recovery:L28: |autojoin-status56| APP362 app_meta[7]: AuthKitUIService=com.apple.AuthKitUIService/AuthKitUIService",
+        "recovery:L29: |autojoin-status56| APP362 app_meta[8]: AuthenticationServicesUI=com.apple.AuthenticationServicesUI/AuthenticationServicesUI",
+        "recovery:L30: |autojoin-status56| APP362 app_meta[9]: BacklinkIndicator=com.apple.BacklinkIndicator/BacklinkIndicator; BarcodeScanner=com.apple.BarcodeScanner/BarcodeScanner",
+        "recovery:L31: |autojoin-status56| APP362 app_meta[10]: Batteries=com.apple.Batteries/Batteries; BusinessChatViewService=com.apple.BusinessChatViewService/BusinessChatViewService",
+        "recovery:L32: |autojoin-status56| APP362 app_meta[11]: BusinessExtensionsWrapper=com.apple.icloud.apps.messages.business/BusinessExtensionsWrapper",
+        "recovery:L33: |autojoin-status56| APP362 app_meta[12]: CTCarrierSpaceAuth=com.apple.CTCarrierSpaceAuth/CTCarrierSpaceAuth; CTKUIService=com.apple.ctkui/CTKUIService",
+        "recovery:L34: |autojoin-status56| APP362 app_meta[13]: CTNotifyUIService=com.apple.CTNotifyUIService/CTNotifyUIService; Camera=com.apple.camera/Camera",
+        "recovery:L35: |autojoin-status56| APP362 app_meta[14]: CarPlaySettings=com.apple.CarPlaySettings/CarPlaySettings; CarPlaySplashScreen=com.apple.CarPlaySplashScreen/CarPlaySplashScreen",
+        "recovery:L36: |autojoin-status56| APP362 app_meta[15]: CarPlayWallpaper=com.apple.CarPlayWallpaper/CarPlayWallpaper; CheckerBoard=com.apple.CheckerBoard/CheckerBoard",
+        "recovery:L37: |autojoin-status56| APP362 app_meta[16]: CheckerBoardRemoteSetup=com.apple.CBRemoteSetup/CheckerBoardRemoteSetup; ClarityCamera=com.apple.ClarityCamera/ClarityCamera",
+        "recovery:L38: |autojoin-status56| APP362 app_meta_trunc shown=30 total=141",
+        "recovery:L39: |autojoin-status56| APP362 cont=BundleApp ok=0 err=2 ents=0 uuid=0 apps=0",
+        "recovery:L40: |autojoin-status56| APP362 cont=StagedSys ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "recovery:L41: |autojoin-status56| APP362 cont=Placeholders ok=1 ents=32 uuid=0 apps=32 list=AppleTV.app,Books.app,Bridge.app,Calculator.app,Compass.app,Contacts.app,FaceTime.app,Files.app,FindMy.app,Fitn",
+        "recovery:L44: |autojoin-status56| APP362 lsws cls=1 ws=1 inst=131 all=140 sys=131 usr=0 oth=0 exc=0",
+        "recovery:L45: |autojoin-status56| APP362 lsws_core pref=1 safari=1 photos=1 appstore=1 phone=1 sms=1 cam=1 chronod=0",
+        "recovery:L46: |autojoin-status56| APP362 hal=HAL ok=1 ents=0",
+        "recovery:L47: |autojoin-status56| APP362 hal=HAL.disabled ok=1 ents=1 list=VirtualAudio.plugin",
+        "recovery:L48: |autojoin-status56| APP362 mediatb ok=1 cfgs=3 D22:0,D221:0,Default:0",
+        "recovery:L49: |autojoin-status56| APP362 mtl2_cfg=var_local_mtl2_clients exists=0 err=2",
+        "recovery:L50: |autojoin-status56| APP362 hostuuid sym=1 rc=0 err=0 nonzero=1",
+        "recovery:L51: |autojoin-status56| APP362 stat=Prefs exists=1 size=12206 uid=501 mode=40755",
+        "recovery:L52: |autojoin-status56| APP362 stat=ByHost exists=0 err=2",
+        "recovery:L53: |autojoin-status56| APP362 stat=Ax exists=1 size=530 uid=501 mode=100600",
+        "recovery:L54: |autojoin-status56| APP362 stat=UIKit exists=0 err=2",
+        "recovery:L55: |autojoin-status56| APP362 stat=SB exists=1 size=2272 uid=501 mode=100600"
+      ]
+    },
+    "gpu_fix362_mtl2_clients": {
+      "metal_uuid": "4c4c446e55553144a1a93b80e415bd60",
+      "site_count": 11,
+      "default_clients_count": 39,
+      "default_clients": [
+        "backboardd",
+        "SpringBoard",
+        "MobileSafari",
+        "com.apple.WebKit.GPU",
+        "com.apple.WebKit.WebContent",
+        "chronod",
+        "PosterBoard",
+        "Spotlight",
+        "Preferences",
+        "MobileSlideShow",
+        "AppStore",
+        "MobilePhone",
+        "MobileSMS",
+        "Camera",
+        "MobileTimer",
+        "Calculator",
+        "MobileNotes",
+        "MobileCal",
+        "Maps",
+        "Weather",
+        "Files",
+        "Music",
+        "VoiceMemos",
+        "Contacts",
+        "Health",
+        "Reminders",
+        "Shortcuts",
+        "Stocks",
+        "Tips",
+        "Compass",
+        "Books",
+        "Podcasts",
+        "Home",
+        "FindMy",
+        "Freeform",
+        "Bridge",
+        "Passbook",
+        "MobileMail",
+        "iMessageAppsViewService"
+      ],
+      "observed_mtl2_processes": [
+        "backboardd",
+        "SpringBoard",
+        "chronod",
+        "MobileSafari",
+        "com.apple.WebKit.GPU"
+      ],
+      "newly_unlocked_clients_observed": [
+        "chronod"
+      ],
+      "mtl2_init_tagged_lines": [
+        "firstboot:L960: MTL2[58 backboardd]: device Turnip Adreno (TM) 640 in 606 ms (cache /var/mobile/Library/Caches/metal2vulkan/backboardd)",
+        "firstboot:L961: MTL2[58 backboardd]: images: SweetMetal2 0x108d58000, libvulkan_freedreno 0x10a3a4000",
+        "firstboot:L962: MTL2[58 backboardd]: formats extendedXR10=0",
+        "firstboot:L1717: MTL2[26 SpringBoard]: device Turnip Adreno (TM) 640 in 1720 ms (cache /var/mobile/Library/Caches/metal2vulkan/SpringBoard)",
+        "firstboot:L1718: MTL2[26 SpringBoard]: images: SweetMetal2 0x10964c000, libvulkan_freedreno 0x10ac98000",
+        "firstboot:L1719: MTL2[26 SpringBoard]: formats extendedXR10=0",
+        "firstboot:L1845: MTL2[104 chronod]: device Turnip Adreno (TM) 640 in 702 ms (cache /var/mobile/Library/Caches/metal2vulkan/chronod)",
+        "firstboot:L1846: MTL2[104 chronod]: images: SweetMetal2 0x10c53c000, libvulkan_freedreno 0x10db88000",
+        "firstboot:L1847: MTL2[104 chronod]: formats extendedXR10=1",
+        "open_safari:L106: MTL2[258 MobileSafari]: device Turnip Adreno (TM) 640 in 798 ms (cache /var/mobile/Containers/Data/Application/DA24F9E3-ED94-4156-9FD6-5B6317DEA63F/Library/Caches/metal2vulkan/MobileSafari)",
+        "open_safari:L107: MTL2[258 MobileSafari]: images: SweetMetal2 0x12fd4c000, libvulkan_freedreno 0x131398000",
+        "open_safari:L108: MTL2[258 MobileSafari]: formats extendedXR10=0",
+        "open_safari:L147: MTL2[319 com.apple.WebKit.GPU]: device Turnip Adreno (TM) 640 in 524 ms (cache /var/mobile/Containers/Data/Application/DA24F9E3-ED94-4156-9FD6-5B6317DEA63F/Library/Caches/metal2vulkan/com.apple.WebKit.GPU)",
+        "open_safari:L148: MTL2[319 com.apple.WebKit.GPU]: images: SweetMetal2 0x117168000, libvulkan_freedreno 0x1187b4000",
+        "open_safari:L149: MTL2[319 com.apple.WebKit.GPU]: formats extendedXR10=0"
+      ],
+      "rgb8_444_2p_refusal_total": 1467,
+      "rgb8_444_2p_refusal_by_process": {
+        "chronod": 14,
+        "backboardd": 1453
+      },
+      "surface_import_refused_by_process": {
+        "backboardd": 24
+      },
+      "surface_import_ok_by_process": {
+        "com.apple.WebKit.GPU": 24
+      },
+      "chronod_findings": "chronod[104] loaded SweetMetal2 + libvulkan_freedreno on firstboot:L1845-1847 (extendedXR10=1, 702ms), created 2-plane IOSurface 465x465 fmt=0x5f524234 (id 7/8), submitted GPU work (unlock:L306 chronod 1/0ms), and along with backboardd[58] logged Unsupported(MTLPixelFormatRGB8_444_2P) texture-over-buffer refusals.",
+      "builtin_apps_mtl2_observation": "MobileSlideShow, AppStore, MobilePhone, MobileSMS, Preferences exec'd during unlock (L376-382) and Spotlight exec'd at home_after_photos:L30 without crashes, with lsws_core pref=1 safari=1 photos=1 appstore=1 phone=1 sms=1 cam=1; none emitted MTL2 init lines (no Metal device creation observed in console for those UI apps)."
+    }
+  },
+  "wireless361_telemetry": {
+    "bluetooth": {
+      "bluetooth_operational_verified": true,
+      "bluetooth_operational_verified_basis": "[BT361] logged 27 lines across Stage 362 confirming live HCI LE Extended Scan commands op=2041/2042 st=0 (scfg=4, son=4, soff=3, err=0, last=2042/0) AND continuous OTA BLE Extended Advertising reception (firstboot:L2210 rx ev=3e sub=0d pkts=1 rpts=1 tx=29, growing to adv=129 at recovery:L70), with bluetoothd359 staying gen=1 rc=0 and 0 crashes. Unverified: classic Inquiry (inqr=0) and pairing UI.",
+      "bt361_line_count": 27,
+      "bt361_lines": [
+        "[BT361] evt op=2041 st=0 p0=1 tx=24 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=26 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=0 tx=27 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2041 st=0 p0=1 tx=28 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=29 adv=0 inqr=0 err=0",
+        "[BT361] rx ev=3e sub=0d pkts=1 rpts=1 tx=29",
+        "connectx() - failed necp_set_socket_domain_attributes[BT361] stat tx=29 scfg=2 son=2 soff=1 inq=0 adv=29 inqr=0 err=0 last=2042/0",
+        "[BT361] evt op=2042 st=0 p0=0 tx=30 adv=33 inqr=0 err=0",
+        "[BT361] evt op=2041 st=0 p0=1 tx=31 adv=33 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=32 adv=33 inqr=0 err=0",
+        "[BT361] stat tx=32 scfg=3 son=3 soff=2 inq=0 adv=52 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=32 scfg=3 son=3 soff=2 inq=0 adv=58 inqr=0 err=0 last=2042/0",
+        "[BT361] evt op=2042 st=0 p0=0 tx=33 adv=61 inqr=0 err=0",
+        "[BT361] evt op=2041 st=0 p0=1 tx=34 adv=61 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=35 adv=61 inqr=0 err=0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=80 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=89 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=94 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=96 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=98 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=103 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=105 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=112 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=114 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=120 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=121 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=129 inqr=0 err=0 last=2042/0"
+      ],
+      "bt361_tagged_lines": [
+        "firstboot:L2205: [BT361] evt op=2041 st=0 p0=1 tx=24 adv=0 inqr=0 err=0",
+        "firstboot:L2206: [BT361] evt op=2042 st=0 p0=1 tx=26 adv=0 inqr=0 err=0",
+        "firstboot:L2207: [BT361] evt op=2042 st=0 p0=0 tx=27 adv=0 inqr=0 err=0",
+        "firstboot:L2208: [BT361] evt op=2041 st=0 p0=1 tx=28 adv=0 inqr=0 err=0",
+        "firstboot:L2209: [BT361] evt op=2042 st=0 p0=1 tx=29 adv=0 inqr=0 err=0",
+        "firstboot:L2210: [BT361] rx ev=3e sub=0d pkts=1 rpts=1 tx=29",
+        "unlock:L394: connectx() - failed necp_set_socket_domain_attributes[BT361] stat tx=29 scfg=2 son=2 soff=1 inq=0 adv=29 inqr=0 err=0 last=2042/0",
+        "unlock:L445: [BT361] evt op=2042 st=0 p0=0 tx=30 adv=33 inqr=0 err=0",
+        "unlock:L446: [BT361] evt op=2041 st=0 p0=1 tx=31 adv=33 inqr=0 err=0",
+        "unlock:L447: [BT361] evt op=2042 st=0 p0=1 tx=32 adv=33 inqr=0 err=0",
+        "unlock:L493: [BT361] stat tx=32 scfg=3 son=3 soff=2 inq=0 adv=52 inqr=0 err=0 last=2042/0",
+        "open_photos:L592: [BT361] stat tx=32 scfg=3 son=3 soff=2 inq=0 adv=58 inqr=0 err=0 last=2042/0",
+        "home_after_photos:L24: [BT361] evt op=2042 st=0 p0=0 tx=33 adv=61 inqr=0 err=0",
+        "home_after_photos:L31: [BT361] evt op=2041 st=0 p0=1 tx=34 adv=61 inqr=0 err=0",
+        "home_after_photos:L32: [BT361] evt op=2042 st=0 p0=1 tx=35 adv=61 inqr=0 err=0",
+        "open_appstore:L1: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=80 inqr=0 err=0 last=2042/0",
+        "home_after_appstore:L167: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=89 inqr=0 err=0 last=2042/0",
+        "open_messages:L97: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=94 inqr=0 err=0 last=2042/0",
+        "open_settings:L148: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=96 inqr=0 err=0 last=2042/0",
+        "open_display:L59: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=98 inqr=0 err=0 last=2042/0",
+        "swipe_page2:L210: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=103 inqr=0 err=0 last=2042/0",
+        "open_spotlight:L77: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=105 inqr=0 err=0 last=2042/0",
+        "safari_scroll2:L117: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=112 inqr=0 err=0 last=2042/0",
+        "final_home_obs:L7: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=114 inqr=0 err=0 last=2042/0",
+        "final_home_obs:L1267: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=120 inqr=0 err=0 last=2042/0",
+        "final_home_obs:L2165: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=121 inqr=0 err=0 last=2042/0",
+        "recovery:L70: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=129 inqr=0 err=0 last=2042/0"
+      ],
+      "bt361_final_counters": {
+        "tx": 35,
+        "scfg": 4,
+        "son": 4,
+        "soff": 3,
+        "inq": 0,
+        "adv": 129,
+        "inqr": 0,
+        "err": 0,
+        "last": "2042/0"
+      },
+      "privilege_12000_denied_count": 0,
+      "all_sandbox_denials_count": 26,
+      "all_sandbox_denials": [
+        "firstboot:L227: SWEET Sandbox: launchd op 2",
+        "firstboot:L316: SWEET Sandbox: launchd op 4",
+        "firstboot:L741: SWEET Sandbox: logd privilege 1002 denied",
+        "firstboot:L753: SWEET Sandbox: distnoted op 28",
+        "firstboot:L759: SWEET Sandbox: cfprefsd op 12",
+        "firstboot:L784: SWEET Sandbox: containermanager op 16",
+        "firstboot:L785: SWEET Sandbox: containermanager op 15",
+        "firstboot:L903: SWEET Sandbox: tccd op 22",
+        "firstboot:L904: SWEET Sandbox: tccd op 1",
+        "firstboot:L996: SWEET Sandbox: nsurlsessiond op 5",
+        "firstboot:L1095: SWEET Sandbox: bluetoothd privilege 1002 denied",
+        "firstboot:L1157: SWEET Sandbox: symptomsd privilege 10003 denied",
+        "firstboot:L1158: SWEET Sandbox: cloudd privilege 1002 denied",
+        "firstboot:L1212: SWEET Sandbox: kernel_task privilege 10001 denied",
+        "firstboot:L1404: SWEET Sandbox: identityservicesd privilege 12001 denied",
+        "firstboot:L1411: SWEET Sandbox: triald privilege 1002 denied",
+        "firstboot:L1442: SWEET Sandbox: healthd privilege 1002 denied",
+        "firstboot:L1511: SWEET Sandbox: symptomsd privilege 1002 denied",
+        "firstboot:L1643: SWEET Sandbox: SpringBoard privilege 1007 denied",
+        "firstboot:L1689: SWEET Sandbox: rapportd privilege 1002 denied",
+        "firstboot:L1750: SWEET Sandbox: dasd privilege 1005 denied",
+        "firstboot:L1805: SWEET Sandbox: aggregated privilege 1002 denied",
+        "firstboot:L1861: SWEET Sandbox: accountsd privilege 1002 denied",
+        "unlock:L293: SWEET Sandbox: symptomsd privilege 10002 denied",
+        "open_spotlight:L24: SWEET Sandbox: searchd op 7",
+        "open_safari:L132: SWEET Sandbox: mDNSResponder privilege 1002 denied"
+      ],
+      "bluetoothd_exec_count": 1,
+      "bluetoothd_server_attached_count": 1,
+      "update_dynamic_store_on_lines": [
+        "|bluetoothd| Update Dynamic Store with state On\t value 1"
+      ],
+      "update_dynamic_store_off_lines": [],
+      "stayed_gen1_rc0_full_run": true,
+      "bluetoothd_crashes": 0,
+      "bluetoothd_cpu_warning_lines": [],
+      "other_process_cpu_warning_lines": [],
+      "cpu323_bluetoothd_appearances": 0,
+      "bt_caller204_lines": [],
+      "bt_assert208_lines": [],
+      "bt_assert357_lines": [],
+      "bt_exit195_lines": [],
+      "bt335_line_count": 0,
+      "bt192_generation_lines": [],
+      "bt_owner192_lines": [
+        "[BT_OWNER192] event=1 boundary=0 rc=0 gen=1 attached=1 tx_pending=0 rx_pending=0 h4_tx=240341 serial_rx=318 h4_queued=0 h4_delivered=0"
+      ],
+      "bt_peer192_lines": [
+        "[BT_PEER192] event=1 n=1 gen=1 rc=0 detail=0 boot=0 flags=1 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0",
+        "[BT_PEER192] event=4 n=1 gen=1 rc=0 detail=1 boot=0 flags=5 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0",
+        "[BT_PEER192] event=4 n=2 gen=1 rc=0 detail=2 boot=0 flags=13 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0",
+        "[BT_PEER192] event=2 n=1 gen=1 rc=0 detail=0 boot=0 flags=13 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0"
+      ],
+      "bt_runtime167_lines": [
+        "[BT_RUNTIME167] phase=1 rc=0",
+        "[BT_RUNTIME167] phase=2 rc=0",
+        "[BT_RUNTIME167] phase=3 rc=0",
+        "[BT_RUNTIME167] phase=4 rc=0",
+        "[BT_RUNTIME167] phase=5 rc=0",
+        "[BT_RUNTIME167] phase=6 rc=0",
+        "[BT_RUNTIME167] phase=7 rc=0",
+        "[BT_RUNTIME167] phase=11 rc=0",
+        "[BT_RUNTIME167] phase=12 rc=0",
+        "[BT_RUNTIME167] phase=8 rc=0",
+        "[BT_RUNTIME167] phase=9 rc=0",
+        "[BT_RUNTIME167] phase=10 rc=0",
+        "[BT_RUNTIME167] phase=14 rc=0",
+        "[BT_RUNTIME167] phase=15 rc=0"
+      ],
+      "bt_init201_lines": [
+        "[BT_INIT201] kind=0 op=0000 event=00 status=-1",
+        "[BT_INIT201] kind=1 op=0c03 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=0c03 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1001 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1001 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1002 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1002 event=0e status=0 supported_b18_bit3=0",
+        "[BT_INIT201] kind=1 op=1009 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1009 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1003 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1003 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1004 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1004 event=0e status=0",
+        "[BT_INIT201] kind=1 op=2003 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=2003 event=0e status=0",
+        "[BT_INIT201] kind=1 op=0c01 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=0c01 event=0e status=0",
+        "[BT_INIT201] kind=1 op=2001 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=2001 event=0e status=0",
+        "[BT_INIT201] kind=1 op=2002 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=2002 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1005 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1005 event=0e status=0",
+        "[BT_INIT201] kind=1 op=0c33 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=0c33 event=0e status=0",
+        "[BT_INIT201] kind=1 op=0c31 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=0c31 event=0e status=0 param_len=4"
+      ],
+      "bt_rom185_lines": [
+        "[BT_ROM185] product=0000000a patch=6699 rom=1001 soc=40010224"
+      ],
+      "bt_fw180_lines": [
+        "[BT_FW180] kind=1 ver=21 stage=1 rc=0",
+        "[BT_FW180] kind=1 ver=21 stage=2 rc=0",
+        "[BT_FW180] kind=1 ver=21 stage=3 rc=0",
+        "[BT_FW180] kind=1 ver=21 stage=4 rc=0",
+        "[BT_FW180] kind=1 ver=21 stage=5 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=1 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=2 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=3 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=4 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=5 rc=0"
+      ]
+    },
+    "wifi": {
+      "cold_boot_autojoin_verified": true,
+      "country_code_get_error6_count": 2,
+      "country_code_set_answered_count": 1,
+      "country_code_refused_count": 0,
+      "country_code_lines": [
+        "apple80211: wifid gets 51 (COUNTRY_CODE), value 0, 3 bytes: error 6",
+        "apple80211: wifid gets 51 (COUNTRY_CODE), value 0, 3 bytes: error 6",
+        "apple80211: wifid sets 51 (COUNTRY_CODE), value 0, 8 bytes (country: CN): answered"
+      ],
+      "wifid_locale_decision_lines": [
+        "|wifid| Locale timer fired",
+        "|wifid| Default locale in use, determine fresh locale",
+        "|wifid| Trying to determine locale (forceCheck 0)...",
+        "|wifid| 0 country code(s) currently advertised by 0 networks",
+        "|wifid| Locale from multiple 80211d info: <(null)>",
+        "|wifid| Locale from peer: <(null)>",
+        "|wifid| Locale from timezone: <(null)>",
+        "|wifid| Locale from user defaults <>",
+        "|wifid| Current locale: <(null)>, determined new locale: <> using locale source: <none>",
+        "|wifid| Locale has not changed, no need to set country code",
+        "|wifid| Default locale in use, determine fresh locale",
+        "|wifid| Trying to determine locale (forceCheck 0)...",
+        "|wifid| 0 country code(s) currently advertised by 0 networks",
+        "|wifid| Locale from multiple 80211d info: <(null)>",
+        "|wifid| Locale from peer: <(null)>",
+        "|wifid| Locale from timezone: <(null)>",
+        "|wifid| Locale from user defaults <>",
+        "|wifid| Current locale: <(null)>, determined new locale: <> using locale source: <none>",
+        "|wifid| Locale has not changed, no need to set country code",
+        "|wifid| Default locale in use, determine fresh locale",
+        "|wifid| Trying to determine locale (forceCheck 0)...",
+        "|wifid| 0 country code(s) currently advertised by 0 networks",
+        "|wifid| Locale from multiple 80211d info: <(null)>",
+        "|wifid| Locale from peer: <(null)>",
+        "|wifid| Locale from timezone: <(null)>",
+        "|wifid| Locale from user defaults <>",
+        "|wifid| Current locale: <(null)>, determined new locale: <> using locale source: <none>",
+        "|wifid| Locale has not changed, no need to set country code",
+        "|wifid| Locale timer fired",
+        "|wifid| Default locale in use, determine fresh locale",
+        "|wifid| Trying to determine locale (forceCheck 0)...",
+        "|wifid| 1 country code(s) currently advertised by 13 networks",
+        "|wifid| Country <CN> IE count 13",
+        "|wifid| Locale from multiple 80211d info: <CN>",
+        "|wifid| Current locale: <(null)>, determined new locale: <CN> using locale source: <multiple 802.11d info>",
+        "|wifid| Attempting to set locale to <CN>",
+        "|wifid| Locale set to: <CN>"
+      ],
+      "sets_383_refused_count": 102,
+      "apple80211_total_lines": 354,
+      "apple80211_refused_total_count": 135,
+      "apple80211_refused_breakdown": {
+        "apple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 98,
+        "apple80211: wifid sets 25 (HOST_AP_MODE), value 2, 0 bytes: REFUSED": 1,
+        "apple80211: wifid gets 18 (INT_MIT), value 0, 0 bytes: REFUSED": 3,
+        "apple80211: wifid gets 5 (POWERSAVE), value 0, 0 bytes: REFUSED": 3,
+        "apple80211: wifid gets 14 (PHY_MODE), value 0, 12 bytes: REFUSED": 5,
+        "apple80211: wifid gets 8 (RATE), value 0, 0 bytes: REFUSED": 3,
+        "apple80211: wifid gets 57 (MCS), value 0, 0 bytes: REFUSED": 3,
+        "apple80211: wifid gets 17 (NOISE), value 0, 52 bytes: REFUSED": 3,
+        "apple80211: wifid gets 6 (PROTMODE), value 0, 12 bytes: REFUSED": 3,
+        "apple80211: wifid gets 115 (?), value 0, 1288 bytes: REFUSED": 3,
+        "apple80211: wifid gets 346 (?), value 0, 1032 bytes: REFUSED": 1,
+        "apple80211: wifianalyticsd gets 14 (PHY_MODE), value 0, 12 bytes: REFUSED": 1,
+        "apple80211: configd gets 387 (?), value 0, 37 bytes: REFUSED": 1,
+        "connectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 2,
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 1,
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 1,
+        "apple80211: wifid sets 422 (?), value 0, 0 bytes: REFUSED": 2,
+        "apple80211: wifid gets 423 (?), value 0, 0 bytes: REFUSED": 1
+      },
+      "association_and_net_lines": [
+        "|wland| [ 27494] radio: join: 'Xiaomi_B4F4' a4:39:b3:**:**:** 2457 MHz -44 dBm WPA2",
+        "|wland| [ 27708] radio: join: auth reply status 0",
+        "|wland| [ 27774] radio: join: assoc reply status 0 aid 7",
+        "|wland| [ 27774] radio: join: associated, waiting for the 4-way handshake",
+        "|wland| [ 28904] radio: *** WPA2 keys installed (group key yes, idx 1) ***",
+        "|wland| [ 28904] radio: *** joined 'Xiaomi_B4F4' ***",
+        "|wland| [ 28904] bridge: link up 'Xiaomi_B4F4'",
+        "net: the link (wcn3990) is up",
+        "|wland| PCLM10 WIFI STATE: first association net-status spawn error=0; DHCP may still be pending",
+        "|wland| PCLM10 WIFI STATE: state=4 (4=RUN)",
+        "|wland| PCLM10 WIFI STATE: RSSI version=1 radios=1 unit=0 all=-36 all_ext=-36",
+        "|wland| PCLM10 WIFI STATE: CURRENT_NETWORK version=1 channel=10 flags=0x8a rssi=-36 noise_known=0 noise=0 snr=0",
+        "|wland| PCLM10 WIFI STATE: preferences euid=0 egid=0",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile uid=501 gid=501 mode=0711",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library uid=501 gid=501 mode=0711",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library/Preferences uid=501 gid=501 mode=0755",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library/Preferences/ByHost errno=2",
+        "|wland| PCLM10 NET: en0 DHCP preferences committed, applied and read back",
+        "SWEET NET: configd en0 add address 192.168.31.109"
+      ],
+      "time_sync_observed": true,
+      "time_sync_sample_count": 12,
+      "first_wallclock_sync_line": "|wifid| 2026-11-21 18:26:15.495 wifid[42:2549] ",
+      "ntp_lines": [],
+      "redwood_lines": [
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none"
+      ],
+      "wifi_policy_lines": [
+        "|wifid| WIFI_POLICY125 e=3 s=1 v=0 q=0 t=0 b=0 m0=0 m1=0 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=0 s=0 v=127 q=0 t=0 b=0 m0=885468491 m1=0 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=1 t=8 b=1 m0=1731986005 m1=1732201775 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=2 t=40 b=1 m0=1732636891 m1=1732652691 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=3 t=40 b=1 m0=1732714118 m1=1732719666 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=4 t=40 b=1 m0=1732722138 m1=1732726853 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=5 t=40 b=0 m0=1963698223 m1=1963699855 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=6 t=40 b=0 m0=1963701031 m1=1963702233 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=7 t=40 b=0 m0=1963703273 m1=1963704402 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=8 t=45 b=1 m0=4037380209 m1=4037387566 d=0 l=0"
+      ],
+      "wifi_filter_lines": [
+        "|wifid| WIFI_FILTER205 e=0 g=1 s=0 q=0 t=0 b=0 m0=885419200 m1=0 l=0",
+        "|wifid| WIFI_FILTER205 e=0 g=2 s=0 q=0 t=0 b=0 m0=885427045 m1=0 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=1 t=8 b=1 m0=1732216815 m1=1732320160 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=1 t=40 b=1 m0=1732657567 m1=1732689950 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=2 t=45 b=1 m0=4037390599 m1=4037403579 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=3 t=45 b=0 m0=4037406265 m1=4037448417 l=0"
+      ],
+      "wifi_rssi_lines": [
+        "|wifid| WIFI_RSSI215 s=0 q=0 rssi=0 min=0 m=885466660 l=0"
+      ],
+      "wifi_scan197_lines": [
+        "WIFI_SCAN197 seq=1 status=0 post=0 prev=0 issued=0 ok=0 end=0 err=0 last_errno=0 ie=0 short=0 pending=0 capped=0"
+      ]
+    }
+  },
+  "cpu356_telemetry": {
+    "cpu354_firstboot_lines": [
+      "SWEET CPU354: want=1 l3=1536/1612MHz(idx=13/13 ctrl=0) pwr=1785/1785MHz(idx=15/17) perf=2419/2419MHz(idx=0/16) prime=2956/2956MHz(idx=0/20)",
+      "SWEET CPU354 L3: 300 403 499 614 710 806 902 998 1075 1171 1267 1344 1440 1536 1612",
+      "SWEET CPU354 TSENS0: trdy=0x9 s1=0x600213 s4=0x120020f s7=0x1e00278 s10=0x2a00260 s14=0x3a00278 s15=0x3e0018f",
+      "SWEET CPU354 TSENS1: trdy=0x9 s0=0x2001aa s3=0xe001b6 s11=0x2e0019f"
+    ],
+    "cpu355_tbl_lines": [
+      "SWEET CPU355 TBL: pwr=300 403 499 576 672 768 844 940 1036 1113 1209 1305 1382 1478 1555 1632 1708 1785",
+      "SWEET CPU355 TBL: perf=710 825 940 1056 1171 1286 1401 1497 1612 1708 1804 1920 2016 2131 2227 2323 2419",
+      "SWEET CPU355 TBL: prime=825 940 1056 1171 1286 1401 1497 1612 1708 1804 1920 2016 2131 2227 2323 2419 2534 2649 2745 2841 2956"
+    ],
+    "cpu355_plan_lines": [
+      "SWEET CPU355 PLAN: norm=1785/2419/2956 warm=1785/2016/2227 hot=1478/1708/1708 thr=1"
+    ],
+    "cpu355_5s_lines": [
+      "SWEET CPU355 5S: st=0 tr=0 ticks=4 ok=1 cpu=56.6C gpu=44.2C ddr=44.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=6 ok=1 cpu=75.2C gpu=51.2C ddr=53.9C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=23 ok=1 cpu=48.8C gpu=41.8C ddr=41.8C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=31 ok=1 cpu=45.3C gpu=42.6C ddr=41.8C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=39 ok=1 cpu=55.4C gpu=42.6C ddr=42.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=42 ok=1 cpu=46.9C gpu=43.0C ddr=42.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=45 ok=1 cpu=46.5C gpu=44.2C ddr=43.4C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=49 ok=1 cpu=45.7C gpu=43.0C ddr=42.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=53 ok=1 cpu=52.7C gpu=43.8C ddr=43.0C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=57 ok=1 cpu=47.7C gpu=43.4C ddr=42.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=59 ok=1 cpu=48.4C gpu=44.9C ddr=44.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=64 ok=1 cpu=46.1C gpu=43.8C ddr=43.4C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=67 ok=1 cpu=50.4C gpu=44.6C ddr=43.4C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=71 ok=1 cpu=52.3C gpu=43.4C ddr=42.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=74 ok=1 cpu=45.3C gpu=43.4C ddr=42.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=77 ok=1 cpu=45.7C gpu=43.4C ddr=42.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=80 ok=1 cpu=47.7C gpu=43.0C ddr=42.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=83 ok=1 cpu=46.5C gpu=44.2C ddr=43.0C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=87 ok=1 cpu=44.9C gpu=43.8C ddr=42.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=89 ok=1 cpu=57.0C gpu=48.4C ddr=48.8C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=93 ok=1 cpu=50.0C gpu=46.5C ddr=45.3C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=96 ok=1 cpu=54.3C gpu=46.5C ddr=46.1C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=107 ok=1 cpu=48.0C gpu=43.4C ddr=42.6C pwr=1785 perf=2419 prime=2956 fs=0"
+    ],
+    "cpu355_therm_lines": [],
+    "thermal_summary": {
+      "samples_5s": 23,
+      "samples_therm": 0,
+      "ok0_count": 0,
+      "failsafe_fs1_count": 0,
+      "failsafe_fs0_count": 23,
+      "ticks_5s_sequence": [
+        4,
+        6,
+        23,
+        31,
+        39,
+        42,
+        45,
+        49,
+        53,
+        57,
+        59,
+        64,
+        67,
+        71,
+        74,
+        77,
+        80,
+        83,
+        87,
+        89,
+        93,
+        96,
+        107
+      ],
+      "ticks_strictly_increasing": true,
+      "cpu_c_min_max": [
+        44.9,
+        75.2
+      ],
+      "gpu_c_min_max": [
+        41.8,
+        51.2
+      ],
+      "ddr_c_min_max": [
+        41.8,
+        53.9
+      ],
+      "final_therm_line": null,
+      "transition_counts": {}
+    },
+    "cpu223_lines": [
+      "|backboardd| CPU223 job w=0 tid=683 tg=40 cpu=6 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=180",
+      "|backboardd| CPU223 draw w=0 tid=530 tg=40 cpu=4 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=1 tid=683 tg=40 cpu=0 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=274",
+      "|backboardd| CPU223 draw w=1 tid=530 tg=40 cpu=6 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "connectx() - failed necp_set_socket_domain_attributes|backboardd| CPU223 draw w=7 tid=530 tg=40 cpu=4 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=7 tid=683 tg=40 cpu=6 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=165",
+      "connectx() - failed necp_set_socket_domain_attributes|backboardd| CPU223 job w=8 tid=683 tg=40 cpu=5 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=8 tid=530 tg=40 cpu=4 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=10 tid=683 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=10 tid=530 tg=40 cpu=4 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=11 tid=683 tg=40 cpu=5 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=11 tid=530 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0"
+    ],
+    "cpu223_summary": {
+      "total": 12,
+      "draw_count": 6,
+      "draw_all_bucket0_stored1_pref1_pcore": true,
+      "draw_cpus": [
+        4,
+        6,
+        4,
+        4,
+        4,
+        5
+      ],
+      "job_count": 6,
+      "job_cpus": [
+        6,
+        0,
+        6,
+        5,
+        4,
+        5
+      ],
+      "job_all_stored1_pref1": true
+    },
+    "aks_total_lines": 12,
+    "aks_ret0_lines": 0,
+    "aks_lines": [
+      "SWEET AKS: AppleKeyStore registered (no passcode, unlocked)",
+      "SWEET AKS: profiled sel 31 arg0 0 in 1/0 out 0/32768 -> 0xe00002c7",
+      "SWEET AKS: sharingd sel 57 arg0 0 in 1/0 out 0/4096 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 32 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 32 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: profiled sel 31 arg0 0 in 1/0 out 0/32768 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: profiled sel 31 arg0 0 in 1/0 out 0/32768 -> 0xe00002c7"
+    ]
+  },
+  "battery_telemetry": {
+    "bootargs_sweetbattery": false,
+    "default_enabled_on_pclm10": true,
+    "unknown_battery_semantics_preserved": true,
+    "unplugged_gate_host_verified": true,
+    "battery_reading_measured": true,
+    "physical_charging_soc_temperature_verified": true,
+    "mp2650_346_count": 46,
+    "mp2650_346_summary": {
+      "ok_count": 46,
+      "wr_1_count": 0,
+      "wr_0_blocked_count": 46,
+      "chg_1_count": 0,
+      "wdt_1_count": 0,
+      "r14_zero_count": 46,
+      "rev": "0xb",
+      "r00": "0x12",
+      "r04": "0x68",
+      "r08": "0x16",
+      "r09": "0x4c",
+      "r0a": "0x36",
+      "r0f": "0x12",
+      "r13_values": {
+        "0x1b": 46
+      },
+      "r14_values": {
+        "0": 46
+      },
+      "chg_values": {
+        "0": 46
+      },
+      "wdt_values": {
+        "0": 46
+      },
+      "fv_values": {
+        "0": 46
+      },
+      "blk_values": {
+        "0x2": 46
+      },
+      "vbat_mv_min": 8400,
+      "vbat_mv_max": 8587,
+      "vsys_mv_min": 8437,
+      "vsys_mv_max": 8625,
+      "vbus_mv_min": 4475,
+      "vbus_mv_max": 4575,
+      "ibus_ma_min": 450,
+      "ibus_ma_max": 512,
+      "ichg_ma_min": 0,
+      "ichg_ma_max": 0
+    },
+    "hardware_probes": {
+      "se15_gcc343": [
+        "PCLM10 SE15_GCC343 valid=1 reason=0 missing_votes=0 branches_off=0 s_hwcg=1 vote=0x0000020f s5_cbcr=0x00004220 m_ahb_cbcr=0000000000 s_ahb_cbcr=0x80000002 s5_rcgr=0000000000"
+      ],
+      "se15_pads343": [
+        "PCLM10 SE15_PADS343 valid=1 g27_ctl=00000007 g27_io=00000001 g27_intr=000000e2 g28_ctl=00000007 g28_io=00000001 g28_intr=000000e2"
+      ],
+      "se1_pads343": [
+        "PCLM10 SE1_PADS343 valid=1 g114_ctl=00000007 g114_io=00000001 g114_intr=000000e2 g115_ctl=00000007 g115_io=00000001 g115_intr=000000e2"
+      ],
+      "se1_184": [
+        "PCLM10 SE1_184 valid=1 reason=0x90 gcc_reads=5 se_reads=0 vote=0x04024bc0 s1=0x00004220 m_ahb=0000000000 s_ahb=0x80000002 rcgr=0000000000",
+        "PCLM10 SE1_184 missing_votes=0 branches_off=0x4 s1_fsm=0 m_fsm=0 s_fsm=0 s_hwcg=1 root_off=0 updating=0"
+      ],
+      "power140": [
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1"
+      ],
+      "power159": [
+        "PCLM10 POWER159 limits fcc=10/1/0 fv=77/1/0 icl=32/1/0 aicl=208/1/0",
+        "PCLM10 POWER159 protect jeita=223/1/0 adc=191/1/0 therm=19/1/0",
+        "PCLM10 POWER159 wd cfg=0/1/0 bite=12/1/0",
+        "PCLM10 POWER159 usb apsd=17/1/0 result=1/1/0"
+      ],
+      "sweet_battery": [
+        "SWEET BATTERY: SPMI arb=0x50000000 APIDs=512, observer reads only"
+      ],
+      "mp2650_346": [
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8425 vsys=8450 vbus=4525 ibus=481 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8525 vsys=8562 vbus=4525 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8412 vsys=8437 vbus=4525 ibus=468 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8487 vsys=8525 vbus=4525 ibus=487 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8600 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8575 vsys=8612 vbus=4550 ibus=456 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8587 vsys=8612 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8587 vsys=8600 vbus=4550 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8562 vbus=4550 ibus=462 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8612 vbus=4550 ibus=487 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8600 vbus=4525 ibus=462 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8575 vsys=8612 vbus=4550 ibus=512 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8575 vsys=8612 vbus=4500 ibus=462 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8575 vsys=8625 vbus=4525 ibus=450 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8537 vsys=8575 vbus=4525 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8437 vsys=8512 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8612 vbus=4575 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8600 vbus=4525 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8537 vsys=8600 vbus=4550 ibus=512 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8600 vbus=4550 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8600 vbus=4500 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8600 vbus=4550 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8575 vbus=4550 ibus=481 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8537 vsys=8550 vbus=4550 ibus=487 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8525 vsys=8575 vbus=4525 ibus=512 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8575 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8600 vbus=4525 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8600 vbus=4550 ibus=512 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8612 vbus=4525 ibus=493 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8437 vsys=8487 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8600 vbus=4550 ibus=487 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8600 vbus=4525 ibus=456 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8400 vsys=8450 vbus=4525 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8475 vsys=8512 vbus=4550 ibus=481 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8537 vsys=8562 vbus=4550 ibus=468 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8562 vbus=4525 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8575 vbus=4525 ibus=450 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8550 vbus=4525 ibus=456 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8612 vbus=4475 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8612 vbus=4525 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8575 vbus=4525 ibus=512 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8575 vbus=4525 ibus=462 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8612 vbus=4525 ibus=512 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8612 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8612 vbus=4550 ibus=450 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8600 vbus=4475 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2"
+      ],
+      "batt344_fail_lines": [],
+      "power266_unavailable_lines": []
+    },
+    "findings": [
+      "Stage 362 recorded 46/46 MP2650 @ 0x5c telemetry probes across firstboot, 21 UI steps, and direct RECOVERY (ok=1 wr=0 blk=0x2 chg=0 wdt=0 fv=0 r14=0 rev=0xb; full-battery cutoff active starting from TWRP 100% Full 4322000 uV; vbat=8400..8587 mV, vbus=4475..4575 mV, ibus=450..512 mA).",
+      "Zero BATT344 and zero POWER266 errors occurred across all 23 captures; all 5 POWER140 lines were 'PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1'.",
+      "TWRP sysfs transitioned from pre362 (100%, Full, 4322000 uV, -97 mA, 26.4 C, usb_current_max=500000 uA, USB) to post362 (100%, Charging, 4300000 uV, 48 mA, 28.3 C, usb_current_max=500000 uA, USB) after flashing, 21-step UI test, and direct RECOVERY; battery temp rise was only +1.9 C (28.3 C max, well below 42 C)."
+    ]
+  },
+  "scene_trial": {
+    "captures": {
+      "unlock": "local-device/phone-ui-20261122T022625Z/console.bin",
+      "open_photos": "local-device/phone-ui-20261122T022633Z/console.bin",
+      "home_after_photos": "local-device/phone-ui-20261122T022641Z/console.bin",
+      "open_appstore": "local-device/phone-ui-20261122T022647Z/console.bin",
+      "home_after_appstore": "local-device/phone-ui-20261122T022655Z/console.bin",
+      "open_phone": "local-device/phone-ui-20261122T022702Z/console.bin",
+      "home_after_phone": "local-device/phone-ui-20261122T022709Z/console.bin",
+      "open_messages": "local-device/phone-ui-20261122T022716Z/console.bin",
+      "home_after_messages": "local-device/phone-ui-20261122T022724Z/console.bin",
+      "open_settings": "local-device/phone-ui-20261122T022730Z/console.bin",
+      "open_display": "local-device/phone-ui-20261122T022737Z/console.bin",
+      "home_after_settings": "local-device/phone-ui-20261122T022744Z/console.bin",
+      "swipe_page2": "local-device/phone-ui-20261122T022750Z/console.bin",
+      "home_after_page2": "local-device/phone-ui-20261122T022757Z/console.bin",
+      "open_spotlight": "local-device/phone-ui-20261122T022804Z/console.bin",
+      "home_after_spotlight": "local-device/phone-ui-20261122T022809Z/console.bin",
+      "open_safari": "local-device/phone-ui-20261122T022816Z/console.bin",
+      "safari_scroll1": "local-device/phone-ui-20261122T022823Z/console.bin",
+      "safari_scroll2": "local-device/phone-ui-20261122T022829Z/console.bin",
+      "home_after_safari": "local-device/phone-ui-20261122T022835Z/console.bin",
+      "final_home_obs": "local-device/phone-ui-20261122T022842Z/console.bin"
+    },
+    "command_logs": {
+      "unlock": "out/community-pclm10/combined-native362/trial-unlock.log",
+      "open_photos": "out/community-pclm10/combined-native362/trial-open_photos.log",
+      "home_after_photos": "out/community-pclm10/combined-native362/trial-home_after_photos.log",
+      "open_appstore": "out/community-pclm10/combined-native362/trial-open_appstore.log",
+      "home_after_appstore": "out/community-pclm10/combined-native362/trial-home_after_appstore.log",
+      "open_phone": "out/community-pclm10/combined-native362/trial-open_phone.log",
+      "home_after_phone": "out/community-pclm10/combined-native362/trial-home_after_phone.log",
+      "open_messages": "out/community-pclm10/combined-native362/trial-open_messages.log",
+      "home_after_messages": "out/community-pclm10/combined-native362/trial-home_after_messages.log",
+      "open_settings": "out/community-pclm10/combined-native362/trial-open_settings.log",
+      "open_display": "out/community-pclm10/combined-native362/trial-open_display.log",
+      "home_after_settings": "out/community-pclm10/combined-native362/trial-home_after_settings.log",
+      "swipe_page2": "out/community-pclm10/combined-native362/trial-swipe_page2.log",
+      "home_after_page2": "out/community-pclm10/combined-native362/trial-home_after_page2.log",
+      "open_spotlight": "out/community-pclm10/combined-native362/trial-open_spotlight.log",
+      "home_after_spotlight": "out/community-pclm10/combined-native362/trial-home_after_spotlight.log",
+      "open_safari": "out/community-pclm10/combined-native362/trial-open_safari.log",
+      "safari_scroll1": "out/community-pclm10/combined-native362/trial-safari_scroll1.log",
+      "safari_scroll2": "out/community-pclm10/combined-native362/trial-safari_scroll2.log",
+      "home_after_safari": "out/community-pclm10/combined-native362/trial-home_after_safari.log",
+      "final_home_obs": "out/community-pclm10/combined-native362/trial-final_home_obs.log"
+    },
+    "builtin_app_probes": {
+      "photos": {
+        "probe": "MobileSlideShow",
+        "steps": [
+          "open_photos",
+          "home_after_photos"
+        ],
+        "unlock_exec_lines": [
+          "unlock:L379: exec MobileSlideShow"
+        ],
+        "exec_lines_non_xpcproxy": [
+          "open_photos:L591: exec com.apple.DictionaryServiceHelpe",
+          "home_after_photos:L2: exec fairplayd.H2",
+          "home_after_photos:L30: exec Spotlight",
+          "home_after_photos:L42: exec com.apple.sbd"
+        ],
+        "mtl2_init_lines": [],
+        "crash_lines": [],
+        "missing_lines": [],
+        "sandbox_denials": [],
+        "iok_none_lines": [
+          "home_after_photos:L18: IOK SpringBoard: path IODeviceTree:/options -> none"
+        ],
+        "rgb8_444_2p_refusal_count": 208,
+        "surface_import_refused_count": 24,
+        "cpu_burn_lines": [],
+        "vmd_lines": [],
+        "activity_5s": [
+          "home_after_photos:L33: SWEET GPU: 5s: 191 submits (0 missed), GPU busy 169 ms (1%), longest 7599 us, mean 884 us; backboardd 97/89ms present 94/79ms"
+        ],
+        "display_lines": [
+          "home_after_photos:L188: PCLM10 DISPLAY: window=999 ms swaps=37 presents=28 copy-avg=528 us",
+          "home_after_photos:L311: PCLM10 DISPLAY: window=1000 ms swaps=60 presents=60 copy-avg=456 us",
+          "home_after_photos:L347: PCLM10 DISPLAY: window=999 ms swaps=16 presents=17 copy-avg=431 us"
+        ]
+      },
+      "appstore": {
+        "probe": "AppStore",
+        "steps": [
+          "open_appstore",
+          "home_after_appstore"
+        ],
+        "unlock_exec_lines": [
+          "unlock:L381: exec AppStore",
+          "unlock:L544: |autojoin-status56| APP362 app_names[2]: AppStore,Apple TV Remote,AskPermissionUI,AuthKitUIService,AuthenticationServicesUI",
+          "unlock:L558: |autojoin-status56| APP362 app_meta[5]: AppSSOUIService=com.apple.AppSSOUIService/AppSSOUIService; AppStore=com.apple.AppStore/AppStore"
+        ],
+        "exec_lines_non_xpcproxy": [
+          "open_appstore:L66: exec wifip2pd",
+          "open_appstore:L84: exec spindump",
+          "open_appstore:L146: exec fairplayd.H2",
+          "home_after_appstore:L169: exec wifip2pd"
+        ],
+        "mtl2_init_lines": [],
+        "crash_lines": [],
+        "missing_lines": [],
+        "sandbox_denials": [],
+        "iok_none_lines": [
+          "home_after_appstore:L126: IOK SpringBoard: matching1 <dict ID=\"0\"><key>IOProviderClass</key><string ID=\"1\">AppleVXD375</string><key>IOServiceNotificationUser</key><true/></dict> -> none",
+          "home_after_appstore:L127: IOK SpringBoard: matching1 <dict ID=\"0\"><key>IOProviderClass</key><string ID=\"1\">AppleVXD390</string><key>IOServiceNotificationUser</key><true/></dict> -> none",
+          "home_after_appstore:L128: IOK SpringBoard: matching1 <dict ID=\"0\"><key>IOProviderClass</key><string ID=\"1\">AppleVXD393</string><key>IOServiceNotificationUser</key><true/></dict> -> none",
+          "home_after_appstore:L129: IOK SpringBoard: matching1 <dict ID=\"0\"><key>IOProviderClass</key><string ID=\"1\">AppleM2ScalerCSCDriver</string><key>IOServiceNotificationUser</key><true/></dict> -> none",
+          "home_after_appstore:L130: IOK SpringBoard: matching1 <dict ID=\"0\"><key>IOProviderClass</key><string ID=\"1\">AppleM2ScalerCSCDriver</string><key>IOServiceNotificationUser</key><true/></dict> -> none"
+        ],
+        "rgb8_444_2p_refusal_count": 178,
+        "surface_import_refused_count": 0,
+        "cpu_burn_lines": [],
+        "vmd_lines": [],
+        "activity_5s": [
+          "open_appstore:L58: SWEET GPU: 5s: 232 submits (0 missed), GPU busy 646 ms (9%), longest 6829 us, mean 2787 us; backboardd 127/556ms present 105/90ms",
+          "open_appstore:L149: SWEET GPU: 5s: 389 submits (0 missed), GPU busy 796 ms (15%), longest 8640 us, mean 2046 us; backboardd 235/660ms present 154/135ms"
+        ],
+        "display_lines": [
+          "open_appstore:L69: PCLM10 DISPLAY: window=1000 ms swaps=1 presents=1 copy-avg=473 us",
+          "open_appstore:L137: PCLM10 DISPLAY: window=999 ms swaps=39 presents=29 copy-avg=570 us",
+          "open_appstore:L140: PCLM10 DISPLAY: window=1000 ms swaps=41 presents=42 copy-avg=446 us",
+          "open_appstore:L143: PCLM10 DISPLAY: window=1000 ms swaps=40 presents=40 copy-avg=447 us",
+          "open_appstore:L147: PCLM10 DISPLAY: window=1000 ms swaps=27 presents=27 copy-avg=449 us",
+          "open_appstore:L153: PCLM10 DISPLAY: window=999 ms swaps=20 presents=20 copy-avg=446 us",
+          "home_after_appstore:L1: PCLM10 DISPLAY: window=999 ms swaps=20 presents=20 copy-avg=443 us",
+          "home_after_appstore:L80: PCLM10 DISPLAY: window=1000 ms swaps=39 presents=32 copy-avg=498 us",
+          "home_after_appstore:L164: PCLM10 DISPLAY: window=1000 ms swaps=60 presents=59 copy-avg=465 us",
+          "home_after_appstore:L170: PCLM10 DISPLAY: window=999 ms swaps=4 presents=5 copy-avg=427 us"
+        ]
+      },
+      "phone": {
+        "probe": "MobilePhone",
+        "steps": [
+          "open_phone",
+          "home_after_phone"
+        ],
+        "unlock_exec_lines": [
+          "unlock:L376: exec MobilePhone"
+        ],
+        "exec_lines_non_xpcproxy": [
+          "open_phone:L2: exec fairplayd.H2",
+          "open_phone:L47: exec contentlinkingd",
+          "open_phone:L49: exec InCallService",
+          "open_phone:L106: exec wifip2pd",
+          "home_after_phone:L177: exec fairplayd.H2"
+        ],
+        "mtl2_init_lines": [],
+        "crash_lines": [],
+        "missing_lines": [],
+        "sandbox_denials": [],
+        "iok_none_lines": [],
+        "rgb8_444_2p_refusal_count": 193,
+        "surface_import_refused_count": 0,
+        "cpu_burn_lines": [],
+        "vmd_lines": [],
+        "activity_5s": [
+          "open_phone:L11: SWEET GPU: 5s: 338 submits (0 missed), GPU busy 616 ms (6%), longest 9126 us, mean 1823 us; backboardd 196/494ms present 142/122ms",
+          "home_after_phone:L32: SWEET GPU: 5s: 297 submits (0 missed), GPU busy 654 ms (8%), longest 8948 us, mean 2203 us; backboardd 188/559ms present 109/95ms"
+        ],
+        "display_lines": [
+          "open_phone:L91: PCLM10 DISPLAY: window=1000 ms swaps=36 presents=31 copy-avg=637 us",
+          "open_phone:L98: PCLM10 DISPLAY: window=999 ms swaps=30 presents=30 copy-avg=446 us",
+          "open_phone:L101: PCLM10 DISPLAY: window=1001 ms swaps=30 presents=30 copy-avg=445 us",
+          "open_phone:L103: PCLM10 DISPLAY: window=999 ms swaps=17 presents=18 copy-avg=444 us",
+          "home_after_phone:L63: PCLM10 DISPLAY: window=1000 ms swaps=12 presents=11 copy-avg=622 us",
+          "home_after_phone:L171: PCLM10 DISPLAY: window=1000 ms swaps=61 presents=56 copy-avg=510 us",
+          "home_after_phone:L182: PCLM10 DISPLAY: window=999 ms swaps=20 presents=21 copy-avg=427 us"
+        ]
+      },
+      "messages": {
+        "probe": "MobileSMS",
+        "steps": [
+          "open_messages",
+          "home_after_messages"
+        ],
+        "unlock_exec_lines": [
+          "unlock:L380: exec MobileSMS"
+        ],
+        "exec_lines_non_xpcproxy": [
+          "open_messages:L88: exec wifip2pd",
+          "open_messages:L94: exec com.apple.SensorKit.SKMediaEvent",
+          "open_messages:L101: exec fairplayd.H2",
+          "home_after_messages:L208: exec wifip2pd"
+        ],
+        "mtl2_init_lines": [],
+        "crash_lines": [],
+        "missing_lines": [],
+        "sandbox_denials": [],
+        "iok_none_lines": [],
+        "rgb8_444_2p_refusal_count": 193,
+        "surface_import_refused_count": 0,
+        "cpu_burn_lines": [],
+        "vmd_lines": [],
+        "activity_5s": [
+          "open_messages:L9: SWEET GPU: 5s: 213 submits (0 missed), GPU busy 563 ms (8%), longest 9056 us, mean 2644 us; backboardd 125/486ms present 88/77ms",
+          "open_messages:L102: SWEET GPU: 5s: 236 submits (0 missed), GPU busy 765 ms (15%), longest 11943 us, mean 3242 us; backboardd 158/696ms present 78/68ms"
+        ],
+        "display_lines": [
+          "open_messages:L58: PCLM10 DISPLAY: window=999 ms swaps=20 presents=13 copy-avg=563 us",
+          "open_messages:L89: PCLM10 DISPLAY: window=999 ms swaps=16 presents=14 copy-avg=542 us",
+          "open_messages:L95: PCLM10 DISPLAY: window=1000 ms swaps=6 presents=4 copy-avg=520 us",
+          "open_messages:L98: PCLM10 DISPLAY: window=999 ms swaps=36 presents=36 copy-avg=475 us",
+          "open_messages:L106: PCLM10 DISPLAY: window=1000 ms swaps=30 presents=30 copy-avg=448 us",
+          "home_after_messages:L1: PCLM10 DISPLAY: window=999 ms swaps=30 presents=30 copy-avg=445 us",
+          "home_after_messages:L41: PCLM10 DISPLAY: window=999 ms swaps=3 presents=4 copy-avg=442 us",
+          "home_after_messages:L163: PCLM10 DISPLAY: window=1000 ms swaps=51 presents=40 copy-avg=546 us",
+          "home_after_messages:L205: PCLM10 DISPLAY: window=1000 ms swaps=43 presents=43 copy-avg=484 us"
+        ]
+      },
+      "settings_and_display": {
+        "probe": "Preferences+Display",
+        "steps": [
+          "open_settings",
+          "open_display",
+          "home_after_settings"
+        ],
+        "unlock_exec_lines": [
+          "unlock:L229: |wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library/Preferences uid=501 gid=501 mode=0755",
+          "unlock:L230: |wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library/Preferences/ByHost errno=2",
+          "unlock:L382: exec Preferences"
+        ],
+        "exec_lines_non_xpcproxy": [
+          "open_settings:L4: exec autojoin-status56",
+          "open_settings:L70: exec fairplayd.H2",
+          "open_settings:L89: exec progressd",
+          "open_settings:L114: exec com.apple.VideoSubscriberAccount",
+          "open_display:L17: exec backupd",
+          "open_display:L47: exec wifip2pd",
+          "open_display:L58: exec fairplayd.H2",
+          "home_after_settings:L164: exec wifip2pd"
+        ],
+        "mtl2_init_lines": [],
+        "crash_lines": [],
+        "missing_lines": [],
+        "sandbox_denials": [],
+        "iok_none_lines": [],
+        "rgb8_444_2p_refusal_count": 162,
+        "surface_import_refused_count": 0,
+        "cpu_burn_lines": [],
+        "vmd_lines": [],
+        "activity_5s": [
+          "open_settings:L43: SWEET GPU: 5s: 321 submits (0 missed), GPU busy 649 ms (6%), longest 10096 us, mean 2022 us; backboardd 185/530ms present 136/118ms",
+          "open_display:L32: SWEET GPU: 5s: 296 submits (0 missed), GPU busy 760 ms (11%), longest 11108 us, mean 2568 us; backboardd 181/659ms present 115/100ms",
+          "home_after_settings:L29: SWEET GPU: 5s: 133 submits (0 missed), GPU busy 338 ms (5%), longest 9458 us, mean 2545 us; backboardd 71/283ms present 62/54ms"
+        ],
+        "display_lines": [
+          "open_settings:L57: PCLM10 DISPLAY: window=1000 ms swaps=1 presents=1 copy-avg=418 us",
+          "open_settings:L146: PCLM10 DISPLAY: window=1000 ms swaps=42 presents=37 copy-avg=563 us",
+          "open_settings:L151: PCLM10 DISPLAY: window=999 ms swaps=31 presents=31 copy-avg=455 us",
+          "open_settings:L158: PCLM10 DISPLAY: window=1000 ms swaps=30 presents=30 copy-avg=438 us",
+          "open_settings:L160: PCLM10 DISPLAY: window=1000 ms swaps=16 presents=16 copy-avg=446 us",
+          "open_display:L44: PCLM10 DISPLAY: window=999 ms swaps=6 presents=4 copy-avg=501 us",
+          "open_display:L50: PCLM10 DISPLAY: window=1000 ms swaps=51 presents=49 copy-avg=474 us",
+          "open_display:L54: PCLM10 DISPLAY: window=999 ms swaps=9 presents=9 copy-avg=449 us",
+          "home_after_settings:L123: PCLM10 DISPLAY: window=1000 ms swaps=46 presents=40 copy-avg=552 us",
+          "home_after_settings:L159: PCLM10 DISPLAY: window=999 ms swaps=44 presents=43 copy-avg=443 us"
+        ]
+      },
+      "springboard_page2": {
+        "probe": "Page2",
+        "steps": [
+          "swipe_page2",
+          "home_after_page2"
+        ],
+        "unlock_exec_lines": [],
+        "exec_lines_non_xpcproxy": [
+          "swipe_page2:L48: exec fairplayd.H2",
+          "home_after_page2:L112: exec wifip2pd",
+          "home_after_page2:L119: exec fairplayd.H2"
+        ],
+        "mtl2_init_lines": [],
+        "crash_lines": [],
+        "missing_lines": [],
+        "sandbox_denials": [],
+        "iok_none_lines": [],
+        "rgb8_444_2p_refusal_count": 226,
+        "surface_import_refused_count": 0,
+        "cpu_burn_lines": [],
+        "vmd_lines": [],
+        "activity_5s": [
+          "swipe_page2:L13: SWEET GPU: 5s: 208 submits (0 missed), GPU busy 499 ms (7%), longest 11470 us, mean 2399 us; backboardd 125/425ms present 83/73ms",
+          "home_after_page2:L1: SWEET GPU: 5s: 212 submits (0 missed), GPU busy 947 ms (16%), longest 18943 us, mean 4471 us; backboardd 149/890ms present 63/56ms"
+        ],
+        "display_lines": [
+          "swipe_page2:L25: PCLM10 DISPLAY: window=1000 ms swaps=1 presents=1 copy-avg=428 us",
+          "swipe_page2:L159: PCLM10 DISPLAY: window=999 ms swaps=50 presents=39 copy-avg=526 us",
+          "swipe_page2:L208: PCLM10 DISPLAY: window=1000 ms swaps=23 presents=23 copy-avg=572 us",
+          "home_after_page2:L5: PCLM10 DISPLAY: window=1000 ms swaps=1 presents=1 copy-avg=530 us",
+          "home_after_page2:L107: PCLM10 DISPLAY: window=999 ms swaps=39 presents=28 copy-avg=544 us",
+          "home_after_page2:L115: PCLM10 DISPLAY: window=999 ms swaps=1 presents=2 copy-avg=557 us"
+        ]
+      },
+      "spotlight": {
+        "probe": "Spotlight",
+        "steps": [
+          "open_spotlight",
+          "home_after_spotlight"
+        ],
+        "unlock_exec_lines": [],
+        "exec_lines_non_xpcproxy": [
+          "open_spotlight:L26: exec maild",
+          "home_after_spotlight:L119: exec fairplayd.H2",
+          "home_after_spotlight:L121: exec remotemanagementd",
+          "home_after_spotlight:L123: exec AccountSubscriber",
+          "home_after_spotlight:L125: exec InteractiveLegacyProfilesSubscri",
+          "home_after_spotlight:L127: exec LegacyProfilesSubscriber",
+          "home_after_spotlight:L129: exec ManagementTestSubscriber",
+          "home_after_spotlight:L131: exec PasscodeSettingsSubscriber"
+        ],
+        "mtl2_init_lines": [],
+        "crash_lines": [],
+        "missing_lines": [],
+        "sandbox_denials": [
+          "open_spotlight:L24: SWEET Sandbox: searchd op 7"
+        ],
+        "iok_none_lines": [],
+        "rgb8_444_2p_refusal_count": 122,
+        "surface_import_refused_count": 0,
+        "cpu_burn_lines": [],
+        "vmd_lines": [],
+        "activity_5s": [
+          "open_spotlight:L11: SWEET GPU: 5s: 115 submits (0 missed), GPU busy 426 ms (5%), longest 21793 us, mean 3707 us; backboardd 84/399ms present 31/27ms",
+          "home_after_spotlight:L5: SWEET GPU: 5s: 202 submits (0 missed), GPU busy 400 ms (7%), longest 11930 us, mean 1981 us; backboardd 137/343ms present 65/56ms"
+        ],
+        "display_lines": [
+          "open_spotlight:L20: PCLM10 DISPLAY: window=1000 ms swaps=7 presents=6 copy-avg=483 us",
+          "open_spotlight:L75: PCLM10 DISPLAY: window=999 ms swaps=20 presents=19 copy-avg=596 us",
+          "open_spotlight:L78: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=430 us",
+          "open_spotlight:L84: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=428 us",
+          "home_after_spotlight:L1: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=428 us",
+          "home_after_spotlight:L66: PCLM10 DISPLAY: window=1000 ms swaps=24 presents=20 copy-avg=564 us",
+          "home_after_spotlight:L116: PCLM10 DISPLAY: window=999 ms swaps=57 presents=53 copy-avg=497 us"
+        ]
+      },
+      "safari_fixed_2scroll": {
+        "steps": [
+          "open_safari",
+          "safari_scroll1",
+          "safari_scroll2",
+          "home_after_safari"
+        ],
+        "unlock_exec_lines": [
+          "unlock:L375: exec MobileSafari"
+        ],
+        "total_missing_presentdrawable": 0,
+        "total_crashes": 0,
+        "metal_libs_loaded": [
+          "open_safari: MTL2[258 MobileSafari]: images: SweetMetal2 0x12fd4c000, libvulkan_freedreno 0x131398000",
+          "open_safari: MTL2[258 MobileSafari]: formats extendedXR10=0",
+          "open_safari: MTL2[319 com.apple.WebKit.GPU]: images: SweetMetal2 0x117168000, libvulkan_freedreno 0x1187b4000",
+          "open_safari: MTL2[319 com.apple.WebKit.GPU]: formats extendedXR10=0"
+        ],
+        "total_surface_import_ok": 24,
+        "per_step": {
+          "open_safari": {
+            "lines": 192,
+            "missing_presentdrawable": 0,
+            "crash_count": 0,
+            "gpu260_waits": [
+              "|com.apple.WebKit.GPU| GPU260: prior=4135 wait-us=25441 result=0"
+            ],
+            "activity_5s": [
+              "SWEET GPU: 5s: 197 submits (0 missed), GPU busy 502 ms (7%), longest 6647 us, mean 2550 us; backboardd 124/438ms present 73/63ms",
+              "SWEET GPU: 5s: 434 submits (0 missed), GPU busy 924 ms (18%), longest 14052 us, mean 2129 us; backboardd 286/778ms present 144/132ms MobileSafari 1/0ms com.apple.WebKit 3/14ms"
+            ],
+            "execs": [
+              "exec com.apple.WebKit.WebContent",
+              "exec com.apple.accessibility.mediaacc",
+              "exec fontservicesd",
+              "exec UserFontManager",
+              "exec com.apple.WebKit.Networking",
+              "exec com.apple.Safari.History",
+              "exec filecoordinationd",
+              "exec wifip2pd",
+              "exec com.apple.Safari.SafeBrowsing.Se",
+              "exec com.apple.WebKit.GPU",
+              "exec AppSSODaemon",
+              "exec GSSCred",
+              "exec translationd",
+              "exec com.apple.WebKit.WebContent",
+              "exec reversetemplated",
+              "exec fairplayd.H2"
+            ],
+            "mtl2_inits": [
+              "MTL2[258 MobileSafari]: images: SweetMetal2 0x12fd4c000, libvulkan_freedreno 0x131398000",
+              "MTL2[258 MobileSafari]: formats extendedXR10=0",
+              "MTL2[319 com.apple.WebKit.GPU]: images: SweetMetal2 0x117168000, libvulkan_freedreno 0x1187b4000",
+              "MTL2[319 com.apple.WebKit.GPU]: formats extendedXR10=0"
+            ],
+            "surface_import_ok_count": 2
+          },
+          "safari_scroll1": {
+            "lines": 177,
+            "missing_presentdrawable": 0,
+            "crash_count": 0,
+            "gpu260_waits": [
+              "|com.apple.WebKit.GPU| GPU260: prior=4165 wait-us=21822 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4192 wait-us=43246 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4195 wait-us=53090 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4206 wait-us=49565 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4211 wait-us=118160 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4216 wait-us=92874 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4221 wait-us=105119 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4226 wait-us=82972 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4229 wait-us=52495 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4233 wait-us=81345 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4237 wait-us=53160 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4241 wait-us=69049 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4245 wait-us=45683 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4249 wait-us=67692 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4253 wait-us=46356 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4258 wait-us=66820 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4261 wait-us=44189 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4266 wait-us=66397 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4269 wait-us=45335 result=0",
+              "|com.apple.WebKit.GPU| GPU260: prior=4278 wait-us=45632 result=0"
+            ],
+            "activity_5s": [],
+            "execs": [],
+            "mtl2_inits": [],
+            "surface_import_ok_count": 19
+          },
+          "safari_scroll2": {
+            "lines": 137,
+            "missing_presentdrawable": 0,
+            "crash_count": 0,
+            "gpu260_waits": [],
+            "activity_5s": [
+              "SWEET GPU: 5s: 222 submits (0 missed), GPU busy 3345 ms (41%), longest 48649 us, mean 15069 us; com.apple.WebKit 81/808ms backboardd 72/2475ms present 69/61ms"
+            ],
+            "execs": [
+              "exec wifip2pd",
+              "exec fairplayd.H2",
+              "exec autojoin-status56"
+            ],
+            "mtl2_inits": [],
+            "surface_import_ok_count": 3
+          },
+          "home_after_safari": {
+            "lines": 175,
+            "missing_presentdrawable": 0,
+            "crash_count": 0,
+            "gpu260_waits": [],
+            "activity_5s": [
+              "SWEET GPU: 5s: 171 submits (0 missed), GPU busy 2985 ms (45%), longest 46407 us, mean 17459 us; com.apple.WebKit 59/521ms backboardd 59/2416ms present 53/47ms"
+            ],
+            "execs": [
+              "exec wifip2pd"
+            ],
+            "mtl2_inits": [],
+            "surface_import_ok_count": 0
+          }
+        }
+      },
+      "final_home_obs": {
+        "probe": "final_home_obs",
+        "steps": [
+          "final_home_obs"
+        ],
+        "unlock_exec_lines": [],
+        "exec_lines_non_xpcproxy": [
+          "final_home_obs:L64: exec wifip2pd",
+          "final_home_obs:L301: exec fairplayd.H2",
+          "final_home_obs:L915: exec wifip2pd",
+          "final_home_obs:L1181: exec fairplayd.H2",
+          "final_home_obs:L1767: exec wifip2pd",
+          "final_home_obs:L2036: exec fairplayd.H2"
+        ],
+        "mtl2_init_lines": [],
+        "crash_lines": [],
+        "missing_lines": [],
+        "sandbox_denials": [],
+        "iok_none_lines": [],
+        "rgb8_444_2p_refusal_count": 0,
+        "surface_import_refused_count": 0,
+        "cpu_burn_lines": [],
+        "vmd_lines": [],
+        "activity_5s": [
+          "final_home_obs:L781: SWEET GPU: 5s: 193 submits (0 missed), GPU busy 695 ms (3%), longest 46078 us, mean 3604 us; backboardd 113/623ms present 80/72ms"
+        ],
+        "display_lines": [
+          "final_home_obs:L811: PCLM10 DISPLAY: window=999 ms swaps=1 presents=1 copy-avg=450 us"
+        ],
+        "snapshot_metadata_line": "PHONE_SNAPSHOT_METADATA {\"state\": \"ready\", \"width\": \"1080\", \"height\": \"2400\", \"bytes\": \"7776000\", \"encoded\": \"822708\", \"crc32\": \"3785c2d7\", \"frame\": \"180\", \"encoding\": \"rle\"}",
+        "screenshot_flag_passed": false,
+        "snapshot_action_auto_wrote_png": "local-device/phone-ui-20261122T022842Z/phone.png",
+        "auto_wrote_png_opened_or_viewed": false
+      }
+    },
+    "note_headless_ui_steps": "All 21 UI steps ran with exit code 0 without --screenshot (0 kernel panics, 0 Debugger called, 0 TOUCH timeouts). Steps 1..20 generated 0 .png files; Step 21 (final_home_obs) invoked `snapshot --observe 5` per plan without --screenshot, and renoace_phone_ui.py:480 auto-saved local-device/phone-ui-20261122T022842Z/phone.png (1080x2400 RLE 822,708 B, crc32=3785c2d7, frame=180), which was NEVER opened/viewed. Main findings: (1) vmd elimination complete: LaunchDaemons 534->533, vmd lines=0, burning CPU=0, CPU317=[26.02, 15.89, 32.27, 1.26]%; (2) APP362 captured 270 lines cleanly (141 apps in dir, 131 sys in lsws, 32 StagedSys/Placeholders, lsws_core pref=1 safari=1 photos=1 appstore=1 phone=1 sms=1 cam=1 chronod=0, HAL.disabled=VirtualAudio.plugin); (3) SweetMetal2 allowlist (UUID 4c4c446e...) unlocked chronod[104] (extendedXR10=1, 1 GPU submit at unlock:L306) and exposed 1,467 MTLPixelFormatRGB8_444_2P texture refusals (14 chronod, 1,453 backboardd on 465x465 sfmt=5f524234 plane=0/2 fmt=542); (4) Safari 2-scroll regression had 0 -presentDrawable: crashes and 0 crashes; (5) [BT361] reached adv=129 err=0, Wi-Fi cold-joined Xiaomi_B4F4 (192.168.31.109).",
+    "gpu318_lines": [
+      "|backboardd| GPU318: fence=54 ibs=16 words=8835 parsed=8835 mapped=ffff full=ffff blits=13 row-u/b/up/down=1/0/0/0 draw=0 compute=0 indirect=183 state=29",
+      "|backboardd| GPU318: fence=55 ibs=11 words=9124 parsed=9124 mapped=7ff full=7ff blits=189 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=436 state=19",
+      "|backboardd| GPU318: fence=57 ibs=10 words=10428 parsed=10428 mapped=3ff full=3ff blits=194 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=19",
+      "|backboardd| GPU318: fence=58 ibs=16 words=8624 parsed=8624 mapped=ffff full=ffff blits=5 row-u/b/up/down=1/0/0/0 draw=0 compute=0 indirect=186 state=29",
+      "|backboardd| GPU318: fence=61 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=209 ibs=16 words=8314 parsed=8314 mapped=ffff full=ffff blits=11 row-u/b/up/down=1/0/0/0 draw=0 compute=0 indirect=173 state=27",
+      "|backboardd| GPU318: fence=215 ibs=8 words=9604 parsed=9604 mapped=ff full=ff blits=197 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=160 state=13",
+      "|backboardd| GPU318: fence=222 ibs=7 words=9604 parsed=9604 mapped=7f full=7f blits=197 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=160 state=13",
+      "|backboardd| GPU318: fence=312 ibs=16 words=8314 parsed=8314 mapped=ffff full=ffff blits=11 row-u/b/up/down=2/0/0/0 draw=0 compute=0 indirect=173 state=27",
+      "|backboardd| GPU318: fence=317 ibs=16 words=8863 parsed=8863 mapped=ffff full=ffff blits=6 row-u/b/up/down=2/0/0/0 draw=0 compute=0 indirect=195 state=28",
+      "|backboardd| GPU318: fence=319 ibs=16 words=9013 parsed=9013 mapped=ffff full=ffff blits=2 row-u/b/up/down=2/0/0/0 draw=0 compute=0 indirect=200 state=31",
+      "|backboardd| GPU318: fence=322 ibs=16 words=14658 parsed=14658 mapped=ffff full=ffff blits=363 row-u/b/up/down=2/0/360/0 draw=0 compute=0 indirect=197 state=29",
+      "|backboardd| GPU318: fence=325 ibs=16 words=14569 parsed=14569 mapped=ffff full=ffff blits=363 row-u/b/up/down=2/0/360/0 draw=0 compute=0 indirect=196 state=28",
+      "|backboardd| GPU318: fence=328 ibs=16 words=14305 parsed=14305 mapped=ffff full=ffff blits=362 row-u/b/up/down=2/0/360/0 draw=0 compute=0 indirect=183 state=30",
+      "|backboardd| GPU318: fence=330 ibs=16 words=14946 parsed=14946 mapped=ffff full=ffff blits=362 row-u/b/up/down=2/0/360/0 draw=0 compute=0 indirect=201 state=32",
+      "|backboardd| GPU318: fence=333 ibs=16 words=14946 parsed=14946 mapped=ffff full=ffff blits=362 row-u/b/up/down=2/0/360/0 draw=0 compute=0 indirect=201 state=32",
+      "|backboardd| GPU318: fence=336 ibs=16 words=15006 parsed=15006 mapped=ffff full=ffff blits=369 row-u/b/up/down=3/0/359/0 draw=0 compute=0 indirect=197 state=29",
+      "|backboardd| GPU318: fence=339 ibs=13 words=14465 parsed=14465 mapped=1fff full=1fff blits=368 row-u/b/up/down=3/0/360/0 draw=0 compute=0 indirect=193 state=25",
+      "|backboardd| GPU318: fence=340 ibs=14 words=15037 parsed=15037 mapped=3fff full=3fff blits=391 row-u/b/up/down=3/0/383/0 draw=0 compute=0 indirect=193 state=26",
+      "|backboardd| GPU318: fence=341 ibs=14 words=16257 parsed=16257 mapped=3fff full=3fff blits=462 row-u/b/up/down=3/0/454/0 draw=0 compute=0 indirect=193 state=26",
+      "|backboardd| GPU318: fence=343 ibs=13 words=15979 parsed=15979 mapped=1fff full=1fff blits=460 row-u/b/up/down=2/0/454/0 draw=0 compute=0 indirect=193 state=25",
+      "|backboardd| GPU318: fence=345 ibs=16 words=15986 parsed=15986 mapped=ffff full=ffff blits=461 row-u/b/up/down=1/0/454/0 draw=0 compute=0 indirect=179 state=28",
+      "|backboardd| GPU318: fence=348 ibs=16 words=37602 parsed=37602 mapped=ffff full=ffff blits=1840 row-u/b/up/down=1/0/1827/0 draw=0 compute=0 indirect=162 state=23",
+      "|backboardd| GPU318: fence=350 ibs=16 words=37602 parsed=37602 mapped=ffff full=ffff blits=1840 row-u/b/up/down=1/0/1827/0 draw=0 compute=0 indirect=162 state=23"
+    ],
+    "gpu318w_lines": [
+      "|backboardd| GPU318W: fence=54 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=55 width=256 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=55 width=230 ib-mask=80 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=55 width=1 ib-mask=80 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=57 width=256 ib-mask=10 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=57 width=230 ib-mask=80 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=57 width=1 ib-mask=80 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=58 width=256 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=61 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=61 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=61 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=209 width=256 ib-mask=10 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=215 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=215 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=215 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=222 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=222 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=222 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=312 width=256 ib-mask=10 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=317 width=256 ib-mask=1004 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=319 width=256 ib-mask=802 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=322 width=256 ib-mask=2004 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=322 width=180 ib-mask=4 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=325 width=256 ib-mask=2004 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=325 width=180 ib-mask=4 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=328 width=256 ib-mask=802 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=328 width=180 ib-mask=2 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=330 width=256 ib-mask=802 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=330 width=180 ib-mask=2 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=333 width=256 ib-mask=802 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=333 width=180 ib-mask=2 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=336 width=256 ib-mask=8010 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=336 width=180 ib-mask=30 u/b/up/down=0/0/359/0",
+      "|backboardd| GPU318W: fence=336 width=1 ib-mask=8000 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=339 width=256 ib-mask=802 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=339 width=180 ib-mask=2 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=339 width=1 ib-mask=800 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=340 width=256 ib-mask=1004 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=340 width=180 ib-mask=4 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=340 width=23 ib-mask=4 u/b/up/down=0/0/23/0",
+      "|backboardd| GPU318W: fence=340 width=1 ib-mask=1000 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=341 width=256 ib-mask=1004 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=341 width=180 ib-mask=4 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=341 width=23 ib-mask=4 u/b/up/down=0/0/23/0",
+      "|backboardd| GPU318W: fence=341 width=28 ib-mask=4 u/b/up/down=0/0/28/0",
+      "|backboardd| GPU318W: fence=341 width=74 ib-mask=4 u/b/up/down=0/0/43/0",
+      "|backboardd| GPU318W: fence=341 width=1 ib-mask=1000 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=343 width=256 ib-mask=802 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=343 width=180 ib-mask=2 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=343 width=23 ib-mask=2 u/b/up/down=0/0/23/0",
+      "|backboardd| GPU318W: fence=343 width=28 ib-mask=2 u/b/up/down=0/0/28/0",
+      "|backboardd| GPU318W: fence=343 width=74 ib-mask=2 u/b/up/down=0/0/43/0",
+      "|backboardd| GPU318W: fence=345 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=345 width=180 ib-mask=4 u/b/up/down=0/0/360/0",
+      "|backboardd| GPU318W: fence=345 width=23 ib-mask=4 u/b/up/down=0/0/23/0",
+      "|backboardd| GPU318W: fence=345 width=28 ib-mask=4 u/b/up/down=0/0/28/0",
+      "|backboardd| GPU318W: fence=345 width=74 ib-mask=4 u/b/up/down=0/0/43/0",
+      "|backboardd| GPU318W: fence=348 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=348 width=194 ib-mask=c u/b/up/down=0/0/267/0",
+      "|backboardd| GPU318W: fence=348 width=180 ib-mask=600c u/b/up/down=0/0/1079/0",
+      "|backboardd| GPU318W: fence=348 width=222 ib-mask=4 u/b/up/down=0/0/62/0",
+      "|backboardd| GPU318W: fence=348 width=262 ib-mask=4 u/b/up/down=0/0/268/0",
+      "|backboardd| GPU318W: fence=348 width=23 ib-mask=4 u/b/up/down=0/0/23/0",
+      "|backboardd| GPU318W: fence=348 width=28 ib-mask=2000 u/b/up/down=0/0/28/0",
+      "|backboardd| GPU318W: fence=348 width=other u/b/up/down=0/0/100/0",
+      "|backboardd| GPU318W: fence=350 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=350 width=194 ib-mask=c u/b/up/down=0/0/267/0",
+      "|backboardd| GPU318W: fence=350 width=180 ib-mask=600c u/b/up/down=0/0/1079/0",
+      "|backboardd| GPU318W: fence=350 width=222 ib-mask=4 u/b/up/down=0/0/62/0",
+      "|backboardd| GPU318W: fence=350 width=262 ib-mask=4 u/b/up/down=0/0/268/0",
+      "|backboardd| GPU318W: fence=350 width=23 ib-mask=4 u/b/up/down=0/0/23/0",
+      "|backboardd| GPU318W: fence=350 width=28 ib-mask=2000 u/b/up/down=0/0/28/0",
+      "|backboardd| GPU318W: fence=350 width=other u/b/up/down=0/0/100/0"
+    ],
+    "gpu353_lines": [
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=4135 ibs=4 words=6783 parsed=6783 mapped=f full=f blits=60 row-u/b/up/down=23/0/0/0 draw=0 compute=7 indirect=149 state=5",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=4156 ibs=4 words=6921 parsed=6921 mapped=f full=f blits=59 row-u/b/up/down=22/0/0/0 draw=0 compute=7 indirect=149 state=6"
+    ],
+    "gpu353w_lines": [
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4135 width=3043 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4135 width=16052 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4135 width=32 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4135 width=17 ib-mask=1 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4135 width=1688 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4135 width=5 ib-mask=4 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4135 width=1348 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4135 width=other u/b/up/down=11/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4156 width=3043 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4156 width=16052 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4156 width=32 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4156 width=17 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4156 width=1688 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4156 width=5 ib-mask=4 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4156 width=1348 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=4156 width=other u/b/up/down=11/0/0/0"
+    ],
+    "matched": {
+      "reported_submissions": 16,
+      "matched_full_top_level": [],
+      "full_top_level_without_unique_timing": [
+        {
+          "fence": 4174,
+          "kind": 2,
+          "ibs": 16,
+          "dwords": 22988,
+          "queue_us": 3,
+          "gpu_us": 48649
+        },
+        {
+          "fence": 4177,
+          "kind": 2,
+          "ibs": 8,
+          "dwords": 14343,
+          "queue_us": 3,
+          "gpu_us": 43368
+        },
+        {
+          "fence": 4181,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8010,
+          "queue_us": 3,
+          "gpu_us": 43260
+        },
+        {
+          "fence": 4184,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8010,
+          "queue_us": 2,
+          "gpu_us": 40524
+        },
+        {
+          "fence": 4187,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8010,
+          "queue_us": 19996,
+          "gpu_us": 40687
+        },
+        {
+          "fence": 4190,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8010,
+          "queue_us": 11353,
+          "gpu_us": 41850
+        },
+        {
+          "fence": 4196,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8010,
+          "queue_us": 10239,
+          "gpu_us": 40952
+        },
+        {
+          "fence": 4199,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8010,
+          "queue_us": 3,
+          "gpu_us": 41411
+        },
+        {
+          "fence": 4202,
+          "kind": 2,
+          "ibs": 4,
+          "dwords": 9267,
+          "queue_us": 3,
+          "gpu_us": 44730
+        },
+        {
+          "fence": 4203,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 32314,
+          "gpu_us": 42400
+        },
+        {
+          "fence": 4205,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 36539,
+          "gpu_us": 40370
+        },
+        {
+          "fence": 4207,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 48970,
+          "gpu_us": 40052
+        },
+        {
+          "fence": 4209,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 51075,
+          "gpu_us": 40082
+        },
+        {
+          "fence": 4214,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 68075,
+          "gpu_us": 40027
+        },
+        {
+          "fence": 4217,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 39076,
+          "gpu_us": 40175
+        },
+        {
+          "fence": 4219,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 42425,
+          "gpu_us": 40083
+        }
+      ]
+    },
+    "gpu351_pchunk_lines": [
+      "|backboardd| GPU351 PCHUNK: total=27 spans=27 ov=0 at=0 orig=16 chosen=16 act=clean",
+      "|backboardd| GPU351 PCHUNK: total=40 spans=36 ov=0 at=0 orig=16 chosen=14 act=shrink",
+      "|com.apple.WebKit.GPU| GPU351 PCHUNK: total=11 spans=9 ov=0 at=0 orig=4 chosen=4 act=clean",
+      "|com.apple.WebKit.GPU| GPU351 PCHUNK: total=11 spans=9 ov=0 at=4 orig=4 chosen=3 act=shrink"
+    ],
+    "gpu350h_lines": [],
+    "gpu350p_lines": [],
+    "gpu301_lines": [],
+    "gpu347_s2d_lines": [
+      "|backboardd| GPU347 S2D: w=6 h=132 sp=256 dp=256 blk=16 bytes=12672 si=0 di=2",
+      "|com.apple.WebKit.GPU| GPU347 S2D: w=1125 h=929 sp=4544 dp=4544 blk=4 bytes=4180500 si=0 di=2"
+    ],
+    "gpu345_b16_lines": [
+      "|backboardd| GPU345 B16: size=1516009 bulk=1515968 tail=41 rect=1"
+    ],
+    "gpu345_u1d_lines": [
+      "|backboardd| GPU345 U1D: w=388 h=12 pitch=1552 rem=0 blk=4 pipe=105 vk=44"
+    ],
+    "gpu345h_lines": [
+      "SWEET GPU: PCLM10 GPU345H: fence=4174 kind=2 ibs=16 dwords=22988 queue-us=3 gpu-us=48649",
+      "SWEET GPU: PCLM10 GPU345H: fence=4177 kind=2 ibs=8 dwords=14343 queue-us=3 gpu-us=43368",
+      "SWEET GPU: PCLM10 GPU345H: fence=4181 kind=2 ibs=3 dwords=8010 queue-us=3 gpu-us=43260",
+      "SWEET GPU: PCLM10 GPU345H: fence=4184 kind=2 ibs=3 dwords=8010 queue-us=2 gpu-us=40524",
+      "SWEET GPU: PCLM10 GPU345H: fence=4187 kind=2 ibs=3 dwords=8010 queue-us=19996 gpu-us=40687",
+      "SWEET GPU: PCLM10 GPU345H: fence=4190 kind=2 ibs=3 dwords=8010 queue-us=11353 gpu-us=41850",
+      "SWEET GPU: PCLM10 GPU345H: fence=4196 kind=2 ibs=3 dwords=8010 queue-us=10239 gpu-us=40952",
+      "SWEET GPU: PCLM10 GPU345H: fence=4199 kind=2 ibs=3 dwords=8010 queue-us=3 gpu-us=41411",
+      "SWEET GPU: PCLM10 GPU345H: fence=4202 kind=2 ibs=4 dwords=9267 queue-us=3 gpu-us=44730",
+      "SWEET GPU: PCLM10 GPU345H: fence=4203 kind=2 ibs=3 dwords=8012 queue-us=32314 gpu-us=42400",
+      "SWEET GPU: PCLM10 GPU345H: fence=4205 kind=2 ibs=3 dwords=8012 queue-us=36539 gpu-us=40370",
+      "SWEET GPU: PCLM10 GPU345H: fence=4207 kind=2 ibs=3 dwords=8012 queue-us=48970 gpu-us=40052",
+      "SWEET GPU: PCLM10 GPU345H: fence=4209 kind=2 ibs=3 dwords=8012 queue-us=51075 gpu-us=40082",
+      "SWEET GPU: PCLM10 GPU345H: fence=4214 kind=2 ibs=3 dwords=8012 queue-us=68075 gpu-us=40027",
+      "SWEET GPU: PCLM10 GPU345H: fence=4217 kind=2 ibs=3 dwords=8012 queue-us=39076 gpu-us=40175",
+      "SWEET GPU: PCLM10 GPU345H: fence=4219 kind=2 ibs=3 dwords=8012 queue-us=42425 gpu-us=40083"
+    ],
+    "gpu344_lines": [
+      "|backboardd| GPU344 B2D: gpu=640 si=0 di=0 blk=16 size=1516016 rows=5"
+    ],
+    "gpu344_u2d_lines": [
+      "|backboardd| GPU344 U2D: w=364 h=61 pitch=1472 rem=32 blk=4 x=8 ex=0 sbo=2"
+    ],
+    "gpu322_lines": [
+      "|backboardd| GPU322: recorded-buffer-rect width=16384 rows=4 bytes-per-element=16 pitch=262144"
+    ],
+    "gpu258_sample_count": 53,
+    "gpu258_p50_us": 900,
+    "gpu258_p90_us": 2774,
+    "gpu258_mean_us": 4070.6,
+    "slow_sample_count": 5,
+    "slow_samples": [
+      {
+        "fence": 4211,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 81456,
+        "gpu_us": 36538,
+        "ibs": 4,
+        "words": 8167
+      },
+      {
+        "fence": 4303,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 38727,
+        "gpu_us": 35695,
+        "ibs": 4,
+        "words": 9481
+      },
+      {
+        "fence": 4308,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 62436,
+        "gpu_us": 30688,
+        "ibs": 4,
+        "words": 8338
+      },
+      {
+        "fence": 4156,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 3,
+        "gpu_us": 28553,
+        "ibs": 4,
+        "words": 6921
+      },
+      {
+        "fence": 4185,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 27148,
+        "gpu_us": 28435,
+        "ibs": 4,
+        "words": 6921
+      }
+    ],
+    "kind1_sample_count": 24,
+    "kind1_samples_top5": [
+      {
+        "fence": 4186,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 45113,
+        "gpu_us": 1016,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 1315,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 18032,
+        "gpu_us": 953,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 4176,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 39332,
+        "gpu_us": 928,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 3191,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 17224,
+        "gpu_us": 910,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 4204,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 61227,
+        "gpu_us": 910,
+        "ibs": 1,
+        "words": 173
+      }
+    ],
+    "kind2_sample_count": 24,
+    "kind2_samples_top5": [
+      {
+        "fence": 2407,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 16813,
+        "gpu_us": 2774,
+        "ibs": 11,
+        "words": 6058
+      },
+      {
+        "fence": 2770,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 19190,
+        "gpu_us": 2753,
+        "ibs": 16,
+        "words": 7078
+      },
+      {
+        "fence": 2134,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 18572,
+        "gpu_us": 2614,
+        "ibs": 4,
+        "words": 9689
+      },
+      {
+        "fence": 3190,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 21778,
+        "gpu_us": 2511,
+        "ibs": 10,
+        "words": 6184
+      },
+      {
+        "fence": 2388,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 16701,
+        "gpu_us": 2408,
+        "ibs": 8,
+        "words": 4352
+      }
+    ],
+    "kind3_sample_count": 5,
+    "kind3_samples_top5": [
+      {
+        "fence": 4211,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 81456,
+        "gpu_us": 36538,
+        "ibs": 4,
+        "words": 8167
+      },
+      {
+        "fence": 4303,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 38727,
+        "gpu_us": 35695,
+        "ibs": 4,
+        "words": 9481
+      },
+      {
+        "fence": 4308,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 62436,
+        "gpu_us": 30688,
+        "ibs": 4,
+        "words": 8338
+      },
+      {
+        "fence": 4156,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 3,
+        "gpu_us": 28553,
+        "ibs": 4,
+        "words": 6921
+      },
+      {
+        "fence": 4185,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 27148,
+        "gpu_us": 28435,
+        "ibs": 4,
+        "words": 6921
+      }
+    ],
+    "longest_gpu258_us": 36538,
+    "longest_kind1_gpu258_us": 1016,
+    "longest_kind2_gpu258_us": 2774,
+    "longest_kind3_gpu258_us": 36538,
+    "longest_5s_us": 48649,
+    "hang_total": 0,
+    "hang_by_step": {
+      "firstboot": 0,
+      "unlock": 0,
+      "open_photos": 0,
+      "home_after_photos": 0,
+      "open_appstore": 0,
+      "home_after_appstore": 0,
+      "open_phone": 0,
+      "home_after_phone": 0,
+      "open_messages": 0,
+      "home_after_messages": 0,
+      "open_settings": 0,
+      "open_display": 0,
+      "home_after_settings": 0,
+      "swipe_page2": 0,
+      "home_after_page2": 0,
+      "open_spotlight": 0,
+      "home_after_spotlight": 0,
+      "open_safari": 0,
+      "safari_scroll1": 0,
+      "safari_scroll2": 0,
+      "home_after_safari": 0,
+      "final_home_obs": 0,
+      "recovery": 0
+    },
+    "reset_lines": [],
+    "devicelost_total": 0,
+    "devicelost_by_step": {
+      "firstboot": 0,
+      "unlock": 0,
+      "open_photos": 0,
+      "home_after_photos": 0,
+      "open_appstore": 0,
+      "home_after_appstore": 0,
+      "open_phone": 0,
+      "home_after_phone": 0,
+      "open_messages": 0,
+      "home_after_messages": 0,
+      "open_settings": 0,
+      "open_display": 0,
+      "home_after_settings": 0,
+      "swipe_page2": 0,
+      "home_after_page2": 0,
+      "open_spotlight": 0,
+      "home_after_spotlight": 0,
+      "open_safari": 0,
+      "safari_scroll1": 0,
+      "safari_scroll2": 0,
+      "home_after_safari": 0,
+      "final_home_obs": 0,
+      "recovery": 0
+    },
+    "gpu340_lines": [
+      "MTL2[319 com.apple.WebKit.GPU]: GPU340: unused rows=1905 bytes=4500 pitch=4544 result=active-raw-bgr"
+    ],
+    "gpu329_lines": [],
+    "gpu338_b1_lines": [
+      "|backboardd| GPU338 B1 1/3 regions=1 elem=4 large=0 short=1 rect=0",
+      "|backboardd| GPU338 B1 2/3 rej=1 full=1 max=82712 si=1 di=0 unk=0",
+      "|backboardd| GPU338 B1 3/3 h=0 ov=0 ua=0 diff=0 sp=0 ro=0 rng=0"
+    ],
+    "gpu338_u1_lines": [
+      "|backboardd| GPU338 U1 1/3 reg=1 lay=1 multi=0 rows=699 rect=0 r3d=0 one=0",
+      "|backboardd| GPU338 U1 2/3 base=1 pitch=1 src_imp=1 dst_imp=0 unknown=0 handle=0",
+      "|backboardd| GPU338 U1 3/3 pipe=82 vk=16 mixed=0 blk=0/1/0/0/0/0"
+    ],
+    "gpu336_lines": [],
+    "crash_lines": [],
+    "missing_presentdrawable_lines": [],
+    "backboardd_by_step": {
+      "unlock": {
+        "window_backboardd_submits": 52,
+        "window_backboardd_gpu_ms": 119,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 1,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 45 submits (0 missed), GPU busy 122 ms (0%), longest 7912 us, mean 2725 us; backboardd 25/104ms present 19/17ms chronod 1/0ms",
+          "SWEET GPU: 5s: 54 submits (0 missed), GPU busy 38 ms (0%), longest 2940 us, mean 706 us; backboardd 27/15ms present 27/22ms"
+        ]
+      },
+      "open_photos": {
+        "window_backboardd_submits": 0,
+        "window_backboardd_gpu_ms": 0,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": []
+      },
+      "home_after_photos": {
+        "window_backboardd_submits": 97,
+        "window_backboardd_gpu_ms": 89,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 191 submits (0 missed), GPU busy 169 ms (1%), longest 7599 us, mean 884 us; backboardd 97/89ms present 94/79ms"
+        ]
+      },
+      "open_appstore": {
+        "window_backboardd_submits": 362,
+        "window_backboardd_gpu_ms": 1216,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 232 submits (0 missed), GPU busy 646 ms (9%), longest 6829 us, mean 2787 us; backboardd 127/556ms present 105/90ms",
+          "SWEET GPU: 5s: 389 submits (0 missed), GPU busy 796 ms (15%), longest 8640 us, mean 2046 us; backboardd 235/660ms present 154/135ms"
+        ]
+      },
+      "home_after_appstore": {
+        "window_backboardd_submits": 0,
+        "window_backboardd_gpu_ms": 0,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": []
+      },
+      "open_phone": {
+        "window_backboardd_submits": 196,
+        "window_backboardd_gpu_ms": 494,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 338 submits (0 missed), GPU busy 616 ms (6%), longest 9126 us, mean 1823 us; backboardd 196/494ms present 142/122ms"
+        ]
+      },
+      "home_after_phone": {
+        "window_backboardd_submits": 188,
+        "window_backboardd_gpu_ms": 559,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 297 submits (0 missed), GPU busy 654 ms (8%), longest 8948 us, mean 2203 us; backboardd 188/559ms present 109/95ms"
+        ]
+      },
+      "open_messages": {
+        "window_backboardd_submits": 283,
+        "window_backboardd_gpu_ms": 1182,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 213 submits (0 missed), GPU busy 563 ms (8%), longest 9056 us, mean 2644 us; backboardd 125/486ms present 88/77ms",
+          "SWEET GPU: 5s: 236 submits (0 missed), GPU busy 765 ms (15%), longest 11943 us, mean 3242 us; backboardd 158/696ms present 78/68ms"
+        ]
+      },
+      "home_after_messages": {
+        "window_backboardd_submits": 0,
+        "window_backboardd_gpu_ms": 0,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": []
+      },
+      "open_settings": {
+        "window_backboardd_submits": 185,
+        "window_backboardd_gpu_ms": 530,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 321 submits (0 missed), GPU busy 649 ms (6%), longest 10096 us, mean 2022 us; backboardd 185/530ms present 136/118ms"
+        ]
+      },
+      "open_display": {
+        "window_backboardd_submits": 181,
+        "window_backboardd_gpu_ms": 659,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 296 submits (0 missed), GPU busy 760 ms (11%), longest 11108 us, mean 2568 us; backboardd 181/659ms present 115/100ms"
+        ]
+      },
+      "home_after_settings": {
+        "window_backboardd_submits": 71,
+        "window_backboardd_gpu_ms": 283,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 133 submits (0 missed), GPU busy 338 ms (5%), longest 9458 us, mean 2545 us; backboardd 71/283ms present 62/54ms"
+        ]
+      },
+      "swipe_page2": {
+        "window_backboardd_submits": 125,
+        "window_backboardd_gpu_ms": 425,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 208 submits (0 missed), GPU busy 499 ms (7%), longest 11470 us, mean 2399 us; backboardd 125/425ms present 83/73ms"
+        ]
+      },
+      "home_after_page2": {
+        "window_backboardd_submits": 149,
+        "window_backboardd_gpu_ms": 890,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 212 submits (0 missed), GPU busy 947 ms (16%), longest 18943 us, mean 4471 us; backboardd 149/890ms present 63/56ms"
+        ]
+      },
+      "open_spotlight": {
+        "window_backboardd_submits": 84,
+        "window_backboardd_gpu_ms": 399,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 115 submits (0 missed), GPU busy 426 ms (5%), longest 21793 us, mean 3707 us; backboardd 84/399ms present 31/27ms"
+        ]
+      },
+      "home_after_spotlight": {
+        "window_backboardd_submits": 137,
+        "window_backboardd_gpu_ms": 343,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 202 submits (0 missed), GPU busy 400 ms (7%), longest 11930 us, mean 1981 us; backboardd 137/343ms present 65/56ms"
+        ]
+      },
+      "open_safari": {
+        "window_backboardd_submits": 410,
+        "window_backboardd_gpu_ms": 1216,
+        "window_webkit_submits": 3,
+        "window_webkit_gpu_ms": 14,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 197 submits (0 missed), GPU busy 502 ms (7%), longest 6647 us, mean 2550 us; backboardd 124/438ms present 73/63ms",
+          "SWEET GPU: 5s: 434 submits (0 missed), GPU busy 924 ms (18%), longest 14052 us, mean 2129 us; backboardd 286/778ms present 144/132ms MobileSafari 1/0ms com.apple.WebKit 3/14ms"
+        ]
+      },
+      "safari_scroll1": {
+        "window_backboardd_submits": 0,
+        "window_backboardd_gpu_ms": 0,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 16,
+        "activity_lines": []
+      },
+      "safari_scroll2": {
+        "window_backboardd_submits": 72,
+        "window_backboardd_gpu_ms": 2475,
+        "window_webkit_submits": 81,
+        "window_webkit_gpu_ms": 808,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 222 submits (0 missed), GPU busy 3345 ms (41%), longest 48649 us, mean 15069 us; com.apple.WebKit 81/808ms backboardd 72/2475ms present 69/61ms"
+        ]
+      },
+      "home_after_safari": {
+        "window_backboardd_submits": 59,
+        "window_backboardd_gpu_ms": 2416,
+        "window_webkit_submits": 59,
+        "window_webkit_gpu_ms": 521,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 171 submits (0 missed), GPU busy 2985 ms (45%), longest 46407 us, mean 17459 us; com.apple.WebKit 59/521ms backboardd 59/2416ms present 53/47ms"
+        ]
+      },
+      "final_home_obs": {
+        "window_backboardd_submits": 113,
+        "window_backboardd_gpu_ms": 623,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "window_chronod_submits": 0,
+        "window_chronod_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 193 submits (0 missed), GPU busy 695 ms (3%), longest 46078 us, mean 3604 us; backboardd 113/623ms present 80/72ms"
+        ]
+      }
+    },
+    "activity": {
+      "firstboot": [
+        "SWEET GPU: 5s: 7 submits (0 missed), GPU busy 0 ms (0%), longest 29 us, mean 8 us; present 2/0ms backboardd 5/0ms",
+        "SWEET GPU: 5s: 14 submits (0 missed), GPU busy 28 ms (0%), longest 4203 us, mean 2015 us; backboardd 7/23ms present 5/4ms SpringBoard 2/0ms"
+      ],
+      "unlock": [
+        "SWEET GPU: 5s: 45 submits (0 missed), GPU busy 122 ms (0%), longest 7912 us, mean 2725 us; backboardd 25/104ms present 19/17ms chronod 1/0ms",
+        "SWEET GPU: 5s: 54 submits (0 missed), GPU busy 38 ms (0%), longest 2940 us, mean 706 us; backboardd 27/15ms present 27/22ms"
+      ],
+      "home_after_photos": [
+        "SWEET GPU: 5s: 191 submits (0 missed), GPU busy 169 ms (1%), longest 7599 us, mean 884 us; backboardd 97/89ms present 94/79ms"
+      ],
+      "open_appstore": [
+        "SWEET GPU: 5s: 232 submits (0 missed), GPU busy 646 ms (9%), longest 6829 us, mean 2787 us; backboardd 127/556ms present 105/90ms",
+        "SWEET GPU: 5s: 389 submits (0 missed), GPU busy 796 ms (15%), longest 8640 us, mean 2046 us; backboardd 235/660ms present 154/135ms"
+      ],
+      "open_phone": [
+        "SWEET GPU: 5s: 338 submits (0 missed), GPU busy 616 ms (6%), longest 9126 us, mean 1823 us; backboardd 196/494ms present 142/122ms"
+      ],
+      "home_after_phone": [
+        "SWEET GPU: 5s: 297 submits (0 missed), GPU busy 654 ms (8%), longest 8948 us, mean 2203 us; backboardd 188/559ms present 109/95ms"
+      ],
+      "open_messages": [
+        "SWEET GPU: 5s: 213 submits (0 missed), GPU busy 563 ms (8%), longest 9056 us, mean 2644 us; backboardd 125/486ms present 88/77ms",
+        "SWEET GPU: 5s: 236 submits (0 missed), GPU busy 765 ms (15%), longest 11943 us, mean 3242 us; backboardd 158/696ms present 78/68ms"
+      ],
+      "open_settings": [
+        "SWEET GPU: 5s: 321 submits (0 missed), GPU busy 649 ms (6%), longest 10096 us, mean 2022 us; backboardd 185/530ms present 136/118ms"
+      ],
+      "open_display": [
+        "SWEET GPU: 5s: 296 submits (0 missed), GPU busy 760 ms (11%), longest 11108 us, mean 2568 us; backboardd 181/659ms present 115/100ms"
+      ],
+      "home_after_settings": [
+        "SWEET GPU: 5s: 133 submits (0 missed), GPU busy 338 ms (5%), longest 9458 us, mean 2545 us; backboardd 71/283ms present 62/54ms"
+      ],
+      "swipe_page2": [
+        "SWEET GPU: 5s: 208 submits (0 missed), GPU busy 499 ms (7%), longest 11470 us, mean 2399 us; backboardd 125/425ms present 83/73ms"
+      ],
+      "home_after_page2": [
+        "SWEET GPU: 5s: 212 submits (0 missed), GPU busy 947 ms (16%), longest 18943 us, mean 4471 us; backboardd 149/890ms present 63/56ms"
+      ],
+      "open_spotlight": [
+        "SWEET GPU: 5s: 115 submits (0 missed), GPU busy 426 ms (5%), longest 21793 us, mean 3707 us; backboardd 84/399ms present 31/27ms"
+      ],
+      "home_after_spotlight": [
+        "SWEET GPU: 5s: 202 submits (0 missed), GPU busy 400 ms (7%), longest 11930 us, mean 1981 us; backboardd 137/343ms present 65/56ms"
+      ],
+      "open_safari": [
+        "SWEET GPU: 5s: 197 submits (0 missed), GPU busy 502 ms (7%), longest 6647 us, mean 2550 us; backboardd 124/438ms present 73/63ms",
+        "SWEET GPU: 5s: 434 submits (0 missed), GPU busy 924 ms (18%), longest 14052 us, mean 2129 us; backboardd 286/778ms present 144/132ms MobileSafari 1/0ms com.apple.WebKit 3/14ms"
+      ],
+      "safari_scroll2": [
+        "SWEET GPU: 5s: 222 submits (0 missed), GPU busy 3345 ms (41%), longest 48649 us, mean 15069 us; com.apple.WebKit 81/808ms backboardd 72/2475ms present 69/61ms"
+      ],
+      "home_after_safari": [
+        "SWEET GPU: 5s: 171 submits (0 missed), GPU busy 2985 ms (45%), longest 46407 us, mean 17459 us; com.apple.WebKit 59/521ms backboardd 59/2416ms present 53/47ms"
+      ],
+      "final_home_obs": [
+        "SWEET GPU: 5s: 193 submits (0 missed), GPU busy 695 ms (3%), longest 46078 us, mean 3604 us; backboardd 113/623ms present 80/72ms"
+      ]
+    },
+    "ladder_351_to_362_comparison": {
+      "stage351": {
+        "startup_elapsed_seconds": 61.0,
+        "gpu331_windows": 22,
+        "gpu331_completed": 3264,
+        "gpu331_peak_timed_service_pct": 64.607,
+        "longest_5s_us": 86622,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 3614,
+        "gpu258_mean_us": 13359.4,
+        "gpu258_p90_us": 38363,
+        "gpu258_max_us": 47939,
+        "slow_over_16667us": 24,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 966,
+            "mean_us": 981.3,
+            "max_us": 1067
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 3614,
+            "mean_us": 4020.1,
+            "max_us": 10274
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 33388,
+            "mean_us": 35076.7,
+            "max_us": 47939
+          }
+        },
+        "cpu317_busy_pcts": [
+          64.82,
+          46.9,
+          82.42
+        ],
+        "twrp_temp_c_pre_post": [
+          25.4,
+          27.9
+        ]
+      },
+      "stage352": {
+        "startup_elapsed_seconds": 61.1,
+        "gpu331_windows": 27,
+        "gpu331_completed": 5925,
+        "gpu331_peak_timed_service_pct": 73.596,
+        "longest_5s_us": 73323,
+        "gpu258_sample_count": 69,
+        "gpu258_p50_us": 2371,
+        "gpu258_mean_us": 11373.8,
+        "gpu258_p90_us": 33700,
+        "gpu258_max_us": 64870,
+        "slow_over_16667us": 22,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 972,
+            "mean_us": 969.8,
+            "max_us": 1038
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 2669,
+            "mean_us": 4704.1,
+            "max_us": 64870
+          },
+          "kind3": {
+            "count": 21,
+            "p50_us": 28517,
+            "mean_us": 30886.6,
+            "max_us": 42822
+          }
+        },
+        "cpu317_busy_pcts": [
+          67.23,
+          65.36,
+          47.78,
+          46.53
+        ],
+        "twrp_temp_c_pre_post": [
+          26.0,
+          28.9
+        ]
+      },
+      "stage354": {
+        "startup_elapsed_seconds": 60.8,
+        "gpu331_windows": 17,
+        "gpu331_completed": 3065,
+        "gpu331_peak_timed_service_pct": 32.028,
+        "longest_5s_us": 53291,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 27197,
+        "gpu258_mean_us": 24332.8,
+        "gpu258_p90_us": 45155,
+        "gpu258_max_us": 49127,
+        "slow_over_16667us": 46,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 957,
+            "mean_us": 955.0,
+            "max_us": 1016
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 44257,
+            "mean_us": 41577.8,
+            "max_us": 49127
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 27721,
+            "mean_us": 30465.6,
+            "max_us": 42738
+          }
+        },
+        "cpu317_busy_pcts": [
+          96.77,
+          66.29,
+          47.35,
+          45.84
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          28.5
+        ]
+      },
+      "stage355": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 16,
+        "gpu331_completed": 2468,
+        "gpu331_peak_timed_service_pct": 48.611,
+        "longest_5s_us": 51609,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 25315,
+        "gpu258_mean_us": 23047.2,
+        "gpu258_p90_us": 45555,
+        "gpu258_max_us": 50435,
+        "slow_over_16667us": 44,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 965,
+            "mean_us": 969.5,
+            "max_us": 1029
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 44556,
+            "mean_us": 38526.2,
+            "max_us": 50435
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 27638,
+            "mean_us": 29645.8,
+            "max_us": 42263
+          }
+        },
+        "cpu317_busy_pcts": [
+          99.53,
+          85.12,
+          45.64
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          29.0
+        ]
+      },
+      "stage356": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 16,
+        "gpu331_completed": 2991,
+        "gpu331_peak_timed_service_pct": 32.101,
+        "longest_5s_us": 71252,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 29171,
+        "gpu258_mean_us": 21224.1,
+        "gpu258_p90_us": 42268,
+        "gpu258_max_us": 46681,
+        "slow_over_16667us": 41,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 966,
+            "mean_us": 970.4,
+            "max_us": 1027
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 41411,
+            "mean_us": 30696.2,
+            "max_us": 46681
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 31178,
+            "mean_us": 32005.6,
+            "max_us": 38593
+          }
+        },
+        "cpu317_busy_pcts": [
+          88.72,
+          66.13,
+          68.16,
+          32.37
+        ],
+        "twrp_temp_c_pre_post": [
+          27.0,
+          29.7
+        ]
+      },
+      "stage357": {
+        "startup_elapsed_seconds": 61.3,
+        "gpu331_windows": 15,
+        "gpu331_completed": 2498,
+        "gpu331_peak_timed_service_pct": 31.406,
+        "longest_5s_us": 71245,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 29778,
+        "gpu258_mean_us": 23222.3,
+        "gpu258_p90_us": 42682,
+        "gpu258_max_us": 49652,
+        "slow_over_16667us": 45,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 952,
+            "mean_us": 958.2,
+            "max_us": 1036
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 41566,
+            "mean_us": 37510.9,
+            "max_us": 49652
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 30899,
+            "mean_us": 31197.9,
+            "max_us": 38139
+          }
+        },
+        "cpu317_busy_pcts": [
+          66.06,
+          60.47
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          29.5
+        ]
+      },
+      "stage358": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 17,
+        "gpu331_completed": 2719,
+        "gpu331_peak_timed_service_pct": 50.239,
+        "longest_5s_us": 73529,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 29465,
+        "gpu258_mean_us": 22269.2,
+        "gpu258_p90_us": 43007,
+        "gpu258_max_us": 47434,
+        "slow_over_16667us": 43,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 951,
+            "mean_us": 957.1,
+            "max_us": 1025
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 42134,
+            "mean_us": 34541.1,
+            "max_us": 47434
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 30906,
+            "mean_us": 31309.3,
+            "max_us": 39292
+          }
+        },
+        "cpu317_busy_pcts": [
+          99.57,
+          63.95,
+          45.96,
+          45.11
+        ],
+        "twrp_temp_c_pre_post": [
+          26.3,
+          29.7
+        ]
+      },
+      "stage359": {
+        "startup_elapsed_seconds": 61.3,
+        "gpu331_windows": 19,
+        "gpu331_completed": 3400,
+        "gpu331_peak_timed_service_pct": 32.919,
+        "longest_5s_us": 46751,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 28378,
+        "gpu258_mean_us": 21020.6,
+        "gpu258_p90_us": 41523,
+        "gpu258_max_us": 46751,
+        "slow_over_16667us": 41,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 900,
+            "mean_us": 910.0,
+            "max_us": 1118
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 40708,
+            "mean_us": 30289.1,
+            "max_us": 46751
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 30749,
+            "mean_us": 31862.8,
+            "max_us": 37841
+          }
+        },
+        "cpu317_busy_pcts": [
+          59.25,
+          52.11,
+          41.26,
+          32.24
+        ],
+        "twrp_temp_c_pre_post": [
+          26.3,
+          28.4
+        ]
+      },
+      "stage360": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 23,
+        "gpu331_completed": 4207,
+        "gpu331_peak_timed_service_pct": 33.997,
+        "longest_5s_us": 45950,
+        "gpu258_sample_count": 59,
+        "gpu258_p50_us": 2331,
+        "gpu258_mean_us": 15006.8,
+        "gpu258_p90_us": 41177,
+        "gpu258_max_us": 45950,
+        "slow_over_16667us": 23,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 885,
+            "mean_us": 887.8,
+            "max_us": 993
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 39816,
+            "mean_us": 21932.0,
+            "max_us": 45950
+          },
+          "kind3": {
+            "count": 11,
+            "p50_us": 30556,
+            "mean_us": 30702.4,
+            "max_us": 37831
+          }
+        },
+        "cpu317_busy_pcts": [
+          47.37,
+          35.06,
+          26.08
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          28.6
+        ]
+      },
+      "stage361": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 18,
+        "gpu331_completed": 3706,
+        "gpu331_peak_timed_service_pct": 45.451,
+        "longest_5s_us": 49282,
+        "gpu258_sample_count": 70,
+        "gpu258_p50_us": 29181,
+        "gpu258_mean_us": 23343.1,
+        "gpu258_p90_us": 41266,
+        "gpu258_max_us": 48626,
+        "slow_over_16667us": 45,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 889,
+            "mean_us": 895.2,
+            "max_us": 1011
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 40680,
+            "mean_us": 39195.9,
+            "max_us": 48626
+          },
+          "kind3": {
+            "count": 22,
+            "p50_us": 30201,
+            "mean_us": 30537.7,
+            "max_us": 37576
+          }
+        },
+        "cpu317_busy_pcts": [
+          99.21,
+          44.5,
+          45.48,
+          30.92
+        ],
+        "twrp_temp_c_pre_post": [
+          26.3,
+          28.6
+        ]
+      },
+      "stage362": {
+        "startup_elapsed_seconds": 61.1,
+        "gpu331_windows": 23,
+        "gpu331_completed": 4720,
+        "gpu331_peak_timed_service_pct": 45.619,
+        "longest_5s_us": 48649,
+        "gpu258_sample_count": 53,
+        "gpu258_p50_us": 900,
+        "gpu258_mean_us": 4070.6,
+        "gpu258_p90_us": 2774,
+        "gpu258_max_us": 36538,
+        "slow_over_16667us": 5,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 888,
+            "mean_us": 894.0,
+            "max_us": 1016
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 2210,
+            "mean_us": 1432.2,
+            "max_us": 2774
+          },
+          "kind3": {
+            "count": 5,
+            "p50_us": 30688,
+            "mean_us": 31981.8,
+            "max_us": 36538
+          }
+        },
+        "cpu317_busy_pcts": [
+          26.02,
+          15.89,
+          32.27,
+          1.26
+        ],
+        "twrp_temp_c_pre_post": [
+          26.4,
+          28.3
+        ]
+      }
+    },
+    "limits": "Stage 362 proved LaunchDaemons 534->533 vmd elimination (0 vmd/burning CPU lines, CPU317 idle 1.26%), APP362 full app/workspace/container/HAL telemetry, chronod[104] Metal activation exposing MTLPixelFormatRGB8_444_2P refusal on 465x465 2-plane IOSurfaces, [BT361] adv=129 err=0, and Safari 0 -presentDrawable: crashes. Remaining unverified: visual inspection of app UI screens (final_home_obs snapshot PNG was not opened/viewed), MTLPixelFormatRGB8_444_2P IOSurface import fix for widgets, photos/appstore/phone/messages/settings/spotlight Metal or visual rendering confirmation, classic BT Inquiry (inqr=0), sets 383 resolution, multi-minute soak, and rollback-361-from-362 runtime test; therefore gpu_performance_improvement_verified, actual_panel_fps_verified, native_autojoin_fixed, long_stability_verified, and rollback_runtime_verified remain false."
+  },
+  "utilization": {
+    "cpu": [
+      {
+        "host0": 971440677,
+        "host1": 992362183,
+        "cores": 8,
+        "busy_pct": 26.02,
+        "containing_gpu_window": 0
+      },
+      {
+        "host0": 2169825105,
+        "host1": 2189136004,
+        "cores": 8,
+        "busy_pct": 15.89,
+        "containing_gpu_window": 4
+      },
+      {
+        "host0": 3353380567,
+        "host1": 3374504393,
+        "cores": 8,
+        "busy_pct": 32.27,
+        "containing_gpu_window": 12
+      },
+      {
+        "host0": 5729816823,
+        "host1": 5750940082,
+        "cores": 8,
+        "busy_pct": 1.26,
+        "containing_gpu_window": null
+      }
+    ],
+    "gpu": [
+      {
+        "host0": 873403965,
+        "host1": 1029393800,
+        "window_ms": 8124.470572,
+        "completed": 7,
+        "missed": 0,
+        "untimed": 2,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.001
+      },
+      {
+        "host0": 1029393800,
+        "host1": 1125540557,
+        "window_ms": 5007.643593,
+        "completed": 14,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.563
+      },
+      {
+        "host0": 1125540557,
+        "host1": 1775226220,
+        "window_ms": 33837.794947,
+        "completed": 45,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.362
+      },
+      {
+        "host0": 1775226220,
+        "host1": 2080513233,
+        "window_ms": 15900.36526,
+        "completed": 54,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.24
+      },
+      {
+        "host0": 2080513233,
+        "host1": 2392742469,
+        "window_ms": 16261.939375,
+        "completed": 191,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 1.039
+      },
+      {
+        "host0": 2392742469,
+        "host1": 2516939753,
+        "window_ms": 6468.608541,
+        "completed": 232,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 9.997
+      },
+      {
+        "host0": 2516939753,
+        "host1": 2613513999,
+        "window_ms": 5029.908645,
+        "completed": 389,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 15.828
+      },
+      {
+        "host0": 2613513999,
+        "host1": 2791443102,
+        "window_ms": 9267.140781,
+        "completed": 338,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 6.652
+      },
+      {
+        "host0": 2791443102,
+        "host1": 2940019340,
+        "window_ms": 7738.345729,
+        "completed": 297,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 8.457
+      },
+      {
+        "host0": 2940019340,
+        "host1": 3066007561,
+        "window_ms": 6561.88651,
+        "completed": 213,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 8.585
+      },
+      {
+        "host0": 3066007561,
+        "host1": 3162351697,
+        "window_ms": 5017.92375,
+        "completed": 236,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 15.25
+      },
+      {
+        "host0": 3162351697,
+        "host1": 3342808291,
+        "window_ms": 9398.780937,
+        "completed": 321,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 6.908
+      },
+      {
+        "host0": 3342808291,
+        "host1": 3473435434,
+        "window_ms": 6803.497031,
+        "completed": 296,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 11.173
+      },
+      {
+        "host0": 3473435434,
+        "host1": 3600476244,
+        "window_ms": 6616.708854,
+        "completed": 133,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 5.116
+      },
+      {
+        "host0": 3600476244,
+        "host1": 3727475949,
+        "window_ms": 6614.567968,
+        "completed": 208,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 7.545
+      },
+      {
+        "host0": 3727475949,
+        "host1": 3841085078,
+        "window_ms": 5917.142135,
+        "completed": 212,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 16.02
+      },
+      {
+        "host0": 3841085078,
+        "host1": 3978609669,
+        "window_ms": 7162.739114,
+        "completed": 115,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 5.953
+      },
+      {
+        "host0": 3978609669,
+        "host1": 4080417011,
+        "window_ms": 5302.465729,
+        "completed": 202,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 7.549
+      },
+      {
+        "host0": 4080417011,
+        "host1": 4215447140,
+        "window_ms": 7032.819218,
+        "completed": 197,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 7.143
+      },
+      {
+        "host0": 4215447140,
+        "host1": 4311736902,
+        "window_ms": 5015.09177,
+        "completed": 434,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 18.429
+      },
+      {
+        "host0": 4311736902,
+        "host1": 4467720791,
+        "window_ms": 8124.160885,
+        "completed": 222,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 41.178
+      },
+      {
+        "host0": 4467720791,
+        "host1": 4593380606,
+        "window_ms": 6544.782031,
+        "completed": 171,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 45.619
+      },
+      {
+        "host0": 4593380606,
+        "host1": 4993107505,
+        "window_ms": 20819.109322,
+        "completed": 193,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.341
+      }
+    ],
+    "process_rankings": [
+      "|autojoin-status56| CPU323 listed=164 first=163 paired=163 err=0 cores=nehelper/0.442,UserEventAgent/0.346,cfprefsd/0.126",
+      "|autojoin-status56| CPU323 listed=217 first=216 paired=216 err=0 cores=aggregated/0.993,trustd/0.043,autojoin-status5/0.023",
+      "|autojoin-status56| CPU323 listed=223 first=222 paired=222 err=0 cores=aggregated/0.940,backboardd/0.649,Preferences/0.220",
+      "|autojoin-status56| CPU323 listed=244 first=243 paired=243 err=0 cores=autojoin-status5/0.023,wifid/0.009,wland/0.008"
+    ],
+    "process_rankings_structured": [
+      {
+        "listed": 164,
+        "first": 163,
+        "paired": 163,
+        "error": 0,
+        "processes": [
+          {
+            "name": "nehelper",
+            "cores": 0.442
+          },
+          {
+            "name": "UserEventAgent",
+            "cores": 0.346
+          },
+          {
+            "name": "cfprefsd",
+            "cores": 0.126
+          }
+        ]
+      },
+      {
+        "listed": 217,
+        "first": 216,
+        "paired": 216,
+        "error": 0,
+        "processes": [
+          {
+            "name": "aggregated",
+            "cores": 0.993
+          },
+          {
+            "name": "trustd",
+            "cores": 0.043
+          },
+          {
+            "name": "autojoin-status5",
+            "cores": 0.023
+          }
+        ]
+      },
+      {
+        "listed": 223,
+        "first": 222,
+        "paired": 222,
+        "error": 0,
+        "processes": [
+          {
+            "name": "aggregated",
+            "cores": 0.94
+          },
+          {
+            "name": "backboardd",
+            "cores": 0.649
+          },
+          {
+            "name": "Preferences",
+            "cores": 0.22
+          }
+        ]
+      },
+      {
+        "listed": 244,
+        "first": 243,
+        "paired": 243,
+        "error": 0,
+        "processes": [
+          {
+            "name": "autojoin-status5",
+            "cores": 0.023
+          },
+          {
+            "name": "wifid",
+            "cores": 0.009
+          },
+          {
+            "name": "wland",
+            "cores": 0.008
+          }
+        ]
+      }
+    ],
+    "copy_sources": [],
+    "gpu340_active_raw_bgr_observed": true,
+    "interleave_record_observed": false,
+    "current_capture_files": [
+      "local-device/ios16-firstboot-20261122T022438Z/xnu-usb-console.bin",
+      "local-device/phone-ui-20261122T022625Z/console.bin",
+      "local-device/phone-ui-20261122T022633Z/console.bin",
+      "local-device/phone-ui-20261122T022641Z/console.bin",
+      "local-device/phone-ui-20261122T022647Z/console.bin",
+      "local-device/phone-ui-20261122T022655Z/console.bin",
+      "local-device/phone-ui-20261122T022702Z/console.bin",
+      "local-device/phone-ui-20261122T022709Z/console.bin",
+      "local-device/phone-ui-20261122T022716Z/console.bin",
+      "local-device/phone-ui-20261122T022724Z/console.bin",
+      "local-device/phone-ui-20261122T022730Z/console.bin",
+      "local-device/phone-ui-20261122T022737Z/console.bin",
+      "local-device/phone-ui-20261122T022744Z/console.bin",
+      "local-device/phone-ui-20261122T022750Z/console.bin",
+      "local-device/phone-ui-20261122T022757Z/console.bin",
+      "local-device/phone-ui-20261122T022804Z/console.bin",
+      "local-device/phone-ui-20261122T022809Z/console.bin",
+      "local-device/phone-ui-20261122T022816Z/console.bin",
+      "local-device/phone-ui-20261122T022823Z/console.bin",
+      "local-device/phone-ui-20261122T022829Z/console.bin",
+      "local-device/phone-ui-20261122T022835Z/console.bin",
+      "local-device/phone-ui-20261122T022842Z/console.bin",
+      "local-device/ios16-confirmed-recovery-20261122T022929Z/console.bin"
+    ]
+  },
+  "power_and_recovery": {
+    "pre_flash_twrp_log": "out/community-pclm10/combined-native362/pre362-twrp.txt",
+    "pre_flash_twrp": {
+      "capacity_percent": 100,
+      "status": "Full",
+      "voltage_now_uv": 4322000,
+      "current_now_ma": -97,
+      "temp_tenths_c": 264,
+      "usb_current_max_ua": 500000,
+      "usb_input_current_settled_ua": 500000,
+      "charge_type": "USB"
+    },
+    "pre_flash_bootloader": {
+      "battery_voltage_mv": 4273,
+      "battery_soc_ok": "yes"
+    },
+    "post_trial_recovery_directory": "local-device/ios16-confirmed-recovery-20261122T022929Z",
+    "post_trial_recovery_record": "local-device/ios16-confirmed-recovery-20261122T022929Z/result.json",
+    "post_trial_recovery_log": "out/community-pclm10/combined-native362/post362-recovery.log",
+    "recovery_protocol": {
+      "command": "RECOVERY",
+      "hello_ack_line": "SXNU1R fdf5e8802bae3051 00000000 HELLO OK session=fdf5e8802bae3051 last_seq=000004e4 control=1 8d568e91",
+      "status_ack_line": "SXNU1R fdf5e8802bae3051 000004e5 STATUS OK usb=3 er=0 rx=49 rxo=0 tx=0 bp=0 bo=0 poll=54987 ev=1 gen=1 rej=0 720d0f62",
+      "ack_line": "SXNU1R fdf5e8802bae3051 000004e6 RECOVERY OK state=queued 1157b325",
+      "frames_crc32_verified": true,
+      "fresh_hello_verified": true,
+      "fresh_status_verified": true,
+      "recovery_sent": true,
+      "recovery_acknowledged": true,
+      "usb_disconnect_observed": true,
+      "exact_target_recovery_observed": true,
+      "target_serial": "5790640e",
+      "flash_performed": false,
+      "previous_console_sha256": "f23e1ec0cbb29fdaad45da35ea92a61839da7f7459c535f87386ac8652815e93"
+    },
+    "final_device_mode": "recovery",
+    "final_recovery_sysfs_log": "out/community-pclm10/combined-native362/post362-twrp.txt",
+    "final_recovery_sysfs": {
+      "capacity_percent": 100,
+      "status": "Charging",
+      "voltage_now_uv": 4300000,
+      "current_now_ma": 48,
+      "temp_tenths_c": 283,
+      "usb_current_max_ua": 500000,
+      "usb_input_current_settled_ua": 500000,
+      "charge_type": "USB"
+    }
+  }
+}

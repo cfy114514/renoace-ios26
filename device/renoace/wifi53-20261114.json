@@ -1,0 +1,238 @@
+{
+  "attempt": 53,
+  "initial_native_https": {
+    "status": 200,
+    "response_bytes": 68,
+    "milliseconds": 365,
+    "capture": "local-device/ios16-firstboot-20261114T121803Z"
+  },
+  "safari_navigations": [
+    {
+      "site": "example.com",
+      "transport": "HTTP (Safari displayed Not Secure)",
+      "capture": "local-device/phone-ui-20261114T123758Z",
+      "phone_screenshot_sha256": "560dc5a25ee9061d87979337362219f023e1c6b02eb80db7b1da61db181d11e2",
+      "visually_inspected": true,
+      "result": "Multilingual document-example page rendered after URL entry."
+    },
+    {
+      "site": "cn.bing.com",
+      "transport": "HTTPS (Safari padlock visible)",
+      "capture": "local-device/phone-ui-20261114T124246Z",
+      "phone_screenshot_sha256": "06e275be4b3e385e3f75626b614d10f757003ee872a1b0fd91dc893a94f16dd7",
+      "visually_inspected": true,
+      "result": "Home page text, logo and search controls rendered after native Favorites navigation; photo background appeared black, cause unqualified."
+    }
+  ],
+  "radio_observations": [
+    {
+      "radio_ms": 721930,
+      "state": 5,
+      "tx": 2314,
+      "sent": 2314,
+      "failed": 17,
+      "ip_rx": 11634,
+      "capture": "local-device/phone-ui-20261114T123148Z/console.bin"
+    },
+    {
+      "radio_ms": 751970,
+      "state": 5,
+      "tx": 2328,
+      "sent": 2328,
+      "failed": 17,
+      "ip_rx": 11953,
+      "capture": "local-device/phone-ui-20261114T123148Z/console.bin"
+    },
+    {
+      "radio_ms": 782032,
+      "state": 5,
+      "tx": 2340,
+      "sent": 2340,
+      "failed": 17,
+      "ip_rx": 12433,
+      "capture": "local-device/phone-ui-20261114T123148Z/console.bin"
+    },
+    {
+      "radio_ms": 1142545,
+      "state": 5,
+      "tx": 2524,
+      "sent": 2524,
+      "failed": 25,
+      "ip_rx": 17300,
+      "capture": "local-device/phone-ui-20261114T123758Z/console.bin"
+    },
+    {
+      "radio_ms": 1172551,
+      "state": 5,
+      "tx": 2560,
+      "sent": 2560,
+      "failed": 25,
+      "ip_rx": 17938,
+      "capture": "local-device/phone-ui-20261114T123758Z/console.bin"
+    },
+    {
+      "radio_ms": 1202602,
+      "state": 5,
+      "tx": 2579,
+      "sent": 2579,
+      "failed": 26,
+      "ip_rx": 18659,
+      "capture": "local-device/phone-ui-20261114T123758Z/console.bin"
+    },
+    {
+      "radio_ms": 1232701,
+      "state": 5,
+      "tx": 2589,
+      "sent": 2589,
+      "failed": 26,
+      "ip_rx": 19273,
+      "capture": "local-device/phone-ui-20261114T123758Z/console.bin"
+    },
+    {
+      "radio_ms": 1262738,
+      "state": 5,
+      "tx": 2601,
+      "sent": 2601,
+      "failed": 27,
+      "ip_rx": 19753,
+      "capture": "local-device/phone-ui-20261114T123758Z/console.bin"
+    },
+    {
+      "radio_ms": 1292770,
+      "state": 5,
+      "tx": 2615,
+      "sent": 2615,
+      "failed": 27,
+      "ip_rx": 20062,
+      "capture": "local-device/phone-ui-20261114T123758Z/console.bin"
+    },
+    {
+      "radio_ms": 1322837,
+      "state": 5,
+      "tx": 2627,
+      "sent": 2627,
+      "failed": 28,
+      "ip_rx": 20468,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1352904,
+      "state": 5,
+      "tx": 2639,
+      "sent": 2639,
+      "failed": 28,
+      "ip_rx": 20801,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1382946,
+      "state": 5,
+      "tx": 2651,
+      "sent": 2651,
+      "failed": 29,
+      "ip_rx": 21269,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1413039,
+      "state": 5,
+      "tx": 2664,
+      "sent": 2664,
+      "failed": 29,
+      "ip_rx": 21578,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1443074,
+      "state": 5,
+      "tx": 2685,
+      "sent": 2685,
+      "failed": 31,
+      "ip_rx": 21998,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1473140,
+      "state": 5,
+      "tx": 2836,
+      "sent": 2836,
+      "failed": 31,
+      "ip_rx": 22475,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1503173,
+      "state": 5,
+      "tx": 2849,
+      "sent": 2849,
+      "failed": 32,
+      "ip_rx": 22951,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1533248,
+      "state": 5,
+      "tx": 2861,
+      "sent": 2861,
+      "failed": 32,
+      "ip_rx": 23275,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1563329,
+      "state": 5,
+      "tx": 2873,
+      "sent": 2873,
+      "failed": 33,
+      "ip_rx": 23678,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1593419,
+      "state": 5,
+      "tx": 2888,
+      "sent": 2888,
+      "failed": 33,
+      "ip_rx": 24007,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    },
+    {
+      "radio_ms": 1623490,
+      "state": 5,
+      "tx": 2902,
+      "sent": 2902,
+      "failed": 34,
+      "ip_rx": 24442,
+      "capture": "local-device/phone-ui-20261114T124246Z/console.bin"
+    }
+  ],
+  "associated_at_latest_radio_ms": 1623490,
+  "latest_state": 0,
+  "limits": [
+    "Captures have gaps; these samples do not prove uninterrupted long stability.",
+    "Native autojoin after OFF/ON and native credential persistence have not passed53 acceptance.",
+    "Background-photo rendering, throughput, roaming, sleep and packet loss not qualified."
+  ],
+  "native_autojoin_verified": false,
+  "full_gpu_visual_correctness_verified": false,
+  "off_on_test": {
+    "off_capture": "local-device/phone-ui-20261114T125551Z",
+    "off_switch_and_icon_visually_confirmed": true,
+    "off_radio_state": 0,
+    "on_capture": "local-device/phone-ui-20261114T125801Z",
+    "on_switch_and_scanning_visually_confirmed": true,
+    "on_observation_seconds": 60,
+    "automatic_rejoin_verified": false,
+    "post_on_state": 0,
+    "ip_counters_unchanged": {
+      "tx": 3296,
+      "ip_rx": 32004
+    },
+    "latest_post_on_radio_ms": 2404862,
+    "recovery_tap_capture": "local-device/phone-ui-20261114T130201Z",
+    "recovery_tap_limit": "A tap planned for the known AP row opened a blank Other Network sheet; this does not prove the intended AP was selected. A later cancel tap was followed by a desktop screenshot, not confirmed navigation back to Wi-Fi. No baseline link restoration or password-reentry conclusion.",
+    "recovery_capture": "local-device/phone-ui-20261114T130640Z",
+    "baseline_link_restored_verified": false
+  },
+  "latest_observation_context": "Controlled OFF/ON failed to autojoin; boot-time connectivity previously passed."
+}

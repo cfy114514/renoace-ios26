@@ -1,0 +1,483 @@
+{
+  "boot_sha256": "ac61a6ad941c5acc0ed8026f46e93d0683986d359eb5278756af033e05f60c2c",
+  "source_boot_sha256": "0faeb70a6216cabe07f196d13b8afbfe26fd2cc9aa9cb002114acad429c9af00",
+  "kernel_sha256": "1ed8cff5ab5ec5e30ee80f1ec1f1441aa251d40da39b83defc1673528cc4205e",
+  "rollback_kernel_sha256": "1ed8cff5ab5ec5e30ee80f1ec1f1441aa251d40da39b83defc1673528cc4205e",
+  "rollback_sha256": "1fd7d3622c27f9ace2621a5dedf13b58ffb5859f67ac16e12cc73dfa5a40a484",
+  "metal_sha256": "89208039e7d5a4874f5cdabb29b292f999635e69ad1b70c433ae1715e8b7c43d",
+  "turnip_sha256": "e8ab5fc958faaff6639500de30a1a3318fcd3502b99ef8004a20795837aab461",
+  "metal_seal_sha256": "e4156b3ac1216a27337ecb33192e4b62d9045ba0bcc22aa5d0f5c166d5bc3b74",
+  "btctl_sha256": "1eb3293f03e235bf257fdf7bf6b352accb8bbfd4cba2b78db668852d420934df",
+  "wland_sha256": "0881146d0737588f9aacf6e8b5068b9bc3d5b2c4f8e270fb924c0e6fdd5de894",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "sweet_touch_o_sha256": "1babf4a0e82a3e749fb4a79f0a06c7d91a93d9e5bb2580db3afcfbbf20182e62",
+  "sweet_a6xx_o_sha256": "94750a916441977bd353a9a9829841df4c7a9b41d824a253d1f7ce8636baec98",
+  "sweet_gpu_o_sha256": "f94097e225c9fbee8530e17e9f41ce98a175212a5d99bfe393f3a292aca84c99",
+  "framebuffer_cpo_sha256": "86a64aac4ee3a11af70f0e96548b65d09d1717d30d8310c6d06f75e886a784fa",
+  "redwood_apple80211_o_sha256": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+  "uipc_socket_o_sha256": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048",
+  "exception_o_sha256": "4da1bdc8ed1a3eb9954ff43c48de8b9f2ced953da05145c5db0ed337fac2e69e",
+  "sweet_cpufreq_o_sha256": "314e643c858b5f6b91800ac7ff9005449291d9a8012a318481926b15959a1688",
+  "sweet_amfi_o_sha256": "fae0220a8f336e272ade44ad45d78ef9b122c1050517d94924b6e15fad020a41",
+  "kern_exec_o_sha256": "891bd45fd7f56664988f794106bd49f651589210f0723e5edb6a86b85501d092",
+  "SweetBattery_cpo_sha256": "c9ed3186388ff87a32c7c826430b2e7b9cb43c98aa2231ddc1709ef34127e94e",
+  "attempt": 506,
+  "flashed": true,
+  "device_tested": true,
+  "trial_passed": true,
+  "previous_runtime": "device/renoace/runtime505-20261124.json",
+  "previous_trial_rolled_back": "device/renoace/runtime497-20261124.json",
+  "runtime_record": "device/renoace/runtime506-20261124.json",
+  "receipt_mirror": "out/community-pclm10/combined-native506/runtime506-20261124.json",
+  "boot_image": "out/community-pclm10/combined-native506/candidate-506-from-505/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native506/rollback-505-from-506/boot-sweet.img",
+  "flash_record": "local-device/ios16-native-506-20261124T140906Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [
+    "bootfile,btctl",
+    "bootfile,wland"
+  ],
+  "kernel_changed": false,
+  "changed_kernel_objects": [],
+  "package_validation": "out/community-pclm10/combined-native506/package-validation.json",
+  "kernel_build": "out/community-pclm10/combined-kernel505/build.json",
+  "perf_90fps505_build": "out/community-pclm10/perf-90fps505/build.json",
+  "touch_fast504_build": "out/community-pclm10/touch-fast504/build.json",
+  "gpu_hfi503_build": "out/community-pclm10/gpu-hfi503/build.json",
+  "display_cadisplay502_build": "out/community-pclm10/display-cadisplay502/build.json",
+  "display_90hz501_build": "out/community-pclm10/display-90hz501/build.json",
+  "display_dbuf500_build": "out/community-pclm10/display-dbuf500/build.json",
+  "sandbox_build": "out/community-pclm10/apps-sandbox499/build.json",
+  "wifi_build": "out/community-pclm10/wifi-ps496/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": true,
+  "final_device_mode": "recovery",
+  "recovery_mode_verified": true,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261124T140909Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "gnss_wland506_build": "out/community-pclm10/gnss-wland506/build.json",
+  "gnss_btctl506_build": "out/community-pclm10/gnss-btctl506/build.json",
+  "recovery_reboot_record": "local-device/ios16-confirmed-recovery-20261124T141216Z/result.json",
+  "trial506": {
+    "raw_evidence": [
+      {
+        "path": "local-device/stage506-recovery-preflight-20261124-220757/adb-preflight.txt",
+        "bytes": 355,
+        "sha256": "6aebcdb6d26a3308435b41a73ab0c56b9528daf3318ddadd7cf144fb5581c191"
+      },
+      {
+        "path": "local-device/ios16-native-506-20261124T140906Z/result.json",
+        "bytes": 678,
+        "sha256": "6eac8fc860760f470851d87c5ef1bec54ccf32f53ee154cad596d08b65aa94e4"
+      },
+      {
+        "path": "local-device/ios16-native-506-20261124T140906Z/fastboot-flash.txt",
+        "bytes": 163,
+        "sha256": "d70059c3588e1115e279baa70eb713aa420756153c09b3afb1de6b64657be0ec"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T140909Z/result.json",
+        "bytes": 775,
+        "sha256": "91f0e4decc76a6d868157b1e5f09543fde7bdf5aaefdfe558cfb5af5f4cf93f8"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T140909Z/xnu-usb-console.bin",
+        "bytes": 134300,
+        "sha256": "555de254e443e7447ad195953ec51102ff1c003735d070462b2eea353944ac35"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T141036Z/result.json",
+        "bytes": 1287,
+        "sha256": "8a4c11eb063afdfd105cc0381c5bfb99691d616c60fbe8371b95068a097e9862"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T141036Z/xnu-usb-console.bin",
+        "bytes": 148750,
+        "sha256": "e16062a9e4a5ff31e9e3b79d62e76bbc7a7fc93138e16644bfb3719661345deb"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T141216Z/result.json",
+        "bytes": 359,
+        "sha256": "5d40e1be28bb3539b486f3ec28bf44f03998494a9e4120ac9a457886b471f5bf"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T141216Z/console.bin",
+        "bytes": 11198,
+        "sha256": "cd4044303b2dd147daf47dec3c1855da03d75043180f5e31d21e9f98e5297481"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T141216Z/twrp-power.txt",
+        "bytes": 327,
+        "sha256": "bb1c3e8ae3d3e94c7a47baa4eaa3ce0ce44d657eae59335caf54c7c9f928ef48"
+      }
+    ],
+    "preflight": {
+      "capture": {
+        "path": "local-device/stage506-recovery-preflight-20261124-220757/adb-preflight.txt",
+        "bytes": 355,
+        "sha256": "6aebcdb6d26a3308435b41a73ab0c56b9528daf3318ddadd7cf144fb5581c191"
+      },
+      "expected_serial_match": true,
+      "device_mode": "recovery",
+      "power_readings": {
+        "capacity": 25,
+        "status": "Charging",
+        "voltage_now": 3807000,
+        "current_now": -123,
+        "temp": 269,
+        "input_current_now": 475
+      },
+      "pack_voltage_mv": 7614,
+      "minimum_pack_voltage_mv": 7500,
+      "temperature_c": 26.9,
+      "maximum_temperature_c_exclusive": 42,
+      "passed": true
+    },
+    "flash": {
+      "receipt": {
+        "path": "local-device/ios16-native-506-20261124T140906Z/result.json",
+        "bytes": 678,
+        "sha256": "6eac8fc860760f470851d87c5ef1bec54ccf32f53ee154cad596d08b65aa94e4"
+      },
+      "fastboot_capture": {
+        "path": "local-device/ios16-native-506-20261124T140906Z/fastboot-flash.txt",
+        "bytes": 163,
+        "sha256": "d70059c3588e1115e279baa70eb713aa420756153c09b3afb1de6b64657be0ec"
+      },
+      "operation": "native-506",
+      "boot_sha256": "ac61a6ad941c5acc0ed8026f46e93d0683986d359eb5278756af033e05f60c2c",
+      "flash_complete": true,
+      "bootloader_battery_soc_ok": true,
+      "installer_committed": "PCLM10 INSTALL: COMMITTED 28 files; calibration/GPT untouched",
+      "installer_files": 28,
+      "root_reflashed": false,
+      "gpt_changed": false,
+      "calibration_changed": false
+    },
+    "firstboot": {
+      "capture": "local-device/ios16-firstboot-20261124T140909Z/xnu-usb-console.bin",
+      "capture_sha256": "555de254e443e7447ad195953ec51102ff1c003735d070462b2eea353944ac35",
+      "capture_bytes": 134300,
+      "observer_receipt": {
+        "path": "local-device/ios16-firstboot-20261124T140909Z/result.json",
+        "bytes": 775,
+        "sha256": "91f0e4decc76a6d868157b1e5f09543fde7bdf5aaefdfe558cfb5af5f4cf93f8"
+      },
+      "observation_requested_seconds": 20,
+      "observation_elapsed_seconds": 20.1,
+      "observation_complete": true,
+      "observer_full_ios_boot_verified": false,
+      "panic_count": 0,
+      "hfi_no_ack_count": 0,
+      "device_lost_count": 0,
+      "rpmh_poison_count": 0,
+      "join278_count": 0,
+      "live_pluginkit_sig6_count": 0,
+      "bt361_lines": [],
+      "dbuf502_summary": {
+        "stat_count": 40,
+        "first_stat": "PCLM10 DBUF502: stat active=1 flips=0 retires=0 busy_drop=0 coalesced=0 resets=0 front=0 te_ok=1 te_samples=2786 line=167 phase_us=773 hz=90 te_us=11154 te_hz=90 d_frm=0 d_inthi=0",
+        "last_stat": "PCLM10 DBUF502: stat active=1 flips=77 retires=77 busy_drop=4 coalesced=0 resets=0 front=1 te_ok=1 te_samples=6296 line=2400 phase_us=11111 hz=90 te_us=11154 te_hz=90 d_frm=0 d_inthi=0",
+        "last_parsed": {
+          "active": 1,
+          "flips": 77,
+          "retires": 77,
+          "busy_drop": 4,
+          "coalesced": 0,
+          "resets": 0,
+          "front": 1,
+          "te_ok": 1,
+          "te_samples": 6296,
+          "line": 2400,
+          "phase_us": 11111,
+          "hz": 90,
+          "te_us": 11154,
+          "te_hz": 90,
+          "d_frm": 0,
+          "d_inthi": 0
+        }
+      },
+      "dvfs505_lines": [
+        "SWEET DVFS505: floor_pwr=300 gpu_min_pct=35 gpu_bst_pct=45 sdp_cap=1400 sdp_tb=1 bat_1t=1804 ddr_low_ms=300 prime_floor=1497 gpu_tick_ms=50"
+      ],
+      "dvfs371_lines": [
+        "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=585 ddr=0 tr=3/2 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=427 ddr=0 tr=9/8 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=499 ddr=0 tr=9/14 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=100/100/100 pwr=1785 perf=2419 prime=2956 gpu=585 ddr=1 tr=24/17 gpct=31 gmax_us=10314 over=1",
+        "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=675 ddr=1 tr=39/27 gpct=0 gmax_us=0 over=0"
+      ],
+      "mp2650_346_lines": [
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7525 vsys=7562 vbus=4525 ibus=512 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7537 vsys=7600 vbus=4500 ibus=443 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7537 vsys=7575 vbus=4525 ibus=462 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7550 vsys=7600 vbus=4525 ibus=462 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7562 vsys=7600 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7575 vsys=7612 vbus=4550 ibus=462 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7375 vsys=7400 vbus=4550 ibus=468 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+      ],
+      "meter376_lines": [
+        "PCLM10 METER376 polls=12 elapsed_ms=56517 power=external ext/off/unk=12/0/0 valid=11 pos/zero/neg=6/0/5 raw_ma_sum/min/max/avg=-324/-328/105/-29 soc=25@12 temp_cc=2700@12"
+      ],
+      "cap395_lines": [
+        "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=25 status=4/4 word=378/1518 raw_mAh=756/3036 std_mAh=756/3036 est=0/0"
+      ],
+      "installer_committed": "PCLM10 INSTALL: COMMITTED 28 files; calibration/GPT untouched",
+      "other_live_signal_lines": [
+        "CRASH FitnessWidget[199] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x102278000",
+        "CRASH LockScreenPeople[200] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x10040c000",
+        "CRASH WeatherWidget[202] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x10484c000",
+        "CRASH GeneralMapsWidge[203] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x102418000",
+        "CRASH com.apple.mobile[218] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x1026c0000",
+        "CRASH CalendarWidgetEx[219] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x102cfc000",
+        "CRASH NewsToday2[221] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x100098000",
+        "CRASH PhotosReliveWidg[222] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x1009d4000",
+        "CRASH TipsWidget[223] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x104844000",
+        "CRASH StocksWidget[225] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x104b68000",
+        "CRASH ScreenTimeWidget[226] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x100c20000",
+        "CRASH WeatherWidget[227] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x102610000",
+        "CRASH GeneralMapsWidge[228] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x104dc4000",
+        "CRASH FitnessWidget[236] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x104d40000",
+        "CRASH LockScreenPeople[237] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x100f60000",
+        "CRASH com.apple.mobile[238] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x1046b4000",
+        "CRASH NewsToday2[241] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x102f58000"
+      ],
+      "sig6_count_scope": "Counts all current CRASH signal-6 records conservatively, including PlugInKit. Archived APPS367 IPS excerpts are excluded."
+    },
+    "steady_65s": {
+      "capture": "local-device/ios16-firstboot-20261124T141036Z/xnu-usb-console.bin",
+      "capture_sha256": "e16062a9e4a5ff31e9e3b79d62e76bbc7a7fc93138e16644bfb3719661345deb",
+      "capture_bytes": 148750,
+      "observer_receipt": {
+        "path": "local-device/ios16-firstboot-20261124T141036Z/result.json",
+        "bytes": 1287,
+        "sha256": "8a4c11eb063afdfd105cc0381c5bfb99691d616c60fbe8371b95068a097e9862"
+      },
+      "observation_requested_seconds": 65,
+      "observation_elapsed_seconds": 65.1,
+      "observation_complete": true,
+      "observer_full_ios_boot_verified": false,
+      "panic_count": 0,
+      "hfi_no_ack_count": 0,
+      "device_lost_count": 0,
+      "rpmh_poison_count": 0,
+      "join278_count": 0,
+      "live_pluginkit_sig6_count": 0,
+      "bt361_lines": [
+        "[BT361] stat tx=48 scfg=8 son=8 soff=7 inq=0 adv=66 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=54 scfg=10 son=10 soff=9 inq=0 adv=97 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=60 scfg=12 son=12 soff=11 inq=0 adv=109 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=60 scfg=12 son=12 soff=11 inq=0 adv=122 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=60 scfg=12 son=12 soff=11 inq=0 adv=123 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=63 scfg=13 son=13 soff=12 inq=0 adv=142 inqr=0 err=0 last=2042/0"
+      ],
+      "dbuf502_summary": {
+        "stat_count": 80,
+        "first_stat": "PCLM10 DBUF502: stat active=1 flips=145 retires=145 busy_drop=8 coalesced=0 resets=0 front=1 te_ok=1 te_samples=7016 line=60 phase_us=277 hz=90 te_us=11154 te_hz=90 d_frm=0 d_inthi=0",
+        "last_stat": "PCLM10 DBUF502: stat active=1 flips=4265 retires=4264 busy_drop=485 coalesced=0 resets=0 front=1 te_ok=1 te_samples=14125 line=127 phase_us=587 hz=90 te_us=11154 te_hz=90 d_frm=0 d_inthi=0",
+        "last_parsed": {
+          "active": 1,
+          "flips": 4265,
+          "retires": 4264,
+          "busy_drop": 485,
+          "coalesced": 0,
+          "resets": 0,
+          "front": 1,
+          "te_ok": 1,
+          "te_samples": 14125,
+          "line": 127,
+          "phase_us": 587,
+          "hz": 90,
+          "te_us": 11154,
+          "te_hz": 90,
+          "d_frm": 0,
+          "d_inthi": 0
+        }
+      },
+      "dvfs505_lines": [],
+      "dvfs371_lines": [
+        "SWEET DVFS371: off=0 bst=3 u=100/99/75 pwr=1785 perf=2419 prime=2745 gpu=675 ddr=1 tr=69/29 gpct=7 gmax_us=2796 over=0",
+        "SWEET DVFS371: off=0 bst=3 u=100/79/9 pwr=1785 perf=2419 prime=2745 gpu=675 ddr=1 tr=94/31 gpct=46 gmax_us=14457 over=1",
+        "SWEET DVFS371: off=0 bst=3 u=100/88/41 pwr=1785 perf=2419 prime=2956 gpu=585 ddr=1 tr=135/34 gpct=72 gmax_us=7507 over=0",
+        "SWEET DVFS371: off=0 bst=3 u=100/95/70 pwr=1785 perf=2419 prime=2956 gpu=675 ddr=1 tr=172/35 gpct=40 gmax_us=3181 over=0",
+        "SWEET DVFS371: off=1 bst=0 u=100/100/13 pwr=1785 perf=2419 prime=1056 gpu=257 ddr=0 tr=217/37 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=100/62/5 pwr=1785 perf=1171 prime=1286 gpu=499 ddr=1 tr=248/41 gpct=24 gmax_us=1808 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=100/54/79 pwr=1785 perf=2419 prime=2534 gpu=675 ddr=1 tr=281/43 gpct=31 gmax_us=2499 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=100/16/0 pwr=1382 perf=710 prime=825 gpu=427 ddr=0 tr=320/51 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=13/45/0 pwr=300 perf=2227 prime=825 gpu=427 ddr=1 tr=358/54 gpct=24 gmax_us=1918 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=1/54/6 pwr=940 perf=1171 prime=825 gpu=585 ddr=1 tr=395/56 gpct=33 gmax_us=2651 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=5/16/0 pwr=300 perf=710 prime=825 gpu=427 ddr=0 tr=444/65 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=100/99/99 pwr=1785 perf=2419 prime=2956 gpu=585 ddr=1 tr=469/70 gpct=18 gmax_us=1610 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=100/58/2 pwr=1785 perf=940 prime=1056 gpu=499 ddr=1 tr=517/73 gpct=34 gmax_us=2845 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=69/100/2 pwr=1382 perf=1286 prime=1056 gpu=499 ddr=0 tr=570/82 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=100/60/19 pwr=1785 perf=2419 prime=1286 gpu=427 ddr=1 tr=629/89 gpct=21 gmax_us=1838 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=92/69/10 pwr=1785 perf=2016 prime=2745 gpu=499 ddr=1 tr=690/92 gpct=28 gmax_us=2836 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=91/100/0 pwr=1382 perf=1286 prime=825 gpu=345 ddr=0 tr=738/95 gpct=0 gmax_us=0 over=0"
+      ],
+      "mp2650_346_lines": [
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7287 vsys=7337 vbus=4525 ibus=500 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7312 vsys=7362 vbus=4525 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7250 vsys=7325 vbus=4500 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7312 vsys=7412 vbus=4525 ibus=443 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7462 vsys=7462 vbus=4525 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7487 vsys=7525 vbus=4525 ibus=443 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=7487 vsys=7525 vbus=4550 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7512 vsys=7550 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7462 vsys=7487 vbus=4525 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7537 vsys=7575 vbus=4525 ibus=462 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7325 vsys=7337 vbus=4525 ibus=443 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7462 vsys=7475 vbus=4525 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7500 vsys=7550 vbus=4525 ibus=437 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7450 vsys=7487 vbus=4525 ibus=506 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7437 vsys=7462 vbus=4525 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7512 vsys=7562 vbus=4525 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+      ],
+      "meter376_lines": [
+        "PCLM10 METER376 polls=12 elapsed_ms=61472 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=0/0/12 raw_ma_sum/min/max/avg=-4060/-775/-36/-338 soc=25@12 temp_cc=2770@12"
+      ],
+      "cap395_lines": [
+        "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=25 status=4/4 word=371/1518 raw_mAh=742/3036 std_mAh=742/3036 est=0/0"
+      ],
+      "wifi_link_up": "|wland| [ 27269] bridge: link up 'Xiaomi_B4F4'",
+      "dhcp_add_address_lines": [
+        "SWEET NET: configd en0 add address 192.168.31.109",
+        "SWEET NET: configd en0 add address 192.168.31.109"
+      ],
+      "bt361_summary": {
+        "adv_start": 66,
+        "adv_end": 142,
+        "err": 0
+      },
+      "dvfs505_lines_observed_at_firstboot": [
+        "SWEET DVFS505: floor_pwr=300 gpu_min_pct=35 gpu_bst_pct=45 sdp_cap=1400 sdp_tb=1 bat_1t=1804 ddr_low_ms=300 prime_floor=1497 gpu_tick_ms=50"
+      ],
+      "archived_ips_line_count": 7,
+      "other_live_signal_lines": [
+        "CRASH parsecd[253] sig 5 code 0x600000001 sub 0x1041d9854 slide 0x4681c000 mh 0x1041b0000",
+        "CRASH parsecd[300] sig 5 code 0x600000001 sub 0x1022dda10 slide 0x4681c000 mh 0x1022b8000",
+        "CRASH parsecd[301] sig 5 code 0x600000001 sub 0x100c05854 slide 0x4681c000 mh 0x100bdc000",
+        "CRASH CacheDeleteExten[293] sig 9 code 0x0 sub 0x0 slide 0x4681c000 mh 0x1024e4000",
+        "CRASH parsecd[320] sig 5 code 0x600000001 sub 0x104bd5a10 slide 0x4681c000 mh 0x104bb0000"
+      ],
+      "sig6_count_scope": "Counts all current CRASH signal-6 records conservatively, including PlugInKit. Archived APPS367 IPS excerpts are excluded.",
+      "gnss": {
+        "modem_qmi_loc_end_to_end_verified": true,
+        "qrtr_mux_line": "|wland| qrtr-mux: listening on /var/run/qrtr.sock (QMI_LOC 0x10 readonly mux)",
+        "socket_path": "/var/run/qrtr.sock",
+        "socket_ready_line": "|btctl| [GNSS506] sock_ready waited_ms=14471",
+        "socket_waited_ms": 14471,
+        "modem_service_line": "|wland| qrtr:   server service 0x10 instance 0x2 at 0:4d",
+        "qrtr_discovery_line": "|btctl| [GNSS506] qrtr service=0x10 at 0:4d",
+        "service": "0x10",
+        "instance": "0x2",
+        "address": "0:4d",
+        "revision_line": "|btctl| [GNSS506] rev msg=0x0032 rc=0 result=0 err=0 rev=0",
+        "registration_line": "|btctl| [GNSS506] reg rc=0 result=0 err=0",
+        "start_line": "|btctl| [GNSS506] start sess=1 rc=0 result=0 err=0",
+        "position_report_ind_count": 15,
+        "position_status": "IN_PROG(1)",
+        "gnss_sv_info_ind_count": 14,
+        "satellite_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "stop_line": "|btctl| [GNSS506] stop sess=1 rc=0 result=0 err=0",
+        "done_line": "|btctl| [GNSS506] done pos_ind=15 sv_ind=14 rc=0",
+        "gnss506_lines": [
+          "|btctl| [GNSS506] sock_ready waited_ms=14471",
+          "|btctl| [GNSS506] qrtr service=0x10 at 0:4d",
+          "|btctl| [GNSS506] rev msg=0x0032 rc=0 result=0 err=0 rev=0",
+          "|btctl| [GNSS506] reg rc=0 result=0 err=0",
+          "|btctl| [GNSS506] start sess=1 rc=0 result=0 err=0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0",
+          "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0",
+          "|btctl| [GNSS506] stop sess=1 rc=0 result=0 err=0",
+          "|btctl| [GNSS506] done pos_ind=15 sv_ind=14 rc=0"
+        ],
+        "probe_config_reference": {
+          "path": "out/community-pclm10/gnss-btctl506/HANDOFF.md",
+          "bytes": 7615,
+          "sha256": "64047ab555a66a3f00bb70cc9c246f97c683d48c8bcce0790d3f0f8426c6c81d"
+        },
+        "configured_probe_seconds": 15,
+        "environment": "indoor cold start",
+        "indoor_fix_observed": false,
+        "outdoor_fix_verified": false,
+        "note": "Indoor 15-second cold-start probe completed with IN_PROG(1) positions and zero visible satellites. Outdoor satellite acquisition and position fix remain pending."
+      }
+    },
+    "post_trial_recovery": {
+      "receipt": {
+        "path": "local-device/ios16-confirmed-recovery-20261124T141216Z/result.json",
+        "bytes": 359,
+        "sha256": "5d40e1be28bb3539b486f3ec28bf44f03998494a9e4120ac9a457886b471f5bf"
+      },
+      "console": {
+        "path": "local-device/ios16-confirmed-recovery-20261124T141216Z/console.bin",
+        "bytes": 11198,
+        "sha256": "cd4044303b2dd147daf47dec3c1855da03d75043180f5e31d21e9f98e5297481"
+      },
+      "power_capture": {
+        "path": "local-device/ios16-confirmed-recovery-20261124T141216Z/twrp-power.txt",
+        "bytes": 327,
+        "sha256": "bb1c3e8ae3d3e94c7a47baa4eaa3ce0ce44d657eae59335caf54c7c9f928ef48"
+      },
+      "exact_target_recovery_observed": true,
+      "flash_performed": false,
+      "power_readings": {
+        "capacity": 25,
+        "status": "Charging",
+        "voltage_now": 3789000,
+        "current_now": -90,
+        "temp": 287,
+        "input_current_now": 481
+      }
+    }
+  }
+}

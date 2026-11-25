@@ -1,0 +1,30 @@
+{
+  "attempt": 255,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native255-from252-linux-20261119/boot-sweet.img",
+  "boot_sha256": "31137c1b591fecc050e20a32a03021123d395f4bd0dcc0d9b7ad66648a9b4b5c",
+  "kernel_sha256": "b274e80207cd8efa9d2733f581a29a8eb2621736349eb742f1483a6f4adc3430",
+  "previous_runtime": "device/renoace/runtime252-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-native252-from251-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "5de0fe42961172939aa9ca1b0eb89a526eeefaeb5c15380b182c675344442247",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-255-20261118T160153Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T160155Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "reported_system_memory_mib": 6030,
+  "gpu": {
+    "external_pool_mib": 1024,
+    "verified_pool_start": "0x240000000",
+    "xnu_managed_end": "0x23fe04000",
+    "client_cap_mib": 1024,
+    "compositor_reserve_mib": 160,
+    "warm_console": "local-device/phone-ui-20261118T160336Z/console.bin",
+    "webkit_client_observed_mib": 417,
+    "display_tick_at_stall": 5640,
+    "longest_logged_present_us": 895294,
+    "longest_logged_display_tick_gap_us": 895312,
+    "physical_panel_fps_verified": false
+  }
+}

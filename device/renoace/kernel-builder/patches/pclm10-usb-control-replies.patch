@@ -1,0 +1,14 @@
+--- a/pexpert/qcom_usb_debug/kernel/QcomXnuUsbDebug.c
++++ b/pexpert/qcom_usb_debug/kernel/QcomXnuUsbDebug.c
+@@ -231,6 +231,11 @@
+ static void backlog_drain_owned(void)
+ {
+     size_t free_bytes = DWC3_TX_BYTES - dwc3_queued(native.core);
++    /* Diagnostic logs must leave room for one maximum control wire reply. */
++    if (__atomic_load_n(&control_enabled, __ATOMIC_ACQUIRE)) {
++        size_t reserve = SXNU_CONTROL_REPLY_BYTES + 1u;
++        free_bytes = free_bytes > reserve ? free_bytes - reserve : 0;
++    }
+     /* usb_busy already owns DWC3 and masks local IRQ/FIQ. Only queue CPU
+      * memory while the backlog guard is held; MMIO is serviced afterwards. */
+     if (free_bytes)

@@ -1,0 +1,178 @@
+{
+  "attempt": 48,
+  "off_capture": "local-device/phone-ui-20261114T090041Z",
+  "off_screenshot": "local-device/phone-ui-20261114T090041Z/phone.png",
+  "off_screenshot_sha256": "70d72e3041ad770a21fe406ffad834b3c9035561afae63bb9c02f5869a628515",
+  "off_switch_visually_confirmed": true,
+  "link_down_observed": true,
+  "leave_observed": true,
+  "station_state": 0,
+  "passive_capture": "local-device/phone-ui-20261114T090245Z",
+  "passive_console_sha256": "474097c6780fe861b493b5d833afc09d6d625b21415cb708a17c0fd178213464",
+  "post_off_stats": [
+    {
+      "radio_ms": 782325,
+      "state": 0,
+      "tx": 1932,
+      "sent": 1932,
+      "failed": 19,
+      "ip_rx": 10722
+    },
+    {
+      "radio_ms": 812391,
+      "state": 0,
+      "tx": 1932,
+      "sent": 1932,
+      "failed": 19,
+      "ip_rx": 10722
+    },
+    {
+      "radio_ms": 842425,
+      "state": 0,
+      "tx": 1932,
+      "sent": 1932,
+      "failed": 19,
+      "ip_rx": 10722
+    },
+    {
+      "radio_ms": 872479,
+      "state": 0,
+      "tx": 1932,
+      "sent": 1932,
+      "failed": 19,
+      "ip_rx": 10722
+    }
+  ],
+  "stable_ip_counters_seconds": 90.154,
+  "power_rail_shutdown_verified": false,
+  "native_rejoin_verified": true,
+  "reenable_capture": "local-device/phone-ui-20261114T090411Z",
+  "reenable_switch_and_scanning_visually_confirmed": true,
+  "native_selection_capture": "local-device/phone-ui-20261114T090614Z",
+  "password_prompt_visually_confirmed": true,
+  "status": "Logical OFF passed with 90s stable IP counters. Controlled ON scans; no automatic join over 50s. Explicit native network selection reuses saved credentials and restores link/state5/IP traffic without password reentry. Native Auto-Join switch is ON; automatic joining and reboot persistence remain unresolved.",
+  "credentials_reused_without_reentry": true,
+  "credential_reuse_scope": "Same boot after logical OFF/ON; explicit native network selection required",
+  "native_first_join_capture": "local-device/native-wifi-entry-20261114T091107Z",
+  "native_first_join_visual_capture": "local-device/phone-ui-20261114T091239Z",
+  "controlled_reenable": {
+    "capture": "local-device/phone-ui-20261114T092402Z",
+    "console_sha256": "149bdfd2f1e1a673c1eede4b31e76ec0d439b96055272fe8b76b136760cd0509",
+    "screenshot_sha256": "70f1f6a73537a279b7ab9325c406a1207d94b7f850ac5b64fb79b306781a6ece",
+    "native_join_count": 0,
+    "native_link_up_count": 0,
+    "station_stats": [
+      {
+        "radio_ms": 2104684,
+        "state": 0,
+        "tx": 2172,
+        "ip_rx": 12991
+      },
+      {
+        "radio_ms": 2134689,
+        "state": 0,
+        "tx": 2172,
+        "ip_rx": 12991
+      },
+      {
+        "radio_ms": 2164767,
+        "state": 0,
+        "tx": 2172,
+        "ip_rx": 12991
+      }
+    ]
+  },
+  "saved_credential_join": {
+    "capture": "local-device/phone-ui-20261114T092721Z",
+    "console_sha256": "a74e13f1a895ce71aea088d1343e1177d997acf8cb125080fe44c7c6a53b4aac",
+    "screenshot_sha256": "e1f415809b06d9738581d3d426a92b1e062f9367328c2bc39f8a24217360e8c2",
+    "native_join_count": 1,
+    "native_link_up_count": 1,
+    "station_stats": [
+      {
+        "radio_ms": 2194888,
+        "state": 0,
+        "tx": 2172,
+        "ip_rx": 12991
+      },
+      {
+        "radio_ms": 2224913,
+        "state": 0,
+        "tx": 2172,
+        "ip_rx": 12991
+      },
+      {
+        "radio_ms": 2254942,
+        "state": 0,
+        "tx": 2172,
+        "ip_rx": 12991
+      },
+      {
+        "radio_ms": 2285000,
+        "state": 0,
+        "tx": 2172,
+        "ip_rx": 12991
+      },
+      {
+        "radio_ms": 2315077,
+        "state": 5,
+        "tx": 2267,
+        "ip_rx": 13086
+      },
+      {
+        "radio_ms": 2345154,
+        "state": 5,
+        "tx": 2356,
+        "ip_rx": 13434
+      }
+    ]
+  },
+  "network_info": {
+    "capture": "local-device/phone-ui-20261114T093037Z",
+    "console_sha256": "45e12599f8bea6486ef3f076c5eb7635a7fc752b5841703693a559f247e961ee",
+    "screenshot_sha256": "85c9d2aa4844ead5ee83468dc0d8a79cb91b4b62ee85ec551df5b556c14bb892",
+    "native_join_count": 0,
+    "native_link_up_count": 0,
+    "station_stats": [
+      {
+        "radio_ms": 2405301,
+        "state": 5,
+        "tx": 2388,
+        "ip_rx": 14037
+      },
+      {
+        "radio_ms": 2435392,
+        "state": 5,
+        "tx": 2398,
+        "ip_rx": 14370
+      },
+      {
+        "radio_ms": 2465401,
+        "state": 5,
+        "tx": 2419,
+        "ip_rx": 14645
+      },
+      {
+        "radio_ms": 2495509,
+        "state": 5,
+        "tx": 2429,
+        "ip_rx": 15010
+      },
+      {
+        "radio_ms": 2525600,
+        "state": 5,
+        "tx": 2440,
+        "ip_rx": 15296
+      }
+    ]
+  },
+  "native_autojoin_switch_visually_confirmed_on": true,
+  "dhcp_automatic_ui_visually_confirmed": true,
+  "ipv4_address_ui_visually_confirmed": true,
+  "ipv4_gateway_ui_visually_confirmed": true,
+  "automatic_rejoin_after_power_on_verified": false,
+  "reboot_credential_persistence_verified": false,
+  "unaccepted_reenable_capture": "local-device/phone-ui-20261114T091623Z",
+  "unaccepted_reenable_reason": "Unexpected app-card/home scene; no controlled ON acceptance",
+  "post_rejoin_browser_external_verified": false
+}

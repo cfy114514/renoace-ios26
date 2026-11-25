@@ -1,0 +1,437 @@
+{
+  "attempt": 343,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime339-20261121.json",
+  "runtime_record": "device/renoace/runtime343-20261121.json",
+  "boot_image": "out/community-pclm10/combined-native343/candidate-343-from-339/boot-sweet.img",
+  "boot_sha256": "8bd7fc88877dd68bf01d8b70356dc95c387be6ae65dd1e6950462e0d27ea1636",
+  "source_boot_sha256": "8091940d3be73517801d26efcb6f4f91067457365deb369814ac0b0656488cd9",
+  "rollback_image": "out/community-pclm10/combined-native343/rollback-339-from-343/boot-sweet.img",
+  "rollback_sha256": "6e2cfceaadb03f2be8c21ae45fac285489439cb96f2f0e3bf678b99cbd8b2d9f",
+  "kernel_sha256": "99b8cd7220df351b31a5f7e3da42833e6c81f9fdd035e2a295ff3b2d078a3907",
+  "metal_sha256": "32482b524b5de86a03788186f31715b62f603e9407b9164e5c729c8bd74fde13",
+  "turnip_sha256": "4fe31d366307f5eb2398557519fb0953a0d36b91ecf710ae08bc0751e74ba0e7",
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "gpu_build_record": "out/community-pclm10/gpu-merged342/build.json",
+  "installer_files": 28,
+  "flash_record": "local-device/ios16-native-343-20261121T101530Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261121T101533Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "cpu_probe_build": "out/community-pclm10/cpu-owners328/build.json",
+  "kernel_build": "out/community-pclm10/battery-kernel343/build.json",
+  "package_validation": "out/community-pclm10/combined-native343/package-validation.json",
+  "battery_telemetry": {
+    "bootargs_sweetbattery": false,
+    "unknown_battery_semantics_preserved": true,
+    "hardware_probes": {
+      "se15_gcc343": [
+        "PCLM10 SE15_GCC343 valid=1 reason=0 missing_votes=0 branches_off=0 s_hwcg=1 vote=0x0000020f s5_cbcr=0x00004220 m_ahb_cbcr=0000000000 s_ahb_cbcr=0x80000002 s5_rcgr=0000000000"
+      ],
+      "se15_pads343": [
+        "PCLM10 SE15_PADS343 valid=1 g27_ctl=00000007 g27_io=00000001 g27_intr=000000e2 g28_ctl=00000007 g28_io=00000001 g28_intr=000000e2"
+      ],
+      "se1_pads343": [
+        "PCLM10 SE1_PADS343 valid=1 g114_ctl=00000007 g114_io=00000001 g114_intr=000000e2 g115_ctl=00000007 g115_io=00000001 g115_intr=000000e2"
+      ],
+      "se1_184": [
+        "PCLM10 SE1_184 valid=1 reason=0x90 gcc_reads=5 se_reads=0 vote=0x04024bc0 s1=0x00004220 m_ahb=0000000000 s_ahb=0x80000002 rcgr=0000000000",
+        "PCLM10 SE1_184 missing_votes=0 branches_off=0x4 s1_fsm=0 m_fsm=0 s_fsm=0 s_hwcg=1 root_off=0 updating=0"
+      ],
+      "power140": [
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1"
+      ],
+      "power159": [
+        "PCLM10 POWER159 limits fcc=10/1/0 fv=77/1/0 icl=32/1/0 aicl=208/1/0",
+        "PCLM10 POWER159 protect jeita=223/1/0 adc=191/1/0 therm=19/1/0",
+        "PCLM10 POWER159 wd cfg=0/1/0 bite=12/1/0",
+        "PCLM10 POWER159 usb apsd=17/1/0 result=1/1/0"
+      ],
+      "power266": [
+        "PCLM10 POWER266: pack charge unavailable external=1 power-valid=1"
+      ],
+      "sweet_battery": [
+        "SWEET BATTERY: SPMI arb=0x50000000 APIDs=512, observer reads only"
+      ]
+    },
+    "findings": [
+      "PCLM10 SE15_GCC343 confirms ABL enters XNU with GCC+0x52014=0x20f (S5=BIT(9), M_AHB=BIT(2), S_AHB=BIT(1) already voted), s5_cbcr=0x4220 active, m_ahb_cbcr=0x0 active, s_ahb_cbcr=0x80000002 HWCG, s5_rcgr=0x0 active.",
+      "PCLM10 SE15_PADS343 confirms GPIO27/28 idle high (ctl=0x7, io=0x1, intr=0xe2); crucially reveals SM8150 TLMM QUP15 uses func_sel=1 (bits[5:2]=1), so pclm10_se15_diag342.h's func==0||func==2 allowlist needs func==1 added before any future sweetbattery=1 diagnostic run.",
+      "PCLM10 SE1_PADS343 confirms GPIO114/115 remain in QUP I2C func_sel=1 open-drain pull-up idle high (ctl=0x7, io=0x1, intr=0xe2); camera_rear_aux_vdig did not hijack GPIO115.",
+      "With sweetbattery=1 absent from bootargs.txt, SweetBattery remained strictly read-only on SPMI (SDP host apsd=17 result=1, charger state=7) and preserved PCLM10 POWER266 unknown battery state without touching GPIO27/28 or synthesizing SOC/voltage."
+    ]
+  },
+  "scene_trial": {
+    "captures": {
+      "unlock": "local-device/phone-ui-20261121T101705Z",
+      "entry": "local-device/phone-ui-20261121T101708Z",
+      "exit": "local-device/phone-ui-20261121T101717Z",
+      "reentry": "local-device/phone-ui-20261121T101726Z"
+    },
+    "matched": {
+      "reported_submissions": 1,
+      "matched_full_top_level": [
+        {
+          "fence": 588,
+          "summary_capture": "phone-ui-20261121T101726Z",
+          "ibs": 16,
+          "words": 135046,
+          "width_table_complete": true,
+          "upload_rows_1125": 1397,
+          "buffer_rows_16384": 2504,
+          "epoch": 0,
+          "completion_capture": "phone-ui-20261121T101726Z",
+          "gpu_us": 74385,
+          "queue_us": 4
+        }
+      ],
+      "full_top_level_without_unique_timing": []
+    },
+    "slow_sample_count": 59,
+    "slow_samples": [
+      {
+        "fence": 527,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 12821,
+        "gpu_us": 95000,
+        "ibs": 16,
+        "words": 64742
+      },
+      {
+        "fence": 588,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 4,
+        "gpu_us": 74385,
+        "ibs": 16,
+        "words": 135046
+      },
+      {
+        "fence": 396,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 72708,
+        "ibs": 16,
+        "words": 68026
+      },
+      {
+        "fence": 540,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 27738,
+        "gpu_us": 71671,
+        "ibs": 16,
+        "words": 64006
+      },
+      {
+        "fence": 457,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 5,
+        "gpu_us": 68309,
+        "ibs": 16,
+        "words": 61688
+      },
+      {
+        "fence": 536,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 4,
+        "gpu_us": 68209,
+        "ibs": 5,
+        "words": 59119
+      },
+      {
+        "fence": 461,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 5,
+        "gpu_us": 66158,
+        "ibs": 16,
+        "words": 61534
+      },
+      {
+        "fence": 478,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 4,
+        "gpu_us": 64165,
+        "ibs": 16,
+        "words": 61688
+      },
+      {
+        "fence": 406,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 61432,
+        "ibs": 7,
+        "words": 54870
+      },
+      {
+        "fence": 402,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 11738,
+        "gpu_us": 55120,
+        "ibs": 16,
+        "words": 52171
+      },
+      {
+        "fence": 362,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 7,
+        "gpu_us": 46360,
+        "ibs": 4,
+        "words": 52317
+      },
+      {
+        "fence": 523,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 7,
+        "gpu_us": 44323,
+        "ibs": 1,
+        "words": 129624
+      },
+      {
+        "fence": 380,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 7,
+        "gpu_us": 42392,
+        "ibs": 1,
+        "words": 129624
+      },
+      {
+        "fence": 538,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 7,
+        "gpu_us": 33092,
+        "ibs": 1,
+        "words": 104478
+      },
+      {
+        "fence": 551,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 7,
+        "gpu_us": 33074,
+        "ibs": 1,
+        "words": 65535
+      }
+    ],
+    "longest_gpu258_us": 95000,
+    "longest_5s_us": 102202,
+    "reset_lines": [],
+    "gpu340_lines": [
+      "GPU340: unused rows=1905 bytes=4500 pitch=4544 result=active-raw-bgr"
+    ],
+    "gpu329_lines": [],
+    "gpu338_b1_lines": [
+      "GPU338 B1 1/3 regions=2 elem=1 large=2 short=0 rect=0",
+      "GPU338 B1 2/3 rej=2 full=322 max=4221332 si=2 di=0 unk=0",
+      "GPU338 B1 3/3 h=0 ov=0 ua=0 diff=0 sp=0 ro=0 rng=0"
+    ],
+    "gpu338_u1_lines": [
+      "GPU338 U1 1/3 reg=1 lay=1 multi=0 rows=699 rect=0 r3d=0 one=0",
+      "GPU338 U1 2/3 base=1 pitch=0 src_imp=1 dst_imp=0 unknown=0 handle=0",
+      "GPU338 U1 3/3 pipe=315 vk=1000470001 mixed=0 blk=1/0/0/0/0/0"
+    ],
+    "gpu336_lines": [],
+    "activity": {
+      "unlock": [
+        "5s: 15 submits (0 missed), GPU busy 48 ms (0%), longest 7811 us, mean 3231 us; backboardd 10/43ms present 5/4ms"
+      ],
+      "entry": [
+        "5s: 51 submits (0 missed), GPU busy 77 ms (1%), longest 9203 us, mean 1516 us; backboardd 28/56ms present 23/21ms",
+        "5s: 250 submits (0 missed), GPU busy 297 ms (4%), longest 8952 us, mean 1190 us; backboardd 130/183ms present 118/114ms MobileSafari 1/0ms com.apple.WebKit 1/0ms"
+      ],
+      "exit": [
+        "5s: 147 submits (0 missed), GPU busy 1115 ms (21%), longest 72708 us, mean 7587 us; com.apple.WebKit 60/549ms backboardd 54/533ms present 33/31ms",
+        "CPU317 valid=1 host0=2123645277 host1=2143219619 ms=1019.5 cpus=8 idle=311 user=366 sys=120 nice=0 busy_pct=60.98"
+      ],
+      "reentry": [
+        "5s: 2 submits (0 missed), GPU busy 66 ms (0%), longest 64165 us, mean 33033 us; backboardd 2/66ms",
+        "5s: 198 submits (0 missed), GPU busy 2564 ms (46%), longest 102202 us, mean 12953 us; backboardd 91/1975ms present 57/53ms com.apple.WebKit 50/536ms",
+        "5s: 90 submits (0 missed), GPU busy 1463 ms (29%), longest 32338 us, mean 16258 us; backboardd 45/1421ms present 45/41ms"
+      ]
+    },
+    "limits": "Host input ACKs. Physical FPS and wall time per copy remain unmeasured without screen snapshot inspection."
+  },
+  "utilization": {
+    "cpu": [
+      {
+        "host0": 2123645277,
+        "host1": 2143219619,
+        "cores": 8,
+        "busy_pct": 60.98,
+        "containing_gpu_window": 7
+      }
+    ],
+    "gpu": [
+      {
+        "host0": 900337894,
+        "host1": 1081556160,
+        "window_ms": 9438.451354,
+        "completed": 7,
+        "missed": 0,
+        "untimed": 2,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.001
+      },
+      {
+        "host0": 1081556160,
+        "host1": 1182778732,
+        "window_ms": 5272.008958,
+        "completed": 6,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.182
+      },
+      {
+        "host0": 1182778732,
+        "host1": 1283116933,
+        "window_ms": 5225.947968,
+        "completed": 1,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.011
+      },
+      {
+        "host0": 1283116933,
+        "host1": 1737632886,
+        "window_ms": 23672.705885,
+        "completed": 15,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.205
+      },
+      {
+        "host0": 1737632886,
+        "host1": 1853553162,
+        "window_ms": 6037.514375,
+        "completed": 51,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 1.281
+      },
+      {
+        "host0": 1853553162,
+        "host1": 1972486235,
+        "window_ms": 6194.430885,
+        "completed": 250,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.803
+      },
+      {
+        "host0": 1972486235,
+        "host1": 2072833764,
+        "window_ms": 5226.433802,
+        "completed": 147,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 21.342
+      },
+      {
+        "host0": 2072833764,
+        "host1": 2204442862,
+        "window_ms": 6854.64052,
+        "completed": 2,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.964
+      },
+      {
+        "host0": 2204442862,
+        "host1": 2309724396,
+        "window_ms": 5483.413229,
+        "completed": 198,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 46.775
+      },
+      {
+        "host0": 2309724396,
+        "host1": 2405742439,
+        "window_ms": 5000.939739,
+        "completed": 90,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 29.26
+      }
+    ],
+    "process_rankings": [
+      "CPU323 listed=240 first=239 paired=239 err=0 cores=vmd/1.013,symptomsd/0.960,coreduetd/0.940"
+    ],
+    "copy_sources": [],
+    "gpu340_active_raw_bgr_observed": true,
+    "interleave_record_observed": false,
+    "current_capture_files": [
+      "local-device/ios16-firstboot-20261121T101533Z/xnu-usb-console.bin",
+      "local-device/phone-ui-20261121T101705Z/console.bin",
+      "local-device/phone-ui-20261121T101708Z/console.bin",
+      "local-device/phone-ui-20261121T101717Z/console.bin",
+      "local-device/phone-ui-20261121T101726Z/console.bin"
+    ]
+  },
+  "power_and_recovery": {
+    "pre_flash_bootloader": {
+      "battery_voltage_mv": 3710,
+      "battery_soc_ok": "yes"
+    },
+    "post_trial_reboot": "local-device/ios16-confirmed-reboot-20261121T101751Z",
+    "post_trial_bootloader": {
+      "battery_voltage_mv": 3687,
+      "battery_soc_ok": "yes"
+    },
+    "reboot_recovery_result": "fastboot reboot recovery booted iOS (boot partition) instead of TWRP; captured local-device/ios16-firstboot-20261121T101932Z then parked cleanly in fastboot via local-device/ios16-confirmed-reboot-20261121T102006Z without touching boot/recovery partitions.",
+    "final_device_mode": "fastboot",
+    "final_bootloader": {
+      "battery_voltage_mv": 3683,
+      "battery_soc_ok": "yes"
+    }
+  }
+}

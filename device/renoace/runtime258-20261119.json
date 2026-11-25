@@ -1,0 +1,52 @@
+{
+  "attempt": 258,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native258-from256-linux-20261119/boot-sweet.img",
+  "boot_sha256": "60d69524f46119dc8f65f94400635d4ea561d62e5d2fd0f54bbc4b8174b39db1",
+  "kernel_sha256": "8135c24568a21b93c061f8f916904f793f16ac7249368fd2df5c8f8d97cfe46a",
+  "previous_runtime": "device/renoace/runtime256-20261119.json",
+  "rollback_image": "out/community-pclm10/ios16-native256-from255-linux-20261119/boot-sweet.img",
+  "rollback_sha256": "5004ca89f4bcf0f100367f97d24a617d31fa86df46390ee4b0f3502909b7b052",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-258-20261119T104627Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261119T104630Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "gpu": {
+    "scene_captures": {
+      "home": "local-device/phone-ui-20261119T104916Z",
+      "safari_dock_tap": "local-device/phone-ui-20261119T104921Z",
+      "exit_gesture": "local-device/phone-ui-20261119T104927Z"
+    },
+    "safari_and_webkit_process_launches_in_home_capture": true,
+    "injected_dock_tap_and_exit_gesture_observed": true,
+    "visual_transition_verified": false,
+    "webkit_longest_logged_after_dock_tap": {
+      "fence": 639,
+      "kind": 3,
+      "ahead": 3,
+      "ibs": 16,
+      "dwords": 737972,
+      "queue_valid": 1,
+      "queue_us": 82302,
+      "gpu_us": 274837,
+      "host": 3368283773
+    },
+    "present_longest_logged_queue_after_dock_tap": {
+      "fence": 648,
+      "kind": 1,
+      "ahead": 9,
+      "ibs": 1,
+      "dwords": 173,
+      "queue_valid": 1,
+      "queue_us": 782703,
+      "gpu_us": 958,
+      "host": 3368285819
+    },
+    "exit_reproduced_long_fence_logged": false,
+    "per_kind_boot_log_cap": 24,
+    "packet_mix_attribution_verified": false,
+    "panel_fps_verified": false
+  }
+}

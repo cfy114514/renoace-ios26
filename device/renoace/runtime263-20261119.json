@@ -1,0 +1,95 @@
+{
+  "attempt": 263,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native263-from262-linux-20261119/boot-sweet.img",
+  "boot_sha256": "d64633f10421b7abdf5c3e82b2fb16fd73fe6389cda3fdf6c2655a4c85d013da",
+  "kernel_sha256": "3c5d37fed11895ef66ce9dfa1ca1286e9c457dc37755338a597bfb4598e6aacd",
+  "previous_runtime": "device/renoace/runtime262-20261119.json",
+  "rollback_image": "out/community-pclm10/ios16-native262-from261-linux-20261119/boot-sweet.img",
+  "rollback_sha256": "217e52f6ecc7fd14873b3e88346fe8e2cd8ea27c6aa66717353f98496839c3ca",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-263-20261119T113358Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261119T113400Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "gpu": {
+    "scene_captures": {
+      "home": "local-device/phone-ui-20261119T113532Z",
+      "entry": "local-device/phone-ui-20261119T113537Z",
+      "exit": "local-device/phone-ui-20261119T113543Z"
+    },
+    "ui_effect_visually_verified": false,
+    "timestamped_scene_records": {
+      "home": {
+        "timestamped_records": 0,
+        "display_waits": []
+      },
+      "entry": {
+        "timestamped_records": 2,
+        "display_waits": [
+          {
+            "epoch": 0,
+            "fence": 681,
+            "queue_us": 22167,
+            "display_gpu_us": 971,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          }
+        ]
+      },
+      "exit": {
+        "timestamped_records": 39,
+        "display_waits": [
+          {
+            "epoch": 0,
+            "fence": 809,
+            "queue_us": 99997,
+            "display_gpu_us": 952,
+            "webkit_observed_overlap_us": 61515,
+            "webkit_fences": [
+              803
+            ]
+          },
+          {
+            "epoch": 0,
+            "fence": 831,
+            "queue_us": 51329,
+            "display_gpu_us": 988,
+            "webkit_observed_overlap_us": 33743,
+            "webkit_fences": [
+              827
+            ]
+          }
+        ]
+      }
+    },
+    "logged_completed_webkit_fences": 24,
+    "longest_completed_logged_webkit_us": 99738,
+    "longest_completed_logged_webkit_fence": 795,
+    "max_logged_webkit_queue_us": 1816,
+    "logged_oldest_outstanding_at_resets": [
+      {
+        "epoch": 0,
+        "oldest": 841,
+        "tracked": 1,
+        "kind": 3,
+        "ibs": 4,
+        "dwords": 245757
+      },
+      {
+        "epoch": 1,
+        "oldest": 847,
+        "tracked": 1,
+        "kind": 3,
+        "ibs": 4,
+        "dwords": 51972
+      }
+    ],
+    "successful_soft_resets": 2,
+    "webkit_completion_resumed": true,
+    "hang_cause_established": false,
+    "matched_workload_before_after": false,
+    "panel_fps_verified": false
+  }
+}

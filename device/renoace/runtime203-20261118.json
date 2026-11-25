@@ -1,0 +1,49 @@
+{
+  "attempt": 203,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native203-from198-linux-20261118/boot-sweet.img",
+  "boot_sha256": "3f62b09a3cbf355ca5c4b5c3be0083b0e0b1906e89c3e9bfce4f8ccfdd5faf52",
+  "kernel_sha256": "554ab3cb5478e1fe8524bdb6f71d54eb9721ae03b91154d28168b2706c0bb4a8",
+  "metal_sha256": "65b790b4c65e7738fd463c06dd8ace6860179d0f45c6d1571e856b9452d5acc1",
+  "previous_runtime": "device/renoace/runtime198-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback198-from-native203-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "76c865c3373a3201f3e929fa36b9495ef580ee48aac4ce1a3196707bb066ae58",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-203-20261118T131201Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T131203Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "desktop_snapshot": "local-device/phone-ui-20261118T131512Z/phone.png",
+  "desktop_adreno_device_opened": true,
+  "gpu_build": "out/community-pclm10/gpu-surface200/build.json",
+  "gpu_performance_improvement_verified": false,
+  "fresh_internet": {
+    "capture": "local-device/phone-ui-20261118T131512Z/console.bin",
+    "https_http_status": 200,
+    "bing_http_status": 200,
+    "bing_bytes": 124670
+  },
+  "wifi_autojoin_after_off_on_evidence": "device/renoace/runtime198-20261118.json",
+  "bluetooth": {
+    "metadata_successful_commands": [
+      "0c03", "1001", "1002", "1009", "1003", "1004", "2003",
+      "0c01", "2001", "2002", "1005", "0c33", "0c31"
+    ],
+    "first_daemon_exit_status": 1,
+    "first_daemon_exit_signal": 0,
+    "first_daemon_has_os_reason": false,
+    "exit_before_pre_disconnect": true,
+    "owner_error_after_disconnect": 54,
+    "scan_and_pairing_verified": false
+  },
+  "warm_vm_sample": {
+    "capture": "local-device/phone-ui-20261118T131512Z/console.bin",
+    "total_bytes": 6859784192,
+    "page_bytes": 16384,
+    "free_pages": 239762,
+    "wired_pages": 45046,
+    "compressor_pages": 0
+  },
+  "physical_charging_soc_temperature_verified": false
+}

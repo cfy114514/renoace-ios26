@@ -1,0 +1,307 @@
+{
+  "attempt": 415,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime412-20261123.json",
+  "runtime_record": "device/renoace/runtime415-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native415/runtime415-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native415/candidate-415-from-412/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native415/rollback-412-from-415/boot-sweet.img",
+  "boot_sha256": "d0d35e92cd6d95f4208583f6c415f90abdc698233b3a8425048b3112d993fe4c",
+  "source_boot_sha256": "0d1425483099d75bfe41039212ff638c27ff809899d4ca260748b36008a068df",
+  "kernel_sha256": "59acae668bbd8dbc0d80f82a918256487b641874eed8938b3e4fee58519171a7",
+  "rollback_kernel_sha256": "bc651f6277a0ee6c6ec468cd7e5ecafc4e17aa7daa52473bbd6d3f8e52b7d673",
+  "rollback_sha256": "0d1425483099d75bfe41039212ff638c27ff809899d4ca260748b36008a068df",
+  "flash_record": "local-device/ios16-native-415-20261123T060427Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "package_validation": "out/community-pclm10/combined-native415/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": true,
+  "final_device_mode": "recovery",
+  "recovery_mode_verified": true,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261123T060429Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "metal_sha256": "409e30ad85ebd6f47579b7b8578a19194aa51b55237789f89b6ab71f12da10b0",
+  "turnip_sha256": "185454bde1264655afc6ecd9cedce8fcdf9278ad523c6061a444a7f0908ca0bf",
+  "metal_seal_sha256": "5d23c5e12eb473ca7def3928d72a194ebd2fc869a51496ee9af9f7224e43d4ec",
+  "btctl_sha256": "c595ca3490c74e110b4e9a427b350cf6e0a5d7732e0269a397769a643b8cd204",
+  "wland_sha256": "f2d318abec224b49f317f268e12d7bea89a80a9371af3991f5a3196a13e69cfb",
+  "launchd_cache_sha256": "e8272c66953838ef4c82cbb8effb7523d2ebbd49e918c5a92cfbd37f91a83a83",
+  "autojoin_status56_sha256": "c12dcc35eca4b25b270577b287f0c8c1494f8129d81862adbb40212209cf5f18",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "pre_flash_recovery_record": null,
+  "pre_flash_twrp_log": null,
+  "recovery_record": "local-device/ios16-confirmed-recovery-20261123T061020Z/result.json",
+  "post_trial_live_ios_log": null,
+  "post_trial_live_ios_record": null,
+  "kernel_build": "out/community-pclm10/combined-kernel415/build.json",
+  "charging415": {
+    "capture": "local-device/ios16-lock415-20261123T060552Z",
+    "standby": {
+      "capture": "local-device/ios16-lock415-20261123T060552Z",
+      "queued": true,
+      "standby_offset": 367987,
+      "exit_during_measurement": true,
+      "complete_windows": [
+        {
+          "elapsed_ms": 56326,
+          "external": 12,
+          "valid": 12,
+          "positive": 11,
+          "zero": 0,
+          "negative": 1,
+          "sum_min_max_mean_ma": [
+            338,
+            -2,
+            42,
+            28
+          ],
+          "soc_at_poll": "100@12",
+          "temp_cc_at_poll": "2990@12"
+        }
+      ],
+      "observed_off_states": [
+        [
+          0,
+          257,
+          0
+        ]
+      ],
+      "first_window_excluded": true,
+      "long_term_capacity_gain_verified": false,
+      "wifi_radio_samples_state_tx_done_tx_failed_rx": [
+        [
+          5,
+          830,
+          0,
+          1188
+        ],
+        [
+          5,
+          862,
+          1,
+          1541
+        ],
+        [
+          5,
+          877,
+          1,
+          1871
+        ]
+      ],
+      "wifi_both_counters_advanced_while_associated": true,
+      "cpu_busy_percent_samples": [
+        18.02
+      ],
+      "gpu_service_busy_percent_samples": []
+    },
+    "capacity": {
+      "capture": "local-device\\ios16-lock415-20261123T060552Z\\console.bin",
+      "readings": [
+        {
+          "line": 1050,
+          "epoch": 6,
+          "standby": false,
+          "gate": 1,
+          "gauge": 1,
+          "err": "0",
+          "status_rm_fcc": [
+            4,
+            4
+          ],
+          "word_rm_fcc": [
+            1518,
+            1518
+          ],
+          "rm_mAh": 3036,
+          "fcc_mAh": 3036,
+          "meter": {
+            "line": 1049,
+            "elapsed_ms": 56241,
+            "power": "external",
+            "external": 12,
+            "absent": 0,
+            "unknown": 0,
+            "current_valid": 12
+          }
+        },
+        {
+          "line": 3046,
+          "epoch": 13,
+          "standby": true,
+          "gate": 1,
+          "gauge": 1,
+          "err": "0",
+          "status_rm_fcc": [
+            4,
+            4
+          ],
+          "word_rm_fcc": [
+            1520,
+            1520
+          ],
+          "rm_mAh": 3040,
+          "fcc_mAh": 3040,
+          "meter": {
+            "line": 3045,
+            "elapsed_ms": 56764,
+            "power": "external",
+            "external": 12,
+            "absent": 0,
+            "unknown": 0,
+            "current_valid": 11
+          }
+        },
+        {
+          "line": 3334,
+          "epoch": 13,
+          "standby": true,
+          "gate": 1,
+          "gauge": 1,
+          "err": "0",
+          "status_rm_fcc": [
+            4,
+            4
+          ],
+          "word_rm_fcc": [
+            1520,
+            1520
+          ],
+          "rm_mAh": 3040,
+          "fcc_mAh": 3040,
+          "meter": {
+            "line": 3333,
+            "elapsed_ms": 56326,
+            "power": "external",
+            "external": 12,
+            "absent": 0,
+            "unknown": 0,
+            "current_valid": 12
+          }
+        },
+        {
+          "line": 3981,
+          "epoch": 21,
+          "standby": false,
+          "gate": 1,
+          "gauge": 1,
+          "err": "0",
+          "status_rm_fcc": [
+            4,
+            4
+          ],
+          "word_rm_fcc": [
+            1520,
+            1520
+          ],
+          "rm_mAh": 3040,
+          "fcc_mAh": 3040,
+          "meter": {
+            "line": 3980,
+            "elapsed_ms": 55815,
+            "power": "external",
+            "external": 12,
+            "absent": 0,
+            "unknown": 0,
+            "current_valid": 12
+          }
+        }
+      ],
+      "standby_intervals": [],
+      "boundaries": [
+        [
+          2811,
+          "SWEET FB: display off"
+        ],
+        [
+          3025,
+          "SWEET STANDBY371: enter"
+        ],
+        [
+          3634,
+          "SWEET STANDBY371: exit"
+        ],
+        [
+          3636,
+          "SWEET FB: display on"
+        ]
+      ],
+      "incomplete_CAP_lines": [],
+      "timing": "Duration bounds use bracketing radio stats in console order; buffering adds uncertainty. METER elapsed_ms covers polls 1 to 12 only. Empty intervals mean insufficient evidence."
+    },
+    "atomic_transport_failure_reports": [
+      {
+        "line": 3032,
+        "detail": "0x22c31",
+        "byte_role": 1
+      }
+    ],
+    "startup_failure_reports": [
+      {
+        "line": 1467,
+        "detail": "0x22c31",
+        "byte_role": 1
+      }
+    ],
+    "mp2650_nonzero_fault_reports": 0,
+    "watchdog_report": false,
+    "physical_power_key_driver_reports": [
+      3632
+    ]
+  },
+  "power_properties415": {
+    "capture": "local-device/ios16-lock415-20261123T060552Z/console.bin",
+    "exact_registry_readbacks": [
+      {
+        "line": 130,
+        "message": "USBPATH411 usb=16 path=82 apsd=17 result=1 cmd=0/1 aicl=0/1"
+      },
+      {
+        "line": 1051,
+        "message": "PMREG414 IsCharging=1 ExternalChargeCapable=1"
+      },
+      {
+        "line": 3047,
+        "message": "PMREG414 IsCharging=1 ExternalChargeCapable=1"
+      },
+      {
+        "line": 3335,
+        "message": "PMREG414 IsCharging=1 ExternalChargeCapable=1"
+      },
+      {
+        "line": 3982,
+        "message": "PMREG414 IsCharging=0 ExternalChargeCapable=0"
+      }
+    ],
+    "wifi_firmware_complete": true,
+    "wifi_association_and_traffic_observed": true
+  },
+  "recovery_power_record": "local-device/recovery-power-20261123T061100Z.jsonl",
+  "post_recovery_usb": {
+    "record": "local-device/recovery-power-20261123T061100Z.jsonl",
+    "readings": [
+      {
+        "at": "2026-11-23T06:11:04.219802+00:00",
+        "usb.online": "1",
+        "battery.current_now": "-3",
+        "battery.batt_rm": "3040",
+        "battery.batt_fcc": "3040",
+        "battery.status": "Charging",
+        "battery.temp": "308"
+      },
+      {
+        "at": "2026-11-23T06:11:22.650379+00:00",
+        "usb.online": "1",
+        "battery.current_now": "-63",
+        "battery.batt_rm": "3040",
+        "battery.batt_fcc": "3040",
+        "battery.status": "Charging",
+        "battery.temp": "308"
+      }
+    ]
+  }
+}

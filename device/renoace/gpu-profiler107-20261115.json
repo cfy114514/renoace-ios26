@@ -1,0 +1,26 @@
+{
+  "attempt": 107,
+  "creation_record": true,
+  "flashed": false,
+  "boot_image": "out/community-pclm10/ios16-diagnostics107-from103-linux-20261115/boot-sweet.img",
+  "boot_sha256": "7d209cdb744caf53d7c6f16ca6a53fbdbe5c8d346c55ef635e75b37fa3280a67",
+  "source_boot_sha256": "ae924d89298995165d4c38d25103d92b4ebae76a123a012439b428b4b952e000",
+  "kernel_sha256": "368e22e4c963e56c43a25eee23044d785f764bf6fcb699f01cf4a5bea45a8c4e",
+  "changed_bootfiles": [
+    "bootfile,gpu-profiler95"
+  ],
+  "profiler_sha256": "a9c888a25266dcd5794e337a8ac41784da341d7340abe970797b6a7cd6c75818",
+  "rollback_image": "out/community-pclm10/ios16-rollback-103-from-diagnostics107-linux-20261115/boot-sweet.img",
+  "rollback_sha256": "523cc06f933412ddfa1dbce3f20c67b2b09cd226c83f816de29cbf17132b23c0",
+  "pure_validation_passed": true,
+  "validation_device_subprocesses_forbidden": true,
+  "kernel_gpu_radio_bootargs_jobs_cache_query100_unchanged": true,
+  "profiler_initial_wait_seconds": 70,
+  "profiler_schema": 2,
+  "profiler_runtime_verified": false,
+  "performance_improvement_verified": false,
+  "rollback_runtime_verified": false,
+  "actual_panel_fps_verified": false,
+  "native_autojoin_fixed": false,
+  "bluetooth_operational_verified": false
+}

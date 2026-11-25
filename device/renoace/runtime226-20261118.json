@@ -1,0 +1,28 @@
+{
+  "attempt": 226,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native226-from221-linux-20261118/boot-sweet.img",
+  "boot_sha256": "a95ba00b48949aee40c1437efb4e1e0fe6f85cfccfcbccdf4bf7db4179e314b0",
+  "kernel_sha256": "4654a5c308f1746ccee995d49b32b472d6a3e96f49e1c7c10824ba2ae0ca1911",
+  "flash_record": "local-device/ios16-native-226-20261118T141441Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T141444Z",
+  "expected_gpu_pool_mib": 640,
+  "reported_system_memory_bytes": 6769606656,
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "backboardd_opened_gpu": false,
+  "backboardd_error": "OutOfMemory(Device)",
+  "gpu_initialization_failure_cause_verified": false,
+  "rollback": {
+    "boot_image": "out/community-pclm10/ios16-rollback221-from-native226-linux-20261118/boot-sweet.img",
+    "boot_sha256": "0fd73e8bdd8e75cbade1b8b3f4d4f6f3614a143bd579774947e3ea95eebb76e2",
+    "restores_runtime": "device/renoace/runtime221-20261118.json",
+    "flash_record": "local-device/ios16-rollback-221-20261118T141705Z/result.json",
+    "observer": "local-device/ios16-firstboot-20261118T141708Z",
+    "installer_files": 28,
+    "observation_elapsed_seconds": 20.1,
+    "panic_marker_observed": false,
+    "backboardd_opened_adreno640": true
+  }
+}

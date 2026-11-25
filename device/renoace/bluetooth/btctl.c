@@ -4,6 +4,7 @@
 #include <time.h>
 #include "pmem.h"
 #include "btuart.h"
+#include "btinit.h"
 
 static long long milliseconds(void)
 {
@@ -57,17 +58,29 @@ static int version(struct bt_uart *uart)
 
 int main(int argc, char **argv)
 {
-    if (argc != 2 || strcmp(argv[1], "probe")) {
-        fprintf(stderr, "usage: btctl probe (PCLM10 only; sweetpmem=1, root)\n");
+    if (argc != 2 || (strcmp(argv[1], "probe") && strcmp(argv[1], "initialize"))) {
+        fprintf(stderr, "usage: btctl probe|initialize (PCLM10 only; sweetpmem=1, root, own firmware for initialize)\n");
         return 2;
     }
+    fprintf(stderr, "PCLM10 Bluetooth: opening physical-memory interface\n");
     pm_init();
     struct bt_uart uart;
     int rc = bt_uart_open(&uart);
-    if (!rc) rc = bt_uart_power_on(&uart);
-    if (!rc) rc = version(&uart);
+    if (!rc) {
+        fprintf(stderr, "PCLM10 Bluetooth: powering controller\n");
+        rc = bt_uart_power_on(&uart);
+    }
+    if (!rc) {
+        if (!strcmp(argv[1], "initialize")) {
+            fprintf(stderr, "PCLM10 Bluetooth: initializing WCN3990 firmware\n");
+            rc = bt_initialize(&uart);
+        } else {
+            fprintf(stderr, "PCLM10 Bluetooth: requesting HCI version\n");
+            rc = version(&uart);
+        }
+    }
     int close_rc = bt_uart_close(&uart);
     if (!rc) rc = close_rc;
-    if (rc) fprintf(stderr, "PCLM10 Bluetooth probe failed: %s (%d)\n", strerror(-rc), rc);
+    if (rc) fprintf(stderr, "PCLM10 Bluetooth %s failed: %s (%d)\n", argv[1], strerror(-rc), rc);
     return rc ? 1 : 0;
 }

@@ -1,0 +1,125 @@
+{
+  "attempt": 450,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime448-20261123.json",
+  "runtime_record": "device/renoace/runtime450-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native450/runtime450-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native450/candidate-450-from-448/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native450/rollback-448-from-450/boot-sweet.img",
+  "boot_sha256": "a972c57bcb94ebb4154b7d4fb02ef34ca2ef680f258cc73139eb653459cc2527",
+  "source_boot_sha256": "98da2a453e912b40245448ebed5346676231279f278d9b4f405de4be6e158a0f",
+  "kernel_sha256": "120a45d4ba5950f093d99ad46b59cfdec9ec3ae7bdc29cf1763c9ec44b14f162",
+  "rollback_kernel_sha256": "120a45d4ba5950f093d99ad46b59cfdec9ec3ae7bdc29cf1763c9ec44b14f162",
+  "rollback_sha256": "8566f705daf7f27fac1538ad0bd9a400b21f8729dd16f249a8d936fcfd64b278",
+  "flash_record": "local-device/ios16-native-450-20261123T083430Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [
+    "bootfile,wland"
+  ],
+  "package_validation": "out/community-pclm10/combined-native450/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "live-ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261123T083433Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 65.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "metal_sha256": "409e30ad85ebd6f47579b7b8578a19194aa51b55237789f89b6ab71f12da10b0",
+  "turnip_sha256": "185454bde1264655afc6ecd9cedce8fcdf9278ad523c6061a444a7f0908ca0bf",
+  "metal_seal_sha256": "5d23c5e12eb473ca7def3928d72a194ebd2fc869a51496ee9af9f7224e43d4ec",
+  "btctl_sha256": "714d321c90120b1998ea56e593680efab846c7e8cc1aa946759393c078780d21",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "c12dcc35eca4b25b270577b287f0c8c1494f8129d81862adbb40212209cf5f18",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "pre_flash_recovery_record": null,
+  "pre_flash_twrp_log": null,
+  "recovery_record": null,
+  "post_trial_live_ios_log": null,
+  "post_trial_live_ios_record": null,
+  "kernel_build": "out/community-pclm10/combined-kernel444/build.json",
+  "trial450": {
+    "startup_observer": "local-device/ios16-firstboot-20261123T083433Z",
+    "early_lock_host_result": {
+      "attempted": true,
+      "acknowledged": true,
+      "console_offset": 137682,
+      "startup_elapsed_seconds": 79.92
+    },
+    "lock_markers": [
+      {
+        "line": 2141,
+        "record": "SWEET HID: key 0x30 down (1 clients)"
+      },
+      {
+        "line": 2142,
+        "record": "SWEET HID: key 0x30 up (1 clients)"
+      },
+      {
+        "line": 2160,
+        "record": "SWEET CPUBOOT424: load_policy=1 display_off=1"
+      },
+      {
+        "line": 2336,
+        "record": "SWEET STANDBY371: enter (bl_saved=1)"
+      }
+    ],
+    "early_lock_verified": true,
+    "locked_console": "local-device/ios16-scene-capture-20261123T083702Z/console.bin",
+    "locked_firmware_and_association": [
+      {
+        "line": 76,
+        "record": "|wland| [  1427] tftp: server_check427 data_block slot=0 port=32 value=1"
+      },
+      {
+        "line": 338,
+        "record": "|wland| tftp: read done (3975 blocks; intents: done 0 reuse 4162 requested 0, 6 ms waiting)"
+      },
+      {
+        "line": 900,
+        "record": "|wland| PCLM10 WIFI STATE: first association net-status spawn error=0; DHCP may still be pending"
+      },
+      {
+        "line": 1232,
+        "record": "|wland| wland: quiet connected poll 2 ms"
+      },
+      {
+        "line": 1475,
+        "record": "|wland| [ 61709] radio: stats: state 5, tx 712 sent 712 done 1 failed, rx 864 to the IP side, htt msdus 867, ce tx full 0/0/0"
+      }
+    ],
+    "awake_console": "local-device/phone-ui-20261123T083816Z/console.bin",
+    "awake_transition": [
+      {
+        "line": 10,
+        "record": "SWEET STANDBY371: exit (bl=1)"
+      }
+    ],
+    "awake_associated": [
+      {
+        "line": 107,
+        "record": "|wland| [ 91814] radio: stats: state 5, tx 733 sent 733 done 2 failed, rx 1179 to the IP side, htt msdus 1182, ce tx full 0/0/0"
+      },
+      {
+        "line": 269,
+        "record": "|wland| [121885] radio: stats: state 5, tx 750 sent 750 done 4 failed, rx 1554 to the IP side, htt msdus 1557, ce tx full 0/0/0"
+      }
+    ],
+    "awake_transition_current": [
+      {
+        "line": 274,
+        "record": "PCLM10 METER376 polls=12 elapsed_ms=55621 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=0/0/12 raw_ma_sum/min/max/avg=-2701/-438/-8/-225 soc=100@12 temp_cc=3250@12"
+      }
+    ],
+    "awake_cpu_owners": [
+      {
+        "line": 352,
+        "record": "|autojoin-status56| CPU323 listed=260 first=259 paired=259 err=0 cores=aggregated/1.023,coreduetd/0.863,backboardd/0.440"
+      }
+    ],
+    "net_charging_with_wifi_verified": false
+  }
+}

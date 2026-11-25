@@ -97,7 +97,7 @@
         "size": "0xc0000000"
       }
     ],
-    "note": "Bank extents include reserved regions; do not use as allocator free ranges.",
+    "note": "Bank extents include reserved regions. Reservations include the FDT header map and transient boot allocations; reclaim only after proving the loader handoff.",
     "reservations": [
       {
         "node": "/reserved-memory/hyp_mem",
@@ -294,6 +294,26 @@
           {
             "address": "0xb8200000",
             "size": "0x100000"
+          }
+        ]
+      },
+      {
+        "node": "<fdt-reserve-map:0>",
+        "source": "live FDT header; may include transient boot allocations",
+        "ranges": [
+          {
+            "address": "0xac070000",
+            "size": "0x130000"
+          }
+        ]
+      },
+      {
+        "node": "<fdt-reserve-map:1>",
+        "source": "live FDT header; may include transient boot allocations",
+        "ranges": [
+          {
+            "address": "0x180004000",
+            "size": "0x10000000"
           }
         ]
       }

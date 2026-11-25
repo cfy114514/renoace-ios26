@@ -1,0 +1,248 @@
+{
+  "sha256": "8b7c0a0bea51544db82269d7f2775ab7996b8740927283428c4753e032df3a8f",
+  "uuid": "AA9424E8-0648-34E2-B3CF-E6C793B9D471",
+  "cpu": 16777228,
+  "subtype": "0x0",
+  "strings": {
+    "com.apple.uart.sk.bluetooth": [
+      "0x1006d346a"
+    ],
+    "transport-encoding": [
+      "0x1006e76ca"
+    ],
+    "transport-speed": [
+      "0x1006e7681"
+    ],
+    "THIRD_PARTY_DONGLE": [
+      "0x10071e214"
+    ],
+    "Invalid chipset %d": [
+      "0x1006fde79"
+    ],
+    "RunBuiltinScript": [
+      "0x10071b3f7"
+    ],
+    "com.apple.BlueTool": [
+      "0x10071b3d3"
+    ],
+    "initCmdReadLeLocalSupportedFeaturesCB": [
+      "0x1006edbc0"
+    ],
+    "BCM_4357": [
+      "0x10071e2bf"
+    ],
+    "SupportsMultipleAdvertising": [
+      "0x10071af19",
+      "0x10072fa13"
+    ],
+    "initCoreStack": [],
+    "initCmdReadSupportedCommandsCB": [
+      "0x1006ed9c7"
+    ],
+    "initCmdReadLeAllLocalSupportedFeaturesCB": [],
+    "initCmdReadLocalFeaturesCB": [
+      "0x1006edab7"
+    ],
+    "OI_HCICMD_WriteDefaultErroneousDataReporting": [
+      "0x1006ee081"
+    ]
+  },
+  "references": [
+    {
+      "at": "0x100066cac",
+      "target": "0x1006d346a",
+      "terms": [
+        "com.apple.uart.sk.bluetooth"
+      ],
+      "function": [
+        "0x100066bdc",
+        "0x1000674d0"
+      ]
+    },
+    {
+      "at": "0x100066e40",
+      "target": "0x1006d346a",
+      "terms": [
+        "com.apple.uart.sk.bluetooth"
+      ],
+      "function": [
+        "0x100066bdc",
+        "0x1000674d0"
+      ]
+    },
+    {
+      "at": "0x1000e755c",
+      "target": "0x10081e010",
+      "terms": [
+        "transport-speed"
+      ],
+      "function": [
+        "0x1000e74e4",
+        "0x1000e75c8"
+      ]
+    },
+    {
+      "at": "0x1000e76d4",
+      "target": "0x10081e030",
+      "terms": [
+        "transport-encoding"
+      ],
+      "function": [
+        "0x1000e7684",
+        "0x1000e774c"
+      ]
+    },
+    {
+      "at": "0x10010bb88",
+      "target": "0x1006ee081",
+      "terms": [
+        "OI_HCICMD_WriteDefaultErroneousDataReporting"
+      ],
+      "function": [
+        "0x10010bb44",
+        "0x10010bbd8"
+      ]
+    },
+    {
+      "at": "0x10010bd38",
+      "target": "0x1006ed9c7",
+      "terms": [
+        "initCmdReadSupportedCommandsCB"
+      ],
+      "function": [
+        "0x10010bd34",
+        "0x10010bd44"
+      ]
+    },
+    {
+      "at": "0x10010bea0",
+      "target": "0x1006edab7",
+      "terms": [
+        "initCmdReadLocalFeaturesCB"
+      ],
+      "function": [
+        "0x10010bde8",
+        "0x10010bebc"
+      ]
+    },
+    {
+      "at": "0x10010c118",
+      "target": "0x1006edbc0",
+      "terms": [
+        "initCmdReadLeLocalSupportedFeaturesCB"
+      ],
+      "function": [
+        "0x10010c01c",
+        "0x10010c150"
+      ]
+    },
+    {
+      "at": "0x100166aa8",
+      "target": "0x1006fde79",
+      "terms": [
+        "Invalid chipset %d"
+      ],
+      "function": [
+        "0x100166a04",
+        "0x100166ae4"
+      ]
+    },
+    {
+      "at": "0x100166ecc",
+      "target": "0x1006fde79",
+      "terms": [
+        "Invalid chipset %d"
+      ],
+      "function": [
+        "0x100166e48",
+        "0x100166f08"
+      ]
+    },
+    {
+      "at": "0x10025918c",
+      "target": "0x10071af19",
+      "terms": [
+        "SupportsMultipleAdvertising"
+      ],
+      "function": [
+        "0x1002590cc",
+        "0x10025993c"
+      ]
+    },
+    {
+      "at": "0x100272194",
+      "target": "0x10071b3d3",
+      "terms": [
+        "com.apple.BlueTool"
+      ],
+      "function": [
+        "0x100272034",
+        "0x1002723a0"
+      ]
+    },
+    {
+      "at": "0x100272280",
+      "target": "0x10071b3f7",
+      "terms": [
+        "RunBuiltinScript"
+      ],
+      "function": [
+        "0x100272034",
+        "0x1002723a0"
+      ]
+    },
+    {
+      "at": "0x100272a68",
+      "target": "0x10071b3d3",
+      "terms": [
+        "com.apple.BlueTool"
+      ],
+      "function": [
+        "0x100272a28",
+        "0x100272b90"
+      ]
+    },
+    {
+      "at": "0x100282e50",
+      "target": "0x10071e214",
+      "terms": [
+        "THIRD_PARTY_DONGLE"
+      ],
+      "function": [
+        "0x100282e3c",
+        "0x100282fcc"
+      ]
+    },
+    {
+      "at": "0x100282f40",
+      "target": "0x10071e2bf",
+      "terms": [
+        "BCM_4357"
+      ],
+      "function": [
+        "0x100282e3c",
+        "0x100282fcc"
+      ]
+    },
+    {
+      "at": "0x100282f40",
+      "target": "0x10071e2bf",
+      "terms": [
+        "BCM_4357"
+      ],
+      "function": [
+        "0x100282e3c",
+        "0x100282fcc"
+      ]
+    }
+  ],
+  "function_count": 29962,
+  "os_build": "20H392",
+  "os_version": "16.7.16",
+  "source": "private constructed iOS root /usr/sbin/bluetoothd",
+  "method": "QcaBluetooth inspect-ios.py static Mach-O/string/xref inspection",
+  "patched": false,
+  "executed": false,
+  "native_transport_verified": false,
+  "rea_provider": "Windows Ghidra unavailable and does not support Mach-O; no REA decompilation performed"
+}

@@ -1,0 +1,70 @@
+{
+  "attempt": 278,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native278-from273-linux-20261119/boot-sweet.img",
+  "boot_sha256": "ce7516d58d35a141a71e117388d3b511410cad4b8a6b386a1384b89506bdcc59",
+  "kernel_sha256": "ffb5fc3068f9ab7fffcf6b98909798eed2e727d9ffa3bb889dd533ce2b94eb75",
+  "wland_sha256": "3cfe37903478c73f36feae65c521513bad13efcf1216b1e2b66b936acb7a8367",
+  "previous_runtime": "device/renoace/runtime273-20261119.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback273-from-native278-linux-20261119/boot-sweet.img",
+  "rollback_sha256": "e1749a7755b600bc4f0059bd81a0a13f85565be8e77d04bed400f1bf4eee3fe7",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-278-20261119T140106Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261119T140108Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "battery": {
+    "fastboot_gate_passed_at_mv": 3601,
+    "pack_charge_unavailable_observed": true,
+    "external_input_observed": true,
+    "pack_current_and_soc_verified": false
+  },
+  "gpu": {
+    "diagnostics": "GPU275/GPU276/GPU277",
+    "scene_verified": false,
+    "scene_capture": "local-device/phone-ui-20261119T140312Z",
+    "desktop_screenshot": "local-device/phone-ui-20261119T140540Z/phone.png",
+    "safari_after_reload": "local-device/phone-ui-20261119T141049Z/phone.png",
+    "exit_snapshot_still_safari": "local-device/phone-ui-20261119T141338Z/phone.png",
+    "stalls": [
+      {
+        "fence": 531,
+        "ibs": 4,
+        "total_dwords": 49568,
+        "active_ib_dwords": 48501,
+        "raw_fetch_dwords": 1312,
+        "stable_samples": 18,
+        "progress_samples": 0,
+        "smmu_fsr": 0
+      },
+      {
+        "fence": 3432,
+        "ibs": 1,
+        "active_ib_dwords": 178327,
+        "raw_fetch_dwords": 576,
+        "smmu_fsr": 2,
+        "smmu_far": "0x15b8400",
+        "cp_interrupt": "0x80"
+      }
+    ],
+    "performance_fix_verified": false
+  },
+  "wifi": {
+    "diagnostics": "JOIN278",
+    "current_autojoin_verified": true,
+    "autojoin_trials_passed": 1,
+    "off": "local-device/phone-ui-20261119T140750Z",
+    "on": "local-device/phone-ui-20261119T140754Z",
+    "fresh_ipv4_observed": true,
+    "boot_http_status": 200,
+    "boot_browser_http_status": 200,
+    "boot_network_capture": "local-device/phone-ui-20261119T140312Z",
+    "post_rejoin_fresh_request_independently_verified": false,
+    "intermittent_timeout_resolved": false
+  },
+  "bluetooth": {
+    "qbt_boot_and_owner_attach_observed": true,
+    "pairing_verified": false
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "date_china": "2026-11-14",
+  "status": "E4/P4 policy retained in actual53; kernel boot/8CPU and desktop verified, no performance gain in one matched gesture.",
+  "baseline_kernel_sha256": "bda3adec65cf029ca512530e5af2d8fcc3eef5cd1868542ada8224e6a5b2d0bd",
+  "xnu_version": "8796.141.3",
+  "kernel_patch": {
+    "path": "device/renoace/kernel-builder/patches/pclm10-edge-fallback.patch",
+    "sha256": "dedf23661e8f401409e6daa2b1565ccaa833beeb949df1143781ae040b94d619"
+  },
+  "adt_generator_patch": {
+    "path": "device/renoace/kernel-builder/patches/pclm10-cpu-adt.patch",
+    "sha256": "df1834bf948fa6e64317225f3ece41a6064e7803bf20307733faf2e983e28c59"
+  },
+  "cpu_mapping": {
+    "E": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "P": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "foreground_interactive_default_prefer_p": true,
+  "utility_background_fixpri_boot_default_preserved": true,
+  "explicit_binding_and_provider_updates_preserved": true,
+  "clock_policy_changed": false,
+  "physical_frequency_measured": false,
+  "full_kernel_built": true,
+  "hardware_verified": false,
+  "performance_improvement_verified": false,
+  "source_comparison": "out/community-pclm10/agent-cpu-scheduler-review/UPSTREAM-COMPARISON.md",
+  "handoff": "out/community-pclm10/agent-cpu-scheduler-review/POLICY-HANDOFF.md",
+  "source_pins": [
+    {
+      "repo": "vildangil/UniXNU-Dizi-Ruan",
+      "commit": "ae959a119c26b088c211c6548851bd4b8bf73cdf",
+      "path": "patches/xnu/zzyf-sheng-amp.patch",
+      "sha256": "e2c2fccdf5e05668fd82361214c596c91eadf364482e42ba96726b9b294e5cbb"
+    },
+    {
+      "repo": "vildangil/UniXNU-Dizi-Ruan",
+      "commit": "ae959a119c26b088c211c6548851bd4b8bf73cdf",
+      "path": "patches/xnu-12377/zzyf-sheng-amp.patch",
+      "sha256": "07abb7ce25c626ddc37069ecc9e168b85a1da8e02b42b19649a10f667aa5a56b"
+    },
+    {
+      "repo": "vildangil/UniXNU-Dizi-Ruan",
+      "commit": "ae959a119c26b088c211c6548851bd4b8bf73cdf",
+      "path": "porting.toml",
+      "sha256": "684b30b09d1836c1aac920af7a3f787e386068ed88f494044b0353d618bbaf74"
+    },
+    {
+      "repo": "vildangil/UniXNU-Dizi-Ruan",
+      "commit": "ae959a119c26b088c211c6548851bd4b8bf73cdf",
+      "path": "feeds.toml",
+      "sha256": "94c814a81441433aff91cfdac77687797fea372258e83d8a1693ea7d42c6c578"
+    },
+    {
+      "repo": "vildangil/UniXNU-Dizi-Ruan",
+      "commit": "ae959a119c26b088c211c6548851bd4b8bf73cdf",
+      "path": "README.md",
+      "sha256": "d3fbf9e197744b90fc14e64bb515df4d46ea98eb589d846e6530ff63e3f9ec24"
+    },
+    {
+      "repo": "vildangil/UniXNU-Dizi-Ruan",
+      "commit": "ae959a119c26b088c211c6548851bd4b8bf73cdf",
+      "path": "board.toml",
+      "sha256": "d94c9b1ea742d35ee1d59e31ec9a40c6ff09ffc4ee904b2123cacc874da837d7"
+    },
+    {
+      "repo": "aTechGeekDev/ios-apollo",
+      "commit": "1f75f381e31da96de537653fbac2252d2eb80418",
+      "path": "README.md",
+      "sha256": "5b1a082518c92b5bc85bbfa918da86af1724bb98335015a4e554ce10faf46494"
+    },
+    {
+      "repo": "aTechGeekDev/ios-apollo",
+      "commit": "1f75f381e31da96de537653fbac2252d2eb80418",
+      "path": "xnu/patches/0153-apollo-cpu-governor-thermal-ddr.patch",
+      "sha256": "e026e397e9336edca33f6a601a92c31a6bbdf6b89310d6e845ee63891de8e0ad"
+    },
+    {
+      "repo": "YangQi0408/UniXNU-cepheus",
+      "commit": "35561c0725eb890131bd312213bea0ea82c3e6d8",
+      "path": "docs/cpu-gpu.md",
+      "sha256": "43aefdb09bd0b325c59de1835d46f1472b23d36384ba72d2e1717e792bc35663"
+    },
+    {
+      "repo": "YangQi0408/UniXNU-cepheus",
+      "commit": "35561c0725eb890131bd312213bea0ea82c3e6d8",
+      "path": "xnu/cepheus_cpu_policy.h",
+      "sha256": "5ac300bead5de389112ff59abc87236ad2d80621e7c247956fd7e274bd2ef589"
+    },
+    {
+      "repo": "JohnLeeeeeee678/UniXNU-raphael",
+      "commit": "ca43489650493d275e61501b1f58121d01c02280",
+      "path": "README.md",
+      "sha256": "929634ba0a0ccfc78b9d5219f29287e8a0a4242bf753df68f7f0c46d021e9d1b"
+    }
+  ],
+  "production_tests": "out/community-pclm10/agent-cpu-scheduler-review/upstream-test-results.json",
+  "requires_matched_actual_boot_adt": true,
+  "unpublished_pset_guard_regression_verified": true,
+  "kernel_build": "out/community-pclm10/kernel-linux-attempt49/build.json",
+  "candidate_kernel_sha256": "1e5e00464cf081f96cf8efdb956a8e3a474b27685dc588e1ba03e5c5ec1dd49e",
+  "combined_kernel_sha256": "fa18d662b9532cac0018461eabb976bb8289abb79e8d8e21ea9ce5daee78e7d8",
+  "pending_image": {
+    "path": "out/community-pclm10/ios16-wifi-auto-50-linux-20261114/boot-sweet.img",
+    "sha256": "ca42f9653d73e5c2fb15ea4a5eefe48f4ac5ee0f38e1608da264b481024e7f9b",
+    "bytes": 80257024,
+    "adt_bytes": 15429072,
+    "kernel_sha256": "fa18d662b9532cac0018461eabb976bb8289abb79e8d8e21ea9ce5daee78e7d8",
+    "metal_sha256": "40e5c6c2649362f5089c649c3669bfac54ff9ebea22c38709b84dbafa610a33e",
+    "paired_e4_p4_adt_verified": true,
+    "unchanged_radio_payloads_verified": true,
+    "unchanged_bootargs_verified": true,
+    "package_validation_passed": true,
+    "flashed": false,
+    "hardware_verified": false,
+    "performance_improvement_verified": false,
+    "flash_helper": "out/community-pclm10/flash-attempt50.py",
+    "read_only_validation": "python out/community-pclm10/flash-attempt50.py auto-50 --validate-only"
+  },
+  "boot_and_desktop_verified": true,
+  "performance_measurement53": "out/community-pclm10/desktop53-summary.json"
+}

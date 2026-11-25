@@ -1,0 +1,41 @@
+{
+  "attempt": 234,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native234-from230-linux-20261118/boot-sweet.img",
+  "boot_sha256": "a79cbc16d13725bbc634786d7f085f7ec123fe8ae532284f19633d3972960b3a",
+  "kernel_sha256": "0e78508491e7762afcb2c2ed960aa71511815c748094e4966949b1dbf753f3c3",
+  "previous_runtime": "device/renoace/runtime230-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback230-from-native234-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "bffc63e4901ee04ecb72e6dce76204d833b2df2faa97f960d3b7d2b1322bc68d",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-234-20261118T143435Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T143437Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "gpu": {
+    "metal_sha256": "73861e3be0c11eb8862630dece6323dc92b0c9e5b08347cca2d0b65448b19e2b",
+    "build": "out/community-pclm10/gpu-two-plane-cpu233/build.json",
+    "physical_ram_base": "0xc7004000",
+    "physical_ram_end": "0x257e04000",
+    "external_pool_base": "0x258000000",
+    "external_pool_mib": 640,
+    "gpu_ready_at_first_bo": true,
+    "reported_system_memory_bytes": 6725566464,
+    "backboardd_opened_adreno640": true,
+    "warm_capture": "local-device/phone-ui-20261118T143623Z/console.bin",
+    "browser_visual_snapshot": "local-device/phone-ui-20261118T143949Z/phone.png",
+    "webkit_gpu_opened_adreno640": true,
+    "logged_global_pool_peak_mib": 500,
+    "global_pool_allocation_refusal_seen": false,
+    "webkit_memory_refusals": [
+      {"request_mib": 12, "process_held_mib": 66, "global_free_mib": 162, "reason": "compositor reserve"},
+      {"request_mib": 10, "process_held_mib": 73, "global_free_mib": 167, "reason": "compositor reserve"}
+    ],
+    "panel_fps_improvement_verified": false
+  },
+  "autojoin_driver_and_policy_retained_from": "device/renoace/runtime230-20261118.json",
+  "cpu_core_placement_record": "device/renoace/runtime230-20261118.json",
+  "bluetooth_initializer_record": "device/renoace/runtime230-20261118.json",
+  "physical_charging_soc_temperature_verified": false
+}

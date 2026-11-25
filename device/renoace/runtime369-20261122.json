@@ -1,0 +1,3753 @@
+{
+  "attempt": 369,
+  "flashed": true,
+  "png_count": 0,
+  "previous_runtime": "device/renoace/runtime368-20261122.json",
+  "runtime_record": "device/renoace/runtime369-20261122.json",
+  "receipt_mirror": "out/community-pclm10/combined-native369/runtime369-20261122.json",
+  "boot_image": "out/community-pclm10/combined-native369/boot-native-369.img",
+  "boot_sha256": "504d8a5791d83b5b07796be30ae88ce800c2c08dcfc4be7963bdeba069d888cc",
+  "source_boot_sha256": "34207e9817feed476dc15bd7aa24d97b44f13a18b25d1fc0c352ce5fb5ebc00d",
+  "rollback_image": "out/community-pclm10/combined-native369/rollback-368-from-369.img",
+  "rollback_sha256": "c18280f5f76d72890df5d072d4a58b36f6a9e506cae092703c0d5eaa71de7545",
+  "kernel_sha256": "1e059cc4cfa881a041a301824615dd44d7160537516b0d94dbd731bf17a14a72",
+  "parent_kernel_sha256": "0bd6db0d79bed9dbd40aaf67dba955288a70a369d5516b54024603bfbccfa035",
+  "kernel_changed": false,
+  "bluetoothd_sha256": "d7ccfd6b19909c8f7b98cb308b0a7504a3ff303f02fa1a0e147c33e821c5ca20",
+  "bluetooth359_installed_preserved": true,
+  "bluetooth_build_record": "out/community-pclm10/bt-type0-native359/build359.json",
+  "audio_hal_build_record": "out/community-pclm10/audio-hal369/build.json",
+  "audio_hal_bin_sha256": "3bbf5d77c9eea27b27f19a4d0ecc4bb9257c4087d555c2fa7d88318a932b1129",
+  "audio_hal_bin_bytes": 73200,
+  "audio_hal_plist_sha256": "aec05f81cec6cb4b4b96672224b2450716932f8b60e44d212aec2f7d320dd8c2",
+  "btctl_sha256": "74a8a1e2dd4cdcb2aa0af740714dda3d0c6e9be346b94cfaf4ba187a29a66e1e",
+  "btctl_bytes": 215536,
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "bt_once68_job_bytes": 298,
+  "metal_sha256": "9cbe7f6ce653a6c9791ce0996160c533998f651a4f5fab0387a5e7d45327aa9a",
+  "metal_uuid": "4c4c44f655553144a19a8fc9b086150e",
+  "turnip_sha256": "6091e31e65bfdcfaa9ea79465bb87b80dc6b4bbdcd46ceeb83066604f92f7996",
+  "metal_seal_sha256": "8068be713f269ee0544e36a2c9401a7f32992c4075be6f2c47f562fe21ec0834",
+  "launchd_cache_sha256": "e8272c66953838ef4c82cbb8effb7523d2ebbd49e918c5a92cfbd37f91a83a83",
+  "launchd_daemons_count": 532,
+  "autojoin_status56_sha256": "ddb2ff457c222e8a844afcc7e28b0b24dc7d28c92341f845f0880a0af3e9e183",
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "bootargs_changed": false,
+  "bootargs_sha256": "802cd7c91052803d5a8b36e27bef19faac25e74334c5dcc6383e35ebca368dec",
+  "rollback_bootargs_sha256": "802cd7c91052803d5a8b36e27bef19faac25e74334c5dcc6383e35ebca368dec",
+  "forward_toml_sha256": "1d1f61bdeb55795b5691100c2cf500574777ba6c56f4969cf0da4a25b4bbbeea",
+  "changed_bootfiles": [
+    "bootfile,btctl"
+  ],
+  "changed_kernel_inputs": [],
+  "apps_restore_build": "out/community-pclm10/apps-restore369/build.json",
+  "apps_launchd_build": "out/community-pclm10/apps-launchd364/build.json",
+  "apps_probe_build": "out/community-pclm10/apps-probe362/build.json",
+  "apps_kernel_build": "out/community-pclm10/apps-kernel363/build.json",
+  "gpu_build_record": "out/community-pclm10/gpu-fix368/build.json",
+  "installer_files": 28,
+  "carrier_slots_preserved": 27,
+  "pre_flash_device_mode": "recovery",
+  "pre_flash_parked_from_record": "local-device/ios16-confirmed-recovery-20261122T070854Z/result.json",
+  "flash_record": "local-device/ios16-native-369-20261122T081104Z/result.json",
+  "validate_log": "out/community-pclm10/combined-native369/pre369-validate.log",
+  "flash_log": "out/community-pclm10/combined-native369/flash369-run.log",
+  "flash_live_log": "out/community-pclm10/combined-native369/flash369-live.log",
+  "ui_steps_log": "out/community-pclm10/combined-native369/ui369-steps.log",
+  "observer": "local-device/ios16-firstboot-20261122T081107Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 90.1,
+  "startup_elapsed_seconds": 61.3,
+  "elapsed_seconds": 151.4,
+  "firstboot_console_bytes": 625786,
+  "firstboot_session": "7f39ad72e5bd51ae",
+  "bootargs_sweetnull_btctl_observed": true,
+  "installer_commits_observed": true,
+  "installer_commit_note": "firstboot:L190-191 directly recorded single-slot btctl (215,536 B, result=0) and 'PCLM10 INSTALL: COMMITTED 28 files; calibration/GPT untouched' (COMMITTED_28=true), freezing all 27 other carrier slots from combined-native368 (mach_kernel363, SweetMetal2/Turnip/CodeResources, launchd.plist/bt-once68, autojoin-status56, bluetoothd359, and 24 carrier slots).",
+  "gpu_ready_observed": true,
+  "gpu352_firstboot_lines": [
+    "SWEET GPU: [GPU352] perf_lvl=6 khz=675000 hfi_rc=0 gx_gdsc=0xf8222800 pc_eco=0x200200 gfx_max=416"
+  ],
+  "gpu352_hardware_state": {
+    "perf_lvl": 6,
+    "khz": 675000,
+    "hfi_rc": 0,
+    "gx_gdsc": "0xf8222800",
+    "pc_eco": "0x200200",
+    "gfx_max": 416
+  },
+  "gpu352_pc_eco_firstboot_observed": true,
+  "panic_marker_observed": false,
+  "cpu_probe_build": "out/community-pclm10/cpu-owners328/build.json",
+  "kernel_build": "out/community-pclm10/apps-kernel363/build.json",
+  "package_validation": "out/community-pclm10/combined-native369/package-validation.json",
+  "stage369_apps_restore_telemetry": {
+    "apps_restore364_preserved": true,
+    "apps_restore365_preserved": true,
+    "apps_restore366_preserved": true,
+    "apps_restore367_preserved": true,
+    "apps_restore368_preserved": true,
+    "apps_restore369_verified": true,
+    "btctl_build_sha256": "74a8a1e2dd4cdcb2aa0af740714dda3d0c6e9be346b94cfaf4ba187a29a66e1e",
+    "audio_hal_build_sha256": "a44faf27e4ca98526cbcd4984c21356e2b4055647f64917f3dc15eea7a8d42eb",
+    "launchd_once68_job_spec": {
+      "Label": "org.renoace.bt-once68",
+      "UserName": "root",
+      "ProgramArguments": [
+        "/private/var/local/bin/btctl",
+        "apps-restore364"
+      ],
+      "RunAtLoad": true,
+      "KeepAlive": false,
+      "LaunchOnlyOnce": true,
+      "EnableTransactions": false,
+      "StandardOutPath": "/dev/null",
+      "StandardErrorPath": "/dev/null"
+    },
+    "apps369_tagged_lines": [
+      "firstboot:L1151: |btctl| [APPS369] start pid=60 uid=0",
+      "firstboot:L1689: |btctl| [APPS369] ready wait=4s lsd=1 sb=1",
+      "firstboot:L1711: |btctl| [APPS369] migrate moved=0 already=0 err=0 ph_moved=0 ph_err=0",
+      "firstboot:L2091: |btctl| [APPS369] ls_query apps=189 exts=515 poster=0 widget=0 inst=163",
+      "firstboot:L2092: |btctl| [APPS369] lsws_core1 Safari=1 Prefs=1 Photos=1 AppStore=1 Phone=1 SMS=1 Cam=1 Timer=1 Calc=1 Notes=1 Cal=1",
+      "firstboot:L2093: |btctl| [APPS369] lsws_core2 Maps=1 Weather=1 Files=1 Music=1 Memos=1 Contacts=1 Health=1 Rem=1 Short=1 Stocks=1",
+      "firstboot:L2094: |btctl| [APPS369] lsws_core3 Tips=1 Compass=1 Books=1 Pod=1 Home=1 FindMy=1 Freeform=1 Bridge=1 Passbook=1 Mail=1",
+      "firstboot:L2099: |btctl| [APPS369] openapp_batch1 skipped=sentinel_present",
+      "firstboot:L2100: |btctl| [APPS369] openapp_batch2 skipped=sentinel_present",
+      "firstboot:L2101: |btctl| [APPS369] openapp_batch3 skipped=sentinel_present",
+      "firstboot:L2102: |btctl| [APPS369] openapp_batch4 skipped=sentinel_present",
+      "firstboot:L2103: |btctl| [APPS369] openapp_batch5 skipped=sentinel_present",
+      "firstboot:L2166: |btctl| [APPS369] audio_hal ok=1 rollback=0 pid_before=28 pid_mid=283 pid_after=283 va=1 err=0",
+      "firstboot:L2169: |btctl| [APPS369] audio_route avf=1 cat=AVAudioSessionCategorySoloAmbient sr=48000 vol=0.500 outs=1 ins=0 avail_in=1",
+      "firstboot:L2170: |btctl| [APPS369] audio_ports out=Speaker(-) in=none avail=MicrophoneBuiltIn(iPhone)",
+      "firstboot:L2220: |btctl| [APPS369] open app=Music exists=1 bid=com.apple.Music ok=1 pid=292 alive=0 err=none",
+      "firstboot:L2282: |btctl| [APPS369] open app=MobileSlideShow exists=1 bid=com.apple.mobileslideshow ok=1 pid=296 alive=0 err=none",
+      "firstboot:L2283: |btctl| [APPS369] openapp_batch6_summary total=2 present=2 ok=2 alive=0 fail=0",
+      "firstboot:L2284: |btctl| [APPS369] osl_summary seen=7556 allow=0 rel=0 dedup=0 drop=0 lines=0",
+      "firstboot:L2294: |btctl| [APPS368] diag tag=sys_hal path=/System/Library/Audio/Plug-Ins/HAL ex=1 kind=dir n=10 r=0 d=10 l=0 top=AirPlayHalogen.driver,AppleAOPAudioPlugin.driver,AppleTimeSyncAudio...",
+      "firstboot:L2295: |btctl| [APPS368] diag tag=lib_hal path=/Library/Audio/Plug-Ins/HAL ex=1 kind=dir n=1 r=0 d=1 l=0 top=VirtualAudio.plugin",
+      "firstboot:L2296: |btctl| [APPS368] diag tag=hal_dis path=/Library/Audio/Plug-Ins/HAL.disabled ex=1 kind=dir n=0 r=0 d=0 l=0 top=-",
+      "firstboot:L2297: |btctl| [APPS368] diag tag=tunings_d22 path=/Library/Audio/Tunings/D22 ex=1 kind=dir n=6 r=0 d=6 l=0 top=AU,ButtonHaptics,Haptics",
+      "firstboot:L2298: |btctl| [APPS368] diag tag=photodata path=/private/var/mobile/Media/PhotoData ex=1 kind=dir n=1 r=0 d=1 l=0 top=Thumbnails",
+      "firstboot:L2299: |btctl| [APPS368] diag tag=dcim path=/private/var/mobile/Media/DCIM ex=1 kind=dir n=0 r=0 d=0 l=0 top=-",
+      "firstboot:L2300: |btctl| [APPS368] diag tag=crashrep path=/private/var/mobile/Library/Logs/CrashReporter ex=1 kind=dir n=773 r=769 d=4 l=0 top=.SiriSearchFeedback-1969-12-31-160057.000.ips,.SiriS...",
+      "firstboot:L2301: |btctl| [APPS368] diag_summary dirs=7 present=7 entries=791 symlinks=0 ips=769",
+      "firstboot:L2303: |btctl| [APPS367] ips proc=SiriTTSSynthesizerAU exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+      "firstboot:L2304: |btctl| [APPS367] ips_bt proc=SiriTTSSynthesizerAU bt=CoreFoundation+__CFDictionaryCreateGeneric,PlugInKit+0x18d5c,PlugInKit+0x4de0,PlugInKit+0x17f44,PlugInKit+0x5998",
+      "firstboot:L2368: |btctl| [APPS367] ips proc=MobileSlideShow exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+      "firstboot:L2369: |btctl| [APPS367] ips_bt proc=MobileSlideShow bt=Foundation+_userInfoForFileAndLine,PhotosUICore+-[PXZoomableInlineHeadersDataSourceManager initWithAssetsDataSourceM...,PhotosUIC...",
+      "firstboot:L2370: |btctl| [APPS367] ips proc=PhotosFileProvider exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+      "firstboot:L2371: |btctl| [APPS367] ips_bt proc=PhotosFileProvider bt=CoreFoundation+__CFDictionaryCreateGeneric,PlugInKit+0x18d5c,PlugInKit+0x4de0,PlugInKit+0x17f44,PlugInKit+0x5998",
+      "firstboot:L2372: |btctl| [APPS367] ips proc=fileproviderd exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+      "firstboot:L2373: |btctl| [APPS367] ips_bt proc=fileproviderd bt=Foundation+-[NSConcreteMapTable isEqual:],FileProviderDaemon+-[FPDDomainIndexer persistDroppedIndexOnDisk],FileProviderDaemon+__57-...",
+      "firstboot:L2374: |btctl| [APPS367] ips proc=Music exc=EXC_BAD_ACCESS/KERN_INVA... asi=- rsn=SIGNAL/Segmentation fault: 11",
+      "firstboot:L2375: |btctl| [APPS367] ips_bt proc=Music bt=libsystem_platform.dylib+_platform_strlen,MediaPlayer+std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::...,MediaPlayer+-...",
+      "firstboot:L2377: |btctl| [APPS367] ips proc=assetsd exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+      "firstboot:L2378: |btctl| [APPS367] ips_bt proc=assetsd bt=assetsd+0x162f0,PhotoLibraryServicesCore+-[PLLibraryServicesOperation _runOperationBlock:],PhotoLibraryServicesCore+__66-[PLLibraryServic...",
+      "firstboot:L2397: |btctl| [APPS367] ips proc=MobileSMS exc=EXC_BAD_ACCESS/KERN_INVA... asi=- rsn=SIGNAL/Segmentation fault: 11",
+      "firstboot:L2398: |btctl| [APPS367] ips_bt proc=MobileSMS bt=?+0x0,CoreImage+CI::GLContext::GLContext(CI::GLContext::ShareContextInfo, CGColorSpa...,CoreImage++[CIContext(Internal) internalContext...",
+      "firstboot:L2399: |btctl| [APPS369] ips_summary matched=7 files=7 lines=15",
+      "firstboot:L2400: |btctl| [APPS369] DONE moved=0 ls_rc=0 hal_ok=1 hal_rb=0 probe_rc=0 b6_ok=2 b6_alive=0 osl_rc=0 ips_rc=0"
+    ],
+    "apps369_plaintext_uuids_count": 0,
+    "crash_reporter_key_lines_count": 0,
+    "migration": {
+      "moved": 0,
+      "already": 0,
+      "err": 0,
+      "ph_moved": 0,
+      "ph_err": 0
+    },
+    "ls_query": {
+      "apps": 189,
+      "exts": 515,
+      "poster": 0,
+      "widget": 0,
+      "inst": 163
+    },
+    "core_apps_31_all_registered": true,
+    "openapp_batch1_skipped": "sentinel_present",
+    "openapp_batch2_skipped": "sentinel_present",
+    "openapp_batch3_skipped": "sentinel_present",
+    "openapp_batch4_skipped": "sentinel_present",
+    "openapp_batch5_skipped": "sentinel_present",
+    "audio_hal": {
+      "ok": 1,
+      "rollback": 0,
+      "pid_before": 28,
+      "pid_mid": 283,
+      "pid_after": 283,
+      "va": 1,
+      "err": 0,
+      "mediaserverd_stable": true
+    },
+    "audio_route": {
+      "avf": 1,
+      "cat": "AVAudioSessionCategorySoloAmbient",
+      "sr": 48000,
+      "vol": 0.5,
+      "outs": 1,
+      "ins": 0,
+      "avail_in": 1,
+      "out_port": "Speaker(-)",
+      "in_port": "none",
+      "avail_port": "MicrophoneBuiltIn(iPhone)"
+    },
+    "audio369_syslog_lines": [],
+    "batch6_2_open_results": [
+      {
+        "app": "Music",
+        "exists": 1,
+        "bid": "com.apple.Music",
+        "ok": 1,
+        "pid": 292,
+        "alive": 0,
+        "err": "none"
+      },
+      {
+        "app": "MobileSlideShow",
+        "exists": 1,
+        "bid": "com.apple.mobileslideshow",
+        "ok": 1,
+        "pid": 296,
+        "alive": 0,
+        "err": "none"
+      }
+    ],
+    "openapp_batch6_summary": {
+      "total": 2,
+      "present": 2,
+      "ok": 2,
+      "alive": 0,
+      "fail": 0
+    },
+    "oslog_stream": {
+      "osl_summary": {
+        "seen": 7556,
+        "allow": 0,
+        "rel": 0,
+        "dedup": 0,
+        "drop": 0,
+        "lines": 0
+      },
+      "osl_lines": []
+    },
+    "diag": {
+      "diag_lines": [
+        "firstboot:L2294: |btctl| [APPS368] diag tag=sys_hal path=/System/Library/Audio/Plug-Ins/HAL ex=1 kind=dir n=10 r=0 d=10 l=0 top=AirPlayHalogen.driver,AppleAOPAudioPlugin.driver,AppleTimeSyncAudio...",
+        "firstboot:L2295: |btctl| [APPS368] diag tag=lib_hal path=/Library/Audio/Plug-Ins/HAL ex=1 kind=dir n=1 r=0 d=1 l=0 top=VirtualAudio.plugin",
+        "firstboot:L2296: |btctl| [APPS368] diag tag=hal_dis path=/Library/Audio/Plug-Ins/HAL.disabled ex=1 kind=dir n=0 r=0 d=0 l=0 top=-",
+        "firstboot:L2297: |btctl| [APPS368] diag tag=tunings_d22 path=/Library/Audio/Tunings/D22 ex=1 kind=dir n=6 r=0 d=6 l=0 top=AU,ButtonHaptics,Haptics",
+        "firstboot:L2298: |btctl| [APPS368] diag tag=photodata path=/private/var/mobile/Media/PhotoData ex=1 kind=dir n=1 r=0 d=1 l=0 top=Thumbnails",
+        "firstboot:L2299: |btctl| [APPS368] diag tag=dcim path=/private/var/mobile/Media/DCIM ex=1 kind=dir n=0 r=0 d=0 l=0 top=-",
+        "firstboot:L2300: |btctl| [APPS368] diag tag=crashrep path=/private/var/mobile/Library/Logs/CrashReporter ex=1 kind=dir n=773 r=769 d=4 l=0 top=.SiriSearchFeedback-1969-12-31-160057.000.ips,.SiriS..."
+      ],
+      "diag_dirs": [
+        {
+          "tag": "sys_hal",
+          "path": "/System/Library/Audio/Plug-Ins/HAL",
+          "exists": 1,
+          "kind": "dir",
+          "entries": 10,
+          "reg_count": 0,
+          "dir_count": 10,
+          "link_count": 0,
+          "top": "AirPlayHalogen.driver,AppleAOPAudioPlugin.driver,AppleTimeSyncAudio..."
+        },
+        {
+          "tag": "lib_hal",
+          "path": "/Library/Audio/Plug-Ins/HAL",
+          "exists": 1,
+          "kind": "dir",
+          "entries": 1,
+          "reg_count": 0,
+          "dir_count": 1,
+          "link_count": 0,
+          "top": "VirtualAudio.plugin"
+        },
+        {
+          "tag": "hal_dis",
+          "path": "/Library/Audio/Plug-Ins/HAL.disabled",
+          "exists": 1,
+          "kind": "dir",
+          "entries": 0,
+          "reg_count": 0,
+          "dir_count": 0,
+          "link_count": 0,
+          "top": "-"
+        },
+        {
+          "tag": "tunings_d22",
+          "path": "/Library/Audio/Tunings/D22",
+          "exists": 1,
+          "kind": "dir",
+          "entries": 6,
+          "reg_count": 0,
+          "dir_count": 6,
+          "link_count": 0,
+          "top": "AU,ButtonHaptics,Haptics"
+        },
+        {
+          "tag": "photodata",
+          "path": "/private/var/mobile/Media/PhotoData",
+          "exists": 1,
+          "kind": "dir",
+          "entries": 1,
+          "reg_count": 0,
+          "dir_count": 1,
+          "link_count": 0,
+          "top": "Thumbnails"
+        },
+        {
+          "tag": "dcim",
+          "path": "/private/var/mobile/Media/DCIM",
+          "exists": 1,
+          "kind": "dir",
+          "entries": 0,
+          "reg_count": 0,
+          "dir_count": 0,
+          "link_count": 0,
+          "top": "-"
+        },
+        {
+          "tag": "crashrep",
+          "path": "/private/var/mobile/Library/Logs/CrashReporter",
+          "exists": 1,
+          "kind": "dir",
+          "entries": 773,
+          "reg_count": 769,
+          "dir_count": 4,
+          "link_count": 0,
+          "top": ".SiriSearchFeedback-1969-12-31-160057.000.ips,.SiriS..."
+        }
+      ],
+      "diag_summary": {
+        "dirs": 7,
+        "present": 7,
+        "entries": 791,
+        "symlinks": 0,
+        "ips": 769
+      }
+    },
+    "ips_peek": {
+      "ips_lines": [
+        "firstboot:L2303: |btctl| [APPS367] ips proc=SiriTTSSynthesizerAU exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+        "firstboot:L2368: |btctl| [APPS367] ips proc=MobileSlideShow exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+        "firstboot:L2370: |btctl| [APPS367] ips proc=PhotosFileProvider exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+        "firstboot:L2372: |btctl| [APPS367] ips proc=fileproviderd exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+        "firstboot:L2374: |btctl| [APPS367] ips proc=Music exc=EXC_BAD_ACCESS/KERN_INVA... asi=- rsn=SIGNAL/Segmentation fault: 11",
+        "firstboot:L2377: |btctl| [APPS367] ips proc=assetsd exc=EXC_CRASH/SIGABRT asi=- rsn=SIGNAL/Abort trap: 6",
+        "firstboot:L2397: |btctl| [APPS367] ips proc=MobileSMS exc=EXC_BAD_ACCESS/KERN_INVA... asi=- rsn=SIGNAL/Segmentation fault: 11"
+      ],
+      "ips_bt_lines": [
+        "firstboot:L2304: |btctl| [APPS367] ips_bt proc=SiriTTSSynthesizerAU bt=CoreFoundation+__CFDictionaryCreateGeneric,PlugInKit+0x18d5c,PlugInKit+0x4de0,PlugInKit+0x17f44,PlugInKit+0x5998",
+        "firstboot:L2369: |btctl| [APPS367] ips_bt proc=MobileSlideShow bt=Foundation+_userInfoForFileAndLine,PhotosUICore+-[PXZoomableInlineHeadersDataSourceManager initWithAssetsDataSourceM...,PhotosUIC...",
+        "firstboot:L2371: |btctl| [APPS367] ips_bt proc=PhotosFileProvider bt=CoreFoundation+__CFDictionaryCreateGeneric,PlugInKit+0x18d5c,PlugInKit+0x4de0,PlugInKit+0x17f44,PlugInKit+0x5998",
+        "firstboot:L2373: |btctl| [APPS367] ips_bt proc=fileproviderd bt=Foundation+-[NSConcreteMapTable isEqual:],FileProviderDaemon+-[FPDDomainIndexer persistDroppedIndexOnDisk],FileProviderDaemon+__57-...",
+        "firstboot:L2375: |btctl| [APPS367] ips_bt proc=Music bt=libsystem_platform.dylib+_platform_strlen,MediaPlayer+std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::...,MediaPlayer+-...",
+        "firstboot:L2378: |btctl| [APPS367] ips_bt proc=assetsd bt=assetsd+0x162f0,PhotoLibraryServicesCore+-[PLLibraryServicesOperation _runOperationBlock:],PhotoLibraryServicesCore+__66-[PLLibraryServic...",
+        "firstboot:L2398: |btctl| [APPS367] ips_bt proc=MobileSMS bt=?+0x0,CoreImage+CI::GLContext::GLContext(CI::GLContext::ShareContextInfo, CGColorSpa...,CoreImage++[CIContext(Internal) internalContext..."
+      ],
+      "ips_summary": {
+        "matched": 7,
+        "files": 7,
+        "lines": 15
+      },
+      "ips_plaintext_uuids_count": 0,
+      "ips_bt_plaintext_uuids_count": 0
+    },
+    "apps_probe362_cross_check": {
+      "app362_total_lines": 270,
+      "app362_plaintext_uuids_count": 0,
+      "after_migration_preserved": {
+        "apps": "ents=175 count=173 plist=172 bid=172 bex=172",
+        "StagedSys": 0,
+        "Placeholders": 0,
+        "lsws": "cls=1 ws=1 inst=163 all=172 sys=163 usr=0 oth=0 exc=0",
+        "hal": "ok=1 ents=1 list=VirtualAudio.plugin",
+        "hal_disabled": "ok=1 ents=0"
+      }
+    },
+    "amfi_and_daemons": {
+      "sweet_amfi_lines": [
+        "firstboot:L77: SWEET AMFI: built-in interface registered (XML entitlements)",
+        "firstboot:L199: SWEET AMFI: launchd syscall 90",
+        "firstboot:L764: SWEET AMFI: lsd syscall 96",
+        "firstboot:L771: SWEET AMFI: trust cache query (20-byte cdhash): trusted"
+      ],
+      "enopolicy_count": 0,
+      "clonefile_count": 4,
+      "clonefile_lines": [
+        "settings_scroll:L1: hfs_clonefile: cluster_write failed - 34",
+        "open_safari:L7: hfs_clonefile: cluster_write failed - 34",
+        "swipe_page2:L63: hfs_clonefile: cluster_write failed - 34",
+        "recovery:L66: hfs_clonefile: cluster_write failed - 34"
+      ],
+      "fairplayd_count": 0,
+      "vmd_count": 0,
+      "burning_cpu_count": 0,
+      "burning_cpu_lines": [],
+      "rgb8_444_2p_count": 0
+    },
+    "metal_and_crash_findings": {
+      "observed_mtl2_processes": [
+        "backboardd",
+        "SpringBoard",
+        "CollectionsPoster",
+        "com.apple.MapKit.SnapshotService",
+        "MobileSlideShow",
+        "AppStore"
+      ],
+      "extended_xr10_by_process": {
+        "backboardd": 0,
+        "SpringBoard": 0,
+        "CollectionsPoster": 0,
+        "com.apple.MapKit.SnapshotService": 0,
+        "MobileSlideShow": 0,
+        "AppStore": 0
+      },
+      "missing_nblibrary_pipeline_count": 0,
+      "missing_set_depth_clip_mode_count": 0,
+      "mtl2_missing_selectors": [],
+      "mediaserverd_crash_count": 0,
+      "ntk_face_snapshot_crash_count": 0,
+      "maps_crash_count": 0,
+      "mapkit_snapshot_crash_count": 0,
+      "aegir_poster_crash_count": 0,
+      "posterboard_crash_count": 0,
+      "springboard_crash_count": 0,
+      "backboardd_crash_count": 0,
+      "music_crash_count": 3,
+      "mobileslideshow_crash_count": 3,
+      "assetsd_crash_count": 7,
+      "mtl2_init_tagged_lines": [
+        "firstboot:L916: MTL2[58 backboardd]: device Turnip Adreno (TM) 640 in 584 ms (cache /var/mobile/Library/Caches/metal2vulkan/backboardd)",
+        "firstboot:L917: MTL2[58 backboardd]: images: SweetMetal2 0x108ac4000, libvulkan_freedreno 0x10a114000",
+        "firstboot:L918: MTL2[58 backboardd]: formats extendedXR10=0",
+        "firstboot:L1643: MTL2[214 FitnessWidget]: not listed (/var/local/mtl2-clients): no Metal device",
+        "firstboot:L1680: MTL2[26 SpringBoard]: device Turnip Adreno (TM) 640 in 1602 ms (cache /var/mobile/Library/Caches/metal2vulkan/SpringBoard)",
+        "firstboot:L1681: MTL2[26 SpringBoard]: images: SweetMetal2 0x10e650000, libvulkan_freedreno 0x10fca0000",
+        "firstboot:L1682: MTL2[26 SpringBoard]: formats extendedXR10=0",
+        "firstboot:L1828: MTL2[105 chronod]: not listed (/var/local/mtl2-clients): no Metal device",
+        "firstboot:L2044: MTL2[269 CollectionsPoster]: device Turnip Adreno (TM) 640 in 912 ms (cache /var/mobile/Library/Caches/metal2vulkan/CollectionsPoster)",
+        "firstboot:L2045: MTL2[269 CollectionsPoster]: images: SweetMetal2 0x10f9e4000, libvulkan_freedreno 0x111034000",
+        "firstboot:L2046: MTL2[269 CollectionsPoster]: formats extendedXR10=0",
+        "firstboot:L2135: MTL2[281 com.apple.MapKit.SnapshotService]: device Turnip Adreno (TM) 640 in 521 ms (cache /var/mobile/Library/Caches/metal2vulkan/com.apple.MapKit.SnapshotService)",
+        "firstboot:L2136: MTL2[281 com.apple.MapKit.SnapshotService]: images: SweetMetal2 0x107650000, libvulkan_freedreno 0x108ca0000",
+        "firstboot:L2137: MTL2[281 com.apple.MapKit.SnapshotService]: formats extendedXR10=0",
+        "firstboot:L2264: MTL2[296 MobileSlideShow]: device Turnip Adreno (TM) 640 in 1409 ms (cache /var/mobile/Library/Caches/metal2vulkan/MobileSlideShow)",
+        "firstboot:L2265: MTL2[296 MobileSlideShow]: images: SweetMetal2 0x125eb8000, libvulkan_freedreno 0x127508000",
+        "firstboot:L2266: MTL2[296 MobileSlideShow]: formats extendedXR10=0",
+        "open_settings:L95: MTL2[407 MobileSlideShow]: device Turnip Adreno (TM) 640 in 1138 ms (cache /var/mobile/Library/Caches/metal2vulkan/MobileSlideShow)",
+        "open_settings:L96: MTL2[407 MobileSlideShow]: images: SweetMetal2 0x123ef4000, libvulkan_freedreno 0x125544000",
+        "open_settings:L97: MTL2[407 MobileSlideShow]: formats extendedXR10=0",
+        "open_safari:L35: MTL2[414 AppStore]: device Turnip Adreno (TM) 640 in 1175 ms (cache /var/mobile/Containers/Data/Application/AECCBE13-309C-49DF-8838-1369038A83B6/Library/Caches/metal2vulkan/AppStore)",
+        "open_safari:L36: MTL2[414 AppStore]: images: SweetMetal2 0x124a7c000, libvulkan_freedreno 0x1260cc000",
+        "open_safari:L37: MTL2[414 AppStore]: formats extendedXR10=0",
+        "home_after_safari:L80: MTL2[423 MobileSlideShow]: device Turnip Adreno (TM) 640 in 1648 ms (cache /var/mobile/Library/Caches/metal2vulkan/MobileSlideShow)",
+        "home_after_safari:L81: MTL2[423 MobileSlideShow]: images: SweetMetal2 0x124650000, libvulkan_freedreno 0x125ca0000",
+        "home_after_safari:L82: MTL2[423 MobileSlideShow]: formats extendedXR10=0"
+      ],
+      "mtl2_not_listed_counts": {
+        "FitnessWidget": 1,
+        "chronod": 1
+      },
+      "total_crash_events": 70,
+      "total_kernel_crash_lines": 280,
+      "crashes_by_process": {
+        "assetsd": 7,
+        "com.apple.mobile": 5,
+        "TipsSpotlightInd": 5,
+        "Music": 3,
+        "MusicCoreSpotlig": 5,
+        "PhotosFileProvid": 3,
+        "MobileSlideShow": 3,
+        "fileproviderd": 3,
+        "KonaSynthesizer": 12,
+        "SiriTTSSynthesiz": 12,
+        "MacinTalkAUSP": 12
+      },
+      "crashes_by_step": {
+        "firstboot": 55,
+        "unlock": 6,
+        "open_settings": 3,
+        "safari_scroll2": 3,
+        "home_after_safari": 3
+      },
+      "root_causes_observed": [
+        "audio_hal ok=1 rollback=0 va=1 err=0: RenoAceAudio.driver installed into /System/Library/Audio/Plug-Ins/HAL (sys_hal n=10 d=10), VirtualAudio.plugin enabled into /Library/Audio/Plug-Ins/HAL (lib_hal n=1, hal_dis n=0, APP362 hal=HAL ents=1 list=VirtualAudio.plugin), and mediaserverd restarted cleanly pid=28->283 (pid_mid=283 == pid_after=283, 0 crashes).",
+        "audio_route confirmed active AVAudioSessionCategorySoloAmbient output route Speaker(-) at sr=48000 vol=0.500 (outs=1 ins=0 avail_in=1 avail=MicrophoneBuiltIn(iPhone)).",
+        "Batch 6 launched Music[292] & MobileSlideShow[296] (ok=2), but both crashed cleanly off-audio paths: Music[292] hit SIGSEGV far 0x0 at firstboot:L2197 (MediaPlayer _platform_strlen) and MobileSlideShow[296] loaded SweetMetal2+Turnip (L2265) then hit SIGABRT at L2267 (PhotosUICore / assetsd).",
+        "OSLogEventLiveStream executed cleanly (osl_rc=0, seen=7556), returning allow=0 rel=0 dedup=0 drop=0 lines=0 because none of the 7,556 live events matched kAllowedProcs in apps369_oslog_proc_allowed.",
+        "Total kernel crashes improved slightly 72->70 (280 lines): TTS AU 36 (12 each), SpotlightIndex 15 (5 each), assetsd(7), Music(3), MobileSlideShow(3), PhotosFileProvider(3), fileproviderd(3), with 0 mediaserverd, 0 NTKFaceSnapshotS, 0 MISSING, 0 burning CPU, and not listed strictly limited to excluded FitnessWidget(1)/chronod(1)."
+      ]
+    }
+  },
+  "wireless361_telemetry": {
+    "bluetooth": {
+      "bluetooth_operational_verified": true,
+      "bluetooth_operational_verified_basis": "[BT361] logged 27 lines confirming live HCI LE Extended Scan op=2041/2042 st=0 err=0 (tx=59, scfg=12, son=12, soff=11, last=2042/0) AND OTA BLE Extended Advertising reception reaching adv=131 at recovery:L198, with bluetoothd359 staying gen=1 rc=0 and 0 crashes.",
+      "bt361_line_count": 27,
+      "bt361_lines": [
+        "[BT361] evt op=2041 st=0 p0=1 tx=24 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=25 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=0 tx=26 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2041 st=0 p0=1 tx=28 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=29 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=0 tx=30 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2041 st=0 p0=1 tx=31 adv=0 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=32 adv=0 inqr=0 err=0",
+        "[BT361] rx ev=3e sub=0d pkts=1 rpts=1 tx=32",
+        "[BT361] stat tx=32 scfg=3 son=3 soff=2 inq=0 adv=20 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=32 scfg=3 son=3 soff=2 inq=0 adv=22 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=33 scfg=3 son=3 soff=3 inq=0 adv=22 inqr=0 err=0 last=2042/0",
+        "[BT361] evt op=2042 st=0 p0=0 tx=33 adv=22 inqr=0 err=0",
+        "[BT361] evt op=2041 st=0 p0=1 tx=34 adv=22 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=35 adv=22 inqr=0 err=0",
+        "[BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=40 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=36 scfg=4 son=4 soff=4 inq=0 adv=46 inqr=0 err=0 last=2042/0",
+        "[BT361] evt op=2042 st=0 p0=0 tx=36 adv=46 inqr=0 err=0",
+        "[BT361] evt op=2041 st=0 p0=1 tx=37 adv=46 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=38 adv=46 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=0 tx=39 adv=60 inqr=0 err=0",
+        "[BT361] evt op=2041 st=0 p0=1 tx=40 adv=60 inqr=0 err=0",
+        "[BT361] evt op=2042 st=0 p0=1 tx=41 adv=60 inqr=0 err=0",
+        "[BT361] stat tx=41 scfg=6 son=6 soff=5 inq=0 adv=80 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=41 scfg=6 son=6 soff=5 inq=0 adv=92 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=59 scfg=12 son=12 soff=11 inq=0 adv=126 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=59 scfg=12 son=12 soff=11 inq=0 adv=131 inqr=0 err=0 last=2042/0"
+      ],
+      "bt361_tagged_lines": [
+        "firstboot:L2388: [BT361] evt op=2041 st=0 p0=1 tx=24 adv=0 inqr=0 err=0",
+        "firstboot:L2389: [BT361] evt op=2042 st=0 p0=1 tx=25 adv=0 inqr=0 err=0",
+        "firstboot:L2390: [BT361] evt op=2042 st=0 p0=0 tx=26 adv=0 inqr=0 err=0",
+        "firstboot:L2391: [BT361] evt op=2041 st=0 p0=1 tx=28 adv=0 inqr=0 err=0",
+        "firstboot:L2392: [BT361] evt op=2042 st=0 p0=1 tx=29 adv=0 inqr=0 err=0",
+        "firstboot:L2393: [BT361] evt op=2042 st=0 p0=0 tx=30 adv=0 inqr=0 err=0",
+        "firstboot:L2394: [BT361] evt op=2041 st=0 p0=1 tx=31 adv=0 inqr=0 err=0",
+        "firstboot:L2395: [BT361] evt op=2042 st=0 p0=1 tx=32 adv=0 inqr=0 err=0",
+        "firstboot:L2396: [BT361] rx ev=3e sub=0d pkts=1 rpts=1 tx=32",
+        "firstboot:L2689: [BT361] stat tx=32 scfg=3 son=3 soff=2 inq=0 adv=20 inqr=0 err=0 last=2042/0",
+        "firstboot:L2901: [BT361] stat tx=32 scfg=3 son=3 soff=2 inq=0 adv=22 inqr=0 err=0 last=2042/0",
+        "firstboot:L3681: [BT361] stat tx=33 scfg=3 son=3 soff=3 inq=0 adv=22 inqr=0 err=0 last=2042/0",
+        "firstboot:L3682: [BT361] evt op=2042 st=0 p0=0 tx=33 adv=22 inqr=0 err=0",
+        "firstboot:L3683: [BT361] evt op=2041 st=0 p0=1 tx=34 adv=22 inqr=0 err=0",
+        "firstboot:L3684: [BT361] evt op=2042 st=0 p0=1 tx=35 adv=22 inqr=0 err=0",
+        "firstboot:L4390: [BT361] stat tx=35 scfg=4 son=4 soff=3 inq=0 adv=40 inqr=0 err=0 last=2042/0",
+        "safari_scroll2:L74: [BT361] stat tx=36 scfg=4 son=4 soff=4 inq=0 adv=46 inqr=0 err=0 last=2042/0",
+        "safari_scroll2:L75: [BT361] evt op=2042 st=0 p0=0 tx=36 adv=46 inqr=0 err=0",
+        "safari_scroll2:L76: [BT361] evt op=2041 st=0 p0=1 tx=37 adv=46 inqr=0 err=0",
+        "safari_scroll2:L79: [BT361] evt op=2042 st=0 p0=1 tx=38 adv=46 inqr=0 err=0",
+        "home_after_safari:L90: [BT361] evt op=2042 st=0 p0=0 tx=39 adv=60 inqr=0 err=0",
+        "home_after_safari:L93: [BT361] evt op=2041 st=0 p0=1 tx=40 adv=60 inqr=0 err=0",
+        "home_after_safari:L94: [BT361] evt op=2042 st=0 p0=1 tx=41 adv=60 inqr=0 err=0",
+        "home_before_today:L86: [BT361] stat tx=41 scfg=6 son=6 soff=5 inq=0 adv=80 inqr=0 err=0 last=2042/0",
+        "today_scroll:L54: [BT361] stat tx=41 scfg=6 son=6 soff=5 inq=0 adv=92 inqr=0 err=0 last=2042/0",
+        "recovery:L111: [BT361] stat tx=59 scfg=12 son=12 soff=11 inq=0 adv=126 inqr=0 err=0 last=2042/0",
+        "recovery:L198: [BT361] stat tx=59 scfg=12 son=12 soff=11 inq=0 adv=131 inqr=0 err=0 last=2042/0"
+      ],
+      "bt361_final_counters": {
+        "tx": 59,
+        "scfg": 12,
+        "son": 12,
+        "soff": 11,
+        "inq": 0,
+        "adv": 131,
+        "inqr": 0,
+        "err": 0,
+        "last": "2042/0"
+      },
+      "privilege_12000_denied_count": 0,
+      "all_sandbox_denials_count": 28,
+      "all_sandbox_denials": [
+        "firstboot:L198: SWEET Sandbox: launchd op 2",
+        "firstboot:L287: SWEET Sandbox: launchd op 4",
+        "firstboot:L661: SWEET Sandbox: logd privilege 1002 denied",
+        "firstboot:L670: SWEET Sandbox: distnoted op 28",
+        "firstboot:L689: SWEET Sandbox: cfprefsd op 12",
+        "firstboot:L740: SWEET Sandbox: containermanager op 16",
+        "firstboot:L741: SWEET Sandbox: containermanager op 15",
+        "firstboot:L858: SWEET Sandbox: tccd op 22",
+        "firstboot:L859: SWEET Sandbox: tccd op 1",
+        "firstboot:L1040: SWEET Sandbox: bluetoothd privilege 1002 denied",
+        "firstboot:L1068: SWEET Sandbox: nsurlsessiond op 5",
+        "firstboot:L1137: SWEET Sandbox: rapportd privilege 1002 denied",
+        "firstboot:L1139: SWEET Sandbox: cloudd privilege 1002 denied",
+        "firstboot:L1150: SWEET Sandbox: kernel_task privilege 10001 denied",
+        "firstboot:L1241: SWEET Sandbox: identityservicesd privilege 12001 denied",
+        "firstboot:L1388: SWEET Sandbox: triald privilege 1002 denied",
+        "firstboot:L1390: SWEET Sandbox: healthd privilege 1002 denied",
+        "firstboot:L1393: SWEET Sandbox: symptomsd privilege 10003 denied",
+        "firstboot:L1451: SWEET Sandbox: symptomsd privilege 1002 denied",
+        "firstboot:L1619: SWEET Sandbox: SpringBoard privilege 1007 denied",
+        "firstboot:L1691: SWEET Sandbox: accountsd privilege 1002 denied",
+        "firstboot:L1779: SWEET Sandbox: callservicesd privilege 1002 denied",
+        "firstboot:L2097: SWEET Sandbox: aggregated privilege 1002 denied",
+        "firstboot:L2098: SWEET Sandbox: dasd privilege 1005 denied",
+        "firstboot:L2168: SWEET Sandbox: dasd privilege 1002 denied",
+        "firstboot:L3413: SWEET Sandbox: symptomsd privilege 10002 denied",
+        "firstboot:L3431: connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesSWEET Sandbox: fileproviderd op 7",
+        "recovery:L10: SWEET Sandbox: mDNSResponder privilege 1002 denied"
+      ],
+      "bluetoothd_exec_count": 1,
+      "bluetoothd_server_attached_count": 1,
+      "update_dynamic_store_on_lines": [
+        "|bluetoothd| Update Dynamic Store with state On\t value 1"
+      ],
+      "update_dynamic_store_off_lines": [],
+      "stayed_gen1_rc0_full_run": true,
+      "bluetoothd_crashes": 0,
+      "bluetoothd_cpu_warning_lines": [],
+      "other_process_cpu_warning_lines": [],
+      "cpu323_bluetoothd_appearances": 0,
+      "bt_caller204_lines": [],
+      "bt_assert208_lines": [],
+      "bt_assert357_lines": [],
+      "bt_exit195_lines": [],
+      "bt335_line_count": 0,
+      "bt192_generation_lines": [],
+      "bt_owner192_lines": [
+        "[BT_OWNER192] event=1 boundary=0 rc=0 gen=1 attached=1 tx_pending=0 rx_pending=0 h4_tx=240341 serial_rx=318 h4_queued=0 h4_delivered=0"
+      ],
+      "bt_peer192_lines": [
+        "[BT_PEER192] event=1 n=1 gen=1 rc=0 detail=0 boot=0 flags=1 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0",
+        "[BT_PEER192] event=4 n=1 gen=1 rc=0 detail=1 boot=0 flags=5 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0",
+        "[BT_PEER192] event=4 n=2 gen=1 rc=0 detail=2 boot=0 flags=13 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0",
+        "[BT_PEER192] event=2 n=1 gen=1 rc=0 detail=0 boot=0 flags=13 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0"
+      ],
+      "bt_runtime167_lines": [
+        "[BT_RUNTIME167] phase=1 rc=0",
+        "[BT_RUNTIME167] phase=2 rc=0",
+        "[BT_RUNTIME167] phase=3 rc=0",
+        "[BT_RUNTIME167] phase=4 rc=0",
+        "[BT_RUNTIME167] phase=5 rc=0",
+        "[BT_RUNTIME167] phase=6 rc=0",
+        "[BT_RUNTIME167] phase=7 rc=0",
+        "[BT_RUNTIME167] phase=11 rc=0",
+        "[BT_RUNTIME167] phase=12 rc=0",
+        "[BT_RUNTIME167] phase=8 rc=0",
+        "[BT_RUNTIME167] phase=9 rc=0",
+        "[BT_RUNTIME167] phase=10 rc=0",
+        "[BT_RUNTIME167] phase=14 rc=0",
+        "[BT_RUNTIME167] phase=15 rc=0"
+      ],
+      "bt_init201_lines": [
+        "[BT_INIT201] kind=0 op=0000 event=00 status=-1",
+        "[BT_INIT201] kind=1 op=0c03 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=0c03 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1001 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1001 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1002 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1002 event=0e status=0 supported_b18_bit3=0",
+        "[BT_INIT201] kind=1 op=1009 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1009 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1003 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1003 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1004 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1004 event=0e status=0",
+        "[BT_INIT201] kind=1 op=2003 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=2003 event=0e status=0",
+        "[BT_INIT201] kind=1 op=0c01 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=0c01 event=0e status=0",
+        "[BT_INIT201] kind=1 op=2001 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=2001 event=0e status=0",
+        "[BT_INIT201] kind=1 op=2002 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=2002 event=0e status=0",
+        "[BT_INIT201] kind=1 op=1005 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=1005 event=0e status=0",
+        "[BT_INIT201] kind=1 op=0c33 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=0c33 event=0e status=0",
+        "[BT_INIT201] kind=1 op=0c31 event=00 status=-1",
+        "[BT_INIT201] kind=2 op=0c31 event=0e status=0 param_len=4"
+      ],
+      "bt_rom185_lines": [
+        "[BT_ROM185] product=0000000a patch=6699 rom=1001 soc=40010224"
+      ],
+      "bt_fw180_lines": [
+        "[BT_FW180] kind=1 ver=21 stage=1 rc=0",
+        "[BT_FW180] kind=1 ver=21 stage=2 rc=0",
+        "[BT_FW180] kind=1 ver=21 stage=3 rc=0",
+        "[BT_FW180] kind=1 ver=21 stage=4 rc=0",
+        "[BT_FW180] kind=1 ver=21 stage=5 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=1 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=2 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=3 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=4 rc=0",
+        "[BT_FW180] kind=2 ver=21 stage=5 rc=0"
+      ]
+    },
+    "wifi": {
+      "cold_boot_autojoin_verified": true,
+      "country_code_get_error6_count": 2,
+      "country_code_get_answered_count": 1,
+      "country_code_set_answered_count": 0,
+      "country_code_refused_count": 0,
+      "country_code_lines": [
+        "apple80211: wifid gets 51 (COUNTRY_CODE), value 0, 3 bytes: error 6",
+        "apple80211: wifid gets 51 (COUNTRY_CODE), value 0, 3 bytes: error 6",
+        "apple80211: wifid gets 51 (COUNTRY_CODE), value 0, 3 bytes: answered"
+      ],
+      "wifid_locale_decision_lines": [
+        "|wifid| Locale timer fired",
+        "|wifid| Default locale in use, determine fresh locale",
+        "|wifid| Trying to determine locale (forceCheck 0)...",
+        "|wifid| 0 country code(s) currently advertised by 0 networks",
+        "|wifid| Locale from multiple 80211d info: <(null)>",
+        "|wifid| Locale from peer: <(null)>",
+        "|wifid| Locale from timezone: <(null)>",
+        "|wifid| Locale from user defaults <>",
+        "|wifid| Current locale: <(null)>, determined new locale: <> using locale source: <none>",
+        "|wifid| Locale has not changed, no need to set country code",
+        "|wifid| Default locale in use, determine fresh locale",
+        "|wifid| Trying to determine locale (forceCheck 0)...",
+        "|wifid| 0 country code(s) currently advertised by 0 networks",
+        "|wifid| Locale from multiple 80211d info: <(null)>",
+        "|wifid| Locale from peer: <(null)>",
+        "|wifid| Locale from timezone: <(null)>",
+        "|wifid| Locale from user defaults <>",
+        "|wifid| Current locale: <(null)>, determined new locale: <> using locale source: <none>",
+        "|wifid| Locale has not changed, no need to set country code",
+        "|wifid| Default locale in use, determine fresh locale",
+        "|wifid| Trying to determine locale (forceCheck 0)...",
+        "|wifid| 0 country code(s) currently advertised by 0 networks",
+        "|wifid| Locale from multiple 80211d info: <(null)>",
+        "|wifid| Locale from peer: <(null)>",
+        "|wifid| Locale from timezone: <(null)>",
+        "|wifid| Locale from user defaults <>",
+        "|wifid| Current locale: <(null)>, determined new locale: <> using locale source: <none>",
+        "|wifid| Locale has not changed, no need to set country code",
+        "|wifid| Default locale in use, determine fresh locale",
+        "|wifid| Trying to determine locale (forceCheck 1)...",
+        "|wifid| 0 country code(s) currently advertised by 0 networks",
+        "|wifid| Locale from multiple 80211d info: <(null)>",
+        "|wifid| Locale from peer: <(null)>",
+        "|wifid| Locale from timezone: <(null)>",
+        "|wifid| Locale from user defaults <>",
+        "|wifid| Current locale: <(null)>, determined new locale: <> using locale source: <none>",
+        "|wifid| Locale has not changed, no need to set country code",
+        "|wifid| Locale timer fired",
+        "|wifid| Locale <CN> was determined at 2026-11-22 16:13:57, has been valid for 2.00 mins [cache timeout 60.00 mins]"
+      ],
+      "sets_383_refused_count": 142,
+      "apple80211_total_lines": 439,
+      "apple80211_refused_total_count": 182,
+      "apple80211_refused_breakdown": {
+        "apple80211: wifid gets 96 (?), value 0, 0 bytes: REFUSED": 1,
+        "apple80211: wifid gets 97 (?), value 0, 16 bytes: REFUSED": 1,
+        "apple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 129,
+        "apple80211: wifid gets 18 (INT_MIT), value 0, 0 bytes: REFUSED": 4,
+        "apple80211: wifid gets 5 (POWERSAVE), value 0, 0 bytes: REFUSED": 4,
+        "apple80211: wifid gets 14 (PHY_MODE), value 0, 12 bytes: REFUSED": 6,
+        "apple80211: wifid gets 8 (RATE), value 0, 0 bytes: REFUSED": 4,
+        "apple80211: wifid gets 57 (MCS), value 0, 0 bytes: REFUSED": 4,
+        "apple80211: wifid gets 17 (NOISE), value 0, 52 bytes: REFUSED": 4,
+        "apple80211: wifid gets 6 (PROTMODE), value 0, 12 bytes: REFUSED": 4,
+        "apple80211: wifid sets 25 (HOST_AP_MODE), value 2, 0 bytes: REFUSED": 1,
+        "apple80211: wifid sets 419 (?), value 0, 136 bytes: REFUSED": 1,
+        "apple80211: wifid gets 346 (?), value 0, 1032 bytes: REFUSED": 1,
+        "apple80211: wifianalyticsd gets 14 (PHY_MODE), value 0, 12 bytes: REFUSED": 1,
+        "apple80211: configd gets 387 (?), value 0, 37 bytes: REFUSED": 1,
+        "apple80211: wifid gets 115 (?), value 0, 1288 bytes: REFUSED": 2,
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 2,
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 2,
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 5,
+        "connectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 3,
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 1,
+        "apple80211: wifid gets 423 (?), value 0, 0 bytes: REFUSED": 1
+      },
+      "association_and_net_lines": [
+        "|wland| [ 27091] radio: join: 'Xiaomi_B4F4' a4:39:b3:**:**:** 5240 MHz -57 dBm WPA2",
+        "|wland| [ 27225] radio: join: auth reply status 0",
+        "|wland| [ 27258] radio: join: assoc reply status 0 aid 7",
+        "|wland| [ 27258] radio: join: associated, waiting for the 4-way handshake",
+        "|wland| [ 27384] radio: *** WPA2 keys installed (group key yes, idx 1) ***",
+        "|wland| [ 27384] radio: *** joined 'Xiaomi_B4F4' ***",
+        "|wland| [ 27384] bridge: link up 'Xiaomi_B4F4'",
+        "net: the link (wcn3990) is up",
+        "|wland| PCLM10 WIFI STATE: first association net-status spawn error=0; DHCP may still be pending",
+        "|wland| PCLM10 WIFI STATE: state=4 (4=RUN)",
+        "|wland| PCLM10 WIFI STATE: RSSI version=1 radios=1 unit=0 all=-56 all_ext=-56",
+        "|wland| PCLM10 WIFI STATE: CURRENT_NETWORK version=1 channel=48 flags=0x92 rssi=-56 noise_known=0 noise=0 snr=0",
+        "|wland| PCLM10 WIFI STATE: preferences euid=0 egid=0",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile uid=501 gid=501 mode=0711",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library uid=501 gid=501 mode=0711",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library/Preferences uid=501 gid=501 mode=0755",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library/Preferences/ByHost errno=2",
+        "SWEET NET: configd en0 add address 192.168.31.109",
+        "connectx() - failed necp_set_socket_domain_attributesSWEET NET: configd en0 add address 192.168.31.109",
+        "|wland| PCLM10 NET: en0 DHCP preferences committed, applied and read back"
+      ],
+      "time_sync_observed": true,
+      "time_sync_sample_count": 8,
+      "first_wallclock_sync_line": "|wifid| 2026-11-22 16:13:06.563 wifid[42:1345] ",
+      "latest_wallclock_sync_line": "|wifid| 2026-11-22 16:16:19.198 wifid[42:1336] ",
+      "ntp_lines": [],
+      "redwood_lines": [
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none"
+      ],
+      "wifi_policy_lines": [
+        "|wifid| WIFI_POLICY125 e=3 s=1 v=0 q=0 t=0 b=0 m0=0 m1=0 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=0 s=0 v=127 q=0 t=0 b=0 m0=880396300 m1=0 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=1 t=8 b=1 m0=2026133749 m1=2026422212 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=2 t=40 b=1 m0=2026807415 m1=2026829248 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=3 t=40 b=1 m0=2026918826 m1=2026927334 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=4 t=40 b=1 m0=2026928895 m1=2026936048 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=5 t=40 b=0 m0=2258261726 m1=2258263758 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=6 t=40 b=0 m0=2258265177 m1=2258266268 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=7 t=40 b=0 m0=2258268282 m1=2258269296 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=8 t=45 b=1 m0=4331904777 m1=4331913529 d=0 l=0"
+      ],
+      "wifi_filter_lines": [
+        "|wifid| WIFI_FILTER205 e=0 g=1 s=0 q=0 t=0 b=0 m0=880356855 m1=0 l=0",
+        "|wifid| WIFI_FILTER205 e=0 g=2 s=0 q=0 t=0 b=0 m0=880359185 m1=0 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=1 t=8 b=1 m0=2026504272 m1=2026620769 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=1 t=40 b=1 m0=2026843454 m1=2026883604 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=2 t=45 b=1 m0=4331917912 m1=4331951685 l=0"
+      ],
+      "wifi_rssi_lines": [
+        "|wifid| WIFI_RSSI215 s=0 q=0 rssi=0 min=0 m=880394773 l=0",
+        "WIFI_RSSI_BOUNDS228 q=1 len=16 rc=0"
+      ],
+      "wifi_scan197_lines": [
+        "WIFI_SCAN197 seq=1 status=0 post=0 prev=0 issued=0 ok=0 end=0 err=0 last_errno=0 ie=0 short=0 pending=0 capped=0"
+      ]
+    }
+  },
+  "cpu356_telemetry": {
+    "cpu354_firstboot_lines": [
+      "SWEET CPU354: want=1 l3=1536/1612MHz(idx=13/13 ctrl=0) pwr=1785/1785MHz(idx=15/17) perf=2419/2419MHz(idx=0/16) prime=2956/2956MHz(idx=0/20)",
+      "SWEET CPU354 L3: 300 403 499 614 710 806 902 998 1075 1171 1267 1344 1440 1536 1612",
+      "SWEET CPU354 TSENS0: trdy=0x9 s1=0x60022e s4=0x1200226 s7=0x1e0029b s10=0x2a00283 s14=0x3a00297 s15=0x3e001aa",
+      "SWEET CPU354 TSENS1: trdy=0x9 s0=0x2001c5 s3=0xe001d1 s11=0x2e001b6"
+    ],
+    "cpu355_tbl_lines": [
+      "SWEET CPU355 TBL: pwr=300 403 499 576 672 768 844 940 1036 1113 1209 1305 1382 1478 1555 1632 1708 1785",
+      "SWEET CPU355 TBL: perf=710 825 940 1056 1171 1286 1401 1497 1612 1708 1804 1920 2016 2131 2227 2323 2419",
+      "SWEET CPU355 TBL: prime=825 940 1056 1171 1286 1401 1497 1612 1708 1804 1920 2016 2131 2227 2323 2419 2534 2649 2745 2841 2956"
+    ],
+    "cpu355_plan_lines": [
+      "SWEET CPU355 PLAN: norm=1785/2419/2956 warm=1785/2016/2227 hot=1478/1708/1708 thr=1"
+    ],
+    "cpu355_5s_lines": [
+      "SWEET CPU355 5S: st=0 tr=0 ticks=2 ok=1 cpu=66.7C gpu=50.0C ddr=51.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=6 ok=1 cpu=78.3C gpu=55.0C ddr=58.5C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=2 ticks=9 ok=1 cpu=70.5C gpu=52.7C ddr=54.3C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=2 ticks=12 ok=1 cpu=77.5C gpu=58.1C ddr=59.3C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=1 tr=3 ticks=14 ok=1 cpu=66.3C gpu=55.8C ddr=56.6C pwr=1785 perf=2016 prime=2227 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=17 ok=1 cpu=74.4C gpu=54.6C ddr=57.7C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=19 ok=1 cpu=58.1C gpu=52.3C ddr=52.7C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=22 ok=1 cpu=55.0C gpu=49.6C ddr=49.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=24 ok=1 cpu=50.8C gpu=48.0C ddr=47.3C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=27 ok=1 cpu=50.8C gpu=47.7C ddr=46.5C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=29 ok=1 cpu=49.2C gpu=46.9C ddr=45.7C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=32 ok=1 cpu=61.6C gpu=52.7C ddr=53.9C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=34 ok=1 cpu=61.6C gpu=50.0C ddr=49.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=37 ok=1 cpu=56.2C gpu=51.5C ddr=50.8C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=39 ok=1 cpu=59.7C gpu=51.9C ddr=51.9C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=42 ok=1 cpu=60.5C gpu=51.2C ddr=51.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=44 ok=1 cpu=60.5C gpu=51.2C ddr=51.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=47 ok=1 cpu=60.8C gpu=53.1C ddr=52.7C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=49 ok=1 cpu=60.5C gpu=53.5C ddr=53.9C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=52 ok=1 cpu=59.3C gpu=52.3C ddr=52.3C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=4 ticks=69 ok=1 cpu=63.6C gpu=54.3C ddr=54.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=1 tr=5 ticks=74 ok=1 cpu=60.5C gpu=56.6C ddr=56.6C pwr=1785 perf=2016 prime=2227 fs=0",
+      "SWEET CPU355 5S: st=0 tr=6 ticks=77 ok=1 cpu=61.6C gpu=54.3C ddr=54.3C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=6 ticks=79 ok=1 cpu=67.1C gpu=59.3C ddr=56.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=6 ticks=85 ok=1 cpu=76.0C gpu=58.1C ddr=59.7C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=6 ticks=87 ok=1 cpu=86.8C gpu=64.0C ddr=64.0C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=1 tr=7 ticks=90 ok=1 cpu=69.4C gpu=62.4C ddr=62.8C pwr=1785 perf=2016 prime=2227 fs=0",
+      "SWEET CPU355 5S: st=1 tr=7 ticks=92 ok=1 cpu=75.6C gpu=66.7C ddr=65.5C pwr=1785 perf=2016 prime=2227 fs=0",
+      "SWEET CPU355 5S: st=1 tr=7 ticks=95 ok=1 cpu=69.0C gpu=59.7C ddr=60.8C pwr=1785 perf=2016 prime=2227 fs=0",
+      "SWEET CPU355 5S: st=0 tr=8 ticks=100 ok=1 cpu=69.8C gpu=57.0C ddr=56.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=8 ticks=102 ok=1 cpu=65.9C gpu=56.6C ddr=57.0C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=8 ticks=108 ok=1 cpu=64.7C gpu=55.0C ddr=55.4C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=8 ticks=111 ok=1 cpu=72.9C gpu=56.6C ddr=57.7C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=8 ticks=116 ok=1 cpu=67.4C gpu=57.0C ddr=57.0C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=8 ticks=119 ok=1 cpu=66.7C gpu=58.1C ddr=58.1C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=1 tr=9 ticks=130 ok=1 cpu=75.2C gpu=66.3C ddr=65.1C pwr=1785 perf=2016 prime=2227 fs=0",
+      "SWEET CPU355 5S: st=1 tr=11 ticks=132 ok=1 cpu=72.1C gpu=62.8C ddr=64.0C pwr=1785 perf=2016 prime=2227 fs=0",
+      "SWEET CPU355 5S: st=0 tr=12 ticks=135 ok=1 cpu=77.5C gpu=64.3C ddr=63.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=1 tr=13 ticks=137 ok=1 cpu=66.7C gpu=62.0C ddr=61.2C pwr=1785 perf=2016 prime=2227 fs=0"
+    ],
+    "cpu355_therm_lines": [
+      "SWEET CPU355 THERM: st=0->1 ok=1 die=81.0C cpu=81.0C gpu=56.2C ddr=60.1C pwr=1785 perf=2016 prime=2227",
+      "SWEET CPU355 THERM: st=1->0 ok=1 die=59.3C cpu=59.3C gpu=53.1C ddr=53.9C pwr=1785 perf=2419 prime=2956",
+      "SWEET CPU355 THERM: st=0->1 ok=1 die=83.7C cpu=83.7C gpu=59.7C ddr=61.6C pwr=1785 perf=2016 prime=2227",
+      "SWEET CPU355 THERM: st=1->0 ok=1 die=68.2C cpu=68.2C gpu=55.0C ddr=56.6C pwr=1785 perf=2419 prime=2956",
+      "SWEET CPU355 THERM: st=0->1 ok=1 die=80.6C cpu=80.6C gpu=58.5C ddr=60.5C pwr=1785 perf=2016 prime=2227",
+      "SWEET CPU355 THERM: st=1->0 ok=1 die=60.5C cpu=60.5C gpu=56.2C ddr=55.8C pwr=1785 perf=2419 prime=2956",
+      "SWEET CPU355 THERM: st=0->1 ok=1 die=78.3C cpu=78.3C gpu=68.6C ddr=66.3C pwr=1785 perf=2016 prime=2227",
+      "SWEET CPU355 THERM: st=1->0 ok=1 die=62.4C cpu=62.4C gpu=59.3C ddr=59.3C pwr=1785 perf=2419 prime=2956",
+      "SWEET CPU355 THERM: st=1->0 ok=1 die=67.1C cpu=67.1C gpu=62.8C ddr=62.8C pwr=1785 perf=2419 prime=2956",
+      "SWEET CPU355 THERM: st=0->1 ok=1 die=78.7C cpu=78.7C gpu=65.5C ddr=65.9C pwr=1785 perf=2016 prime=2227",
+      "SWEET CPU355 THERM: st=1->0 ok=1 die=67.8C cpu=67.8C gpu=62.4C ddr=63.2C pwr=1785 perf=2419 prime=2956",
+      "SWEET CPU355 THERM: st=0->1 ok=1 die=79.9C cpu=79.9C gpu=64.3C ddr=64.7C pwr=1785 perf=2016 prime=2227",
+      "SWEET CPU355 THERM: st=1->0 ok=1 die=66.7C cpu=66.7C gpu=61.2C ddr=60.5C pwr=1785 perf=2419 prime=2956",
+      "SWEET CPU355 THERM: st=0->1 ok=1 die=78.3C cpu=78.3C gpu=65.1C ddr=64.3C pwr=1785 perf=2016 prime=2227"
+    ],
+    "thermal_summary": {
+      "samples_5s": 39,
+      "samples_therm": 14,
+      "ok0_count": 0,
+      "failsafe_fs1_count": 0,
+      "failsafe_fs0_count": 39,
+      "ticks_5s_sequence": [
+        2,
+        6,
+        9,
+        12,
+        14,
+        17,
+        19,
+        22,
+        24,
+        27,
+        29,
+        32,
+        34,
+        37,
+        39,
+        42,
+        44,
+        47,
+        49,
+        52,
+        69,
+        74,
+        77,
+        79,
+        85,
+        87,
+        90,
+        92,
+        95,
+        100,
+        102,
+        108,
+        111,
+        116,
+        119,
+        130,
+        132,
+        135,
+        137
+      ],
+      "ticks_strictly_increasing": true,
+      "cpu_c_min_max": [
+        49.2,
+        86.8
+      ],
+      "gpu_c_min_max": [
+        46.9,
+        68.6
+      ],
+      "ddr_c_min_max": [
+        45.7,
+        66.3
+      ],
+      "final_therm_line": "SWEET CPU355 THERM: st=0->1 ok=1 die=78.3C cpu=78.3C gpu=65.1C ddr=64.3C pwr=1785 perf=2016 prime=2227",
+      "transition_counts": {
+        "0->1 (ok=1)": 7,
+        "1->0 (ok=1)": 7
+      }
+    },
+    "cpu223_lines": [
+      "|backboardd| CPU223 job w=0 tid=719 tg=40 cpu=6 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=0 tid=556 tg=40 cpu=6 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=1 tid=719 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=1 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=2 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=2 tid=719 tg=40 cpu=0 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=97 pl=0",
+      "|backboardd| CPU223 draw w=3 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=3 tid=719 tg=40 cpu=3 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=268 pl=9",
+      "|backboardd| CPU223 job w=4 tid=719 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=4 tid=556 tg=40 cpu=6 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=5 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=5 tid=719 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=6 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=6 tid=719 tg=40 cpu=6 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=7 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=7 tid=719 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=8 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=8 tid=719 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=9 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=9 tid=719 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=10 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=10 tid=719 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=11 tid=719 tg=40 cpu=6 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=11 tid=556 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0"
+    ],
+    "cpu223_summary": {
+      "total": 24,
+      "draw_count": 12,
+      "draw_all_bucket0_stored1_pref1_pcore": true,
+      "draw_cpus": [
+        6,
+        5,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "job_count": 12,
+      "job_cpus": [
+        6,
+        4,
+        0,
+        3,
+        4,
+        4,
+        6,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "job_all_stored1_pref1": true
+    },
+    "aks_total_lines": 14,
+    "aks_ret0_lines": 0,
+    "aks_lines": [
+      "SWEET AKS: AppleKeyStore registered (no passcode, unlocked)",
+      "SWEET AKS: profiled sel 31 arg0 0 in 1/0 out 0/32768 -> 0xe00002c7",
+      "SWEET AKS: profiled sel 31 arg0 0 in 1/0 out 0/32768 -> 0xe00002c7",
+      "SWEET AKS: sharingd sel 57 arg0 0 in 1/0 out 0/4096 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 32 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 32 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: profiled sel 31 arg0 0 in 1/0 out 0/32768 -> 0xe00002c7"
+    ]
+  },
+  "battery_telemetry": {
+    "bootargs_sweetbattery": false,
+    "default_enabled_on_pclm10": true,
+    "unknown_battery_semantics_preserved": true,
+    "unplugged_gate_host_verified": true,
+    "battery_reading_measured": true,
+    "physical_charging_soc_temperature_verified": true,
+    "mp2650_346_count": 46,
+    "mp2650_346_summary": {
+      "ok_count": 46,
+      "wr_1_count": 0,
+      "wr_0_blocked_count": 46,
+      "chg_1_count": 0,
+      "wdt_1_count": 0,
+      "r14_zero_count": 46,
+      "rev": "0xb",
+      "r00": "0x12",
+      "r04": "0x68",
+      "r08": "0x16",
+      "r09": "0x4c",
+      "r0a": "0x36",
+      "r0f": "0x12",
+      "r13_values": {
+        "0x1b": 46
+      },
+      "r14_values": {
+        "0": 46
+      },
+      "chg_values": {
+        "0": 46
+      },
+      "wdt_values": {
+        "0": 46
+      },
+      "fv_values": {
+        "0": 46
+      },
+      "blk_values": {
+        "0x2": 46
+      },
+      "vbat_mv_min": 8412,
+      "vbat_mv_max": 8625,
+      "vsys_mv_min": 8437,
+      "vsys_mv_max": 8662,
+      "vbus_mv_min": 4500,
+      "vbus_mv_max": 4550,
+      "ibus_ma_min": 437,
+      "ibus_ma_max": 531,
+      "ichg_ma_min": 0,
+      "ichg_ma_max": 0
+    },
+    "hardware_probes": {
+      "se15_gcc343": [
+        "PCLM10 SE15_GCC343 valid=1 reason=0 missing_votes=0 branches_off=0 s_hwcg=1 vote=0x0000020f s5_cbcr=0x00004220 m_ahb_cbcr=0000000000 s_ahb_cbcr=0x80000002 s5_rcgr=0000000000"
+      ],
+      "se15_pads343": [
+        "PCLM10 SE15_PADS343 valid=1 g27_ctl=00000007 g27_io=00000001 g27_intr=000000e2 g28_ctl=00000007 g28_io=00000001 g28_intr=000000e2"
+      ],
+      "se1_pads343": [
+        "PCLM10 SE1_PADS343 valid=1 g114_ctl=00000007 g114_io=00000001 g114_intr=000000e2 g115_ctl=00000007 g115_io=00000001 g115_intr=000000e2"
+      ],
+      "se1_184": [
+        "PCLM10 SE1_184 valid=1 reason=0x90 gcc_reads=5 se_reads=0 vote=0x04024bc0 s1=0x00004220 m_ahb=0000000000 s_ahb=0x80000002 rcgr=0000000000",
+        "PCLM10 SE1_184 missing_votes=0 branches_off=0x4 s1_fsm=0 m_fsm=0 s_fsm=0 s_hwcg=1 root_off=0 updating=0"
+      ],
+      "power140": [
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1"
+      ],
+      "power159": [
+        "PCLM10 POWER159 limits fcc=10/1/0 fv=77/1/0 icl=32/1/0 aicl=208/1/0",
+        "PCLM10 POWER159 protect jeita=223/1/0 adc=191/1/0 therm=19/1/0",
+        "PCLM10 POWER159 wd cfg=0/1/0 bite=12/1/0",
+        "PCLM10 POWER159 usb apsd=17/1/0 result=1/1/0"
+      ],
+      "sweet_battery": [
+        "SWEET BATTERY: SPMI arb=0x50000000 APIDs=512, observer reads only",
+        "SWEET BATTERY: gauge 100% 4274mV (min=4272mV) temp=2990 raw_ma=-372 linux_ma=372 external=1 charging=0 type=0xffa5"
+      ],
+      "mp2650_346": [
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8500 vsys=8525 vbus=4525 ibus=531 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8512 vsys=8537 vbus=4525 ibus=437 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8487 vsys=8512 vbus=4525 ibus=512 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8600 vbus=4550 ibus=481 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8587 vsys=8650 vbus=4525 ibus=525 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8500 vsys=8525 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8537 vsys=8575 vbus=4525 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8575 vsys=8625 vbus=4525 ibus=487 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8612 vbus=4500 ibus=525 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8612 vsys=8637 vbus=4550 ibus=531 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8625 vsys=8650 vbus=4500 ibus=487 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8612 vsys=8662 vbus=4525 ibus=487 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesPCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8475 vsys=8487 vbus=4525 ibus=481 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8537 vsys=8600 vbus=4525 ibus=462 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8500 vsys=8537 vbus=4500 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8575 vbus=4550 ibus=456 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8525 vsys=8550 vbus=4525 ibus=512 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8525 vsys=8550 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8500 vsys=8525 vbus=4550 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8562 vsys=8600 vbus=4525 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8487 vsys=8512 vbus=4525 ibus=456 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8600 vbus=4525 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8475 vsys=8500 vbus=4550 ibus=462 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8537 vsys=8587 vbus=4550 ibus=481 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8550 vsys=8600 vbus=4525 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8462 vsys=8500 vbus=4525 ibus=525 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8475 vsys=8512 vbus=4500 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8437 vsys=8475 vbus=4525 ibus=456 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8425 vsys=8475 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8475 vsys=8512 vbus=4550 ibus=462 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8425 vsys=8487 vbus=4550 ibus=468 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8450 vsys=8475 vbus=4550 ibus=512 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8525 vsys=8562 vbus=4550 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8525 vsys=8550 vbus=4550 ibus=462 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8412 vsys=8450 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8537 vsys=8562 vbus=4525 ibus=481 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8450 vsys=8475 vbus=4525 ibus=462 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8512 vsys=8537 vbus=4525 ibus=481 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8537 vsys=8575 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8475 vsys=8500 vbus=4500 ibus=475 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8525 vsys=8550 vbus=4500 ibus=468 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8525 vsys=8562 vbus=4525 ibus=468 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8425 vsys=8450 vbus=4525 ibus=506 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8450 vsys=8437 vbus=4500 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8500 vsys=8525 vbus=4550 ibus=500 ichg=0 chg=0 wdt=0 fv=0 blk=0x2",
+        "PCLM10 MP2650_346: ok=1 wr=0 rev=0xb r00=0x12 r04=0x68 r08=0x16 r09=0x4c r0a=0x36 r0f=0x12 r13=0x1b r14=0 vbat=8512 vsys=8550 vbus=4525 ibus=525 ichg=0 chg=0 wdt=0 fv=0 blk=0x2"
+      ],
+      "batt344_fail_lines": [],
+      "power266_unavailable_lines": [
+        "PCLM10 POWER266: pack charge unavailable external=1 power-valid=1"
+      ]
+    },
+    "findings": [
+      "Stage 369 recorded 46/46 MP2650 @ 0x5c telemetry reads starting from pre369 100% / 4330000 uV: ok=1 r14=0 wr=0 blk=0x2 rev=0xb (near-full cutoff gate engaged; vbat=8412..8625 mV, vbus=4500..4550 mV, ibus=437..531 mA).",
+      "BATT344=0 and POWER266=1 ('PCLM10 POWER266: pack charge unavailable external=1 power-valid=1'); all 6 POWER140 lines matched 'PCLM10 POWER140 usb=16/1 path=82/1 chg=71/1 err=8/1 temp=0/1'.",
+      "TWRP sysfs transitioned from pre369 (100%, Full, 4330000 uV, 2 mA, 29.0 C) to post369 (100%, Charging, 4303000 uV, -24 mA, 33.3 C, uptime=14.52s); temp rise +4.3 C (33.3 C < 42 C)."
+    ]
+  },
+  "scene_trial": {
+    "captures": {
+      "unlock": "local-device/phone-ui-20261122T081408Z/console.bin",
+      "open_settings": "local-device/phone-ui-20261122T081417Z/console.bin",
+      "settings_scroll": "local-device/phone-ui-20261122T081424Z/console.bin",
+      "home_after_settings": "local-device/phone-ui-20261122T081430Z/console.bin",
+      "open_safari": "local-device/phone-ui-20261122T081437Z/console.bin",
+      "safari_scroll1": "local-device/phone-ui-20261122T081444Z/console.bin",
+      "safari_scroll2": "local-device/phone-ui-20261122T081451Z/console.bin",
+      "home_after_safari": "local-device/phone-ui-20261122T081457Z/console.bin",
+      "swipe_page2": "local-device/phone-ui-20261122T081504Z/console.bin",
+      "home_before_today": "local-device/phone-ui-20261122T081511Z/console.bin",
+      "swipe_today_view": "local-device/phone-ui-20261122T081518Z/console.bin",
+      "today_scroll": "local-device/phone-ui-20261122T081527Z/console.bin",
+      "home_after_today": "local-device/phone-ui-20261122T081534Z/console.bin",
+      "open_spotlight": "local-device/phone-ui-20261122T081541Z/console.bin",
+      "final_home_obs": "local-device/phone-ui-20261122T081548Z/console.bin"
+    },
+    "command_logs": {
+      "unlock": "out/community-pclm10/combined-native369/trial-unlock.log",
+      "open_settings": "out/community-pclm10/combined-native369/trial-open_settings.log",
+      "settings_scroll": "out/community-pclm10/combined-native369/trial-settings_scroll.log",
+      "home_after_settings": "out/community-pclm10/combined-native369/trial-home_after_settings.log",
+      "open_safari": "out/community-pclm10/combined-native369/trial-open_safari.log",
+      "safari_scroll1": "out/community-pclm10/combined-native369/trial-safari_scroll1.log",
+      "safari_scroll2": "out/community-pclm10/combined-native369/trial-safari_scroll2.log",
+      "home_after_safari": "out/community-pclm10/combined-native369/trial-home_after_safari.log",
+      "swipe_page2": "out/community-pclm10/combined-native369/trial-swipe_page2.log",
+      "home_before_today": "out/community-pclm10/combined-native369/trial-home_before_today.log",
+      "swipe_today_view": "out/community-pclm10/combined-native369/trial-swipe_today_view.log",
+      "today_scroll": "out/community-pclm10/combined-native369/trial-today_scroll.log",
+      "home_after_today": "out/community-pclm10/combined-native369/trial-home_after_today.log",
+      "open_spotlight": "out/community-pclm10/combined-native369/trial-open_spotlight.log",
+      "final_home_obs": "out/community-pclm10/combined-native369/trial-final_home_obs.log"
+    },
+    "png_count": 0,
+    "builtin_app_probes": {
+      "unlock": {
+        "probe": "Unlock",
+        "steps": [
+          "unlock"
+        ],
+        "exec_lines_non_xpcproxy": [
+          "unlock:L3: exec SiriTTSSynthesizerAU",
+          "unlock:L8: exec MacinTalkAUSP",
+          "unlock:L13: exec KonaSynthesizer",
+          "unlock:L18: exec SiriTTSSynthesizerAU",
+          "unlock:L23: exec KonaSynthesizer",
+          "unlock:L28: exec MacinTalkAUSP",
+          "unlock:L89: exec autojoin-status56"
+        ],
+        "crash_headers": [
+          "unlock:L4: CRASH SiriTTSSynthesiz[400] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1045b8000",
+          "unlock:L9: CRASH MacinTalkAUSP[401] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100214000",
+          "unlock:L14: CRASH KonaSynthesizer[402] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1020e8000",
+          "unlock:L19: CRASH SiriTTSSynthesiz[403] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104634000",
+          "unlock:L24: CRASH KonaSynthesizer[404] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100220000",
+          "unlock:L29: CRASH MacinTalkAUSP[405] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102928000"
+        ],
+        "activity_5s": [
+          "unlock:L84: SWEET GPU: 5s: 100 submits (0 missed), GPU busy 197 ms (3%), longest 3155 us, mean 1975 us; backboardd 50/153ms present 50/43ms"
+        ],
+        "display_lines": [
+          "unlock:L1: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=537 us",
+          "unlock:L45: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=638 us",
+          "unlock:L80: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=575 us",
+          "unlock:L82: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=512 us",
+          "unlock:L123: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=567 us",
+          "unlock:L143: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=501 us",
+          "unlock:L149: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=491 us",
+          "unlock:L151: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=531 us"
+        ]
+      },
+      "settings": {
+        "probe": "Preferences",
+        "steps": [
+          "open_settings",
+          "settings_scroll",
+          "home_after_settings"
+        ],
+        "exec_lines_non_xpcproxy": [
+          "open_settings:L13: exec MobileSlideShow",
+          "open_settings:L17: exec wifip2pd",
+          "open_settings:L19: exec PhotosFileProvider",
+          "open_settings:L109: exec ptpcamerad",
+          "open_settings:L111: exec mscamerad-xpc",
+          "open_settings:L114: exec fileproviderd",
+          "settings_scroll:L62: exec wifip2pd",
+          "home_after_settings:L60: exec AppStore"
+        ],
+        "crash_headers": [
+          "open_settings:L20: CRASH PhotosFileProvid[409] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104030000",
+          "open_settings:L33: CRASH fileproviderd[330] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x10292c000",
+          "open_settings:L99: CRASH MobileSlideShow[407] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x10282c000"
+        ],
+        "activity_5s": [
+          "open_settings:L122: SWEET GPU: 5s: 254 submits (0 missed), GPU busy 1066 ms (21%), longest 23940 us, mean 4197 us; backboardd 149/969ms present 104/96ms  1/0ms",
+          "settings_scroll:L55: SWEET GPU: 5s: 100 submits (0 missed), GPU busy 200 ms (4%), longest 3225 us, mean 2007 us; backboardd 50/156ms present 50/44ms",
+          "home_after_settings:L27: SWEET GPU: 5s: 127 submits (0 missed), GPU busy 460 ms (9%), longest 22039 us, mean 3624 us; backboardd 66/405ms present 61/54ms"
+        ],
+        "display_lines": [
+          "open_settings:L1: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=513 us",
+          "open_settings:L46: PCLM10 DISPLAY: window=999 ms swaps=13 presents=12 copy-avg=593 us",
+          "open_settings:L80: PCLM10 DISPLAY: window=1000 ms swaps=14 presents=15 copy-avg=692 us",
+          "open_settings:L115: PCLM10 DISPLAY: window=999 ms swaps=43 presents=36 copy-avg=724 us",
+          "open_settings:L118: PCLM10 DISPLAY: window=1000 ms swaps=33 presents=31 copy-avg=628 us",
+          "open_settings:L127: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=586 us",
+          "settings_scroll:L5: PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=493 us",
+          "settings_scroll:L38: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=539 us",
+          "settings_scroll:L53: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=510 us",
+          "settings_scroll:L59: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=491 us",
+          "settings_scroll:L63: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=523 us",
+          "settings_scroll:L65: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=480 us",
+          "home_after_settings:L1: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=487 us",
+          "home_after_settings:L13: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=489 us",
+          "home_after_settings:L31: PCLM10 DISPLAY: window=1000 ms swaps=40 presents=36 copy-avg=619 us",
+          "home_after_settings:L34: PCLM10 DISPLAY: window=999 ms swaps=28 presents=27 copy-avg=607 us",
+          "home_after_settings:L44: PCLM10 DISPLAY: window=999 ms swaps=45 presents=39 copy-avg=667 us",
+          "home_after_settings:L54: PCLM10 DISPLAY: window=1000 ms swaps=47 presents=45 copy-avg=642 us",
+          "home_after_settings:L63: PCLM10 DISPLAY: window=999 ms swaps=37 presents=34 copy-avg=631 us"
+        ]
+      },
+      "safari_2scroll": {
+        "steps": [
+          "open_safari",
+          "safari_scroll1",
+          "safari_scroll2",
+          "home_after_safari"
+        ],
+        "total_missing_presentdrawable": 0,
+        "per_step": {
+          "open_safari": {
+            "lines": 72,
+            "missing_presentdrawable": 0,
+            "crash_headers": 0,
+            "activity_5s": [
+              "SWEET GPU: 5s: 263 submits (0 missed), GPU busy 505 ms (9%), longest 22424 us, mean 1923 us; present 113/102ms backboardd 149/402ms AppStore 1/0ms"
+            ],
+            "execs_non_xpcproxy": [
+              "exec wifip2pd",
+              "exec extensionkitservice",
+              "exec AMDEngagementExtension"
+            ]
+          },
+          "safari_scroll1": {
+            "lines": 129,
+            "missing_presentdrawable": 0,
+            "crash_headers": 0,
+            "activity_5s": [
+              "SWEET GPU: 5s: 258 submits (0 missed), GPU busy 1903 ms (37%), longest 25473 us, mean 7376 us; backboardd 179/1831ms present 79/72ms"
+            ],
+            "execs_non_xpcproxy": [
+              "exec wifip2pd"
+            ]
+          },
+          "safari_scroll2": {
+            "lines": 133,
+            "missing_presentdrawable": 0,
+            "crash_headers": 3,
+            "activity_5s": [
+              "SWEET GPU: 5s: 596 submits (0 missed), GPU busy 4076 ms (80%), longest 22580 us, mean 6839 us; backboardd 379/3877ms present 217/199ms"
+            ],
+            "execs_non_xpcproxy": [
+              "exec Music",
+              "exec Music",
+              "exec com.apple.datamigrator",
+              "exec assetsd"
+            ]
+          },
+          "home_after_safari": {
+            "lines": 109,
+            "missing_presentdrawable": 0,
+            "crash_headers": 3,
+            "activity_5s": [
+              "SWEET GPU: 5s: 457 submits (0 missed), GPU busy 2405 ms (48%), longest 24015 us, mean 5263 us; backboardd 292/2249ms present 165/156ms",
+              "SWEET GPU: 5s: 241 submits (0 missed), GPU busy 1738 ms (30%), longest 24286 us, mean 7212 us; backboardd 153/1656ms present 87/82ms  1/0ms"
+            ],
+            "execs_non_xpcproxy": [
+              "exec MobileSlideShow",
+              "exec wifip2pd",
+              "exec PhotosFileProvider",
+              "exec FaceTime",
+              "exec mscamerad-xpc",
+              "exec fileproviderd"
+            ]
+          }
+        }
+      },
+      "page2_and_today_view": {
+        "probe": "Page2+TodayView",
+        "steps": [
+          "swipe_page2",
+          "home_before_today",
+          "swipe_today_view",
+          "today_scroll",
+          "home_after_today"
+        ],
+        "exec_lines_non_xpcproxy": [
+          "swipe_page2:L65: exec wifip2pd",
+          "home_before_today:L30: exec autojoin-status56",
+          "swipe_today_view:L2: exec wifip2pd",
+          "today_scroll:L24: exec wifip2pd",
+          "home_after_today:L37: exec wifip2pd"
+        ],
+        "crash_headers": [],
+        "activity_5s": [
+          "home_before_today:L21: SWEET GPU: 5s: 427 submits (0 missed), GPU busy 3151 ms (34%), longest 24047 us, mean 7380 us; backboardd 270/3008ms present 157/142ms",
+          "home_before_today:L94: SWEET GPU: 5s: 240 submits (0 missed), GPU busy 1153 ms (22%), longest 22175 us, mean 4805 us; backboardd 129/1053ms present 111/99ms",
+          "today_scroll:L10: SWEET GPU: 5s: 269 submits (0 missed), GPU busy 1383 ms (12%), longest 19673 us, mean 5143 us; backboardd 189/1310ms present 80/72ms",
+          "home_after_today:L24: SWEET GPU: 5s: 381 submits (0 missed), GPU busy 2192 ms (30%), longest 21137 us, mean 5755 us; backboardd 263/2086ms present 118/106ms"
+        ],
+        "display_lines": [
+          "swipe_page2:L3: PCLM10 DISPLAY: window=1000 ms swaps=30 presents=30 copy-avg=638 us",
+          "swipe_page2:L31: PCLM10 DISPLAY: window=999 ms swaps=36 presents=35 copy-avg=650 us",
+          "swipe_page2:L57: PCLM10 DISPLAY: window=1000 ms swaps=48 presents=48 copy-avg=652 us",
+          "swipe_page2:L59: PCLM10 DISPLAY: window=999 ms swaps=18 presents=17 copy-avg=468 us",
+          "swipe_page2:L66: PCLM10 DISPLAY: window=1000 ms swaps=11 presents=12 copy-avg=469 us",
+          "home_before_today:L25: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=8 copy-avg=598 us",
+          "home_before_today:L27: PCLM10 DISPLAY: window=1000 ms swaps=52 presents=50 copy-avg=616 us",
+          "home_before_today:L64: PCLM10 DISPLAY: window=1000 ms swaps=28 presents=26 copy-avg=610 us",
+          "home_before_today:L87: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=462 us",
+          "home_before_today:L92: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=463 us",
+          "swipe_today_view:L3: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=469 us",
+          "swipe_today_view:L22: PCLM10 DISPLAY: window=1000 ms swaps=21 presents=19 copy-avg=586 us",
+          "swipe_today_view:L54: PCLM10 DISPLAY: window=1000 ms swaps=37 presents=33 copy-avg=630 us",
+          "swipe_today_view:L56: PCLM10 DISPLAY: window=1000 ms swaps=14 presents=15 copy-avg=626 us",
+          "today_scroll:L25: PCLM10 DISPLAY: window=1000 ms swaps=13 presents=8 copy-avg=660 us",
+          "today_scroll:L52: PCLM10 DISPLAY: window=1000 ms swaps=43 presents=35 copy-avg=570 us",
+          "today_scroll:L57: PCLM10 DISPLAY: window=999 ms swaps=31 presents=30 copy-avg=689 us",
+          "today_scroll:L60: PCLM10 DISPLAY: window=1000 ms swaps=45 presents=45 copy-avg=525 us",
+          "home_after_today:L28: PCLM10 DISPLAY: window=999 ms swaps=5 presents=5 copy-avg=566 us",
+          "home_after_today:L31: PCLM10 DISPLAY: window=1000 ms swaps=36 presents=34 copy-avg=564 us",
+          "home_after_today:L34: PCLM10 DISPLAY: window=999 ms swaps=23 presents=24 copy-avg=538 us",
+          "home_after_today:L38: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=464 us",
+          "home_after_today:L40: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=455 us"
+        ]
+      },
+      "spotlight_and_final": {
+        "probe": "Spotlight+Final",
+        "steps": [
+          "open_spotlight",
+          "final_home_obs"
+        ],
+        "exec_lines_non_xpcproxy": [
+          "final_home_obs:L6: exec wifip2pd"
+        ],
+        "crash_headers": [],
+        "activity_5s": [
+          "open_spotlight:L27: SWEET GPU: 5s: 221 submits (0 missed), GPU busy 744 ms (13%), longest 20674 us, mean 3368 us; backboardd 146/676ms present 75/67ms",
+          "final_home_obs:L36: SWEET GPU: 5s: 292 submits (0 missed), GPU busy 973 ms (19%), longest 23215 us, mean 3333 us; backboardd 175/870ms present 117/103ms"
+        ],
+        "display_lines": [
+          "open_spotlight:L1: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=446 us",
+          "open_spotlight:L10: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=431 us",
+          "open_spotlight:L19: PCLM10 DISPLAY: window=999 ms swaps=29 presents=26 copy-avg=581 us",
+          "open_spotlight:L21: PCLM10 DISPLAY: window=1000 ms swaps=17 presents=18 copy-avg=486 us",
+          "open_spotlight:L25: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=438 us",
+          "open_spotlight:L31: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=431 us",
+          "final_home_obs:L1: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=433 us",
+          "final_home_obs:L7: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=436 us",
+          "final_home_obs:L29: PCLM10 DISPLAY: window=1000 ms swaps=36 presents=35 copy-avg=645 us",
+          "final_home_obs:L33: PCLM10 DISPLAY: window=999 ms swaps=45 presents=45 copy-avg=463 us",
+          "final_home_obs:L40: PCLM10 DISPLAY: window=1000 ms swaps=12 presents=13 copy-avg=447 us",
+          "final_home_obs:L43: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=427 us",
+          "final_home_obs:L45: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=433 us",
+          "final_home_obs:L56: PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=430 us",
+          "final_home_obs:L60: PCLM10 DISPLAY: window=999 ms swaps=10 presents=10 copy-avg=439 us"
+        ]
+      },
+      "audio_hal_and_ui_observation": "RenoAceAudio.driver installed into /System/Library/Audio/Plug-Ins/HAL (sys_hal entries=10) and VirtualAudio.plugin moved from HAL.disabled to /Library/Audio/Plug-Ins/HAL (lib_hal=1, hal_dis=0); mediaserverd restarted cleanly from pid=28 to pid=283 (pid_mid=283 == pid_after=283, 0 crashes). AVAudioSessionCategorySoloAmbient reported sr=48000 vol=0.500 out=Speaker(-) avail=MicrophoneBuiltIn(iPhone). In 15 UI steps, GPU331 completed 7,981 submissions across 39 windows (peak 80.505%, 0 hang, 0 DeviceLost); NTKFaceSnapshotService had 0 crashes across all 17 captures."
+    },
+    "note_headless_ui_steps": "Stage 369 executed strictly zero-screenshot headless flow (png_count=0, zero --screenshot, zero snapshot). All 15 UI steps completed rc=0 (ALL_15_UI_STEPS_COMPLETE_CLEAN) with GPU331 completing 7,981 submissions across 39 windows (peak 80.505%, 0 hang, 0 DeviceLost, 0 NTKFaceSnapshotService crashes, 0 mediaserverd crashes).",
+    "gpu318_lines": [
+      "|backboardd| GPU318: fence=55 ibs=16 words=8835 parsed=8835 mapped=ffff full=ffff blits=13 row-u/b/up/down=1/0/0/0 draw=0 compute=0 indirect=183 state=29",
+      "|backboardd| GPU318: fence=58 ibs=8 words=9874 parsed=9874 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=59 ibs=8 words=9874 parsed=9874 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=60 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=62 ibs=9 words=10178 parsed=10178 mapped=1ff full=1ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=17",
+      "|backboardd| GPU318: fence=64 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=66 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=68 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=70 ibs=10 words=10428 parsed=10428 mapped=3ff full=3ff blits=194 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=19",
+      "|backboardd| GPU318: fence=71 ibs=9 words=10220 parsed=10220 mapped=1ff full=1ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=73 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=75 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=77 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=79 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=81 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=83 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=85 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=87 ibs=11 words=10552 parsed=10552 mapped=7ff full=7ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=177 state=20",
+      "|backboardd| GPU318: fence=89 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=91 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=93 ibs=16 words=8588 parsed=8588 mapped=ffff full=ffff blits=7 row-u/b/up/down=1/0/0/0 draw=0 compute=0 indirect=182 state=28",
+      "|backboardd| GPU318: fence=96 ibs=16 words=8696 parsed=8696 mapped=ffff full=ffff blits=10 row-u/b/up/down=2/0/0/0 draw=0 compute=0 indirect=182 state=28",
+      "|backboardd| GPU318: fence=99 ibs=8 words=10094 parsed=10094 mapped=ff full=ff blits=194 row-u/b/up/down=3/0/186/0 draw=0 compute=0 indirect=170 state=16",
+      "|backboardd| GPU318: fence=102 ibs=16 words=53571 parsed=53571 mapped=ffff full=ffff blits=2989 row-u/b/up/down=3/0/2980/0 draw=0 compute=0 indirect=105 state=22"
+    ],
+    "gpu318w_lines": [
+      "|backboardd| GPU318W: fence=55 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=58 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=58 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=58 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=59 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=59 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=59 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=60 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=60 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=60 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=62 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=62 width=230 ib-mask=80 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=62 width=1 ib-mask=80 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=64 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=64 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=64 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=66 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=66 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=66 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=68 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=68 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=68 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=70 width=256 ib-mask=10 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=70 width=230 ib-mask=80 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=70 width=1 ib-mask=80 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=71 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=71 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=71 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=73 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=73 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=73 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=75 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=75 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=75 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=77 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=77 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=77 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=79 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=79 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=79 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=81 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=81 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=81 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=83 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=83 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=83 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=85 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=85 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=85 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=87 width=256 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=87 width=230 ib-mask=100 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=87 width=1 ib-mask=100 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=89 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=89 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=89 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=91 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=91 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=91 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=93 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=96 width=256 ib-mask=8 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=99 width=256 ib-mask=8 u/b/up/down=2/0/0/0",
+      "|backboardd| GPU318W: fence=99 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=99 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=102 width=256 ib-mask=48 u/b/up/down=3/0/0/0",
+      "|backboardd| GPU318W: fence=102 width=1105 ib-mask=38 u/b/up/down=0/0/1158/0",
+      "|backboardd| GPU318W: fence=102 width=1271 ib-mask=60 u/b/up/down=0/0/1822/0"
+    ],
+    "gpu353_lines": [],
+    "gpu353w_lines": [],
+    "matched": {
+      "reported_submissions": 0,
+      "matched_full_top_level": [],
+      "full_top_level_without_unique_timing": []
+    },
+    "gpu351_pchunk_lines": [
+      "|backboardd| GPU351 PCHUNK: total=27 spans=27 ov=0 at=0 orig=16 chosen=16 act=clean",
+      "|backboardd| GPU351 PCHUNK: total=18 spans=15 ov=0 at=0 orig=16 chosen=14 act=shrink"
+    ],
+    "gpu350h_lines": [],
+    "gpu350p_lines": [],
+    "gpu301_lines": [],
+    "gpu347_s2d_lines": [
+      "|backboardd| GPU347 S2D: w=1065 h=282 sp=4288 dp=4288 blk=4 bytes=1201320 si=0 di=2"
+    ],
+    "gpu345_b16_lines": [
+      "|backboardd| GPU345 B16: size=1516009 bulk=1515968 tail=41 rect=1"
+    ],
+    "gpu345_u1d_lines": [
+      "|backboardd| GPU345 U1D: w=388 h=12 pitch=1552 rem=0 blk=4 pipe=105 vk=44"
+    ],
+    "gpu345h_lines": [],
+    "gpu344_lines": [
+      "|backboardd| GPU344 B2D: gpu=640 si=0 di=0 blk=16 size=1516016 rows=5"
+    ],
+    "gpu344_u2d_lines": [
+      "|backboardd| GPU344 U2D: w=1125 h=699 pitch=1152 rem=32 blk=1 x=32 ex=0 sbo=2"
+    ],
+    "gpu322_lines": [
+      "|backboardd| GPU322: recorded-buffer-rect width=16384 rows=4 bytes-per-element=16 pitch=262144"
+    ],
+    "gpu258_sample_count": 63,
+    "gpu258_p50_us": 4861,
+    "gpu258_p90_us": 22275,
+    "gpu258_mean_us": 8993.1,
+    "slow_sample_count": 18,
+    "slow_samples": [
+      {
+        "fence": 2955,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 23940,
+        "ibs": 16,
+        "words": 149407
+      },
+      {
+        "fence": 2963,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 23340,
+        "ibs": 16,
+        "words": 149043
+      },
+      {
+        "fence": 327,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 22729,
+        "ibs": 16,
+        "words": 133086
+      },
+      {
+        "fence": 3009,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 22656,
+        "ibs": 16,
+        "words": 147898
+      },
+      {
+        "fence": 2972,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 22514,
+        "ibs": 16,
+        "words": 148929
+      }
+    ],
+    "kind1_sample_count": 15,
+    "kind1_samples_top5": [
+      {
+        "fence": 2991,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 18968,
+        "gpu_us": 1019,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 2958,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 27020,
+        "gpu_us": 1001,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 330,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 24757,
+        "gpu_us": 988,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 2966,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 20719,
+        "gpu_us": 983,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 2975,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 23527,
+        "gpu_us": 978,
+        "ibs": 1,
+        "words": 173
+      }
+    ],
+    "kind2_sample_count": 48,
+    "kind2_samples_top5": [
+      {
+        "fence": 2955,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 23940,
+        "ibs": 16,
+        "words": 149407
+      },
+      {
+        "fence": 2963,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 23340,
+        "ibs": 16,
+        "words": 149043
+      },
+      {
+        "fence": 327,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 22729,
+        "ibs": 16,
+        "words": 133086
+      },
+      {
+        "fence": 3009,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 22656,
+        "ibs": 16,
+        "words": 147898
+      },
+      {
+        "fence": 2972,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 22514,
+        "ibs": 16,
+        "words": 148929
+      }
+    ],
+    "kind3_sample_count": 0,
+    "kind3_samples_top5": [],
+    "longest_gpu258_us": 23940,
+    "longest_kind1_gpu258_us": 1019,
+    "longest_kind2_gpu258_us": 23940,
+    "longest_kind3_gpu258_us": null,
+    "longest_5s_us": 62412,
+    "hang_total": 0,
+    "hang_by_step": {
+      "firstboot": 0,
+      "unlock": 0,
+      "open_settings": 0,
+      "settings_scroll": 0,
+      "home_after_settings": 0,
+      "open_safari": 0,
+      "safari_scroll1": 0,
+      "safari_scroll2": 0,
+      "home_after_safari": 0,
+      "swipe_page2": 0,
+      "home_before_today": 0,
+      "swipe_today_view": 0,
+      "today_scroll": 0,
+      "home_after_today": 0,
+      "open_spotlight": 0,
+      "final_home_obs": 0,
+      "recovery": 0
+    },
+    "reset_lines": [],
+    "devicelost_total": 0,
+    "devicelost_by_step": {
+      "firstboot": 0,
+      "unlock": 0,
+      "open_settings": 0,
+      "settings_scroll": 0,
+      "home_after_settings": 0,
+      "open_safari": 0,
+      "safari_scroll1": 0,
+      "safari_scroll2": 0,
+      "home_after_safari": 0,
+      "swipe_page2": 0,
+      "home_before_today": 0,
+      "swipe_today_view": 0,
+      "today_scroll": 0,
+      "home_after_today": 0,
+      "open_spotlight": 0,
+      "final_home_obs": 0,
+      "recovery": 0
+    },
+    "gpu340_lines": [],
+    "gpu329_lines": [],
+    "gpu338_b1_lines": [],
+    "gpu338_u1_lines": [
+      "|backboardd| GPU338 U1 1/3 reg=1 lay=1 multi=0 rows=699 rect=0 r3d=0 one=0",
+      "|backboardd| GPU338 U1 2/3 base=1 pitch=1 src_imp=1 dst_imp=0 unknown=0 handle=0",
+      "|backboardd| GPU338 U1 3/3 pipe=82 vk=16 mixed=0 blk=0/1/0/0/0/0"
+    ],
+    "gpu336_lines": [],
+    "crash_lines": [
+      "firstboot:L1726: CRASH assetsd[234] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104f00000",
+      "firstboot:L1727: CRASH assetsd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b09ecd0 fp 0x16b09ecf0 far 0x1e26a6e28",
+      "firstboot:L1728: CRASH assetsd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a3d48 0x1913a3480 0x1913b0c68",
+      "firstboot:L1729: CRASH assetsd reason ns 2 code 0x6: (none)",
+      "firstboot:L1734: CRASH assetsd[238] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104a64000",
+      "firstboot:L1735: CRASH assetsd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b422cd0 fp 0x16b422cf0 far 0x1e26a6e28",
+      "firstboot:L1736: CRASH assetsd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a3d48 0x1913a3480 0x1913b0c68",
+      "firstboot:L1737: CRASH assetsd reason ns 2 code 0x6: (none)",
+      "firstboot:L1959: CRASH assetsd[240] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102b0c000",
+      "firstboot:L1960: CRASH assetsd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d37acd0 fp 0x16d37acf0 far 0x1e26a6e28",
+      "firstboot:L1961: CRASH assetsd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a3d48 0x1913a3480 0x1913b0c68",
+      "firstboot:L1962: CRASH assetsd reason ns 2 code 0x6: (none)",
+      "firstboot:L2153: CRASH assetsd[282] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102820000",
+      "firstboot:L2154: CRASH assetsd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d77ecd0 fp 0x16d77ecf0 far 0x1e26a6e28",
+      "firstboot:L2155: CRASH assetsd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a3d48 0x1913a3480 0x1913b0c68",
+      "firstboot:L2156: CRASH assetsd reason ns 2 code 0x6: (none)",
+      "firstboot:L2162: CRASH com.apple.mobile[285] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104f20000",
+      "firstboot:L2163: CRASH com.apple.mobile pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16aedde70 fp 0x16aedde90 far 0x1e26a6e28",
+      "firstboot:L2164: CRASH com.apple.mobile bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2165: CRASH com.apple.mobile reason ns 2 code 0x6: (none)",
+      "firstboot:L2175: CRASH TipsSpotlightInd[288] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104960000",
+      "firstboot:L2176: CRASH TipsSpotlightInd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b49dec0 fp 0x16b49dee0 far 0x1e05f88c8",
+      "firstboot:L2177: CRASH TipsSpotlightInd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2178: CRASH TipsSpotlightInd reason ns 2 code 0x6: (none)",
+      "firstboot:L2197: CRASH Music[292] sig 11 code 0x100000001 sub 0x0 slide 0x3834000 mh 0x102938000",
+      "firstboot:L2198: CRASH Music pc 0x1d53364c4 lr 0x1997321ec sp 0x16dac6080 fp 0x16dac60b0 far 0x0",
+      "firstboot:L2199: CRASH Music bt 0x1996c2b6c 0x1996b84e4 0x1996d0b1c 0x19974f5bc 0x1996be788 0x1849df76c 0x1849e480c 0x1913cb7a8 0x1913cc780 0x1913a3d48",
+      "firstboot:L2200: CRASH Music reason ns 2 code 0xb: (none)",
+      "firstboot:L2216: CRASH MusicCoreSpotlig[294] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x10214c000",
+      "firstboot:L2217: CRASH MusicCoreSpotlig pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16dcb1ec0 fp 0x16dcb1ee0 far 0x1e26a6e28",
+      "firstboot:L2218: CRASH MusicCoreSpotlig bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2219: CRASH MusicCoreSpotlig reason ns 2 code 0x6: (none)",
+      "firstboot:L2232: CRASH PhotosFileProvid[297] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102234000",
+      "firstboot:L2233: CRASH PhotosFileProvid pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16dbc9ee0 fp 0x16dbc9f00 far 0x1e26a6e28",
+      "firstboot:L2234: CRASH PhotosFileProvid bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2235: CRASH PhotosFileProvid reason ns 2 code 0x6: (none)",
+      "firstboot:L2267: CRASH MobileSlideShow[296] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104790000",
+      "firstboot:L2268: CRASH MobileSlideShow pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b66f600 fp 0x16b66f620 far 0x1e26a6e28",
+      "firstboot:L2269: CRASH MobileSlideShow bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314f90 0x1839030fc 0x18a695de4 0x1c2769998 0x18c92834c",
+      "firstboot:L2270: CRASH MobileSlideShow reason ns 2 code 0x6: (none)",
+      "firstboot:L2276: CRASH com.apple.mobile[298] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102de4000",
+      "firstboot:L2277: CRASH com.apple.mobile pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d019e70 fp 0x16d019e90 far 0x1e26a6e28",
+      "firstboot:L2278: CRASH com.apple.mobile bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2279: CRASH com.apple.mobile reason ns 2 code 0x6: (none)",
+      "firstboot:L2285: CRASH fileproviderd[195] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102c24000",
+      "firstboot:L2286: CRASH fileproviderd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d6c2680 fp 0x16d6c26a0 far 0x1e26a6e28",
+      "firstboot:L2287: CRASH fileproviderd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a76fc 0x1913a81e4 0x1913a75d4",
+      "firstboot:L2288: CRASH fileproviderd reason ns 2 code 0x6: (none)",
+      "firstboot:L2290: CRASH TipsSpotlightInd[299] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104794000",
+      "firstboot:L2291: CRASH TipsSpotlightInd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b669ec0 fp 0x16b669ee0 far 0x1e26a6e28",
+      "firstboot:L2292: CRASH TipsSpotlightInd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2293: CRASH TipsSpotlightInd reason ns 2 code 0x6: (none)",
+      "firstboot:L2314: CRASH KonaSynthesizer[301] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104f58000",
+      "firstboot:L2315: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16aea5e90 fp 0x16aea5eb0 far 0x1e26a6e28",
+      "firstboot:L2316: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2317: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L2380: CRASH SiriTTSSynthesiz[303] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102340000",
+      "firstboot:L2381: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16dabde90 fp 0x16dabdeb0 far 0x12781c248",
+      "firstboot:L2382: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2383: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "firstboot:L2403: CRASH MusicCoreSpotlig[304] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104454000",
+      "firstboot:L2404: CRASH MusicCoreSpotlig pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b9a9ec0 fp 0x16b9a9ee0 far 0x1e26a6e28",
+      "firstboot:L2405: CRASH MusicCoreSpotlig bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2406: CRASH MusicCoreSpotlig reason ns 2 code 0x6: (none)",
+      "firstboot:L2410: CRASH MacinTalkAUSP[305] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100068000",
+      "firstboot:L2411: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16fd95ec0 fp 0x16fd95ee0 far 0x1e26a6e28",
+      "firstboot:L2412: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2413: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L2455: CRASH KonaSynthesizer[310] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102a18000",
+      "firstboot:L2456: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d3e5e90 fp 0x16d3e5eb0 far 0x1e26a6e28",
+      "firstboot:L2457: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2458: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L2551: CRASH SiriTTSSynthesiz[311] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100ae4000",
+      "firstboot:L2552: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f319e90 fp 0x16f319eb0 far 0x1e26a6e28",
+      "firstboot:L2553: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2554: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "firstboot:L2653: CRASH MacinTalkAUSP[312] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100cbc000",
+      "firstboot:L2654: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f141ec0 fp 0x16f141ee0 far 0x1e26a6e28",
+      "firstboot:L2655: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2656: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L2668: CRASH com.apple.mobile[313] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104e80000",
+      "firstboot:L2669: CRASH com.apple.mobile pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16af7de70 fp 0x16af7de90 far 0x1e26a6e28",
+      "firstboot:L2670: CRASH com.apple.mobile bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2671: CRASH com.apple.mobile reason ns 2 code 0x6: (none)",
+      "firstboot:L2673: CRASH TipsSpotlightInd[314] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104980000",
+      "firstboot:L2674: CRASH TipsSpotlightInd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b47dec0 fp 0x16b47dee0 far 0x1e26a6e28",
+      "firstboot:L2675: CRASH TipsSpotlightInd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2676: CRASH TipsSpotlightInd reason ns 2 code 0x6: (none)",
+      "firstboot:L2695: CRASH MusicCoreSpotlig[316] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102e08000",
+      "firstboot:L2696: CRASH MusicCoreSpotlig pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16cff5ec0 fp 0x16cff5ee0 far 0x1e26a6e28",
+      "firstboot:L2697: CRASH MusicCoreSpotlig bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2698: CRASH MusicCoreSpotlig reason ns 2 code 0x6: (none)",
+      "firstboot:L2707: CRASH KonaSynthesizer[317] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100d24000",
+      "firstboot:L2708: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f0d9e90 fp 0x16f0d9eb0 far 0x1e26a6e28",
+      "firstboot:L2709: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2710: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L2760: CRASH SiriTTSSynthesiz[318] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104250000",
+      "firstboot:L2761: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16bbade90 fp 0x16bbadeb0 far 0x1e26a6e28",
+      "firstboot:L2762: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2763: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "firstboot:L2767: CRASH MacinTalkAUSP[319] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100408000",
+      "firstboot:L2768: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f9f5ec0 fp 0x16f9f5ee0 far 0x1e26a6e28",
+      "firstboot:L2769: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2770: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L2919: CRASH TipsSpotlightInd[321] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1041e8000",
+      "firstboot:L2920: CRASH TipsSpotlightInd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16bc15ec0 fp 0x16bc15ee0 far 0x1e26a6e28",
+      "firstboot:L2921: CRASH TipsSpotlightInd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2922: CRASH TipsSpotlightInd reason ns 2 code 0x6: (none)",
+      "firstboot:L2924: CRASH com.apple.mobile[322] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102f1c000",
+      "firstboot:L2925: CRASH com.apple.mobile pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16cee1e70 fp 0x16cee1e90 far 0x1e26a6e28",
+      "firstboot:L2926: CRASH com.apple.mobile bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L2927: CRASH com.apple.mobile reason ns 2 code 0x6: (none)",
+      "firstboot:L3389: CRASH SiriTTSSynthesiz[326] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100c54000",
+      "firstboot:L3390: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f1a9e90 fp 0x16f1a9eb0 far 0x1e26a6e28",
+      "firstboot:L3391: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L3392: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "firstboot:L3404: CRASH KonaSynthesizer[327] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102a34000",
+      "firstboot:L3405: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d3c9e90 fp 0x16d3c9eb0 far 0x1e26a6e28",
+      "firstboot:L3406: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L3407: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L3409: CRASH MacinTalkAUSP[328] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1004d0000",
+      "firstboot:L3410: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f92dec0 fp 0x16f92dee0 far 0x1e26a6e28",
+      "firstboot:L3411: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L3412: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L3443: CRASH assetsd[302] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102dc8000",
+      "firstboot:L3444: CRASH assetsd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d1d6cd0 fp 0x16d1d6cf0 far 0x1e26a6e28",
+      "firstboot:L3445: CRASH assetsd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a3d48 0x1913a3480 0x1913b0c68",
+      "firstboot:L3446: CRASH assetsd reason ns 2 code 0x6: (none)",
+      "firstboot:L3476: CRASH assetsd[332] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104680000",
+      "firstboot:L3477: CRASH assetsd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16bac2cd0 fp 0x16bac2cf0 far 0x1e26a6e28",
+      "firstboot:L3478: CRASH assetsd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a3d48 0x1913a3480 0x1913b0c68",
+      "firstboot:L3479: CRASH assetsd reason ns 2 code 0x6: (none)",
+      "firstboot:L3490: CRASH MusicCoreSpotlig[333] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1047a8000",
+      "firstboot:L3491: CRASH MusicCoreSpotlig pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b655ec0 fp 0x16b655ee0 far 0x1e26a6e28",
+      "firstboot:L3492: CRASH MusicCoreSpotlig bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L3493: CRASH MusicCoreSpotlig reason ns 2 code 0x6: (none)",
+      "firstboot:L3558: CRASH SiriTTSSynthesiz[335] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102428000",
+      "firstboot:L3559: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d9d5e90 fp 0x16d9d5eb0 far 0x1e26a6e28",
+      "firstboot:L3560: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L3561: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "firstboot:L3563: CRASH MacinTalkAUSP[336] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1048dc000",
+      "firstboot:L3564: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b521ec0 fp 0x16b521ee0 far 0x1e26a6e28",
+      "firstboot:L3565: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L3566: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L3568: CRASH KonaSynthesizer[337] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x10413c000",
+      "firstboot:L3569: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16bcc1e90 fp 0x16bcc1eb0 far 0x1e26a6e28",
+      "firstboot:L3570: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L3571: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L4293: CRASH MacinTalkAUSP[358] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1026d0000",
+      "firstboot:L4294: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d72dec0 fp 0x16d72dee0 far 0x1e26a6e28",
+      "firstboot:L4295: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L4296: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L4298: CRASH SiriTTSSynthesiz[359] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100070000",
+      "firstboot:L4299: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16fd8de90 fp 0x16fd8deb0 far 0x1e26a6e28",
+      "firstboot:L4300: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L4301: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "firstboot:L4303: CRASH KonaSynthesizer[360] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100b58000",
+      "firstboot:L4304: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f2a5e90 fp 0x16f2a5eb0 far 0x1e26a6e28",
+      "firstboot:L4305: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L4306: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L5044: CRASH KonaSynthesizer[363] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102e24000",
+      "firstboot:L5045: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16cfd9e90 fp 0x16cfd9eb0 far 0x1e26a6e28",
+      "firstboot:L5046: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5047: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L5049: CRASH MacinTalkAUSP[364] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102c34000",
+      "firstboot:L5050: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d1c9ec0 fp 0x16d1c9ee0 far 0x1e26a6e28",
+      "firstboot:L5051: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5052: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L5054: CRASH SiriTTSSynthesiz[365] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104594000",
+      "firstboot:L5055: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b869e90 fp 0x16b869eb0 far 0x1e26a6e28",
+      "firstboot:L5056: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5057: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "firstboot:L5059: CRASH KonaSynthesizer[366] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104f7c000",
+      "firstboot:L5060: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16ae81e90 fp 0x16ae81eb0 far 0x1e26a6e28",
+      "firstboot:L5061: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5062: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L5064: CRASH MacinTalkAUSP[367] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1001c8000",
+      "firstboot:L5065: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16fc35ec0 fp 0x16fc35ee0 far 0x1e26a6e28",
+      "firstboot:L5066: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5067: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L5071: CRASH SiriTTSSynthesiz[368] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102a90000",
+      "firstboot:L5072: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d36de90 fp 0x16d36deb0 far 0x1e26a6e28",
+      "firstboot:L5073: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5074: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "firstboot:L5080: CRASH com.apple.mobile[369] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104c48000",
+      "firstboot:L5081: CRASH com.apple.mobile pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b1b5e70 fp 0x16b1b5e90 far 0x1e26a6e28",
+      "firstboot:L5082: CRASH com.apple.mobile bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5083: CRASH com.apple.mobile reason ns 2 code 0x6: (none)",
+      "firstboot:L5086: CRASH TipsSpotlightInd[370] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1000ac000",
+      "firstboot:L5087: CRASH TipsSpotlightInd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16fd51ec0 fp 0x16fd51ee0 far 0x1e26a6e28",
+      "firstboot:L5088: CRASH TipsSpotlightInd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5089: CRASH TipsSpotlightInd reason ns 2 code 0x6: (none)",
+      "firstboot:L5108: CRASH MusicCoreSpotlig[371] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1005a4000",
+      "firstboot:L5109: CRASH MusicCoreSpotlig pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f859ec0 fp 0x16f859ee0 far 0x1e26a6e28",
+      "firstboot:L5110: CRASH MusicCoreSpotlig bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5111: CRASH MusicCoreSpotlig reason ns 2 code 0x6: (none)",
+      "firstboot:L5117: CRASH KonaSynthesizer[372] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1005cc000",
+      "firstboot:L5118: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f831e90 fp 0x16f831eb0 far 0x1e26a6e28",
+      "firstboot:L5119: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5120: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L5122: CRASH MacinTalkAUSP[373] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100a38000",
+      "firstboot:L5123: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16f3c5ec0 fp 0x16f3c5ee0 far 0x1e26a6e28",
+      "firstboot:L5124: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5125: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L5127: CRASH SiriTTSSynthesiz[374] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x10463c000",
+      "firstboot:L5128: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b7c1e90 fp 0x16b7c1eb0 far 0x10029c000",
+      "firstboot:L5129: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5130: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "firstboot:L5134: CRASH KonaSynthesizer[375] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104974000",
+      "firstboot:L5135: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b489e90 fp 0x16b489eb0 far 0x1e26a6e28",
+      "firstboot:L5136: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5137: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "firstboot:L5139: CRASH MacinTalkAUSP[376] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1001bc000",
+      "firstboot:L5140: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16fc41ec0 fp 0x16fc41ee0 far 0x1e26a6e28",
+      "firstboot:L5141: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5142: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "firstboot:L5144: CRASH SiriTTSSynthesiz[377] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102f30000",
+      "firstboot:L5145: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16cecde90 fp 0x16cecdeb0 far 0x10ed04050",
+      "firstboot:L5146: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "firstboot:L5147: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "unlock:L4: CRASH SiriTTSSynthesiz[400] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1045b8000",
+      "unlock:L5: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b845e90 fp 0x16b845eb0 far 0x1e26a6e28",
+      "unlock:L6: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "unlock:L7: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "unlock:L9: CRASH MacinTalkAUSP[401] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100214000",
+      "unlock:L10: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16fbe9ec0 fp 0x16fbe9ee0 far 0x1e26a6e28",
+      "unlock:L11: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "unlock:L12: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "unlock:L14: CRASH KonaSynthesizer[402] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1020e8000",
+      "unlock:L15: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16dd15e90 fp 0x16dd15eb0 far 0x15df24248",
+      "unlock:L16: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "unlock:L17: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "unlock:L19: CRASH SiriTTSSynthesiz[403] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104634000",
+      "unlock:L20: CRASH SiriTTSSynthesiz pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b7c9e90 fp 0x16b7c9eb0 far 0x1e26a6e28",
+      "unlock:L21: CRASH SiriTTSSynthesiz bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "unlock:L22: CRASH SiriTTSSynthesiz reason ns 2 code 0x6: (none)",
+      "unlock:L24: CRASH KonaSynthesizer[404] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x100220000",
+      "unlock:L25: CRASH KonaSynthesizer pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16fbdde90 fp 0x16fbddeb0 far 0x1e26a6e28",
+      "unlock:L26: CRASH KonaSynthesizer bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "unlock:L27: CRASH KonaSynthesizer reason ns 2 code 0x6: (none)",
+      "unlock:L29: CRASH MacinTalkAUSP[405] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102928000",
+      "unlock:L30: CRASH MacinTalkAUSP pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d4d5ec0 fp 0x16d4d5ee0 far 0x1e26a6e28",
+      "unlock:L31: CRASH MacinTalkAUSP bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "unlock:L32: CRASH MacinTalkAUSP reason ns 2 code 0x6: (none)",
+      "open_settings:L20: CRASH PhotosFileProvid[409] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x104030000",
+      "open_settings:L21: CRASH PhotosFileProvid pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16bdcded0 fp 0x16bdcdef0 far 0x1e26a6e28",
+      "open_settings:L22: CRASH PhotosFileProvid bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "open_settings:L23: CRASH PhotosFileProvid reason ns 2 code 0x6: (none)",
+      "open_settings:L33: CRASH fileproviderd[330] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x10292c000",
+      "open_settings:L34: CRASH fileproviderd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d816680 fp 0x16d8166a0 far 0x1e26a6e28",
+      "open_settings:L35: CRASH fileproviderd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a76fc 0x1913a81e4 0x1913a75d4",
+      "open_settings:L36: CRASH fileproviderd reason ns 2 code 0x6: (none)",
+      "open_settings:L99: CRASH MobileSlideShow[407] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x10282c000",
+      "open_settings:L100: CRASH MobileSlideShow pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d5d3610 fp 0x16d5d3630 far 0x1e26a6e28",
+      "open_settings:L101: CRASH MobileSlideShow bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314f90 0x1839030fc 0x18a695de4 0x1c2769998 0x18c92834c",
+      "open_settings:L102: CRASH MobileSlideShow reason ns 2 code 0x6: (none)",
+      "safari_scroll2:L80: CRASH Music[419] sig 11 code 0x100000001 sub 0x0 slide 0x3834000 mh 0x1046e0000",
+      "safari_scroll2:L81: CRASH Music pc 0x1d53364c4 lr 0x1997321ec sp 0x16bec2080 fp 0x16bec20b0 far 0x0",
+      "safari_scroll2:L82: CRASH Music bt 0x1996c2b6c 0x1996b84e4 0x1996d0b1c 0x19974f5bc 0x1996be788 0x1849df76c 0x1849e480c 0x1913cb7a8 0x1913cc780 0x1913a3d48",
+      "safari_scroll2:L83: CRASH Music reason ns 2 code 0xb: (none)",
+      "safari_scroll2:L100: CRASH Music[420] sig 11 code 0x100000001 sub 0x0 slide 0x3834000 mh 0x102824000",
+      "safari_scroll2:L101: CRASH Music pc 0x1d53364c4 lr 0x1997321ec sp 0x16dc66080 fp 0x16dc660b0 far 0x0",
+      "safari_scroll2:L102: CRASH Music bt 0x1996c2b6c 0x1996b84e4 0x1996d0b1c 0x19974f5bc 0x1996be788 0x1849df76c 0x1849e480c 0x1913cb7a8 0x1913cc780 0x1913a3d48",
+      "safari_scroll2:L103: CRASH Music reason ns 2 code 0xb: (none)",
+      "safari_scroll2:L126: CRASH assetsd[350] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102b30000",
+      "safari_scroll2:L127: CRASH assetsd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16d3e2cd0 fp 0x16d3e2cf0 far 0x1e26a6e28",
+      "safari_scroll2:L128: CRASH assetsd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a3d48 0x1913a3480 0x1913b0c68",
+      "safari_scroll2:L129: CRASH assetsd reason ns 2 code 0x6: (none)",
+      "home_after_safari:L42: CRASH PhotosFileProvid[425] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1020ec000",
+      "home_after_safari:L43: CRASH PhotosFileProvid pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16dd11ed0 fp 0x16dd11ef0 far 0x1e26a6e28",
+      "home_after_safari:L44: CRASH PhotosFileProvid bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314da0 0x1d5314d60 0x183901d58 0x18a707704 0x1ae76dd5c",
+      "home_after_safari:L45: CRASH PhotosFileProvid reason ns 2 code 0x6: (none)",
+      "home_after_safari:L48: CRASH fileproviderd[412] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x1045a4000",
+      "home_after_safari:L49: CRASH fileproviderd pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16b8e2680 fp 0x16b8e26a0 far 0x105c4a000",
+      "home_after_safari:L50: CRASH fileproviderd bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d53123d4 0x1913cc794 0x1913a76fc 0x1913a81e4 0x1913a75d4",
+      "home_after_safari:L51: CRASH fileproviderd reason ns 2 code 0x6: (none)",
+      "home_after_safari:L83: CRASH MobileSlideShow[423] sig 6 code 0x0 sub 0x0 slide 0x3834000 mh 0x102eb4000",
+      "home_after_safari:L84: CRASH MobileSlideShow pc 0x1c5e4b198 lr 0x1d53da5f8 sp 0x16cf4b610 fp 0x16cf4b630 far 0x1e26a6e28",
+      "home_after_safari:L85: CRASH MobileSlideShow bt 0x1914904b8 0x1d5312f54 0x1d5303a4c 0x183906afc 0x1d5312424 0x1d5314f90 0x1839030fc 0x18a695de4 0x1c2769998 0x18c92834c",
+      "home_after_safari:L86: CRASH MobileSlideShow reason ns 2 code 0x6: (none)"
+    ],
+    "missing_presentdrawable_lines": [],
+    "backboardd_by_step": {
+      "unlock": {
+        "window_backboardd_submits": 50,
+        "window_backboardd_gpu_ms": 153,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 197 ms (3%), longest 3155 us, mean 1975 us; backboardd 50/153ms present 50/43ms"
+        ]
+      },
+      "open_settings": {
+        "window_backboardd_submits": 149,
+        "window_backboardd_gpu_ms": 969,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 254 submits (0 missed), GPU busy 1066 ms (21%), longest 23940 us, mean 4197 us; backboardd 149/969ms present 104/96ms  1/0ms"
+        ]
+      },
+      "settings_scroll": {
+        "window_backboardd_submits": 50,
+        "window_backboardd_gpu_ms": 156,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 200 ms (4%), longest 3225 us, mean 2007 us; backboardd 50/156ms present 50/44ms"
+        ]
+      },
+      "home_after_settings": {
+        "window_backboardd_submits": 66,
+        "window_backboardd_gpu_ms": 405,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 127 submits (0 missed), GPU busy 460 ms (9%), longest 22039 us, mean 3624 us; backboardd 66/405ms present 61/54ms"
+        ]
+      },
+      "open_safari": {
+        "window_backboardd_submits": 149,
+        "window_backboardd_gpu_ms": 402,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 263 submits (0 missed), GPU busy 505 ms (9%), longest 22424 us, mean 1923 us; present 113/102ms backboardd 149/402ms AppStore 1/0ms"
+        ]
+      },
+      "safari_scroll1": {
+        "window_backboardd_submits": 179,
+        "window_backboardd_gpu_ms": 1831,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 258 submits (0 missed), GPU busy 1903 ms (37%), longest 25473 us, mean 7376 us; backboardd 179/1831ms present 79/72ms"
+        ]
+      },
+      "safari_scroll2": {
+        "window_backboardd_submits": 379,
+        "window_backboardd_gpu_ms": 3877,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 596 submits (0 missed), GPU busy 4076 ms (80%), longest 22580 us, mean 6839 us; backboardd 379/3877ms present 217/199ms"
+        ]
+      },
+      "home_after_safari": {
+        "window_backboardd_submits": 445,
+        "window_backboardd_gpu_ms": 3905,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 457 submits (0 missed), GPU busy 2405 ms (48%), longest 24015 us, mean 5263 us; backboardd 292/2249ms present 165/156ms",
+          "SWEET GPU: 5s: 241 submits (0 missed), GPU busy 1738 ms (30%), longest 24286 us, mean 7212 us; backboardd 153/1656ms present 87/82ms  1/0ms"
+        ]
+      },
+      "swipe_page2": {
+        "window_backboardd_submits": 0,
+        "window_backboardd_gpu_ms": 0,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": []
+      },
+      "home_before_today": {
+        "window_backboardd_submits": 399,
+        "window_backboardd_gpu_ms": 4061,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 427 submits (0 missed), GPU busy 3151 ms (34%), longest 24047 us, mean 7380 us; backboardd 270/3008ms present 157/142ms",
+          "SWEET GPU: 5s: 240 submits (0 missed), GPU busy 1153 ms (22%), longest 22175 us, mean 4805 us; backboardd 129/1053ms present 111/99ms"
+        ]
+      },
+      "swipe_today_view": {
+        "window_backboardd_submits": 0,
+        "window_backboardd_gpu_ms": 0,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": []
+      },
+      "today_scroll": {
+        "window_backboardd_submits": 189,
+        "window_backboardd_gpu_ms": 1310,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 269 submits (0 missed), GPU busy 1383 ms (12%), longest 19673 us, mean 5143 us; backboardd 189/1310ms present 80/72ms"
+        ]
+      },
+      "home_after_today": {
+        "window_backboardd_submits": 263,
+        "window_backboardd_gpu_ms": 2086,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 381 submits (0 missed), GPU busy 2192 ms (30%), longest 21137 us, mean 5755 us; backboardd 263/2086ms present 118/106ms"
+        ]
+      },
+      "open_spotlight": {
+        "window_backboardd_submits": 146,
+        "window_backboardd_gpu_ms": 676,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 221 submits (0 missed), GPU busy 744 ms (13%), longest 20674 us, mean 3368 us; backboardd 146/676ms present 75/67ms"
+        ]
+      },
+      "final_home_obs": {
+        "window_backboardd_submits": 175,
+        "window_backboardd_gpu_ms": 870,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 292 submits (0 missed), GPU busy 973 ms (19%), longest 23215 us, mean 3333 us; backboardd 175/870ms present 117/103ms"
+        ]
+      }
+    },
+    "activity": {
+      "firstboot": [
+        "SWEET GPU: 5s: 7 submits (0 missed), GPU busy 0 ms (0%), longest 30 us, mean 8 us; present 2/0ms backboardd 5/0ms",
+        "SWEET GPU: 5s: 9 submits (0 missed), GPU busy 11 ms (0%), longest 2727 us, mean 1229 us; backboardd 3/6ms present 4/3ms SpringBoard 2/0ms",
+        "SWEET GPU: 5s: 92 submits (0 missed), GPU busy 371 ms (5%), longest 13861 us, mean 4037 us; backboardd 53/335ms present 38/35ms CollectionsPoste 1/0ms",
+        "SWEET GPU: 5s: 119 submits (0 missed), GPU busy 364 ms (7%), longest 14687 us, mean 3066 us; com.apple.MapKit 9/7ms backboardd 69/318ms present 41/38ms",
+        "SWEET GPU: 5s: 337 submits (0 missed), GPU busy 1189 ms (23%), longest 22729 us, mean 3530 us; backboardd 197/1034ms present 139/154ms  1/0ms",
+        "SWEET GPU: 5s: 101 submits (0 missed), GPU busy 227 ms (4%), longest 4249 us, mean 2255 us; backboardd 51/164ms present 50/63ms",
+        "SWEET GPU: 5s: 104 submits (0 missed), GPU busy 210 ms (4%), longest 5534 us, mean 2026 us; backboardd 52/163ms present 52/47ms",
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 198 ms (3%), longest 3147 us, mean 1988 us; backboardd 50/154ms present 50/44ms",
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 198 ms (3%), longest 3163 us, mean 1983 us; backboardd 50/154ms present 50/43ms",
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 199 ms (3%), longest 3255 us, mean 1990 us; backboardd 50/156ms present 50/42ms",
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 198 ms (3%), longest 3220 us, mean 1984 us; backboardd 50/155ms present 50/42ms",
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesSWEET GPU: 5s: 137 submits (0 missed), GPU busy 289 ms (5%), longest 5998 us, mean 2111 us; backboardd 71/228ms present 66/60ms",
+        "SWEET GPU: 5s: 102 submits (0 missed), GPU busy 201 ms (3%), longest 3206 us, mean 1978 us; backboardd 51/158ms present 51/43ms",
+        "SWEET GPU: 5s: 108 submits (0 missed), GPU busy 208 ms (4%), longest 5411 us, mean 1933 us; backboardd 50/157ms present 50/44ms com.apple.MapKit 8/7ms",
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 205 ms (4%), longest 7036 us, mean 2055 us; backboardd 50/160ms present 50/44ms",
+        "SWEET GPU: 5s: 102 submits (0 missed), GPU busy 201 ms (3%), longest 3115 us, mean 1970 us; backboardd 51/155ms present 51/45ms",
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 197 ms (3%), longest 3112 us, mean 1977 us; backboardd 50/153ms present 50/44ms",
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 200 ms (4%), longest 3197 us, mean 2001 us; backboardd 50/155ms present 50/45ms",
+        "SWEET GPU: 5s: 101 submits (0 missed), GPU busy 202 ms (4%), longest 3204 us, mean 2007 us; backboardd 51/157ms present 50/44ms",
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 197 ms (3%), longest 3108 us, mean 1972 us; present 50/44ms backboardd 50/152ms"
+      ],
+      "unlock": [
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 197 ms (3%), longest 3155 us, mean 1975 us; backboardd 50/153ms present 50/43ms"
+      ],
+      "open_settings": [
+        "SWEET GPU: 5s: 254 submits (0 missed), GPU busy 1066 ms (21%), longest 23940 us, mean 4197 us; backboardd 149/969ms present 104/96ms  1/0ms"
+      ],
+      "settings_scroll": [
+        "SWEET GPU: 5s: 100 submits (0 missed), GPU busy 200 ms (4%), longest 3225 us, mean 2007 us; backboardd 50/156ms present 50/44ms"
+      ],
+      "home_after_settings": [
+        "SWEET GPU: 5s: 127 submits (0 missed), GPU busy 460 ms (9%), longest 22039 us, mean 3624 us; backboardd 66/405ms present 61/54ms"
+      ],
+      "open_safari": [
+        "SWEET GPU: 5s: 263 submits (0 missed), GPU busy 505 ms (9%), longest 22424 us, mean 1923 us; present 113/102ms backboardd 149/402ms AppStore 1/0ms"
+      ],
+      "safari_scroll1": [
+        "SWEET GPU: 5s: 258 submits (0 missed), GPU busy 1903 ms (37%), longest 25473 us, mean 7376 us; backboardd 179/1831ms present 79/72ms"
+      ],
+      "safari_scroll2": [
+        "SWEET GPU: 5s: 596 submits (0 missed), GPU busy 4076 ms (80%), longest 22580 us, mean 6839 us; backboardd 379/3877ms present 217/199ms"
+      ],
+      "home_after_safari": [
+        "SWEET GPU: 5s: 457 submits (0 missed), GPU busy 2405 ms (48%), longest 24015 us, mean 5263 us; backboardd 292/2249ms present 165/156ms",
+        "SWEET GPU: 5s: 241 submits (0 missed), GPU busy 1738 ms (30%), longest 24286 us, mean 7212 us; backboardd 153/1656ms present 87/82ms  1/0ms"
+      ],
+      "home_before_today": [
+        "SWEET GPU: 5s: 427 submits (0 missed), GPU busy 3151 ms (34%), longest 24047 us, mean 7380 us; backboardd 270/3008ms present 157/142ms",
+        "SWEET GPU: 5s: 240 submits (0 missed), GPU busy 1153 ms (22%), longest 22175 us, mean 4805 us; backboardd 129/1053ms present 111/99ms"
+      ],
+      "today_scroll": [
+        "SWEET GPU: 5s: 269 submits (0 missed), GPU busy 1383 ms (12%), longest 19673 us, mean 5143 us; backboardd 189/1310ms present 80/72ms"
+      ],
+      "home_after_today": [
+        "SWEET GPU: 5s: 381 submits (0 missed), GPU busy 2192 ms (30%), longest 21137 us, mean 5755 us; backboardd 263/2086ms present 118/106ms"
+      ],
+      "open_spotlight": [
+        "SWEET GPU: 5s: 221 submits (0 missed), GPU busy 744 ms (13%), longest 20674 us, mean 3368 us; backboardd 146/676ms present 75/67ms"
+      ],
+      "final_home_obs": [
+        "SWEET GPU: 5s: 292 submits (0 missed), GPU busy 973 ms (19%), longest 23215 us, mean 3333 us; backboardd 175/870ms present 117/103ms"
+      ],
+      "recovery": [
+        "SWEET GPU: 5s: 393 submits (0 missed), GPU busy 2200 ms (43%), longest 62412 us, mean 5599 us; backboardd 229/2045ms present 164/155ms",
+        "SWEET GPU: 5s: 410 submits (0 missed), GPU busy 1355 ms (27%), longest 20831 us, mean 3305 us; backboardd 246/1201ms present 164/153ms",
+        "SWEET GPU: 5s: 284 submits (0 missed), GPU busy 743 ms (14%), longest 8388 us, mean 2617 us; backboardd 176/644ms present 108/98ms",
+        "SWEET GPU: 5s: 549 submits (0 missed), GPU busy 1421 ms (28%), longest 8051 us, mean 2589 us; backboardd 351/1240ms present 198/181ms"
+      ]
+    },
+    "ladder_351_to_369_comparison": {
+      "stage351": {
+        "startup_elapsed_seconds": 61.0,
+        "gpu331_windows": 22,
+        "gpu331_completed": 3264,
+        "gpu331_peak_timed_service_pct": 64.607,
+        "longest_5s_us": 86622,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 3614,
+        "gpu258_mean_us": 13359.4,
+        "gpu258_p90_us": 38363,
+        "gpu258_max_us": 47939,
+        "slow_over_16667us": 24,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 966,
+            "mean_us": 981.3,
+            "max_us": 1067
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 3614,
+            "mean_us": 4020.1,
+            "max_us": 10274
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 33388,
+            "mean_us": 35076.7,
+            "max_us": 47939
+          }
+        },
+        "cpu317_busy_pcts": [
+          64.82,
+          46.9,
+          82.42
+        ],
+        "twrp_temp_c_pre_post": [
+          25.4,
+          27.9
+        ]
+      },
+      "stage352": {
+        "startup_elapsed_seconds": 61.1,
+        "gpu331_windows": 27,
+        "gpu331_completed": 5925,
+        "gpu331_peak_timed_service_pct": 73.596,
+        "longest_5s_us": 73323,
+        "gpu258_sample_count": 69,
+        "gpu258_p50_us": 2371,
+        "gpu258_mean_us": 11373.8,
+        "gpu258_p90_us": 33700,
+        "gpu258_max_us": 64870,
+        "slow_over_16667us": 22,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 972,
+            "mean_us": 969.8,
+            "max_us": 1038
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 2669,
+            "mean_us": 4704.1,
+            "max_us": 64870
+          },
+          "kind3": {
+            "count": 21,
+            "p50_us": 28517,
+            "mean_us": 30886.6,
+            "max_us": 42822
+          }
+        },
+        "cpu317_busy_pcts": [
+          67.23,
+          65.36,
+          47.78,
+          46.53
+        ],
+        "twrp_temp_c_pre_post": [
+          26.0,
+          28.9
+        ]
+      },
+      "stage354": {
+        "startup_elapsed_seconds": 60.8,
+        "gpu331_windows": 17,
+        "gpu331_completed": 3065,
+        "gpu331_peak_timed_service_pct": 32.028,
+        "longest_5s_us": 53291,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 27197,
+        "gpu258_mean_us": 24332.8,
+        "gpu258_p90_us": 45155,
+        "gpu258_max_us": 49127,
+        "slow_over_16667us": 46,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 957,
+            "mean_us": 955.0,
+            "max_us": 1016
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 44257,
+            "mean_us": 41577.8,
+            "max_us": 49127
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 27721,
+            "mean_us": 30465.6,
+            "max_us": 42738
+          }
+        },
+        "cpu317_busy_pcts": [
+          96.77,
+          66.29,
+          47.35,
+          45.84
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          28.5
+        ]
+      },
+      "stage355": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 16,
+        "gpu331_completed": 2468,
+        "gpu331_peak_timed_service_pct": 48.611,
+        "longest_5s_us": 51609,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 25315,
+        "gpu258_mean_us": 23047.2,
+        "gpu258_p90_us": 45555,
+        "gpu258_max_us": 50435,
+        "slow_over_16667us": 44,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 965,
+            "mean_us": 969.5,
+            "max_us": 1029
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 44556,
+            "mean_us": 38526.2,
+            "max_us": 50435
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 27638,
+            "mean_us": 29645.8,
+            "max_us": 42263
+          }
+        },
+        "cpu317_busy_pcts": [
+          99.53,
+          85.12,
+          45.64
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          29.0
+        ]
+      },
+      "stage356": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 16,
+        "gpu331_completed": 2991,
+        "gpu331_peak_timed_service_pct": 32.101,
+        "longest_5s_us": 71252,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 29171,
+        "gpu258_mean_us": 21224.1,
+        "gpu258_p90_us": 42268,
+        "gpu258_max_us": 46681,
+        "slow_over_16667us": 41,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 966,
+            "mean_us": 970.4,
+            "max_us": 1027
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 41411,
+            "mean_us": 30696.2,
+            "max_us": 46681
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 31178,
+            "mean_us": 32005.6,
+            "max_us": 38593
+          }
+        },
+        "cpu317_busy_pcts": [
+          88.72,
+          66.13,
+          68.16,
+          32.37
+        ],
+        "twrp_temp_c_pre_post": [
+          27.0,
+          29.7
+        ]
+      },
+      "stage357": {
+        "startup_elapsed_seconds": 61.3,
+        "gpu331_windows": 15,
+        "gpu331_completed": 2498,
+        "gpu331_peak_timed_service_pct": 31.406,
+        "longest_5s_us": 71245,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 29778,
+        "gpu258_mean_us": 23222.3,
+        "gpu258_p90_us": 42682,
+        "gpu258_max_us": 49652,
+        "slow_over_16667us": 45,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 952,
+            "mean_us": 958.2,
+            "max_us": 1036
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 41566,
+            "mean_us": 37510.9,
+            "max_us": 49652
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 30899,
+            "mean_us": 31197.9,
+            "max_us": 38139
+          }
+        },
+        "cpu317_busy_pcts": [
+          66.06,
+          60.47
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          29.5
+        ]
+      },
+      "stage358": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 17,
+        "gpu331_completed": 2719,
+        "gpu331_peak_timed_service_pct": 50.239,
+        "longest_5s_us": 73529,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 29465,
+        "gpu258_mean_us": 22269.2,
+        "gpu258_p90_us": 43007,
+        "gpu258_max_us": 47434,
+        "slow_over_16667us": 43,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 951,
+            "mean_us": 957.1,
+            "max_us": 1025
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 42134,
+            "mean_us": 34541.1,
+            "max_us": 47434
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 30906,
+            "mean_us": 31309.3,
+            "max_us": 39292
+          }
+        },
+        "cpu317_busy_pcts": [
+          99.57,
+          63.95,
+          45.96,
+          45.11
+        ],
+        "twrp_temp_c_pre_post": [
+          26.3,
+          29.7
+        ]
+      },
+      "stage359": {
+        "startup_elapsed_seconds": 61.3,
+        "gpu331_windows": 19,
+        "gpu331_completed": 3400,
+        "gpu331_peak_timed_service_pct": 32.919,
+        "longest_5s_us": 46751,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 28378,
+        "gpu258_mean_us": 21020.6,
+        "gpu258_p90_us": 41523,
+        "gpu258_max_us": 46751,
+        "slow_over_16667us": 41,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 900,
+            "mean_us": 910.0,
+            "max_us": 1118
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 40708,
+            "mean_us": 30289.1,
+            "max_us": 46751
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 30749,
+            "mean_us": 31862.8,
+            "max_us": 37841
+          }
+        },
+        "cpu317_busy_pcts": [
+          59.25,
+          52.11,
+          41.26,
+          32.24
+        ],
+        "twrp_temp_c_pre_post": [
+          26.3,
+          28.4
+        ]
+      },
+      "stage360": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 23,
+        "gpu331_completed": 4207,
+        "gpu331_peak_timed_service_pct": 33.997,
+        "longest_5s_us": 45950,
+        "gpu258_sample_count": 59,
+        "gpu258_p50_us": 2331,
+        "gpu258_mean_us": 15006.8,
+        "gpu258_p90_us": 41177,
+        "gpu258_max_us": 45950,
+        "slow_over_16667us": 23,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 885,
+            "mean_us": 887.8,
+            "max_us": 993
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 39816,
+            "mean_us": 21932.0,
+            "max_us": 45950
+          },
+          "kind3": {
+            "count": 11,
+            "p50_us": 30556,
+            "mean_us": 30702.4,
+            "max_us": 37831
+          }
+        },
+        "cpu317_busy_pcts": [
+          47.37,
+          35.06,
+          26.08
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          28.6
+        ]
+      },
+      "stage361": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 18,
+        "gpu331_completed": 3706,
+        "gpu331_peak_timed_service_pct": 45.451,
+        "longest_5s_us": 49282,
+        "gpu258_sample_count": 70,
+        "gpu258_p50_us": 29181,
+        "gpu258_mean_us": 23343.1,
+        "gpu258_p90_us": 41266,
+        "gpu258_max_us": 48626,
+        "slow_over_16667us": 45,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 889,
+            "mean_us": 895.2,
+            "max_us": 1011
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 40680,
+            "mean_us": 39195.9,
+            "max_us": 48626
+          },
+          "kind3": {
+            "count": 22,
+            "p50_us": 30201,
+            "mean_us": 30537.7,
+            "max_us": 37576
+          }
+        },
+        "cpu317_busy_pcts": [
+          99.21,
+          44.5,
+          45.48,
+          30.92
+        ],
+        "twrp_temp_c_pre_post": [
+          26.3,
+          28.6
+        ]
+      },
+      "stage362": {
+        "startup_elapsed_seconds": 61.1,
+        "gpu331_windows": 23,
+        "gpu331_completed": 4720,
+        "gpu331_peak_timed_service_pct": 45.619,
+        "longest_5s_us": 48649,
+        "gpu258_sample_count": 53,
+        "gpu258_p50_us": 900,
+        "gpu258_mean_us": 4070.6,
+        "gpu258_p90_us": 2774,
+        "gpu258_max_us": 36538,
+        "slow_over_16667us": 5,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 888,
+            "mean_us": 894.0,
+            "max_us": 1016
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 2210,
+            "mean_us": 1432.2,
+            "max_us": 2774
+          },
+          "kind3": {
+            "count": 5,
+            "p50_us": 30688,
+            "mean_us": 31981.8,
+            "max_us": 36538
+          }
+        },
+        "cpu317_busy_pcts": [
+          26.02,
+          15.89,
+          32.27,
+          1.26
+        ],
+        "twrp_temp_c_pre_post": [
+          26.4,
+          28.3
+        ]
+      },
+      "stage363": {
+        "startup_elapsed_seconds": 61.1,
+        "gpu331_windows": 21,
+        "gpu331_completed": 4239,
+        "gpu331_peak_timed_service_pct": 44.288,
+        "longest_5s_us": 47674,
+        "gpu258_sample_count": 59,
+        "gpu258_p50_us": 2432,
+        "gpu258_mean_us": 17435.4,
+        "gpu258_p90_us": 41692,
+        "gpu258_max_us": 47674,
+        "slow_over_16667us": 26,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 891,
+            "mean_us": 900.9,
+            "max_us": 975
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 40524,
+            "mean_us": 27075.2,
+            "max_us": 47674
+          },
+          "kind3": {
+            "count": 11,
+            "p50_us": 30809,
+            "mean_us": 32478.2,
+            "max_us": 37657
+          }
+        },
+        "cpu317_busy_pcts": [
+          32.36,
+          16.83,
+          3.08
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          28.6
+        ]
+      },
+      "stage364": {
+        "startup_elapsed_seconds": 61.3,
+        "gpu331_windows": 15,
+        "gpu331_completed": 1572,
+        "gpu331_peak_timed_service_pct": 35.911,
+        "longest_5s_us": 24592,
+        "gpu258_sample_count": 62,
+        "gpu258_p50_us": 2327,
+        "gpu258_mean_us": 5533.8,
+        "gpu258_p90_us": 16676,
+        "gpu258_max_us": 24592,
+        "slow_over_16667us": 7,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 967,
+            "mean_us": 1217.2,
+            "max_us": 2745
+          },
+          "kind2": {
+            "count": 38,
+            "p50_us": 4234,
+            "mean_us": 8260.1,
+            "max_us": 24592
+          },
+          "kind3": {
+            "count": 0,
+            "p50_us": null,
+            "mean_us": null,
+            "max_us": null
+          }
+        },
+        "cpu317_busy_pcts": [
+          76.2,
+          36.8,
+          1.12
+        ],
+        "twrp_temp_c_pre_post": [
+          33.4,
+          34.7
+        ]
+      },
+      "stage365": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 42,
+        "gpu331_completed": 13128,
+        "gpu331_peak_timed_service_pct": 89.82,
+        "longest_5s_us": 60527,
+        "gpu258_sample_count": 71,
+        "gpu258_p50_us": 2884,
+        "gpu258_mean_us": 8344.0,
+        "gpu258_p90_us": 21391,
+        "gpu258_max_us": 25597,
+        "slow_over_16667us": 22,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 960,
+            "mean_us": 1031.2,
+            "max_us": 1652
+          },
+          "kind2": {
+            "count": 47,
+            "p50_us": 13853,
+            "mean_us": 12078.3,
+            "max_us": 25597
+          },
+          "kind3": {
+            "count": 0,
+            "p50_us": null,
+            "mean_us": null,
+            "max_us": null
+          }
+        },
+        "cpu317_busy_pcts": [
+          65.47,
+          27.25,
+          75.31,
+          99.77
+        ],
+        "twrp_temp_c_pre_post": [
+          28.2,
+          33.0
+        ]
+      },
+      "stage366": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 11,
+        "gpu331_completed": 1422,
+        "gpu331_peak_timed_service_pct": 38.359,
+        "longest_5s_us": 28033,
+        "gpu258_sample_count": 56,
+        "gpu258_p50_us": 2781,
+        "gpu258_mean_us": 5696.2,
+        "gpu258_p90_us": 22834,
+        "gpu258_max_us": 28033,
+        "slow_over_16667us": 8,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 2460,
+            "mean_us": 2193.3,
+            "max_us": 3128
+          },
+          "kind2": {
+            "count": 32,
+            "p50_us": 4701,
+            "mean_us": 8323.4,
+            "max_us": 28033
+          },
+          "kind3": {
+            "count": 0,
+            "p50_us": null,
+            "mean_us": null,
+            "max_us": null
+          }
+        },
+        "cpu317_busy_pcts": [
+          95.37,
+          54.02,
+          28.27
+        ],
+        "twrp_temp_c_pre_post": [
+          28.9,
+          32.7
+        ]
+      },
+      "stage367": {
+        "startup_elapsed_seconds": 60.9,
+        "gpu331_windows": 36,
+        "gpu331_completed": 9029,
+        "gpu331_peak_timed_service_pct": 84.689,
+        "longest_5s_us": 76812,
+        "gpu258_sample_count": 96,
+        "gpu258_p50_us": 15506,
+        "gpu258_mean_us": 21571.4,
+        "gpu258_p90_us": 63061,
+        "gpu258_max_us": 64377,
+        "slow_over_16667us": 47,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 951,
+            "mean_us": 1046.8,
+            "max_us": 2245
+          },
+          "kind2": {
+            "count": 48,
+            "p50_us": 15506,
+            "mean_us": 11911.9,
+            "max_us": 23297
+          },
+          "kind3": {
+            "count": 0,
+            "p50_us": null,
+            "mean_us": null,
+            "max_us": null
+          }
+        },
+        "cpu317_busy_pcts": [
+          80.4,
+          60.94,
+          21.85,
+          30.27
+        ],
+        "twrp_temp_c_pre_post": [
+          28.8,
+          32.8
+        ]
+      },
+      "stage368": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 12,
+        "gpu331_completed": 987,
+        "gpu331_peak_timed_service_pct": 21.363,
+        "longest_5s_us": 38164,
+        "gpu258_sample_count": 70,
+        "gpu258_p50_us": 2963,
+        "gpu258_mean_us": 8374.6,
+        "gpu258_p90_us": 23149,
+        "gpu258_max_us": 23572,
+        "slow_over_16667us": 20,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 971,
+            "mean_us": 1526.5,
+            "max_us": 3035
+          },
+          "kind2": {
+            "count": 46,
+            "p50_us": 5266,
+            "mean_us": 11947.4,
+            "max_us": 23572
+          },
+          "kind3": {
+            "count": 0,
+            "p50_us": null,
+            "mean_us": null,
+            "max_us": null
+          }
+        },
+        "cpu317_busy_pcts": [
+          59.5,
+          31.24,
+          14.27,
+          15.73
+        ],
+        "twrp_temp_c_pre_post": [
+          29.1,
+          32.4
+        ]
+      },
+      "stage369": {
+        "startup_elapsed_seconds": 61.3,
+        "gpu331_windows": 39,
+        "gpu331_completed": 7981,
+        "gpu331_peak_timed_service_pct": 80.505,
+        "longest_5s_us": 62412,
+        "gpu258_sample_count": 63,
+        "gpu258_p50_us": 4861,
+        "gpu258_mean_us": 8993.1,
+        "gpu258_p90_us": 22275,
+        "gpu258_max_us": 23940,
+        "slow_over_16667us": 18,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 15,
+            "p50_us": 960,
+            "mean_us": 962.9,
+            "max_us": 1019
+          },
+          "kind2": {
+            "count": 48,
+            "p50_us": 13120,
+            "mean_us": 11502.6,
+            "max_us": 23940
+          },
+          "kind3": {
+            "count": 0,
+            "p50_us": null,
+            "mean_us": null,
+            "max_us": null
+          }
+        },
+        "cpu317_busy_pcts": [
+          92.82,
+          28.77,
+          16.03,
+          15.58,
+          17.14
+        ],
+        "twrp_temp_c_pre_post": [
+          29.0,
+          33.3
+        ]
+      }
+    },
+    "limits": "Stage 369 proved: (1) RenoAceAudio.driver (sys_hal n=10) + VirtualAudio.plugin enabled into /Library/Audio/Plug-Ins/HAL (lib_hal=1, hal_dis=0) with mediaserverd cleanly restarted pid=28->283 (0 crashes) and AVAudioSessionCategorySoloAmbient output Speaker(-) @ 48kHz vol=0.500; (2) NTKFaceSnapshotService crashed 0 times across all 17 captures; (3) reboot-recovery345 --adb-timeout 60 parked rc=0 with 3/3 CRC-32 SXNU1R frames. Remaining gaps: (1) Music[292] SIGSEGV (_platform_strlen / MediaPlayer) and MobileSlideShow[296] SIGABRT (PhotosUICore / assetsd) in Batch 6; (2) OSLogEventLiveStream seen=7556 allow=0 (0 osl lines); (3) residual TTS AU (36), SpotlightIndex (15), assetsd (7), FileProvider (6) crashes; (4) 1x POWER266 unavailable; (5) unverified: screenshots (actual_panel_fps_verified=false), sets 383 (native_autojoin_fixed=false), classic BT Inquiry (inqr=0), multi-minute soak, rollback runtime."
+  },
+  "utilization": {
+    "cpu": [
+      {
+        "host0": 1022228049,
+        "host1": 1193506148,
+        "cores": 8,
+        "busy_pct": 92.82,
+        "containing_gpu_window": null
+      },
+      {
+        "host0": 2379620448,
+        "host1": 2400744166,
+        "cores": 8,
+        "busy_pct": 28.77,
+        "containing_gpu_window": null
+      },
+      {
+        "host0": 3574771198,
+        "host1": 3594949005,
+        "cores": 8,
+        "busy_pct": 16.03,
+        "containing_gpu_window": null
+      },
+      {
+        "host0": 4765114462,
+        "host1": 4784339533,
+        "cores": 8,
+        "busy_pct": 15.58,
+        "containing_gpu_window": 30
+      },
+      {
+        "host0": 5998590838,
+        "host1": 6019714729,
+        "cores": 8,
+        "busy_pct": 17.14,
+        "containing_gpu_window": 37
+      }
+    ],
+    "gpu": [
+      {
+        "host0": 866098724,
+        "host1": 979212537,
+        "window_ms": 5891.344427,
+        "completed": 7,
+        "missed": 0,
+        "untimed": 2,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.001
+      },
+      {
+        "host0": 979212537,
+        "host1": 1102008294,
+        "window_ms": 6395.612343,
+        "completed": 9,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.173
+      },
+      {
+        "host0": 1102008294,
+        "host1": 1235369320,
+        "window_ms": 6945.88677,
+        "completed": 92,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 5.348
+      },
+      {
+        "host0": 1235369320,
+        "host1": 1331396344,
+        "window_ms": 5001.4075,
+        "completed": 119,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 7.296
+      },
+      {
+        "host0": 1331396344,
+        "host1": 1428920574,
+        "window_ms": 5079.386979,
+        "completed": 337,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 23.422
+      },
+      {
+        "host0": 1428920574,
+        "host1": 1524949958,
+        "window_ms": 5001.530416,
+        "completed": 101,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.555
+      },
+      {
+        "host0": 1524949958,
+        "host1": 1622828928,
+        "window_ms": 5097.86302,
+        "completed": 104,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.134
+      },
+      {
+        "host0": 1622828928,
+        "host1": 1718861179,
+        "window_ms": 5001.679739,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.975
+      },
+      {
+        "host0": 1718861179,
+        "host1": 1814863551,
+        "window_ms": 5000.123541,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.966
+      },
+      {
+        "host0": 1814863551,
+        "host1": 1910873838,
+        "window_ms": 5000.535781,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.981
+      },
+      {
+        "host0": 1910873838,
+        "host1": 2006880429,
+        "window_ms": 5000.343281,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.969
+      },
+      {
+        "host0": 2006880429,
+        "host1": 2102882275,
+        "window_ms": 5000.096145,
+        "completed": 137,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 5.786
+      },
+      {
+        "host0": 2102882275,
+        "host1": 2200794954,
+        "window_ms": 5099.618697,
+        "completed": 102,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.957
+      },
+      {
+        "host0": 2200794954,
+        "host1": 2296802875,
+        "window_ms": 5000.412552,
+        "completed": 108,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.176
+      },
+      {
+        "host0": 2296802875,
+        "host1": 2392809189,
+        "window_ms": 5000.328854,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.112
+      },
+      {
+        "host0": 2392809189,
+        "host1": 2490671055,
+        "window_ms": 5096.972187,
+        "completed": 102,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.944
+      },
+      {
+        "host0": 2490671055,
+        "host1": 2586673307,
+        "window_ms": 5000.117291,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.954
+      },
+      {
+        "host0": 2586673307,
+        "host1": 2682719715,
+        "window_ms": 5002.417083,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.001
+      },
+      {
+        "host0": 2682719715,
+        "host1": 2778730046,
+        "window_ms": 5000.538072,
+        "completed": 101,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.055
+      },
+      {
+        "host0": 2778730046,
+        "host1": 2874733670,
+        "window_ms": 5000.18875,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.946
+      },
+      {
+        "host0": 3456429684,
+        "host1": 3552431744,
+        "window_ms": 5000.107291,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 3.951
+      },
+      {
+        "host0": 3648433307,
+        "host1": 3744446827,
+        "window_ms": 5000.704166,
+        "completed": 254,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 21.319
+      },
+      {
+        "host0": 3744446827,
+        "host1": 3840491500,
+        "window_ms": 5002.326718,
+        "completed": 100,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.013
+      },
+      {
+        "host0": 3840491500,
+        "host1": 3936775990,
+        "window_ms": 5014.817187,
+        "completed": 127,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 9.18
+      },
+      {
+        "host0": 4032980535,
+        "host1": 4132703096,
+        "window_ms": 5193.883385,
+        "completed": 263,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 9.739
+      },
+      {
+        "host0": 4132703096,
+        "host1": 4228906527,
+        "window_ms": 5010.595364,
+        "completed": 258,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 37.983
+      },
+      {
+        "host0": 4228906527,
+        "host1": 4326122580,
+        "window_ms": 5063.336093,
+        "completed": 596,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 80.505
+      },
+      {
+        "host0": 4326122580,
+        "host1": 4422218140,
+        "window_ms": 5004.977083,
+        "completed": 457,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 48.059
+      },
+      {
+        "host0": 4422218140,
+        "host1": 4532265008,
+        "window_ms": 5731.607708,
+        "completed": 241,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 30.327
+      },
+      {
+        "host0": 4532265008,
+        "host1": 4709835025,
+        "window_ms": 9248.438385,
+        "completed": 427,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 34.077
+      },
+      {
+        "host0": 4709835025,
+        "host1": 4806192730,
+        "window_ms": 5018.630468,
+        "completed": 240,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 22.98
+      },
+      {
+        "host0": 4806192730,
+        "host1": 5017557074,
+        "window_ms": 11008.559583,
+        "completed": 269,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 12.569
+      },
+      {
+        "host0": 5017557074,
+        "host1": 5153941661,
+        "window_ms": 7103.363906,
+        "completed": 381,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 30.872
+      },
+      {
+        "host0": 5251631447,
+        "host1": 5355960582,
+        "window_ms": 5433.809114,
+        "completed": 221,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 13.702
+      },
+      {
+        "host0": 5355960582,
+        "host1": 5453235024,
+        "window_ms": 5066.377187,
+        "completed": 292,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 19.215
+      },
+      {
+        "host0": 5779820072,
+        "host1": 5875941717,
+        "window_ms": 5006.335677,
+        "completed": 393,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 43.956
+      },
+      {
+        "host0": 5875941717,
+        "host1": 5972013229,
+        "window_ms": 5003.724583,
+        "completed": 410,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 27.083
+      },
+      {
+        "host0": 5972013229,
+        "host1": 6068026493,
+        "window_ms": 5000.690833,
+        "completed": 284,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 14.867
+      },
+      {
+        "host0": 6068026493,
+        "host1": 6164042341,
+        "window_ms": 5000.825416,
+        "completed": 549,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 28.432
+      }
+    ],
+    "process_rankings": [
+      "|autojoin-status56| CPU323 listed=271 first=270 paired=270 err=0 cores=symptomsd/1.001,coreduetd/0.896,biomed/0.139",
+      "|autojoin-status56| CPU323 listed=265 first=264 paired=264 err=0 cores=coreduetd/0.901,biomed/0.131,backboardd/0.092",
+      "|autojoin-status56| CPU323 listed=269 first=268 paired=268 err=0 cores=coreduetd/0.893,biomed/0.139,backboardd/0.092",
+      "|autojoin-status56| CPU323 listed=286 first=285 paired=285 err=0 cores=coreduetd/0.918,biomed/0.108,duetexpertd/0.073"
+    ],
+    "process_rankings_structured": [
+      {
+        "listed": 271,
+        "first": 270,
+        "paired": 270,
+        "error": 0,
+        "processes": [
+          {
+            "name": "symptomsd",
+            "cores": 1.001
+          },
+          {
+            "name": "coreduetd",
+            "cores": 0.896
+          },
+          {
+            "name": "biomed",
+            "cores": 0.139
+          }
+        ]
+      },
+      {
+        "listed": 265,
+        "first": 264,
+        "paired": 264,
+        "error": 0,
+        "processes": [
+          {
+            "name": "coreduetd",
+            "cores": 0.901
+          },
+          {
+            "name": "biomed",
+            "cores": 0.131
+          },
+          {
+            "name": "backboardd",
+            "cores": 0.092
+          }
+        ]
+      },
+      {
+        "listed": 269,
+        "first": 268,
+        "paired": 268,
+        "error": 0,
+        "processes": [
+          {
+            "name": "coreduetd",
+            "cores": 0.893
+          },
+          {
+            "name": "biomed",
+            "cores": 0.139
+          },
+          {
+            "name": "backboardd",
+            "cores": 0.092
+          }
+        ]
+      },
+      {
+        "listed": 286,
+        "first": 285,
+        "paired": 285,
+        "error": 0,
+        "processes": [
+          {
+            "name": "coreduetd",
+            "cores": 0.918
+          },
+          {
+            "name": "biomed",
+            "cores": 0.108
+          },
+          {
+            "name": "duetexpertd",
+            "cores": 0.073
+          }
+        ]
+      }
+    ],
+    "copy_sources": [],
+    "gpu340_active_raw_bgr_observed": false,
+    "interleave_record_observed": false,
+    "current_capture_files": [
+      "local-device/ios16-firstboot-20261122T081107Z/xnu-usb-console.bin",
+      "local-device/phone-ui-20261122T081408Z/console.bin",
+      "local-device/phone-ui-20261122T081417Z/console.bin",
+      "local-device/phone-ui-20261122T081424Z/console.bin",
+      "local-device/phone-ui-20261122T081430Z/console.bin",
+      "local-device/phone-ui-20261122T081437Z/console.bin",
+      "local-device/phone-ui-20261122T081444Z/console.bin",
+      "local-device/phone-ui-20261122T081451Z/console.bin",
+      "local-device/phone-ui-20261122T081457Z/console.bin",
+      "local-device/phone-ui-20261122T081504Z/console.bin",
+      "local-device/phone-ui-20261122T081511Z/console.bin",
+      "local-device/phone-ui-20261122T081518Z/console.bin",
+      "local-device/phone-ui-20261122T081527Z/console.bin",
+      "local-device/phone-ui-20261122T081534Z/console.bin",
+      "local-device/phone-ui-20261122T081541Z/console.bin",
+      "local-device/phone-ui-20261122T081548Z/console.bin",
+      "local-device/ios16-confirmed-recovery-20261122T081613Z/console.bin"
+    ]
+  },
+  "power_and_recovery": {
+    "pre_flash_twrp_log": "out/community-pclm10/combined-native369/pre369-twrp.txt",
+    "pre_flash_twrp": {
+      "capacity_percent": 100,
+      "status": "Full",
+      "voltage_now_uv": 4330000,
+      "current_now_ma": 2,
+      "temp_tenths_c": 290,
+      "usb_current_max_ua": 500000,
+      "usb_input_current_settled_ua": 500000,
+      "charge_type": "USB",
+      "uptime_seconds": 3641.96
+    },
+    "pre_flash_bootloader": {
+      "battery_voltage_mv": 4294,
+      "battery_soc_ok": "yes"
+    },
+    "post_trial_recovery_directory": "local-device/ios16-confirmed-recovery-20261122T081613Z",
+    "post_trial_recovery_record": "local-device/ios16-confirmed-recovery-20261122T081613Z/result.json",
+    "post_trial_recovery_log": "out/community-pclm10/combined-native369/post369-recovery.log",
+    "recovery_protocol": {
+      "command": "RECOVERY",
+      "hello_ack_line": "SXNU1R 7f39ad72e5bd51ae 00000000 HELLO OK session=7f39ad72e5bd51ae last_seq=000000c3 control=1 7e331daa",
+      "status_ack_line": "SXNU1R 7f39ad72e5bd51ae 000000c4 STATUS OK usb=3 er=0 rx=49 rxo=0 tx=0 bp=0 bo=0 poll=60062 ev=1 gen=1 rej=0 09985dd7",
+      "ack_line": "SXNU1R 7f39ad72e5bd51ae 000000c5 RECOVERY OK state=queued 37177ba1",
+      "frames_crc32_verified": true,
+      "crc32_checks": [
+        {
+          "frame": "SXNU1R 7f39ad72e5bd51ae 00000000 HELLO OK session=7f39ad72e5bd51ae last_seq=000000c3 control=1 7e331daa",
+          "crc_expected": "7e331daa",
+          "crc_calc": "7e331daa",
+          "crc_ok": true
+        },
+        {
+          "frame": "SXNU1R 7f39ad72e5bd51ae 000000c4 STATUS OK usb=3 er=0 rx=49 rxo=0 tx=0 bp=0 bo=0 poll=60062 ev=1 gen=1 rej=0 09985dd7",
+          "crc_expected": "09985dd7",
+          "crc_calc": "09985dd7",
+          "crc_ok": true
+        },
+        {
+          "frame": "SXNU1R 7f39ad72e5bd51ae 000000c5 RECOVERY OK state=queued 37177ba1",
+          "crc_expected": "37177ba1",
+          "crc_calc": "37177ba1",
+          "crc_ok": true
+        }
+      ],
+      "reboot_recovery_exit_code": 0,
+      "reboot_recovery_adb_timeout_sec": 60.0,
+      "fresh_hello_verified_recorded_by_script": true,
+      "fresh_status_verified_recorded_by_script": true,
+      "recovery_sent_recorded_by_script": true,
+      "recovery_acknowledged_recorded_by_script": true,
+      "usb_disconnect_observed_recorded_by_script": true,
+      "exact_target_recovery_observed": true,
+      "target_serial": "5790640e",
+      "flash_performed": false,
+      "previous_console_sha256": "fcee84f27a6831133cd3638071e92a326afed80d5e07a4c8b0313c6d06f46dd8",
+      "final_home_obs_console_sha256": "fcee84f27a6831133cd3638071e92a326afed80d5e07a4c8b0313c6d06f46dd8"
+    },
+    "final_device_mode": "recovery",
+    "final_recovery_sysfs_log": "out/community-pclm10/combined-native369/post369-twrp.txt",
+    "final_recovery_sysfs": {
+      "capacity_percent": 100,
+      "status": "Charging",
+      "voltage_now_uv": 4303000,
+      "current_now_ma": -24,
+      "temp_tenths_c": 333,
+      "usb_current_max_ua": 500000,
+      "usb_input_current_settled_ua": 500000,
+      "charge_type": "USB",
+      "uptime_seconds": 14.52
+    }
+  }
+}

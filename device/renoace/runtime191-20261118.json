@@ -1,0 +1,78 @@
+{
+  "attempt": 191,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native191-from188-linux-20261118/boot-sweet.img",
+  "boot_sha256": "a0af9292b0513929b3673ccf34adf2d3672eac7fb23b609985d4ba9606c09bb4",
+  "kernel_sha256": "e106242c8056d7b8d0a0fc57093389ce3c002c1f6a892d4d54846b4aed7d7e24",
+  "previous_runtime": "device/renoace/runtime188-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-native188-from182-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "ab77aa4444e5ec6cef00a81698f5d4eb1b317c28ff91ea16279646272a3dafb5",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-191-20261118T120612Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T120615Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "desktop_snapshot": "local-device/phone-ui-20261118T121119Z/phone.png",
+  "settings_snapshot": "local-device/phone-ui-20261118T121339Z/phone.png",
+  "bold_text": {
+    "initial_off": "local-device/phone-ui-20261118T121731Z/phone.png",
+    "enabled": "local-device/phone-ui-20261118T121814Z/phone.png",
+    "remained_enabled_on_reopen": "local-device/phone-ui-20261118T121907Z/phone.png",
+    "restored_off": "local-device/phone-ui-20261118T121959Z/phone.png",
+    "reboot_persistence_verified": false
+  },
+  "fresh_internet": {
+    "capture": "local-device/phone-ui-20261118T121119Z/console.bin",
+    "https_http_status": 200,
+    "bing_http_status": 200,
+    "bing_bytes": 139576
+  },
+  "native_autojoin_verified": false,
+  "warm_vm_sample": {
+    "capture": "local-device/phone-ui-20261118T121119Z/console.bin",
+    "total_bytes": 6859784192,
+    "page_bytes": 16384,
+    "free_pages": 226059,
+    "wired_pages": 44344,
+    "compressor_pages": 0
+  },
+  "bluetooth": {
+    "product": "0000000a",
+    "patch": "6699",
+    "rom": "1001",
+    "soc": "40010224",
+    "patch_file": "qca/crbtfw21.tlv",
+    "nvm_file": "qca/crnv21.bin",
+    "firmware_get_error": 0,
+    "qbt_boot_result": 0,
+    "uart_sk_registered": true,
+    "initial_native_peer_connected": true,
+    "initial_native_tty_config_accepted": true,
+    "initial_native_peer_disconnected": true,
+    "initial_disconnect_cause": null,
+    "replacement_peer_cached_error": 54,
+    "settings_snapshot": "local-device/phone-ui-20261118T121422Z/phone.png",
+    "settings_observation": "Activity indicator in place of the toggle, with no device list in the capture.",
+    "scan_and_pairing_verified": false
+  },
+  "se1_gcc_snapshot": {
+    "valid": true,
+    "gcc_reads": 5,
+    "se_reads": 0,
+    "reason_mask": "0x90",
+    "branches_off_mask": "0x4",
+    "slave_ahb_hardware_gating_enabled": true
+  },
+  "physical_charging_soc_temperature_verified": false,
+  "gpu_userland_identical_to188": true,
+  "gpu_present_path": {
+    "console": "local-device/phone-ui-20261118T122106Z/console.bin",
+    "gpu_present_attempts_between_counters": 900,
+    "total_present_calls_in_covering_windows": 1063,
+    "mean_cache_clean_microseconds_for_each_300_attempts": [815, 788, 804],
+    "completed_gpu_blits_verified": false,
+    "panel_fps_verified": false
+  },
+  "gpu_performance_improvement_verified": false
+}

@@ -1,0 +1,45 @@
+{
+  "attempt": 297,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime296-20261121.json",
+  "runtime_record": "device/renoace/runtime297-20261121.json",
+  "boot_image": "out/community-pclm10/gpu-stall297/candidate-297-from-296/boot-sweet.img",
+  "boot_sha256": "cc7e4262aa094ccfe114e421c116f5492f15af8a014c0566aeb961996e041f28",
+  "kernel_sha256": "35d9fdbf78d84f5bb1509e5effde2aa3d5fc317c9e021695f39fc97d5eacaddc",
+  "source_boot_sha256": "a626425f4be216f08e8e4c349336ddeac1c0f5d7e256c639f8e3c184529b0cb3",
+  "rollback_image": "out/community-pclm10/gpu-stall297/rollback-296/boot-sweet.img",
+  "rollback_sha256": "a626425f4be216f08e8e4c349336ddeac1c0f5d7e256c639f8e3c184529b0cb3",
+  "flash_record": "local-device/ios16-native-297-20261120T163819Z/result.json",
+  "changed_bootfiles": [],
+  "installer_files": 28,
+  "observer": "local-device/ios16-firstboot-20261120T163822Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "physical_fps_measured": false,
+  "webkit_trial": {
+    "capture": "local-device/phone-ui-20261120T163957Z",
+    "first_input_offset": 2292,
+    "browser_dispatch_accepted": true,
+    "visually_verified": false,
+    "hang_after_host_input": true,
+    "fault_rows": [
+      "SWEET GPU: v2 fence wait: GPU hang or fault (fence 665, done 659, smmu fsr 0 far 278ede6b353f fsynr0 70049): reset",
+      "SWEET GPU: PCLM10 GPU263: epoch=0 oldest=660 tracked=1 kind=3 ibs=4 dwords=49568",
+      "SWEET GPU: PCLM10 GPU264: epoch=0 oldest=660 stable=1 matches=1 ib=1 words=48501 left=47253 cp-fault=0 cp-int=0 cp-protect=0 cp-status=8185c30e",
+      "SWEET GPU: PCLM10 GPU275: epoch=0 oldest=660 stable=1 ib1=00000013028ac000 words=48501 left=47253 roq1=00f7003e ib2=00000013033a2e00 words2=12 left2=0 roq2=00000000 prefix=available",
+      "SWEET GPU: PCLM10 GPU277: epoch=0 fence=660 fetch=1248 estimate=1002 previous=999/702c0001 packet=1001/488c0101 words=1",
+      "SWEET GPU: PCLM10 GPU277: epoch=0 fence=660 fetch=1248 estimate=1002 previous=1241/48b4c085 packet=1247/408c1704 words=4",
+      "SWEET GPU: PCLM10 GPU268: epoch=0 oldest=660 attempts=18 samples=18 moves=0 stop=0 first-ib=1 first-left=47253 first-ms=100 high-ib=1 low-left=47253 last-ms=961 move-ms=0",
+      "SWEET GPU: recover: soft reset + CP init -> 0"
+    ],
+    "decoded_headers": {
+      "999": "CP_BLIT",
+      "1001": "RB_A2D_PIXEL_CNTL",
+      "1241": "TPL1_A2D_SRC_TEXTURE_INFO",
+      "1247": "RB_A2D_DEST_BUFFER_INFO"
+    },
+    "interpretation": "A2D blit command stream confirmed; ROQ-adjusted estimate and fetched position are not exact failing instructions."
+  }
+}

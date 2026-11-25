@@ -1,0 +1,32 @@
+{
+  "requires_installed_stage": 83,
+  "forward_sha256": "b9d6792b153ccfa19f882dd5207fe92d14673730b5887d234253e3a28509ecd7",
+  "rollback_sha256": "70f6f0f33c0fd4897eb999de7ce3a7f6af76eda7e00649f6d624590d56254e33",
+  "emergency_sha256": "927e219f07788e6ba827bd1017c4441060b24eba7f9ac8ee2a35180a4aff9915",
+  "kernel_sha256": "368e22e4c963e56c43a25eee23044d785f764bf6fcb699f01cf4a5bea45a8c4e",
+  "adt_bytes": 14888044,
+  "bootfiles": 15,
+  "gpu_radio_bootargs_preserved": true,
+  "new_job_uses_null_tee": true,
+  "root_aware_rollback_verified": true,
+  "rollback_kernel97_retained": true,
+  "emergency_known_kernel67": true,
+  "emergency_full_cleanup": false,
+  "performance_improvement_verified": false,
+  "flashed": false,
+  "attempt": 97,
+  "binary_record": "out/community-pclm10/gpu-profiler95/manifest.json",
+  "kernel_record": "out/community-pclm10/kernel-profiler97/kernel-build/build.json",
+  "boot_image": "out/community-pclm10/ios16-gpu-profiler97-from83-linux-20261115/boot-sweet.img",
+  "recovery": "out/community-pclm10/ios16-rollback-83-disable-profiler97-linux-20261115/boot-sweet.img",
+  "emergency_recovery": "out/community-pclm10/ios16-emergency-83-from-profiler97-linux-20261115/boot-sweet.img",
+  "default_post_hello_observation_seconds": 20,
+  "physical_device_verified": false,
+  "native_autojoin_fixed": false,
+  "bluetooth_initialization_retried": false,
+  "notes": [
+    "Temporary bounded profiler, not a GPU performance repair.",
+    "Normal recovery restores83 cache and disables physical profiler job with97 kernel; binary remains inert.",
+    "Emergency uses known67 kernel, restores old cache, but cannot disable the unknown new physical plist; cleanup still required."
+  ]
+}

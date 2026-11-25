@@ -1,0 +1,244 @@
+{
+  "boot_sha256": "7eaa25e61a84fda636bc80fb77f2236b7e1b877e9079cc20eada729c0bfbf79c",
+  "source_boot_sha256": "ca8fb31d085095745a4d880d7a20f93cf47276909013f55d10d9b032671cb62c",
+  "kernel_sha256": "3dae757f0798f79d6b786fa22de9c1cbd427425ae795ae4606a0a6e72c296c47",
+  "rollback_kernel_sha256": "3dae757f0798f79d6b786fa22de9c1cbd427425ae795ae4606a0a6e72c296c47",
+  "rollback_sha256": "b0c0fac8c7de198c78ad4e9a497d6367a81c55111b9ba6bf95a22687d46af002",
+  "metal_sha256": "89208039e7d5a4874f5cdabb29b292f999635e69ad1b70c433ae1715e8b7c43d",
+  "turnip_sha256": "e8ab5fc958faaff6639500de30a1a3318fcd3502b99ef8004a20795837aab461",
+  "metal_seal_sha256": "e4156b3ac1216a27337ecb33192e4b62d9045ba0bcc22aa5d0f5c166d5bc3b74",
+  "btctl_sha256": "56af3a76468e30c756d50843b86b41ba4819b6960dbd58b8217e8de3252d4d44",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "sweet_a6xx_o_sha256": "804db09ee79d67765ba74da20954f3b5cbce786d7a836b39cd3f5fd9f4956155",
+  "sweet_gpu_o_sha256": "bd730219b7a71090da4a06f03ff1db0c13d1ff75f8696e74faef542b04788b5c",
+  "framebuffer_cpo_sha256": "957d2ac0a08b2b08809aecb39aff7a74f56a015621480050a152cfcb4e023348",
+  "exception_o_sha256": "4da1bdc8ed1a3eb9954ff43c48de8b9f2ced953da05145c5db0ed337fac2e69e",
+  "sweet_cpufreq_o_sha256": "bfbacf2dfc8f157e4522ac39a52ec867b8c28545116cdfdd00750aff6e828ed9",
+  "sweet_amfi_o_sha256": "159b23c256a8ac28064221ff6d3ed6d1dcf7106d2009b2e982aa52a4e59a5b66",
+  "kern_exec_o_sha256": "891bd45fd7f56664988f794106bd49f651589210f0723e5edb6a86b85501d092",
+  "SweetBattery_cpo_sha256": "c9ed3186388ff87a32c7c826430b2e7b9cb43c98aa2231ddc1709ef34127e94e",
+  "attempt": 496,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime495-20261124.json",
+  "runtime_record": "device/renoace/runtime496-20261124.json",
+  "receipt_mirror": "out/community-pclm10/combined-native496/runtime496-20261124.json",
+  "boot_image": "out/community-pclm10/combined-native496/candidate-496-from-495/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native496/rollback-495-from-496/boot-sweet.img",
+  "flash_record": "local-device/ios16-native-496-20261124T035852Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "kernel_changed": false,
+  "changed_kernel_objects": [],
+  "package_validation": "out/community-pclm10/combined-native496/package-validation.json",
+  "kernel_build": "out/community-pclm10/combined-kernel495/build.json",
+  "gpu_build": "out/community-pclm10/maps-fast495/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "parked_in_live_ios": true,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261124T035855Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "trial496": {
+    "boot_capture": "local-device/ios16-firstboot-20261124T035855Z/xnu-usb-console.bin",
+    "installer_commits": [
+      "PCLM10 INSTALL: /System/Library/Extensions/SweetMetal2.bundle/SweetMetal2 bytes=23366368 result=0",
+      "PCLM10 INSTALL: /System/Library/Extensions/SweetMetal2.bundle/libvulkan_freedreno.dylib bytes=18131472 result=0",
+      "PCLM10 INSTALL: /System/Library/Extensions/SweetMetal2.bundle/_CodeSignature/CodeResources bytes=2042 result=0"
+    ],
+    "gpu_ready": true,
+    "rpmh_poison_count": 0,
+    "device_lost_count": 0,
+    "firstboot_crashes": 0,
+    "firstboot_batt495": [
+      "PCLM10 BATT495: grace=2 nack_retry=1",
+      "PCLM10 BATT495: se15-nack-retry detail=0x1022c31"
+    ],
+    "firstboot_batt344_count": 1,
+    "firstboot_mtlbuffer_adopted": [
+      "MTL2[58 backboardd]: native-metal: MTLBuffer adopted",
+      "MTL2[26 SpringBoard]: native-metal: MTLBuffer adopted"
+    ],
+    "firstboot_power": {
+      "meter376_polls": 12,
+      "meter376_elapsed_ms": 56461,
+      "meter376_valid": 11,
+      "pos_zero_neg": [
+        6,
+        0,
+        5
+      ],
+      "raw_ma_sum": 133,
+      "raw_ma_avg": 12,
+      "soc_percent": 58,
+      "temp_cc": 3170,
+      "gauge_cell_mv": 3927,
+      "gauge_cell_min_mv": 3925
+    },
+    "unlock_capture": "local-device/phone-ui-20261124T040116Z/console.bin",
+    "unlock_crashes_appex_pluginkit": 30,
+    "maps_3d_no_flush_and_mtlbuffer": {
+      "captures": [
+        "local-device/phone-ui-20261124T040126Z/console.bin",
+        "local-device/phone-ui-20261124T040140Z/console.bin",
+        "local-device/phone-ui-20261124T040148Z/console.bin",
+        "local-device/phone-ui-20261124T040157Z/console.bin"
+      ],
+      "mtlbuffer_adopted_processes": [
+        "MTL2[321 Maps]: native-metal: MTLBuffer adopted",
+        "MTL2[333 com.apple.MapKit.SnapshotService]: native-metal: MTLBuffer adopted"
+      ],
+      "buffer_is_not_a_mtlbuffer_count": 0,
+      "maps_crashes_count": 0,
+      "device_lost_count": 0,
+      "rpmh_poison_count": 0,
+      "fb493_count": 1,
+      "fb486_count": 0,
+      "fb491_count": 0,
+      "launch_mapsgpu484_gmem_ms_avg": 11.408,
+      "launch_mapsgpu484_gmem_ms_range": [
+        7.553,
+        27.044
+      ],
+      "launch_mapsgpu484_tile_load_ms_avg": 0.098,
+      "drag1_mapsgpu484_gmem_ms_avg": 13.298,
+      "drag1_mapsgpu484_gmem_ms_range": [
+        12.432,
+        15.288
+      ],
+      "drag2_mapsgpu484_gmem_ms_avg": 13.602,
+      "drag2_mapsgpu484_gmem_ms_range": [
+        11.649,
+        16.493
+      ],
+      "drag_gpu5s_maps_submit_mean_ms": [
+        6.559,
+        6.917
+      ],
+      "gpu258_kind4_us": [
+        {
+          "capture": "040126Z",
+          "fence": 547,
+          "ibs": 10,
+          "dwords": 237596,
+          "gpu_us": 27055
+        },
+        {
+          "capture": "040140Z",
+          "fence": 638,
+          "ibs": 3,
+          "dwords": 8181,
+          "gpu_us": 30324
+        },
+        {
+          "capture": "040140Z",
+          "fence": 640,
+          "ibs": 3,
+          "dwords": 8179,
+          "gpu_us": 30398
+        },
+        {
+          "capture": "040148Z",
+          "fence": 884,
+          "ibs": 3,
+          "dwords": 8179,
+          "gpu_us": 31732
+        }
+      ],
+      "launch_copy_max_us_range": [
+        607,
+        3896
+      ],
+      "drag1_copy_max_us_range": [
+        557,
+        1734
+      ],
+      "drag2_copy_max_us_range": [
+        1092,
+        7512
+      ],
+      "home_copy_max_us_range": [
+        815,
+        1754
+      ],
+      "note_appex_crashes_during_maps_windows": "11 appex PlugInKit+0x18d5c sig 6 crashes occurred across 040126Z(2)/040140Z(6)/040148Z(3); fixed offline via .mpo_cred_check_label_update_execve root-cause discovery (#410/#411)"
+    },
+    "desktop_steady_post_maps": {
+      "captures": [
+        "local-device/ios16-firstboot-20261124T040736Z/xnu-usb-console.bin",
+        "local-device/ios16-firstboot-20261124T040943Z/xnu-usb-console.bin"
+      ],
+      "crashes_total": 0,
+      "batt344_count": 0,
+      "rpmh_poison_count": 0,
+      "device_lost_count": 0,
+      "capture_040736Z": {
+        "meter376_avg_ma": [
+          -45,
+          -46
+        ],
+        "soc_percent": 58,
+        "temp_cc_range": [
+          3180,
+          3190
+        ],
+        "dvfs_pwr_settled_tail": 300,
+        "apple80211_383_spam_lines": 31
+      },
+      "capture_040943Z": {
+        "meter376": {
+          "polls": 12,
+          "elapsed_ms": 55918,
+          "valid": 12,
+          "pos_zero_neg": [
+            0,
+            0,
+            12
+          ],
+          "raw_ma_sum": -238,
+          "raw_ma_min": -31,
+          "raw_ma_max": -11,
+          "raw_ma_avg": -19,
+          "soc_percent": 58,
+          "temp_cc": 3190
+        },
+        "dvfs371_all_19_pwr": 300,
+        "dvfs371_perf_mhz_values": [
+          1056,
+          1171,
+          1286
+        ],
+        "gpu5s_submits_range": [
+          100,
+          103
+        ],
+        "gpu5s_busy_pct_range": [
+          5,
+          8
+        ],
+        "copy_max_us_range": [
+          536,
+          2736
+        ],
+        "apple80211_383_spam_lines": 23
+      }
+    },
+    "power_at_park": {
+      "soc_percent": 58,
+      "temp_cc": 3190,
+      "firstboot_gauge_cell_mv": 3927,
+      "note": "No MP2650 gauge line printed during 040943Z passive capture; soc held steady at 58% and 31.9 C"
+    }
+  }
+}

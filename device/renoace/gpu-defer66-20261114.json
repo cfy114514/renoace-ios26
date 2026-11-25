@@ -1,0 +1,60 @@
+{
+  "stage": 66,
+  "basis": "installed field57; HakiOS-inspired owned deferred render recording",
+  "hakios_reference_commit": "63fc2b4633bac3af8e57dadab9f5a8d4cb940438",
+  "boot_image": "out/community-pclm10/ios16-gpu-defer66-from57-linux-20261114/boot-sweet.img",
+  "boot_sha256": "2c2f18a7cc49321801dc8a8b8bc25d2e8fdba0bf6712d57b3ebeb57b32a08677",
+  "boot_bytes": 80257024,
+  "adt_bytes": 15491844,
+  "kernel_sha256": "96fe5299f9b46b09e470a0dc681745d07caf64e61f1d5d9e44b6e606e29ce281",
+  "metal_sha256": "4adc43b8b1b0e4494ea57e80608013a91f0cfeffe3ef9d9d656c5852a78013d9",
+  "turnip_sha256": "db09edb4c6929bbeec1d6b70a1a4fcb7bd3ddd1c3040fbb7240a1b0d8d4422b4",
+  "runtime_archive_sha256": "90501a5824b573b74230b6a32e3b8ea21c820dfd3cee64364aac830515b61c34",
+  "changed_bootfiles": [
+    "bootfile,metal"
+  ],
+  "deferred_process": "backboardd",
+  "worker_per_logical_queue": true,
+  "pending_job_bound": 256,
+  "pending_host_payload_and_job_bytes_bound": 4194304,
+  "bytes_owned_before_return": true,
+  "ordinary_buffer_storage_identity_preserved": true,
+  "commit_drains_on_caller": true,
+  "writer_and_completion_protocol_retained": true,
+  "original57_timing_groups_retained": true,
+  "checks": {
+    "native_queue_cases_passed": 9,
+    "native_bridge_cases_passed": 8,
+    "full_release_arm64_ios16_built": true,
+    "signed_bundle_and_page_hashes_checked": true,
+    "imports_dependencies_and_existing_c_abi_preserved": true,
+    "offline_boot_and_rollback_validation": true,
+    "flasher_device_free_validation": true
+  },
+  "rollback_image": "out/community-pclm10/ios16-rollback-57-from-defer66-linux-20261114/boot-sweet.img",
+  "rollback_sha256": "1eb1de80d276b34c028d23efcab7097a1a1ff48223e1277e9be48fc9fab82d08",
+  "rollback_runtime_verified": false,
+  "flashed": false,
+  "hardware_verified": false,
+  "rendering_verified": false,
+  "performance_improvement_verified": false,
+  "last_installed_stage": 57,
+  "connection": "target fastboot and XNU CDC absent in latest inventory",
+  "root_reflashed": false,
+  "gpt_changed": false,
+  "calibration_changed": false,
+  "evidence": [
+    "out/community-pclm10/gpu-userland-defer66/build.json",
+    "out/community-pclm10/defer66-package-validation.json",
+    "out/community-pclm10/defer66-queue-tests/checks.json",
+    "out/community-pclm10/defer66-bridge-review/ios-cargo-check.json",
+    "out/community-pclm10/defer66-bridge-review/host-bridge-tests.json",
+    "out/community-pclm10/defer66-frontend-review/HANDOFF.md",
+    "out/community-pclm10/gpu-userland-defer66/flash-helper.json"
+  ],
+  "limitations": [
+    "Bridge fixtures do not submit a successful GPU command buffer.",
+    "Driver thread behavior, actual rendering, frame pacing, queue tail latency and physical rollback await phone testing.",
+    "4 MiB bounds accepted queued plus busy host job payloads, not whole-process memory or GPU allocations."
+  ]
+}

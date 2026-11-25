@@ -1,0 +1,174 @@
+{
+  "attempt": 264,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native264-from263-linux-20261119/boot-sweet.img",
+  "boot_sha256": "65db8caf897624fd08b3126d2ab1c3d328eba8ee4b1c03465fb4d447873ac2a9",
+  "kernel_sha256": "7ba6aa6aef319d076d419827158bc2ef697c0e7627ff2dd667a342a6762ec4e1",
+  "previous_runtime": "device/renoace/runtime263-20261119.json",
+  "rollback_image": "out/community-pclm10/ios16-native263-from262-linux-20261119/boot-sweet.img",
+  "rollback_sha256": "d64633f10421b7abdf5c3e82b2fb16fd73fe6389cda3fdf6c2655a4c85d013da",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-264-20261119T114522Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261119T114525Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "gpu": {
+    "scene_captures": {
+      "home": "local-device/phone-ui-20261119T114656Z",
+      "entry": "local-device/phone-ui-20261119T114700Z",
+      "exit": "local-device/phone-ui-20261119T114706Z"
+    },
+    "ui_effect_visually_verified": false,
+    "timestamped_scene_records": {
+      "home": {
+        "timestamped_records": 0,
+        "display_waits": []
+      },
+      "entry": {
+        "timestamped_records": 15,
+        "display_waits": [
+          {
+            "epoch": 0,
+            "fence": 613,
+            "queue_us": 19009,
+            "display_gpu_us": 964,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 0,
+            "fence": 678,
+            "queue_us": 17837,
+            "display_gpu_us": 942,
+            "webkit_observed_overlap_us": 15747,
+            "webkit_fences": [
+              676
+            ]
+          },
+          {
+            "epoch": 0,
+            "fence": 701,
+            "queue_us": 16912,
+            "display_gpu_us": 941,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          }
+        ]
+      },
+      "exit": {
+        "timestamped_records": 33,
+        "display_waits": [
+          {
+            "epoch": 0,
+            "fence": 824,
+            "queue_us": 19724,
+            "display_gpu_us": 1119,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 0,
+            "fence": 850,
+            "queue_us": 185049,
+            "display_gpu_us": 912,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 1,
+            "fence": 861,
+            "queue_us": 53893,
+            "display_gpu_us": 975,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 1,
+            "fence": 862,
+            "queue_us": 21369,
+            "display_gpu_us": 1147,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 1,
+            "fence": 865,
+            "queue_us": 86090,
+            "display_gpu_us": 938,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 1,
+            "fence": 866,
+            "queue_us": 70384,
+            "display_gpu_us": 917,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 1,
+            "fence": 874,
+            "queue_us": 72488,
+            "display_gpu_us": 975,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 1,
+            "fence": 875,
+            "queue_us": 56799,
+            "display_gpu_us": 966,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 1,
+            "fence": 877,
+            "queue_us": 87854,
+            "display_gpu_us": 934,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 1,
+            "fence": 878,
+            "queue_us": 55557,
+            "display_gpu_us": 929,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 1,
+            "fence": 880,
+            "queue_us": 83439,
+            "display_gpu_us": 940,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          }
+        ]
+      }
+    },
+    "logged_completed_webkit_fences": 18,
+    "longest_completed_logged_webkit_us": 81560,
+    "stall": {
+      "epoch": 0,
+      "oldest": 853,
+      "stable": 1,
+      "matches": 1,
+      "ib": 1,
+      "words": 65532,
+      "left": 64188,
+      "cp-fault": 0,
+      "cp-int": 0,
+      "cp-protect": 0,
+      "cp-status": 2164638478
+    },
+    "smmu_fsr": 0,
+    "soft_reset_cp_init_return": 0,
+    "hang_cause_established": false,
+    "matched_workload_before_after": false,
+    "panel_fps_verified": false
+  }
+}

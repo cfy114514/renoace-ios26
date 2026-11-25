@@ -1,0 +1,95 @@
+{
+  "attempt": 382,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime376-20261123.json",
+  "runtime_record": "device/renoace/runtime382-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native382/runtime382-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native382/candidate-382-from-376/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native382/rollback-376-from-382/boot-sweet.img",
+  "boot_sha256": "35e6b7f5b7ab989cf984ec0763f4c9cd2e9a953e68238d66310a3dc330df235c",
+  "source_boot_sha256": "f9002c6add62f13b50107386e67e62beb7968cbd6edbb6ccf58e27ed4ed855d9",
+  "kernel_sha256": "70074cb0acc36953a967d417fc200897808e1e0effc04ce512a40d6304f0b829",
+  "rollback_kernel_sha256": "e1e883790b5eebec45e77e51d7a88666f83334fbe58d3ef13b76a00de18bc85c",
+  "rollback_sha256": "e08b88424078a286d33c0b0f839ec516a7bee452f8e33645abe23225e7d4040a",
+  "flash_record": "local-device/ios16-native-382-20261122T173209Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [
+    "bootfile,btctl",
+    "bootfile,wland"
+  ],
+  "package_validation": "out/community-pclm10/combined-native382/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "live-ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261122T173211Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "metal_sha256": "409e30ad85ebd6f47579b7b8578a19194aa51b55237789f89b6ab71f12da10b0",
+  "turnip_sha256": "185454bde1264655afc6ecd9cedce8fcdf9278ad523c6061a444a7f0908ca0bf",
+  "metal_seal_sha256": "5d23c5e12eb473ca7def3928d72a194ebd2fc869a51496ee9af9f7224e43d4ec",
+  "btctl_sha256": "79fa21f537e6961560930c6260b35889ad903ab020106fcedd2f3307479ed193",
+  "wland_sha256": "51ef80e9cecb124e552f3e5b2a002851d0593fd4b116ad0f4ba4d94ed37daa19",
+  "launchd_cache_sha256": "e8272c66953838ef4c82cbb8effb7523d2ebbd49e918c5a92cfbd37f91a83a83",
+  "autojoin_status56_sha256": "ddb2ff457c222e8a844afcc7e28b0b24dc7d28c92341f845f0880a0af3e9e183",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "pre_flash_recovery_record": null,
+  "pre_flash_twrp_log": null,
+  "recovery_record": null,
+  "post_trial_live_ios_log": null,
+  "post_trial_live_ios_record": null,
+  "kernel_build": "out/community-pclm10/combined-kernel382/build.json",
+  "power_wifi_apps382": {
+    "capture": "local-device/ios16-lock382-20261122T173345Z",
+    "early_display_off": true,
+    "standby_enter_logged": true,
+    "standby_exit_logged": true,
+    "blank_controller_idle": true,
+    "restore_controller_idle": true,
+    "usb_presence_drop_and_return": true,
+    "panel_luminance_verified": false,
+    "fw_completed_in_this_capture": false,
+    "radio_error_reported": true,
+    "radio_online_seen": false,
+    "stock_app_report": [
+      "|btctl| [IPS379] SiriTTSSynthesizerAU pid=286 launch=1970-01-01 08:01:41.9418 +0800 capture=1970-01-01 08:01:41.9565 +0800",
+      "|btctl| [IPS379] exception=unknown container=0 nil_entry=0 stack=1 cf_dict=1 pluginkit=1"
+    ],
+    "uninterrupted_external_on_after_mixed_window": {
+      "complete_windows": 8,
+      "samples": 96,
+      "mean_ma_across_valid_samples": -51.03125,
+      "per_window_avg_ma": [
+        -65,
+        -65,
+        -51,
+        -31,
+        -32,
+        -28,
+        -70,
+        -63
+      ],
+      "state": "off=0",
+      "radio_online": false
+    }
+  },
+  "standby382": {
+    "capture": "local-device/ios16-lock382-20261122T173345Z",
+    "queued": true,
+    "standby_offset": 33378,
+    "exit_during_measurement": true,
+    "complete_windows": [],
+    "observed_off_states": [
+      [
+        0,
+        257,
+        0
+      ]
+    ],
+    "first_window_excluded": true,
+    "long_term_capacity_gain_verified": false
+  }
+}

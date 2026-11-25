@@ -1,0 +1,278 @@
+{
+  "attempt": 324,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime321-20261121.json",
+  "runtime_record": "device/renoace/runtime324-20261121.json",
+  "boot_image": "out/community-pclm10/gpu-linear324/candidate-324-from-321/boot-sweet.img",
+  "boot_sha256": "0668e9330f23191c7dada5de6ff34396957bee31e0aa76498502290a2e1ed3cf",
+  "source_boot_sha256": "3df54ddb32391f44bbad5956a97f045b50059d9f73bad83f638660292d846e89",
+  "rollback_image": "out/community-pclm10/gpu-linear324/rollback-321-from-324/boot-sweet.img",
+  "rollback_sha256": "a999d2a975bbfbc80af9949ef11e744d8973349f03699442724edb86bbe62f2d",
+  "kernel_sha256": "e7db1dc2a88235712951dc37f42ddca3242cdfbfccb2134a16e2a46ad757d812",
+  "metal_sha256": "e6f877a1d3ba24b93baa1b34d33ffdf03184ffb8dcd5b6ce6ca67b94ab940970",
+  "turnip_sha256": "8dbd858e5ab7c54f84ed2299d02fa6c4b12f99496fe8bf3687bd38748074627c",
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "gpu_build_record": "out/community-pclm10/gpu-linear324/build.json",
+  "installer_files": 28,
+  "flash_record": "local-device/ios16-native-324-20261120T190525Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261120T190527Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "scene_trial": {
+    "captures": {
+      "unlock": "local-device/phone-ui-20261120T190704Z",
+      "entry": "local-device/phone-ui-20261120T190750Z",
+      "exit": "local-device/phone-ui-20261120T190951Z",
+      "reentry": "local-device/phone-ui-20261120T190957Z"
+    },
+    "matched": {
+      "reported_submissions": 7,
+      "matched_full_top_level": [],
+      "full_top_level_without_unique_timing": [
+        {
+          "fence": 1021,
+          "summary_capture": "phone-ui-20261120T190957Z",
+          "ibs": 16,
+          "words": 133962,
+          "width_table_complete": true,
+          "upload_rows_1125": 1398,
+          "buffer_rows_16384": 2487
+        },
+        {
+          "fence": 1024,
+          "summary_capture": "phone-ui-20261120T190957Z",
+          "ibs": 16,
+          "words": 133580,
+          "width_table_complete": true,
+          "upload_rows_1125": 1397,
+          "buffer_rows_16384": 2487
+        },
+        {
+          "fence": 1026,
+          "summary_capture": "phone-ui-20261120T190957Z",
+          "ibs": 15,
+          "words": 133592,
+          "width_table_complete": true,
+          "upload_rows_1125": 1398,
+          "buffer_rows_16384": 2487
+        },
+        {
+          "fence": 1031,
+          "summary_capture": "phone-ui-20261120T190957Z",
+          "ibs": 15,
+          "words": 133592,
+          "width_table_complete": true,
+          "upload_rows_1125": 1398,
+          "buffer_rows_16384": 2487
+        },
+        {
+          "fence": 1033,
+          "summary_capture": "phone-ui-20261120T190957Z",
+          "ibs": 15,
+          "words": 133592,
+          "width_table_complete": true,
+          "upload_rows_1125": 1398,
+          "buffer_rows_16384": 2487
+        },
+        {
+          "fence": 1035,
+          "summary_capture": "phone-ui-20261120T190957Z",
+          "ibs": 16,
+          "words": 133824,
+          "width_table_complete": true,
+          "upload_rows_1125": 1398,
+          "buffer_rows_16384": 2487
+        },
+        {
+          "fence": 1038,
+          "summary_capture": "phone-ui-20261120T190957Z",
+          "ibs": 15,
+          "words": 133592,
+          "width_table_complete": true,
+          "upload_rows_1125": 1398,
+          "buffer_rows_16384": 2487
+        }
+      ]
+    },
+    "slow_samples": [
+      {
+        "fence": 754,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 7159,
+        "gpu_us": 71169,
+        "ibs": 16,
+        "words": 65143
+      },
+      {
+        "fence": 840,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 5,
+        "gpu_us": 70239,
+        "ibs": 16,
+        "words": 67970
+      },
+      {
+        "fence": 749,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 5,
+        "gpu_us": 68393,
+        "ibs": 11,
+        "words": 65556
+      },
+      {
+        "fence": 871,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 5,
+        "gpu_us": 66174,
+        "ibs": 16,
+        "words": 68150
+      },
+      {
+        "fence": 850,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 4,
+        "gpu_us": 65768,
+        "ibs": 16,
+        "words": 61360
+      },
+      {
+        "fence": 763,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 61400,
+        "ibs": 8,
+        "words": 56099
+      },
+      {
+        "fence": 907,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 2,
+        "gpu_us": 44364,
+        "ibs": 4,
+        "words": 19707
+      },
+      {
+        "fence": 885,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 7,
+        "gpu_us": 43136,
+        "ibs": 1,
+        "words": 129624
+      },
+      {
+        "fence": 751,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 5,
+        "gpu_us": 40292,
+        "ibs": 5,
+        "words": 47386
+      },
+      {
+        "fence": 988,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 40333,
+        "gpu_us": 39017,
+        "ibs": 1,
+        "words": 129566
+      },
+      {
+        "fence": 683,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 7,
+        "gpu_us": 36309,
+        "ibs": 1,
+        "words": 65532
+      },
+      {
+        "fence": 906,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 8,
+        "gpu_us": 34269,
+        "ibs": 1,
+        "words": 104478
+      }
+    ],
+    "reset_lines": [],
+    "activity": {
+      "unlock": [
+        "5s: 42 submits (0 missed), GPU busy 133 ms (0%), longest 7635 us, mean 3180 us; backboardd 24/116ms present 18/16ms",
+        "5s: 53 submits (0 missed), GPU busy 47 ms (0%), longest 9356 us, mean 896 us; backboardd 27/25ms present 26/22ms",
+        "CPU317 valid=1 host0=2130497304 host1=2151348665 ms=1086.0 cpus=8 idle=533 user=197 sys=113 nice=0 busy_pct=36.77"
+      ],
+      "entry": [
+        "5s: 259 submits (0 missed), GPU busy 856 ms (1%), longest 10583 us, mean 3306 us; backboardd 146/748ms present 113/107ms",
+        "5s: 305 submits (0 missed), GPU busy 500 ms (8%), longest 9105 us, mean 1640 us; backboardd 181/380ms present 122/119ms MobileSafari 1/0ms com.apple.WebKit 1/0ms",
+        "CPU317 valid=1 host0=3303876852 host1=3324923471 ms=1096.2 cpus=8 idle=564 user=193 sys=100 nice=0 busy_pct=34.19",
+        "5s: 76 submits (0 missed), GPU busy 725 ms (1%), longest 72131 us, mean 9550 us; com.apple.WebKit 64/552ms backboardd 8/169ms present 4/3ms",
+        "CPU317 valid=1 host0=4477446001 host1=4498141879 ms=1077.9 cpus=8 idle=556 user=191 sys=95 nice=0 busy_pct=33.97"
+      ],
+      "exit": [
+        "5s: 2 submits (0 missed), GPU busy 41 ms (0%), longest 40292 us, mean 20619 us; backboardd 1/40ms present 1/0ms"
+      ],
+      "reentry": [
+        "5s: 119 submits (0 missed), GPU busy 694 ms (11%), longest 71169 us, mean 5834 us; backboardd 75/652ms present 44/42ms",
+        "5s: 205 submits (0 missed), GPU busy 2509 ms (49%), longest 99421 us, mean 12243 us; backboardd 97/1932ms present 61/59ms com.apple.WebKit 47/518ms",
+        "5s: 90 submits (0 missed), GPU busy 1631 ms (32%), longest 35747 us, mean 18126 us; backboardd 45/1589ms present 45/42ms"
+      ]
+    },
+    "limits": "Host input ACKs. Timing logs can arrive in a later capture. GPU258 slow-sample coverage and GPU318 bounded top-level parsing do not cover all submissions. Physical FPS and wall time per copy are unmeasured.",
+    "rectangle_path_marker": "GPU322: recorded-buffer-rect width=16384 rows=4 bytes-per-element=16 pitch=262144",
+    "entry_screen": {
+      "path": "local-device/phone-ui-20261120T190750Z/phone.png",
+      "observation": "Safari toolbar and cn.bing.com visible. Page body blank in this frame."
+    },
+    "unlock_screenshot_error": "SHOTNEXT timed out; no automatic retry",
+    "compositor_timing_limit": "24 kind=2 GPU258 reports in this recording, 7 large GPU318 reports lack corresponding timing. Row counts cannot establish a matched duration reduction.",
+    "crashes": {
+      "unlock": [
+        "assetsd"
+      ],
+      "entry": [],
+      "exit": [],
+      "reentry": []
+    },
+    "reported_gpu_owner_window": {
+      "capture": "local-device/phone-ui-20261120T190957Z",
+      "completed_submits": 205,
+      "busy_ms": 2509,
+      "driver_busy_pct": 49,
+      "owners": {
+        "backboardd": {
+          "submits": 97,
+          "service_ms": 1932,
+          "share_pct": 77.0
+        },
+        "present": {
+          "submits": 61,
+          "service_ms": 59,
+          "share_pct": 2.35
+        },
+        "com.apple.WebKit": {
+          "submits": 47,
+          "service_ms": 518,
+          "share_pct": 20.65
+        }
+      },
+      "limits": "Share of accounted service time. CPU is sampled at a different time. GPU331 recovery accounting is not installed in this image."
+    }
+  }
+}

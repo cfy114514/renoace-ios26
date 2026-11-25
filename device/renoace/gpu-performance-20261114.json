@@ -1,0 +1,5124 @@
+{
+  "scope": "Observed startup drawing of the Apple success page; operation timings include submission through completion callback; command counts differ (five vs four); this is not a controlled FPS benchmark or full-system latency acceptance",
+  "phases": {
+    "browser_first_257": {
+      "console": "local-device/ios16-firstboot-20261113T193922Z/xnu-usb-console.bin",
+      "console_sha256": "8b4d2092e3921b427104416b7e22e23257c22a23203848c58ca9226f7fc87fb2",
+      "requested_frequency_mhz": 257,
+      "webkit_profile_rows": {
+        "T pipeline": "pipeline n=4 total=643ms max=216ms",
+        "T library": "library n=1 total=6ms max=6ms",
+        "T function": "function n=5 total=0ms max=0ms",
+        "G commit-to-complete": "commit-to-complete n=4 total=265ms max=77ms mean=66392us",
+        "J scheduled": "scheduled wait n=8 total=0ms max=0ms",
+        "J completed": "completed wait n=0 total=0ms max=0ms",
+        "J resource": "resource checks=0 skipped=0",
+        "J surface": "surface cache n=8 bytes=65896448 dup=0 us=13300 max=3277",
+        "V vkpipe": "vkpipe n=6 total=372ms max=128ms waited=0ms failed=0",
+        "V cache": "cache hit0 miss14 wr14 | msg i0 w13"
+      }
+    },
+    "browser_cached_257": {
+      "console": "local-device/ios16-firstboot-20261113T194840Z/xnu-usb-console.bin",
+      "console_sha256": "7190966670ad84d73904ae6707d74b9bd23b8ef5f18c7099185fab4167e23b4c",
+      "requested_frequency_mhz": 257,
+      "webkit_profile_rows": {
+        "T pipeline": "pipeline n=4 total=20ms max=5ms",
+        "T library": "library n=1 total=6ms max=6ms",
+        "T function": "function n=5 total=0ms max=0ms",
+        "G commit-to-complete": "commit-to-complete n=5 total=343ms max=80ms mean=68635us",
+        "J scheduled": "scheduled wait n=9 total=0ms max=0ms",
+        "J completed": "completed wait n=0 total=0ms max=0ms",
+        "J resource": "resource checks=0 skipped=0",
+        "J surface": "surface cache n=10 bytes=83197952 dup=0 us=15683 max=3401",
+        "V vkpipe": "vkpipe n=6 total=7ms max=1ms waited=0ms failed=0",
+        "V cache": "cache hit6 miss0 wr0 | msg i0 w13"
+      }
+    },
+    "browser_cached_499": {
+      "console": "local-device/ios16-firstboot-20261113T195538Z/xnu-usb-console.bin",
+      "console_sha256": "97f17fba8e7bd7e9a6e855c6e34ba551bb5669983177979d5b345eba77a87fb6",
+      "requested_frequency_mhz": 499.2,
+      "webkit_profile_rows": {
+        "T pipeline": "pipeline n=4 total=18ms max=5ms",
+        "T library": "library n=1 total=6ms max=6ms",
+        "T function": "function n=5 total=0ms max=0ms",
+        "G commit-to-complete": "commit-to-complete n=4 total=151ms max=46ms mean=37996us",
+        "J scheduled": "scheduled wait n=7 total=0ms max=0ms",
+        "J completed": "completed wait n=0 total=0ms max=0ms",
+        "J resource": "resource checks=0 skipped=0",
+        "J surface": "surface cache n=8 bytes=65896448 dup=0 us=13931 max=3296",
+        "V vkpipe": "vkpipe n=6 total=7ms max=1ms waited=0ms failed=0",
+        "V cache": "cache hit6 miss0 wr0 | msg i0 w13"
+      }
+    },
+    "browser_baidu_499": {
+      "console": "local-device/ios16-firstboot-20261113T213154Z/xnu-usb-console.bin",
+      "console_sha256": "8ae85af737c0ddc60dadfb1ce3cbad16360687a49616be8de4d7cc872055b0ac",
+      "requested_frequency_mhz": 499.2,
+      "webkit_profile_rows": {
+        "T pipeline": "T pipeline n=11 total=712ms max=251ms",
+        "T library": "T library n=1 total=6ms max=6ms",
+        "T function": "T function n=12 total=1ms max=0ms",
+        "G commit-to-complete": "G commit-to-complete n=5 total=321ms max=177ms mean=64381us",
+        "J scheduled": "J scheduled wait n=9 total=122ms max=122ms",
+        "J completed": "J completed wait n=0 total=0ms max=0ms",
+        "J resource": "J resource checks=0 skipped=0",
+        "J surface": "J surface cache n=10 bytes=89751552 dup=0 us=16515 max=3599",
+        "V vkpipe": "V vkpipe n=16 total=523ms max=173ms waited=0ms failed=0",
+        "V cache": "V cache hit10 miss10 wr10 | msg i0 w19"
+      },
+      "scope": "Initial Baidu load; visible logo/search/image with invalid-URL alert; counts and pipelines differ from Apple; not a controlled performance comparison",
+      "actual_extended_xr10_advertised": false,
+      "pipeline_formats_observed": [
+        55,
+        550,
+        554
+      ],
+      "snapshot": "local-device/wifi-live-20261113T213855Z/phone-stride-decoded.png"
+    },
+    "local_browser_499": {
+      "console": "local-device/ios16-firstboot-20261113T215316Z/xnu-usb-console.bin",
+      "console_sha256": "7f5b5a444d6e2a9e035e502ace5c06736e8045e1071e02d0e8f5e03992be71eb",
+      "requested_frequency_mhz": 499.2,
+      "javascript_execution_verified": true,
+      "canvas2d_readback_verified": true,
+      "canvas2d_display_verified": false,
+      "webgl_shader_render_verified": false,
+      "animation_callbacks": 60,
+      "animation_callbacks_ms": 1725,
+      "scope": "Browser callbacks only; not measured presentation FPS; local page screenshot exposes blank canvas regions; SVG test fixture malformed",
+      "snapshot": "local-device/wifi-live-20261113T220007Z/phone-stride-decoded.png"
+    }
+  },
+  "stable_60fps_verified": false,
+  "coreimage_filters_complete": false,
+  "cpu_fallback_eliminated": false,
+  "thermal_or_long_stress_verified": false,
+  "browser_local_probe_attempts": {
+    "20": {
+      "attempt": "wifi-20261114-20",
+      "observer": "local-device/ios16-firstboot-20261113T221243Z",
+      "console_sha256": "60329f92f08b77487d0e03a309e15bae2bd61848f0ee2d9ec8ccf7dbba5e0870",
+      "observation_seconds": 300,
+      "wifid_sigbus_observed": false,
+      "canvas2d_readback_verified": true,
+      "canvas2d_display_verified": false,
+      "webgl_shader_render_verified": false,
+      "animation_callbacks": 60,
+      "animation_callbacks_ms": 1145,
+      "display_frame_rate_verified": false,
+      "safari_snapshot": "local-device/wifi-live-20261113T222021Z/phone-stride-decoded.png"
+    },
+    "21": {
+      "attempt": "wifi-20261114-21",
+      "observer": "local-device/ios16-firstboot-20261113T222723Z",
+      "console_sha256": "2f2f0dcbe5197a76249646263e75a4fdd2ec2d39f9fb4dddca39933760c8233d",
+      "observation_seconds": 300,
+      "wifid_sigbus_observed": false,
+      "canvas2d_readback_verified": true,
+      "canvas2d_display_verified": false,
+      "webgl_shader_render_verified": false,
+      "animation_callbacks": 60,
+      "animation_callbacks_ms": 1128,
+      "display_frame_rate_verified": false,
+      "safari_snapshot": "local-device/wifi-live-20261113T223623Z/phone-stride-decoded.png"
+    },
+    "22": {
+      "attempt": "wifi-20261114-22",
+      "observer": "local-device/ios16-firstboot-20261113T225916Z",
+      "console_sha256": "f04a3ac939b99eb49db689fb8b24a25a002ab415ef3986807ff841dfafbdfd80",
+      "observation_seconds": 300,
+      "wifid_sigbus_observed": false,
+      "canvas2d_readback_verified": true,
+      "canvas2d_display_verified": false,
+      "webgl_shader_render_verified": false,
+      "animation_callbacks": 60,
+      "animation_callbacks_ms": 1202,
+      "display_frame_rate_verified": false,
+      "safari_snapshot": "local-device/wifi-live-20261113T230601Z/phone-stride-decoded.png",
+      "source_compile_native_library_verified": true,
+      "native_library_class": "_MTLLibrary",
+      "native_function_class": "_MTLFunctionInternal",
+      "canvas_png_display_verified": true,
+      "clock_epoch_at_nettest": 98,
+      "cold_boot_tls_failure_observed": true
+    },
+    "23": {
+      "attempt": "wifi-20261114-23",
+      "observer": "local-device/ios16-firstboot-20261113T231610Z",
+      "console_sha256": "fe35e298cfe75e7443c74f623191312014862a61695ea90ad5664c59920780ee",
+      "observation_seconds": 300,
+      "wifid_sigbus_observed": false,
+      "canvas2d_readback_verified": true,
+      "canvas2d_display_verified": false,
+      "webgl_shader_render_verified": false,
+      "animation_callbacks": 60,
+      "animation_callbacks_ms": 1210,
+      "display_frame_rate_verified": false,
+      "source_library_import_verified": false,
+      "source_sync_invalid_error_verified": true,
+      "source_async_invalid_error_verified": true,
+      "clock_epoch_at_nettest": 98,
+      "cold_boot_tls_failure_observed": true
+    },
+    "25": {
+      "attempt": "wifi-20261114-25",
+      "observer": "local-device/ios16-firstboot-20261114T001418Z",
+      "console_sha256": "95e7cd430793bf60942888248cf4ed710cdefd85347c0531839addc2f4620e05",
+      "observation_seconds": 300.1,
+      "wifid_sigbus_observed": false,
+      "canvas2d_readback_verified": true,
+      "direct_canvas_display_verified_this_boot": false,
+      "webgl_shader_render_verified": false,
+      "webgl_context_lost": true,
+      "webgl_error": 37442,
+      "animation_callbacks": 60,
+      "animation_callbacks_ms": 1202,
+      "display_frame_rate_verified": false,
+      "source_gpu_readback_verified": true,
+      "safari_initial_debug_preferences_readback_verified": true,
+      "safari_debug_preferences_fixed_webgl": false
+    }
+  },
+  "source_compile_hardware": {
+    "observer": "local-device/ios16-firstboot-20261113T233647Z",
+    "console_sha256": "c650778a98d21802d9501e00fff21a54f1a40158643cf5a355d5b1360f2cb16f",
+    "source_gpu_readback_verified": true,
+    "source_sync_invalid_error_verified": true,
+    "source_async_valid_verified": true,
+    "source_async_invalid_error_verified": true,
+    "webgl_context_lost": true,
+    "webgl_get_error": 37442,
+    "animation_callbacks_ms": 1213,
+    "display_frame_rate_verified": false
+  },
+  "browser_local_probe_attempts_29_30": {
+    "29": {
+      "attempt": "wifi-20261114-29",
+      "boot_image": "out/community-pclm10/ios16-wifi-auto-29-linux-20261114/boot-sweet.img",
+      "boot_sha256": "70280b56872f5b6b5274600d9884e8fd6fa52a53d027942a4776bcd63ae31369",
+      "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+      "adt_bytes": 15410212,
+      "bootargs_utf8_bytes": 599,
+      "flashed": true,
+      "observation_in_progress": false,
+      "observer": "local-device/ios16-firstboot-20261114T012412Z",
+      "observation_seconds": 300.0,
+      "console_sha256": "e054b1e9bc4091bbff002e7a4012c28a918c9c2434513dc817328bd8aaa4e9c6",
+      "bootfile_entries_committed": 10,
+      "wland_sha256": "5eaf49fdc400a4a5f5489ce8fd09facb2ab80e54d6ee135828e46f11ff249bb1",
+      "browser_gpu_frontend_sha256": "998ca08c759fed63daa66d03727e1333238724e46fec043413ac16aa94ca70f0",
+      "bluetooth_autostart": false,
+      "wifi_startup_command": "up 0",
+      "private_configuration_secret_logged": false,
+      "root_reflashed": false,
+      "gpt_changed": false,
+      "calibration_changed": false,
+      "wpa2_association_verified": true,
+      "ipv4_dhcp_lease_verified": true,
+      "dns_verified": true,
+      "tcp_verified": true,
+      "https_status": 200,
+      "https_bytes": 69,
+      "https_milliseconds": 639,
+      "safari_experimental_native_getter_readback_verified": true,
+      "safari_termination_result": 1,
+      "angle_direct_probe": {
+        "selected_backend": "Metal",
+        "initialization_verified": true,
+        "clear_readback_verified": true,
+        "shader_execution_verified": false
+      },
+      "webgl_context_creation_verified": true,
+      "webgl_shader_render_verified": false,
+      "webgl_readback_failed": true,
+      "canvas2d_readback_verified": true,
+      "canvas_png_onload_verified": true,
+      "canvas2d_display_verified": false,
+      "animation_callbacks": 60,
+      "animation_callbacks_ms": 2612,
+      "display_frame_rate_verified": false,
+      "crashes_observed": [
+        {
+          "process": "PosterBoard",
+          "signal": 5
+        },
+        {
+          "process": "com.apple.WebKit",
+          "signal": 6
+        }
+      ],
+      "sampler_lod_overrides_installed": false,
+      "resolve_without_depth_texture_observed": true,
+      "wifid_sigbus_observed": false,
+      "idle_recovery_image_sha256": "49f897747708752a1427cdb49049493833c3c956cf745c88688c3146603b75b8",
+      "status": "Metal EGL and WebGL context initialized; Safari GPU crashed on missing fragment sampler LOD overload; PosterBoard also trapped once",
+      "network_acceptance_pending": true,
+      "gray_wifi_icon_fixed": false,
+      "thermal_or_long_stress_verified": false
+    },
+    "30": {
+      "attempt": "wifi-20261114-30",
+      "boot_image": "out/community-pclm10/ios16-wifi-auto-30-linux-20261114/boot-sweet.img",
+      "boot_sha256": "d4fa96ba9482e036cd5e189a0bda63c17d2b1a09b691ff7ca61b4204624a2178",
+      "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+      "adt_bytes": 15410612,
+      "bootargs_utf8_bytes": 599,
+      "flashed": true,
+      "observation_in_progress": false,
+      "observer": "local-device/ios16-firstboot-20261114T013443Z",
+      "observation_seconds": 300.0,
+      "console_sha256": "7cb94c231a498ae230eabdfb7e77fabf9d79259deddeabae2dce711a3e932917",
+      "bootfile_entries_committed": 10,
+      "wland_sha256": "5eaf49fdc400a4a5f5489ce8fd09facb2ab80e54d6ee135828e46f11ff249bb1",
+      "browser_gpu_frontend_sha256": "1147debcb8e9ea5d19041bcac5be3671244b6554ab8e67d1466608c52cf98e84",
+      "bluetooth_autostart": false,
+      "wifi_startup_command": "up 0",
+      "private_configuration_secret_logged": false,
+      "root_reflashed": false,
+      "gpt_changed": false,
+      "calibration_changed": false,
+      "wpa2_association_verified": true,
+      "ipv4_dhcp_lease_verified": true,
+      "dns_verified": true,
+      "tcp_verified": true,
+      "https_status": 200,
+      "https_bytes": 69,
+      "https_milliseconds": 320,
+      "safari_experimental_native_getter_readback_verified": true,
+      "safari_termination_result": 0,
+      "angle_direct_probe": {
+        "selected_backend": "Metal",
+        "initialization_verified": true,
+        "clear_readback_verified": true,
+        "shader_execution_verified": false
+      },
+      "webgl_context_creation_verified": true,
+      "webgl_shader_render_verified": false,
+      "webgl_readback_failed": true,
+      "canvas2d_readback_verified": true,
+      "canvas_png_onload_verified": true,
+      "canvas2d_display_verified": false,
+      "animation_callbacks": 60,
+      "animation_callbacks_ms": 1164,
+      "display_frame_rate_verified": false,
+      "crashes_observed": [],
+      "sampler_lod_overrides_installed": true,
+      "resolve_without_depth_texture_observed": true,
+      "wifid_sigbus_observed": false,
+      "idle_recovery_image_sha256": "2e0243c92ca3eec73b840c1a882c5f0c5e5444919725349c5d606101854ddc73",
+      "status": "Sampler LOD overload installed; no observed crash in 300 seconds; WebGL readback fails because resolve texture bindings are absent",
+      "network_acceptance_pending": true,
+      "gray_wifi_icon_fixed": false,
+      "thermal_or_long_stress_verified": false
+    }
+  },
+  "browser_local_probe_attempt_31": {
+    "attempt": "wifi-20261114-31",
+    "boot_image": "out/community-pclm10/ios16-wifi-auto-31-linux-20261114/boot-sweet.img",
+    "boot_sha256": "5be51efd6b1fa013ad17af75eff1f3f85d171c1edccbe170070c1eed5a85b53f",
+    "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+    "adt_bytes": 15410816,
+    "bootargs_utf8_bytes": 599,
+    "flashed": true,
+    "observation_in_progress": false,
+    "observer": "local-device/ios16-firstboot-20261114T015207Z",
+    "observation_seconds": 300.0,
+    "console_sha256": "d98a26f37eb8c1ddb728ffb985ae8d7ab37c38fbb52a6718f1baa39ecc0c7ca0",
+    "bootfile_entries_committed": 10,
+    "wland_sha256": "5eaf49fdc400a4a5f5489ce8fd09facb2ab80e54d6ee135828e46f11ff249bb1",
+    "browser_gpu_frontend_sha256": "9f684617d67a07974113ad4b213371e615e4bb64a58316f0459b702d42abbd2b",
+    "bluetooth_autostart": false,
+    "wifi_startup_command": "up 0",
+    "private_configuration_secret_logged": false,
+    "root_reflashed": false,
+    "gpt_changed": false,
+    "calibration_changed": false,
+    "wpa2_association_verified": true,
+    "ipv4_dhcp_lease_verified": true,
+    "dns_verified": true,
+    "tcp_verified": true,
+    "https_status": 200,
+    "https_bytes": 68,
+    "https_milliseconds": 367,
+    "safari_experimental_native_getter_readback_verified": true,
+    "safari_termination_result": 0,
+    "angle_direct_probe": {
+      "selected_backend": "Metal",
+      "initialization_verified": true,
+      "clear_readback_verified": true,
+      "shader_execution_verified": false
+    },
+    "webgl_context_creation_verified": true,
+    "webgl_shader_render_verified": true,
+    "webgl_readback_failed": false,
+    "canvas2d_readback_verified": true,
+    "canvas_png_onload_verified": true,
+    "canvas2d_display_verified": false,
+    "animation_callbacks": 60,
+    "animation_callbacks_ms": 1178,
+    "display_frame_rate_verified": false,
+    "crashes_observed": [],
+    "sampler_lod_overrides_installed": true,
+    "resolve_without_depth_texture_observed": false,
+    "wifid_sigbus_observed": false,
+    "idle_recovery_image_sha256": "ccdd7e927ebfb4359ef9d13d1eb992be865dfdc858c4cb87a35166a8a0a7ff99",
+    "status": "Safari compiled and executed WebGL vertex/fragment shaders; exact green pixel readback and GL_NO_ERROR passed; visible canvas composition and sustained performance remain unverified",
+    "network_acceptance_pending": true,
+    "gray_wifi_icon_fixed": false,
+    "thermal_or_long_stress_verified": false,
+    "render_pass_resolve_bindings_installed": true,
+    "profile_rows": {
+      "com.apple.WebKit.GPU": {
+        "T pipeline": "T pipeline n=16 total=72ms max=5ms",
+        "T library": "T library n=4 total=1143ms max=566ms",
+        "T function": "T function n=22 total=4ms max=1ms",
+        "G commit-to-complete": "G commit-to-complete n=12 total=154ms max=39ms mean=12870us",
+        "J scheduled": "J scheduled wait n=18 total=0ms max=0ms",
+        "J completed": "J completed wait n=1 total=0ms max=0ms",
+        "J resource": "J resource checks=0 skipped=0",
+        "J surface": "J surface cache n=18 bytes=54329344 dup=0 us=8576 max=2631",
+        "V vkpipe": "V vkpipe n=20 total=61ms max=35ms waited=0ms failed=0",
+        "V cache": "V cache hit18 miss0 wr0 | msg i0 w23"
+      },
+      "backboardd": {
+        "T pipeline": "T pipeline n=90 total=1178ms max=395ms",
+        "T library": "T library n=4 total=46ms max=12ms",
+        "T function": "T function n=71 total=9ms max=0ms",
+        "G commit-to-complete": "G commit-to-complete n=284 total=1355ms max=29ms mean=4771us",
+        "J scheduled": "J scheduled wait n=284 total=67ms max=28ms",
+        "J completed": "J completed wait n=0 total=0ms max=0ms",
+        "J resource": "J resource checks=0 skipped=0",
+        "J surface": "J surface cache n=1122 bytes=7177207808 dup=0 us=428384 max=30103",
+        "V vkpipe": "V vkpipe n=97 total=126ms max=3ms waited=0ms failed=0",
+        "V cache": "V cache hit91 miss0 wr0 | msg i0 w47"
+      }
+    },
+    "webgl_display_verified": true,
+    "canvas_png_display_verified": true,
+    "phone_snapshot": "local-device/wifi-live-20261114T015806Z/phone-stride-decoded.png",
+    "phone_snapshot_sha256": "89fb495557367cbb3a396a6bef588d603fa4db6c0a030f68858196ceda0c6e6f",
+    "phone_snapshot_observation": "WebGL green rectangle visibly displayed; DOM/SVG and PNG mirror render; original Canvas2D remains blank; gray WiFi bars"
+  },
+  "browser_local_probe_attempt_32": {
+    "attempt": "wifi-20261114-32",
+    "boot_image": "out/community-pclm10/ios16-wifi-auto-32-linux-20261114/boot-sweet.img",
+    "boot_sha256": "13ef094272b22306e7b886ce1db2f0128d6eea9c2f4b6b549237ecf55c609eac",
+    "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+    "adt_bytes": 15411400,
+    "bootargs_utf8_bytes": 599,
+    "flashed": true,
+    "observation_in_progress": false,
+    "observer": "local-device/ios16-firstboot-20261114T021832Z",
+    "observation_seconds": 300.0,
+    "console_sha256": "cf56e7fa7cf469eb2d423888fa4f9abefed0c885a99a5c00f66192c6f82e23eb",
+    "bootfile_entries_committed": 10,
+    "wland_sha256": "5eaf49fdc400a4a5f5489ce8fd09facb2ab80e54d6ee135828e46f11ff249bb1",
+    "browser_gpu_frontend_sha256": "c6b7c31d4624df7782e1d7f48be9093057223143fb9cb591a56fa7909c0f324d",
+    "browser_gpu_manifest": "out/community-pclm10/gpu-userland-canvas-surface/build.json",
+    "bluetooth_autostart": false,
+    "wifi_startup_command": "up 0",
+    "private_configuration_secret_logged": false,
+    "root_reflashed": false,
+    "gpt_changed": false,
+    "calibration_changed": false,
+    "wpa2_association_verified": true,
+    "ipv4_dhcp_lease_verified": true,
+    "dns_verified": true,
+    "tcp_verified": true,
+    "https_status": 200,
+    "https_bytes": 69,
+    "https_milliseconds": 410,
+    "safari_experimental_native_getter_readback_verified": true,
+    "safari_termination_result": 0,
+    "angle_direct_probe": {
+      "selected_backend": "Metal",
+      "initialization_verified": true,
+      "clear_readback_verified": true,
+      "shader_execution_verified": false
+    },
+    "webgl_context_creation_verified": true,
+    "webgl_shader_render_verified": true,
+    "webgl_readback_failed": false,
+    "webgl_display_verified": false,
+    "canvas2d_readback_verified": true,
+    "canvas_png_onload_verified": true,
+    "canvas2d_display_verified": false,
+    "animation_callbacks": 60,
+    "animation_callbacks_ms": 1250,
+    "display_frame_rate_verified": false,
+    "crashes_observed": [],
+    "sampler_lod_overrides_installed": true,
+    "render_pass_resolve_bindings_installed": true,
+    "resolve_without_depth_texture_observed": false,
+    "wifid_sigbus_observed": false,
+    "idle_recovery_image_sha256": "7834fb6327f6a93c04bc9e4ed919a1c952cd7ecb29321c71af09f49c8fb325aa",
+    "network_acceptance_pending": true,
+    "gray_wifi_icon_fixed": false,
+    "thermal_or_long_stress_verified": false,
+    "console_loss_reported": true,
+    "canvas_surface_samples": [
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 12,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 12,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      }
+    ],
+    "status": "WebGL shader readback passed; Canvas2D composition investigation continues"
+  },
+  "browser_local_probe_attempt_33": {
+    "attempt": "wifi-20261114-33",
+    "boot_image": "out/community-pclm10/ios16-wifi-auto-33-linux-20261114/boot-sweet.img",
+    "boot_sha256": "30fa4f0d09a3edee96e41ac3136ee385622bfd039c2a5ed7b1222cb2891b69eb",
+    "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+    "adt_bytes": 15411512,
+    "bootargs_utf8_bytes": 599,
+    "flashed": true,
+    "observation_in_progress": false,
+    "observer": "local-device/ios16-firstboot-20261114T022827Z",
+    "observation_seconds": 300.1,
+    "console_sha256": "6d610913964cbbca3ca429c9b0c7e5cc434095258f9977f6d6cab250c1e8f0c0",
+    "bootfile_entries_committed": 10,
+    "wland_sha256": "5eaf49fdc400a4a5f5489ce8fd09facb2ab80e54d6ee135828e46f11ff249bb1",
+    "browser_gpu_frontend_sha256": "854054fb3a52d1f16fcd7fd94dd622cf2b616ce1c343f7f8b57e262ccdf11b2c",
+    "browser_gpu_manifest": "out/community-pclm10/gpu-userland-canvas-route/build.json",
+    "bluetooth_autostart": false,
+    "wifi_startup_command": "up 0",
+    "private_configuration_secret_logged": false,
+    "root_reflashed": false,
+    "gpt_changed": false,
+    "calibration_changed": false,
+    "wpa2_association_verified": true,
+    "ipv4_dhcp_lease_verified": true,
+    "dns_verified": true,
+    "tcp_verified": true,
+    "https_status": 200,
+    "https_bytes": 68,
+    "https_milliseconds": 399,
+    "safari_experimental_native_getter_readback_verified": true,
+    "safari_termination_result": 0,
+    "angle_direct_probe": {
+      "selected_backend": "Metal",
+      "initialization_verified": true,
+      "clear_readback_verified": true,
+      "shader_execution_verified": false
+    },
+    "webgl_context_creation_verified": true,
+    "webgl_shader_render_verified": true,
+    "webgl_readback_failed": false,
+    "webgl_display_verified": false,
+    "canvas2d_readback_verified": true,
+    "canvas_png_onload_verified": true,
+    "canvas2d_display_verified": false,
+    "animation_callbacks": 60,
+    "animation_callbacks_ms": 1177,
+    "display_frame_rate_verified": false,
+    "crashes_observed": [],
+    "sampler_lod_overrides_installed": true,
+    "render_pass_resolve_bindings_installed": true,
+    "resolve_without_depth_texture_observed": false,
+    "wifid_sigbus_observed": false,
+    "idle_recovery_image_sha256": "c692353ed149bcfb8f4218a2b71ea0af969fb022f79c0ecc3a4691517638f929",
+    "network_acceptance_pending": true,
+    "gray_wifi_icon_fixed": false,
+    "thermal_or_long_stress_verified": false,
+    "console_loss_reported": true,
+    "canvas_surface_samples": [
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 12,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 12,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      }
+    ],
+    "status": "WebGL shader readback passed; Canvas2D composition investigation continues"
+  },
+  "browser_local_probe_attempt_34": {
+    "attempt": "wifi-20261114-34",
+    "boot_image": "out/community-pclm10/ios16-wifi-auto-34-linux-20261114/boot-sweet.img",
+    "boot_sha256": "ed238f215d88167cfa5abd65adaef6e77477528d418603d951a683b8d5059a49",
+    "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+    "adt_bytes": 15411560,
+    "bootargs_utf8_bytes": 599,
+    "flashed": true,
+    "observation_in_progress": false,
+    "observer": "local-device/ios16-firstboot-20261114T024103Z",
+    "observation_seconds": 300.0,
+    "console_sha256": "c632bac167b1ff17eb1de99bd984de51d4ea3a957839bda7424dedebb3fc4eb3",
+    "bootfile_entries_committed": 10,
+    "wland_sha256": "3840d0407cb2bd32e3682caa94fe201885ae7687b2c68e4c81bea2ea53fb1cfa",
+    "browser_gpu_frontend_sha256": "854054fb3a52d1f16fcd7fd94dd622cf2b616ce1c343f7f8b57e262ccdf11b2c",
+    "browser_gpu_manifest": "out/community-pclm10/gpu-userland-canvas-route/build.json",
+    "bluetooth_autostart": false,
+    "wifi_startup_command": "up 0",
+    "private_configuration_secret_logged": false,
+    "root_reflashed": false,
+    "gpt_changed": false,
+    "calibration_changed": false,
+    "wpa2_association_verified": true,
+    "ipv4_dhcp_lease_verified": true,
+    "dns_verified": true,
+    "tcp_verified": true,
+    "https_status": 200,
+    "https_bytes": 69,
+    "https_milliseconds": 439,
+    "safari_experimental_native_getter_readback_verified": true,
+    "safari_termination_result": 0,
+    "angle_direct_probe": {
+      "selected_backend": "Metal",
+      "initialization_verified": true,
+      "clear_readback_verified": true,
+      "shader_execution_verified": false
+    },
+    "webgl_context_creation_verified": true,
+    "webgl_shader_render_verified": true,
+    "webgl_readback_failed": false,
+    "webgl_display_verified": true,
+    "canvas2d_readback_verified": true,
+    "promoted_canvas_test_started": true,
+    "promoted_canvas_readback_verified": true,
+    "promoted_canvas_display_verified": false,
+    "canvas_png_onload_verified": true,
+    "canvas2d_display_verified": false,
+    "animation_callbacks": 60,
+    "animation_callbacks_ms": 1217,
+    "display_frame_rate_verified": false,
+    "crashes_observed": [],
+    "sampler_lod_overrides_installed": true,
+    "render_pass_resolve_bindings_installed": true,
+    "resolve_without_depth_texture_observed": false,
+    "wifid_sigbus_observed": false,
+    "idle_recovery_image_sha256": "d0f04c78f8b1232f55c55056b54ad75b5b7681435e48822ce1ec5f01d55b6646",
+    "network_acceptance_pending": true,
+    "gray_wifi_icon_fixed": false,
+    "thermal_or_long_stress_verified": false,
+    "console_loss_reported": true,
+    "canvas_surface_samples": [
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 12,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 12,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 13,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ffff"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      }
+    ],
+    "status": "WebGL shader readback passed; Canvas2D composition investigation continues",
+    "phone_snapshot": "local-device/wifi-live-20261114T024651Z/phone-stride-decoded.png",
+    "phone_snapshot_sha256": "04f771b2f2d806bd443fc9027a07452011003edca93403e836dd14f9e39fb82c",
+    "phone_snapshot_observation": "DOM/SVG, PNG mirror and green WebGL rectangle visible; original and CSS-promoted Canvas2D both blank"
+  },
+  "browser_local_probe_attempt_35": {
+    "attempt": "wifi-20261114-35",
+    "boot_image": "out/community-pclm10/ios16-wifi-auto-35-linux-20261114/boot-sweet.img",
+    "boot_sha256": "ff663246cf6e3a3843b9adcc0677279991ba29a264315b2fea657ab4106c4349",
+    "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+    "adt_bytes": 15413224,
+    "bootargs_utf8_bytes": 599,
+    "flashed": true,
+    "observation_in_progress": false,
+    "observer": "local-device/ios16-firstboot-20261114T030514Z",
+    "observation_seconds": 300.0,
+    "console_sha256": "7ddd667c507bd1abf91933e4abc755137fe1d1e6a4eea15264cd83d9ba5f5edd",
+    "bootfile_entries_committed": 10,
+    "wland_sha256": "0f42ccc32c6b59a3074d3308c0bb1badfad53b465f219c718c2f4216e1ef6832",
+    "browser_gpu_frontend_sha256": "854054fb3a52d1f16fcd7fd94dd622cf2b616ce1c343f7f8b57e262ccdf11b2c",
+    "browser_gpu_manifest": "out/community-pclm10/gpu-userland-canvas-route/build.json",
+    "bluetooth_autostart": false,
+    "wifi_startup_command": "up 0",
+    "private_configuration_secret_logged": false,
+    "root_reflashed": false,
+    "gpt_changed": false,
+    "calibration_changed": false,
+    "wpa2_association_verified": true,
+    "ipv4_dhcp_lease_verified": true,
+    "dns_verified": true,
+    "tcp_verified": true,
+    "https_status": 200,
+    "https_bytes": 69,
+    "https_milliseconds": 348,
+    "safari_experimental_native_getter_readback_verified": true,
+    "safari_termination_result": 0,
+    "angle_direct_probe": {
+      "selected_backend": "Metal",
+      "initialization_verified": true,
+      "clear_readback_verified": true,
+      "shader_execution_verified": false
+    },
+    "webgl_context_creation_verified": true,
+    "webgl_shader_render_verified": true,
+    "webgl_readback_failed": false,
+    "webgl_display_verified": true,
+    "canvas2d_readback_verified": true,
+    "promoted_canvas_test_started": true,
+    "promoted_canvas_readback_verified": true,
+    "promoted_canvas_display_verified": false,
+    "canvas_png_onload_verified": true,
+    "canvas2d_display_verified": false,
+    "animation_callbacks": 60,
+    "animation_callbacks_ms": 1169,
+    "display_frame_rate_verified": false,
+    "crashes_observed": [],
+    "sampler_lod_overrides_installed": true,
+    "render_pass_resolve_bindings_installed": true,
+    "resolve_without_depth_texture_observed": false,
+    "wifid_sigbus_observed": false,
+    "idle_recovery_image_sha256": "6afb9aeefb46a282b8163ea652e9a795dd9974909ebe3b54bdc2bd9ffa4772ba",
+    "network_acceptance_pending": true,
+    "gray_wifi_icon_fixed": false,
+    "thermal_or_long_stress_verified": false,
+    "console_loss_reported": true,
+    "canvas_surface_samples": [
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 15,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 15,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ffff"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      }
+    ],
+    "status": "WebGL shader readback passed; Canvas2D composition investigation continues",
+    "cg_image_probe": {
+      "source": "device/renoace/wifi/nettest.m",
+      "compiled": true,
+      "installed": true,
+      "manifest": "out/community-pclm10/radio-userland-cg-image-v2-sealed/build.json",
+      "surface_geometry": [
+        240,
+        80,
+        960,
+        81920
+      ],
+      "result": "hardware readback passed",
+      "stage": "readback",
+      "result_code": 0,
+      "image_created": true,
+      "reference_created": true,
+      "source_pixel": "ffff0000",
+      "bitmap_pixel": "ffff0000",
+      "destination_pixel": "ffff0000",
+      "referenced_pixel": "ffff0000",
+      "observer": "local-device/ios16-firstboot-20261114T030514Z",
+      "console_sha256": "7ddd667c507bd1abf91933e4abc755137fe1d1e6a4eea15264cd83d9ba5f5edd",
+      "same_size_and_format_only": true,
+      "scaled_destination_verified": false,
+      "wide_color_destination_verified": false,
+      "cross_process_image_transfer_verified": false,
+      "backend_selection_inferred_from_pixels": false
+    },
+    "radio_userland_manifest": "out/community-pclm10/radio-userland-cg-image-v2-sealed/build.json",
+    "phone_snapshot": "local-device/wifi-live-20261114T031034Z/phone-stride-decoded.png",
+    "phone_snapshot_sha256": "f9eaeeaff225556e53f4cbad5285b5be10cc8fe661928e77a92e837480378e01",
+    "phone_snapshot_visually_inspected": true,
+    "canvas_png_display_verified": true,
+    "snapshot_stride_corrected": true,
+    "snapshot_missing_bottom_rows": 18
+  },
+  "browser_bing_attempt_36": {
+    "attempt": "wifi-20261114-36",
+    "boot_image": "out/community-pclm10/ios16-wifi-auto-36-linux-20261114/boot-sweet.img",
+    "boot_sha256": "2b8984ee0ddc9813152c51d7524d136d1b67f3b2f62c69dcaef3f7ce2022d5e1",
+    "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+    "adt_bytes": 15413224,
+    "bootargs_utf8_bytes": 599,
+    "flashed": true,
+    "observation_in_progress": false,
+    "observer": "local-device/ios16-firstboot-20261114T031632Z",
+    "observation_seconds": 300.1,
+    "console_sha256": "13be869783ffbb88118d5ce8084a4657d7700fe78bb9e206c61e66aecbe6fddc",
+    "bootfile_entries_committed": 10,
+    "wland_sha256": "0f42ccc32c6b59a3074d3308c0bb1badfad53b465f219c718c2f4216e1ef6832",
+    "browser_gpu_frontend_sha256": "854054fb3a52d1f16fcd7fd94dd622cf2b616ce1c343f7f8b57e262ccdf11b2c",
+    "browser_gpu_manifest": "out/community-pclm10/gpu-userland-canvas-route/build.json",
+    "bluetooth_autostart": false,
+    "wifi_startup_command": "up 0",
+    "private_configuration_secret_logged": false,
+    "root_reflashed": false,
+    "gpt_changed": false,
+    "calibration_changed": false,
+    "wpa2_association_verified": true,
+    "ipv4_dhcp_lease_verified": true,
+    "dns_verified": true,
+    "tcp_verified": true,
+    "https_status": 200,
+    "https_bytes": 68,
+    "https_milliseconds": 1374,
+    "safari_experimental_native_getter_readback_verified": true,
+    "safari_termination_result": 0,
+    "angle_direct_probe": {
+      "selected_backend": "Metal",
+      "initialization_verified": true,
+      "clear_readback_verified": true,
+      "shader_execution_verified": false
+    },
+    "webgl_context_creation_verified": false,
+    "webgl_shader_render_verified": false,
+    "webgl_readback_failed": false,
+    "webgl_display_verified": false,
+    "canvas2d_readback_verified": false,
+    "promoted_canvas_test_started": false,
+    "promoted_canvas_readback_verified": false,
+    "promoted_canvas_display_verified": false,
+    "canvas_png_onload_verified": false,
+    "canvas2d_display_verified": false,
+    "animation_callbacks": null,
+    "animation_callbacks_ms": null,
+    "display_frame_rate_verified": false,
+    "crashes_observed": [],
+    "sampler_lod_overrides_installed": true,
+    "render_pass_resolve_bindings_installed": true,
+    "resolve_without_depth_texture_observed": false,
+    "wifid_sigbus_observed": false,
+    "idle_recovery_image_sha256": "17abe8078fb3f78b021d99404e43939f18095949d6cd8f16e1efb546687d885b",
+    "network_acceptance_pending": true,
+    "gray_wifi_icon_fixed": false,
+    "thermal_or_long_stress_verified": false,
+    "console_loss_reported": true,
+    "canvas_surface_samples": [],
+    "status": "Native Bing HTTPS HTTP200; actual Safari content remains black",
+    "browser_test": "bing",
+    "local_canvas_probe_executed": false,
+    "external_safari_display_verified": false,
+    "browser_native_request": {
+      "host": "cn.bing.com",
+      "http_status": 200,
+      "bytes": 139528,
+      "mime": "text/html",
+      "error": "(none)/0",
+      "this_is_safari_rendering_proof": false
+    },
+    "radio_userland_manifest": "out/community-pclm10/radio-userland-cg-image-v2-sealed/build.json",
+    "cg_image_probe": {
+      "source": "device/renoace/wifi/nettest.m",
+      "compiled": true,
+      "installed": true,
+      "manifest": "out/community-pclm10/radio-userland-cg-image-v2-sealed/build.json",
+      "surface_geometry": [
+        240,
+        80,
+        960,
+        81920
+      ],
+      "result": "hardware readback passed",
+      "stage": "readback",
+      "result_code": 0,
+      "image_created": true,
+      "reference_created": true,
+      "source_pixel": "ffff0000",
+      "bitmap_pixel": "ffff0000",
+      "destination_pixel": "ffff0000",
+      "referenced_pixel": "ffff0000",
+      "observer": "local-device/ios16-firstboot-20261114T031632Z",
+      "console_sha256": "13be869783ffbb88118d5ce8084a4657d7700fe78bb9e206c61e66aecbe6fddc",
+      "same_size_and_format_only": true,
+      "scaled_destination_verified": false,
+      "wide_color_destination_verified": false,
+      "cross_process_image_transfer_verified": false,
+      "backend_selection_inferred_from_pixels": false
+    },
+    "phone_snapshot": "local-device/wifi-live-20261114T032248Z/phone-stride-decoded.png",
+    "phone_snapshot_sha256": "fb8267efa017eff32e27d0f1a00c5a1c2cd15c9ac52a4812736f01b861e19cdd",
+    "phone_snapshot_visually_inspected": true,
+    "external_safari_page_black": true,
+    "external_safari_address_bar_host": "cn.bing.com",
+    "snapshot_stride_corrected": true,
+    "snapshot_missing_bottom_rows": 18,
+    "live_observer": "local-device/wifi-live-20261114T032248Z",
+    "live_console_sha256": "298ac15bee6118f4badb86f576b702b565b78aca5b931322b0814ab5c5362844",
+    "live_wifi_stats_uptime_ms": 511108,
+    "live_wifi_beacon_loss_observed": false
+  },
+  "browser_local_probe_attempt_37": {
+    "attempt": "wifi-20261114-37",
+    "boot_image": "out/community-pclm10/ios16-wifi-auto-37-linux-20261114/boot-sweet.img",
+    "boot_sha256": "644d48aa280e6674fa9ee4d1675336a931f8d4cee563030f3a30fbec3fc3fadc",
+    "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+    "adt_bytes": 15413268,
+    "bootargs_utf8_bytes": 599,
+    "flashed": true,
+    "observation_in_progress": false,
+    "observer": "local-device/ios16-firstboot-20261114T032937Z",
+    "observation_seconds": 300.1,
+    "console_sha256": "c26307e66ca9a17da9f7c48651fb47e9818a123ee7b64fad0b6f8344d5274820",
+    "bootfile_entries_committed": 10,
+    "wland_sha256": "202dda64282caa6cf177d18e5592bfb2c93a0df114a2461764a56b50cc75a914",
+    "browser_gpu_frontend_sha256": "2bed299e1a84fd62a1d5b4977bddf11354aa9dbe375cbf8ed2f4269a6e5b3a8a",
+    "browser_gpu_manifest": "out/community-pclm10/gpu-userland-canvas-seed/build.json",
+    "bluetooth_autostart": false,
+    "wifi_startup_command": "up 0",
+    "private_configuration_secret_logged": false,
+    "root_reflashed": false,
+    "gpt_changed": false,
+    "calibration_changed": false,
+    "wpa2_association_verified": true,
+    "ipv4_dhcp_lease_verified": true,
+    "dns_verified": true,
+    "tcp_verified": true,
+    "https_status": 200,
+    "https_bytes": 69,
+    "https_milliseconds": 266,
+    "safari_experimental_native_getter_readback_verified": true,
+    "safari_termination_result": 0,
+    "angle_direct_probe": {
+      "selected_backend": "Metal",
+      "initialization_verified": true,
+      "clear_readback_verified": true,
+      "shader_execution_verified": false
+    },
+    "webgl_context_creation_verified": true,
+    "webgl_shader_render_verified": true,
+    "webgl_readback_failed": false,
+    "webgl_display_verified": false,
+    "canvas2d_readback_verified": true,
+    "promoted_canvas_test_started": true,
+    "promoted_canvas_readback_verified": true,
+    "promoted_canvas_display_verified": false,
+    "canvas_png_onload_verified": true,
+    "canvas2d_display_verified": false,
+    "animation_callbacks": 60,
+    "animation_callbacks_ms": 1212,
+    "display_frame_rate_verified": false,
+    "crashes_observed": [],
+    "sampler_lod_overrides_installed": true,
+    "render_pass_resolve_bindings_installed": true,
+    "resolve_without_depth_texture_observed": false,
+    "wifid_sigbus_observed": false,
+    "idle_recovery_image_sha256": "e8611b6e3426fb521112b42e6b7b93dfff980556927c7190c61d033baae4997a",
+    "network_acceptance_pending": true,
+    "gray_wifi_icon_fixed": false,
+    "thermal_or_long_stress_verified": false,
+    "console_loss_reported": true,
+    "canvas_surface_samples": [
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 15,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 15,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ffff",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      }
+    ],
+    "status": "WebGL shader readback passed; Canvas2D composition investigation continues",
+    "radio_userland_manifest": "out/community-pclm10/radio-userland-cg-sync-sealed/build.json",
+    "canvas_modification_seed_logged": true,
+    "canvas_modification_seed_always_zero_in_samples": true,
+    "browser_test": "local",
+    "local_canvas_probe_executed": true,
+    "cg_image_probe": {
+      "source": "device/renoace/wifi/nettest.m",
+      "compiled": true,
+      "installed": true,
+      "manifest": "out/community-pclm10/radio-userland-cg-sync-sealed/build.json",
+      "surface_geometry": [
+        240,
+        80,
+        960,
+        81920
+      ],
+      "result": "hardware readback passed",
+      "stage": "readback",
+      "result_code": 0,
+      "image_created": true,
+      "reference_created": true,
+      "source_pixel": "ffff0000",
+      "bitmap_pixel": "ffff0000",
+      "destination_pixel": "ffff0000",
+      "referenced_pixel": "ffff0000",
+      "observer": "local-device/ios16-firstboot-20261114T032937Z",
+      "console_sha256": "c26307e66ca9a17da9f7c48651fb47e9818a123ee7b64fad0b6f8344d5274820",
+      "same_size_and_format_only": true,
+      "scaled_destination_verified": false,
+      "wide_color_destination_verified": false,
+      "cross_process_image_transfer_verified": false,
+      "backend_selection_inferred_from_pixels": false,
+      "source_pixel_wait_precedes_snapshot": false,
+      "initial_seed": 0,
+      "final_seed": 0
+    }
+  },
+  "browser_local_probe_attempt_38": {
+    "attempt": "wifi-20261114-38",
+    "boot_image": "out/community-pclm10/ios16-wifi-auto-38-linux-20261114/boot-sweet.img",
+    "boot_sha256": "777431148f537c907b6ecf85e7c0fc6e4aeff1fc005850931fd5d759cd6c5e58",
+    "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+    "adt_bytes": 15413608,
+    "bootargs_utf8_bytes": 599,
+    "flashed": true,
+    "observation_in_progress": false,
+    "observer": "local-device/ios16-firstboot-20261114T033926Z",
+    "observation_seconds": 300.1,
+    "console_sha256": "28112df961cc72f6f9fd8dda6722a99546aae5df40e5433b9c256f54a24b40e9",
+    "bootfile_entries_committed": 10,
+    "wland_sha256": "202dda64282caa6cf177d18e5592bfb2c93a0df114a2461764a56b50cc75a914",
+    "browser_gpu_frontend_sha256": "b0e87f5a835326ba0d509974822191b3912df76742e5d15214b74df770de4ad2",
+    "browser_gpu_manifest": "out/community-pclm10/gpu-userland-canvas-seed-pulse/build.json",
+    "bluetooth_autostart": false,
+    "wifi_startup_command": "up 0",
+    "private_configuration_secret_logged": false,
+    "root_reflashed": false,
+    "gpt_changed": false,
+    "calibration_changed": false,
+    "wpa2_association_verified": true,
+    "ipv4_dhcp_lease_verified": true,
+    "dns_verified": true,
+    "tcp_verified": true,
+    "https_status": 200,
+    "https_bytes": 68,
+    "https_milliseconds": 474,
+    "safari_experimental_native_getter_readback_verified": true,
+    "safari_termination_result": 0,
+    "angle_direct_probe": {
+      "selected_backend": "Metal",
+      "initialization_verified": true,
+      "clear_readback_verified": true,
+      "shader_execution_verified": false
+    },
+    "webgl_context_creation_verified": true,
+    "webgl_shader_render_verified": true,
+    "webgl_readback_failed": false,
+    "webgl_display_verified": true,
+    "canvas2d_readback_verified": true,
+    "promoted_canvas_test_started": true,
+    "promoted_canvas_readback_verified": true,
+    "promoted_canvas_display_verified": false,
+    "canvas_png_onload_verified": true,
+    "canvas2d_display_verified": false,
+    "animation_callbacks": 60,
+    "animation_callbacks_ms": 1208,
+    "display_frame_rate_verified": false,
+    "crashes_observed": [],
+    "sampler_lod_overrides_installed": true,
+    "render_pass_resolve_bindings_installed": true,
+    "resolve_without_depth_texture_observed": false,
+    "wifid_sigbus_observed": false,
+    "idle_recovery_image_sha256": "de063886288d825a6ef3bc547511c05133b781498cd1b23088dc7eb47961454c",
+    "network_acceptance_pending": true,
+    "gray_wifi_icon_fixed": false,
+    "thermal_or_long_stress_verified": false,
+    "console_loss_reported": true,
+    "canvas_surface_samples": [
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 15,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 15,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ffff",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 0
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 1
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 1
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00",
+        "seed": 2
+      }
+    ],
+    "status": "Bounded dirty-seed notification passed native/cross-process checks but did not repair Canvas2D display",
+    "radio_userland_manifest": "out/community-pclm10/radio-userland-cg-sync-sealed/build.json",
+    "browser_test": "local",
+    "local_canvas_probe_executed": true,
+    "canvas_modification_seed_logged": true,
+    "canvas_seed_pulse": [
+      {
+        "id": 14,
+        "before": 0,
+        "locked": 0,
+        "unlocked": 1,
+        "observed": 1,
+        "lock": 0,
+        "unlock": 0,
+        "check": 1
+      },
+      {
+        "id": 15,
+        "before": 0,
+        "locked": 0,
+        "unlocked": 1,
+        "observed": 1,
+        "lock": 0,
+        "unlock": 0,
+        "check": 1
+      },
+      {
+        "id": 16,
+        "before": 0,
+        "locked": 0,
+        "unlocked": 1,
+        "observed": 1,
+        "lock": 0,
+        "unlock": 0,
+        "check": 1
+      },
+      {
+        "id": 16,
+        "before": 1,
+        "locked": 1,
+        "unlocked": 2,
+        "observed": 2,
+        "lock": 0,
+        "unlock": 0,
+        "check": 1
+      }
+    ],
+    "canvas_seed_pulse_self_check_passed": true,
+    "canvas_seed_pulse_diagnostic_only": true,
+    "canvas_seed_pulse_only_240x80": true,
+    "production_write_tracking_installed": false,
+    "canvas_display_inspection_pending": false,
+    "cg_image_probe": {
+      "source": "device/renoace/wifi/nettest.m",
+      "compiled": true,
+      "installed": true,
+      "manifest": "out/community-pclm10/radio-userland-cg-sync-sealed/build.json",
+      "surface_geometry": [
+        240,
+        80,
+        960,
+        81920
+      ],
+      "result": "hardware readback passed",
+      "stage": "readback",
+      "result_code": 0,
+      "image_created": true,
+      "reference_created": true,
+      "source_pixel": "ffff0000",
+      "bitmap_pixel": "ffff0000",
+      "destination_pixel": "ffff0000",
+      "referenced_pixel": "ffff0000",
+      "observer": "local-device/ios16-firstboot-20261114T033926Z",
+      "console_sha256": "28112df961cc72f6f9fd8dda6722a99546aae5df40e5433b9c256f54a24b40e9",
+      "same_size_and_format_only": true,
+      "scaled_destination_verified": false,
+      "wide_color_destination_verified": false,
+      "cross_process_image_transfer_verified": false,
+      "backend_selection_inferred_from_pixels": false,
+      "source_pixel_wait_precedes_snapshot": false,
+      "initial_seed": 0,
+      "final_seed": 0
+    },
+    "phone_snapshot": "local-device/wifi-live-20261114T034619Z/phone-stride-decoded.png",
+    "phone_snapshot_sha256": "9969b31a572096ba812380243e4103287be718febabe0b190579e2f4c0673c39",
+    "phone_snapshot_visually_inspected": true,
+    "canvas_png_display_verified": true,
+    "canvas_seed_pulse_fixed_display": false,
+    "snapshot_stride_corrected": true,
+    "snapshot_missing_bottom_rows": 18
+  },
+  "browser_local_probe_attempt_39": {
+    "attempt": "wifi-20261114-39",
+    "boot_image": "out/community-pclm10/ios16-wifi-auto-39-linux-20261114/boot-sweet.img",
+    "boot_sha256": "80f5d143155492dc73144c5ecf6067a3e1de65c92f7c1dad8f210db94503c420",
+    "kernel_sha256": "fd92c770d8f65bae5c04d35aa6d72ed18c0334174a3e632bd82fe55179aff506",
+    "adt_bytes": 15413268,
+    "bootargs_utf8_bytes": 599,
+    "flashed": true,
+    "observation_in_progress": false,
+    "observer": "local-device/ios16-firstboot-20261114T040313Z",
+    "observation_seconds": 300.1,
+    "console_sha256": "1ee209108f41a5d583a3f8c469a9b8220e2f4f9270c60cca827b820cccddb3e2",
+    "bootfile_entries_committed": 10,
+    "wland_sha256": "141c726529bc648c49c243002dedc9af79acb9e9c1e3437b2b9d6b5439911e51",
+    "browser_gpu_frontend_sha256": "2bed299e1a84fd62a1d5b4977bddf11354aa9dbe375cbf8ed2f4269a6e5b3a8a",
+    "browser_gpu_manifest": "out/community-pclm10/gpu-userland-canvas-seed/build.json",
+    "bluetooth_autostart": false,
+    "wifi_startup_command": "up 0",
+    "private_configuration_secret_logged": false,
+    "root_reflashed": false,
+    "gpt_changed": false,
+    "calibration_changed": false,
+    "wpa2_association_verified": true,
+    "ipv4_dhcp_lease_verified": true,
+    "dns_verified": true,
+    "tcp_verified": true,
+    "https_status": 200,
+    "https_bytes": 69,
+    "https_milliseconds": 303,
+    "safari_experimental_native_getter_readback_verified": true,
+    "safari_termination_result": 0,
+    "angle_direct_probe": {
+      "selected_backend": "Metal",
+      "initialization_verified": true,
+      "clear_readback_verified": true,
+      "shader_execution_verified": false
+    },
+    "webgl_context_creation_verified": true,
+    "webgl_shader_render_verified": true,
+    "webgl_readback_failed": false,
+    "webgl_display_verified": true,
+    "canvas2d_readback_verified": true,
+    "promoted_canvas_test_started": true,
+    "promoted_canvas_readback_verified": true,
+    "promoted_canvas_display_verified": false,
+    "canvas_png_onload_verified": true,
+    "canvas2d_display_verified": false,
+    "animation_callbacks": 60,
+    "animation_callbacks_ms": 1208,
+    "display_frame_rate_verified": false,
+    "crashes_observed": [],
+    "sampler_lod_overrides_installed": true,
+    "render_pass_resolve_bindings_installed": true,
+    "resolve_without_depth_texture_observed": false,
+    "wifid_sigbus_observed": false,
+    "idle_recovery_image_sha256": "3f23462c51ecc5c4c5af76795f6f22bf9817b1f773f10ff054cb0e37848ec559",
+    "network_acceptance_pending": true,
+    "gray_wifi_icon_fixed": false,
+    "thermal_or_long_stress_verified": false,
+    "console_loss_reported": true,
+    "canvas_surface_samples": [
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 14,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 16,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ffff"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "00000000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ffff0000"
+      },
+      {
+        "process": "com.apple.WebKit.GPU",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "before",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      },
+      {
+        "process": "backboardd",
+        "phase": "after",
+        "id": 17,
+        "pitch": 960,
+        "format": "42475241",
+        "pixel": "ff00ff00"
+      }
+    ],
+    "status": "Actual scaled Canvas2D copy fails; red WebGL texel matches; Canvas texture upload requires contrasting colors",
+    "browser_test": "local",
+    "local_canvas_probe_executed": true,
+    "radio_userland_manifest": "out/community-pclm10/radio-userland-texture-copy-sealed/build.json",
+    "canvas_scaled_copy_readback_verified": false,
+    "canvas_scaled_copy_readback_failed": true,
+    "webgl_single_red_texel_readback_verified": true,
+    "webgl_canvas_upload_reported_pass": true,
+    "webgl_canvas_upload_independent_color_verified": false,
+    "webgl_canvas_upload_acceptance_pending": true,
+    "canvas_seed_pulse_installed": false,
+    "phone_snapshot": "local-device/wifi-live-20261114T040908Z/phone-stride-decoded.png",
+    "phone_snapshot_sha256": "578e589ffc72cfe6db42c64feb358dc6d247796104e02feb5b5c25fa5cf952be",
+    "phone_snapshot_visually_inspected": true,
+    "canvas_scaled_copy_display_verified": false,
+    "canvas_png_display_verified": true,
+    "snapshot_stride_corrected": true,
+    "snapshot_missing_bottom_rows": 18
+  },
+  "desktop_performance_attempts": {
+    "41": {
+      "attempt": "display-performance-41",
+      "boot_image": "out/community-pclm10/ios16-wifi-auto-41-linux-20261114/boot-sweet.img",
+      "boot_sha256": "fbff928fc3b98ea090a0f7760d7549ecdc180788a4c63f6618b48385e3427b94",
+      "kernel_sha256": "4aa56196ccc6871f73ceeba07c8e780dcf747f97d4d4d9098115604808514f87",
+      "flashed": true,
+      "observer": "local-device/ios16-firstboot-20261114T042825Z",
+      "console_sha256": "ec8832c4b85ac540f6080695400f4d8f12861b16ba32bb504f842107acd94c20",
+      "observation_seconds": 300,
+      "cpu_request_mhz": {
+        "A55": 1785,
+        "A76": 1708,
+        "prime": 1708
+      },
+      "cpu_table_register_readback_verified": true,
+      "physical_clock_frequency_independently_measured": false,
+      "refresh_period_ticks": 320006,
+      "fixed_vsync_deadlines_verified": true,
+      "present_windows": [
+        {
+          "window_ms": 5000,
+          "swaps": 4,
+          "presents": 3,
+          "copy_average_us": 8657,
+          "present_calls_per_second": 0.6
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 1,
+          "presents": 1,
+          "copy_average_us": 626,
+          "present_calls_per_second": 0.2
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 40,
+          "presents": 37,
+          "copy_average_us": 713,
+          "present_calls_per_second": 7.4
+        },
+        {
+          "window_ms": 4999,
+          "swaps": 26,
+          "presents": 25,
+          "copy_average_us": 671,
+          "present_calls_per_second": 5.0
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 56,
+          "presents": 54,
+          "copy_average_us": 718,
+          "present_calls_per_second": 10.8
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 118,
+          "presents": 115,
+          "copy_average_us": 687,
+          "present_calls_per_second": 23.0
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 99,
+          "presents": 96,
+          "copy_average_us": 657,
+          "present_calls_per_second": 19.2
+        },
+        {
+          "window_ms": 4999,
+          "swaps": 96,
+          "presents": 91,
+          "copy_average_us": 661,
+          "present_calls_per_second": 18.2
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 8,
+          "presents": 8,
+          "copy_average_us": 604,
+          "present_calls_per_second": 1.6
+        },
+        {
+          "window_ms": 4999,
+          "swaps": 105,
+          "presents": 103,
+          "copy_average_us": 723,
+          "present_calls_per_second": 20.6
+        },
+        {
+          "window_ms": 5001,
+          "swaps": 189,
+          "presents": 182,
+          "copy_average_us": 746,
+          "present_calls_per_second": 36.39
+        },
+        {
+          "window_ms": 4999,
+          "swaps": 169,
+          "presents": 163,
+          "copy_average_us": 667,
+          "present_calls_per_second": 32.61
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 92,
+          "presents": 92,
+          "copy_average_us": 732,
+          "present_calls_per_second": 18.4
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 125,
+          "presents": 125,
+          "copy_average_us": 722,
+          "present_calls_per_second": 25.0
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 35,
+          "presents": 34,
+          "copy_average_us": 570,
+          "present_calls_per_second": 6.8
+        },
+        {
+          "window_ms": 4999,
+          "swaps": 1,
+          "presents": 1,
+          "copy_average_us": 477,
+          "present_calls_per_second": 0.2
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 1,
+          "presents": 1,
+          "copy_average_us": 645,
+          "present_calls_per_second": 0.2
+        }
+      ],
+      "stable_60fps_verified": false,
+      "controlled_before_after_benchmark": false,
+      "present_calls_are_scanout_acknowledgments": false,
+      "screenshot": "local-device/wifi-live-20261114T043352Z/phone-stride-decoded.png",
+      "screenshot_sha256": "f4f15a973233b724e9e8db3194170e9438ccaf0bd02b1b6760cb3123763ae9c6",
+      "screenshot_visually_inspected": true,
+      "screenshot_loses_bottom_rows": 18,
+      "crashes_observed": [],
+      "bootfile_commits_verified": true,
+      "radio_up_verified": true,
+      "native_network_evidence": [
+        "|wland| https: HTTP 200, 69 bytes (396 ms): <HTML><HEAD><TITLE>Success</TITLE></HEAD><BODY>Success</BODY></HTML>"
+      ]
+    },
+    "42": {
+      "case": "desktop.swipe",
+      "attempt": 42,
+      "status": "partial",
+      "home_to_desktop_visually_verified": true,
+      "gestures": 12,
+      "all_gesture_commands_acknowledged": true,
+      "gesture_elapsed_seconds": 16.138,
+      "present_windows": [
+        {
+          "window_ms": 5000,
+          "swaps": 1,
+          "presents": 1,
+          "copy_average_us": 602,
+          "present_calls_per_second": 0.2
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 50,
+          "presents": 49,
+          "copy_average_us": 607,
+          "present_calls_per_second": 9.8
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 158,
+          "presents": 156,
+          "copy_average_us": 687,
+          "present_calls_per_second": 31.2
+        },
+        {
+          "window_ms": 4999,
+          "swaps": 165,
+          "presents": 162,
+          "copy_average_us": 687,
+          "present_calls_per_second": 32.41
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 172,
+          "presents": 173,
+          "copy_average_us": 632,
+          "present_calls_per_second": 34.6
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 36,
+          "presents": 35,
+          "copy_average_us": 582,
+          "present_calls_per_second": 7.0
+        }
+      ],
+      "stable_60fps_verified": false,
+      "crashes_observed": false,
+      "desktop_snapshot_visually_inspected": true,
+      "snapshot": "local-device/phone-ui-20261114T045145Z/phone-stride-decoded.png",
+      "snapshot_sha256": "9db3c0b8b9a7a7fcef6a3a185fed1aec348d94de36407c6cab5bdfa149638289",
+      "console": "local-device/phone-ui-20261114T045145Z/console.bin",
+      "limitations": [
+        "Present calls are not scanout acknowledgments.",
+        "No matching old-kernel gesture baseline.",
+        "Waiting widgets and gray Wi-Fi icon remain visible."
+      ]
+    },
+    "43": {
+      "boot": {
+        "attempt": "frame-snapshot-20261114-43",
+        "boot_image": "out/community-pclm10/ios16-wifi-auto-43-linux-20261114/boot-sweet.img",
+        "boot_sha256": "2f1d7e08bddf31711e29ae7d11a08cd9a7fc241646a3b76e80eba95aceac73cb",
+        "kernel_sha256": "51ea07a9e3d51750eed20b9ae30238518e3cd5424e2dfdeb60096958384a9317",
+        "flashed": true,
+        "observation_in_progress": false,
+        "observer": "local-device/ios16-firstboot-20261114T050856Z",
+        "observation_seconds": 300.0,
+        "console_sha256": "2a4ce2391301c11f0145d607a50514aed49a2e13d08bd4f0c9a0462a0d392491",
+        "bootfile_entries_committed": 10,
+        "wland_sha256": "141c726529bc648c49c243002dedc9af79acb9e9c1e3437b2b9d6b5439911e51",
+        "gpu_radio_bootfiles_preserved_from_attempt": 39,
+        "bluetooth_autostart": false,
+        "wifi_startup_command": "up 0",
+        "root_reflashed": false,
+        "gpt_changed": false,
+        "calibration_changed": false,
+        "private_configuration_secret_logged": false,
+        "radio_up_verified": true,
+        "native_https": [
+          {
+            "status": 200,
+            "bytes": 69,
+            "milliseconds": 283
+          }
+        ],
+        "crashes_observed": [],
+        "display_performance_preserved_from_attempt": 41,
+        "stable_60fps_verified": false,
+        "ui_control_bootarg": "pclm10uitest=1",
+        "high_frequency_wland_sampler_disabled": true,
+        "ui_control_hardware_verified": false,
+        "full_settings_coverage_verified": false,
+        "settings_plan": "device/renoace/settings-tests.json",
+        "settings_static_inventory": "out/community-pclm10/settings-static-cases.json",
+        "status": "300-second boot, GPU present, dynamic screenshot pitch and native HTTPS verified; desktop retest in progress.",
+        "browser_canvas_display_acceptance": "Carried-forward unresolved from attempt39; not retested by this boot record.",
+        "rollback_image": "out/community-pclm10/ios16-wifi-auto-42-linux-20261114/boot-sweet.img",
+        "per_frame_allocation_removed": true,
+        "screenshot_stride_update_hardware_verified": true,
+        "screenshot_full_height_visually_verified": false
+      },
+      "source_changes": [
+        "Reuse a serialized present snapshot instead of allocating under fLock on every frame.",
+        "Update screenshot pitch when GPU scanout changes to 4352 bytes; bound reads to the registered mapping."
+      ],
+      "desktop_gestures": {
+        "attempt": 43,
+        "case": "desktop.swipe",
+        "status": "partial",
+        "gestures": 12,
+        "gesture_elapsed_seconds": 14.74,
+        "present_windows": [
+          {
+            "window_ms": 5001,
+            "swaps": 144,
+            "presents": 136,
+            "copy_average_us": 678,
+            "present_calls_per_second": 27.19,
+            "fully_inside_gestures": false
+          },
+          {
+            "window_ms": 5000,
+            "swaps": 182,
+            "presents": 177,
+            "copy_average_us": 682,
+            "present_calls_per_second": 35.4,
+            "fully_inside_gestures": true
+          },
+          {
+            "window_ms": 5000,
+            "swaps": 177,
+            "presents": 174,
+            "copy_average_us": 648,
+            "present_calls_per_second": 34.8,
+            "fully_inside_gestures": true
+          }
+        ],
+        "stable_60fps_verified": false,
+        "desktop_snapshot_visually_inspected": true,
+        "snapshot": "local-device/phone-ui-20261114T051402Z/phone.png",
+        "snapshot_sha256": "8a1c14acfd4cbf47f3e01180c7fe5a9433a33a5c8e222bc1e97793cc807d2924",
+        "snapshot_correct_stride_verified": true,
+        "snapshot_full_height": 2400,
+        "console": "local-device/phone-ui-20261114T051402Z/console.bin",
+        "console_sha256": "3f93ddefec6a43d2a961be235e60cadaaf55a3f68a9403405c9f961b758e92fb",
+        "crashes_observed": false,
+        "limitations": [
+          "Present calls are not scanout acknowledgments.",
+          "The user confirmed manually changing appearance; direction and timing are unknown. Appearance persistence and its performance effect were not controlled.",
+          "Five-second windows include gaps between gestures and do not measure active-animation FPS.",
+          "Waiting widgets and single-bar Wi-Fi remain visible."
+        ]
+      },
+      "stable_60fps_verified": false
+    },
+    "44": {
+      "boot": {
+        "attempt": "link-canvas-timing-20261114-44",
+        "boot_image": "out/community-pclm10/ios16-wifi-auto-44-linux-20261114/boot-sweet.img",
+        "boot_sha256": "b82f1d22b0ecbf16a04a91e2cf3b289f21d8f5a8be2ce176faa9325f5bbe5d06",
+        "kernel_sha256": "51ea07a9e3d51750eed20b9ae30238518e3cd5424e2dfdeb60096958384a9317",
+        "flashed": true,
+        "observation_in_progress": false,
+        "observer": "local-device/ios16-firstboot-20261114T053158Z",
+        "flash_evidence": "local-device/ios16-wifi-network-20261114T053156Z",
+        "wland_sha256": "c3403ab1a749836961ddeca4a75274905ff32f732ab7295f2b03662db3c7c224",
+        "metal_sha256": "fa8bb3b336b234091b01364136d2992e65b09911f2844121bece1bd59fa2f49f",
+        "radio_userland_manifest": "out/community-pclm10/radio-userland-link-canvas/build.json",
+        "gpu_userland_manifest": "out/community-pclm10/gpu-userland-canvas-timing/build.json",
+        "bluetooth_autostart": false,
+        "root_reflashed": false,
+        "gpt_changed": false,
+        "calibration_changed": false,
+        "bss_published_before_link": true,
+        "canvas_trace_installed": true,
+        "existing_commit_timing_enabled": true,
+        "stable_60fps_verified": false,
+        "full_settings_coverage_verified": false,
+        "rollback_image": "out/community-pclm10/ios16-wifi-auto-43-linux-20261114/boot-sweet.img",
+        "status": "Native HTTPS and first-association RSSI/channel passed; screenshot still shows one Wi-Fi bar and blank raw/scaled/promoted Canvas. PNG/WebGL visible; assetsd crashed.",
+        "observation_seconds": 300.1,
+        "console_sha256": "2b9b6ad5748d1ecc0f16f277e12d8e4a6f8eead1840491bac4920ce9f272e9fc",
+        "bootfile_entries_committed": 10,
+        "native_https": [
+          {
+            "status": 200,
+            "bytes": 69,
+            "milliseconds": 271
+          }
+        ],
+        "radio_up_verified": true,
+        "signal_queries": [
+          {
+            "channel": 10,
+            "rssi": -35
+          },
+          {
+            "channel": 10,
+            "rssi": -35
+          }
+        ],
+        "first_association_signal_valid": true,
+        "wifi_icon_visually_verified": true,
+        "browser_steps": [
+          "HTML served",
+          "js-start",
+          "canvas2d-start",
+          "canvas2d-ok",
+          "canvas2d-copy-start",
+          "WebGL detail copy2d pixel: 255,0,0,255 outside: 0,255,0,255",
+          "canvas2d-copy-ok",
+          "canvas2d-scaled-start",
+          "WebGL detail scaled2d pixel: 255,0,0,255 edge: 255,0,0,255",
+          "canvas2d-scaled-ok",
+          "canvas2d-promoted-start",
+          "canvas2d-promoted-ok",
+          "webgl-start",
+          "WebGL detail renderer: WebKit WebGL",
+          "WebGL detail contextLost: false error: 0 attributes: true",
+          "webgl-ok",
+          "webgl-texture-start",
+          "WebGL detail texel: 0,0,255,255 error: 0",
+          "webgl-texel-ok",
+          "WebGL detail canvas texture: 255,0,0,255 error: 0",
+          "webgl-canvas-ok",
+          "WebGL detail promoted texture: 0,255,255,255 error: 0",
+          "webgl-promoted-ok",
+          "canvas-png-loaded",
+          "60 animation callbacks ms=1161",
+          "done",
+          "collection ended; inspect individual steps and pixels"
+        ],
+        "canvas_scaled_copy_readback_verified": true,
+        "webgl_canvas_upload_independent_color_verified": true,
+        "canvas_display_visually_verified": false,
+        "existing_commit_timing_observed": true,
+        "crashes_observed": [
+          "CRASH assetsd[261] sig 6 code 0x0 sub 0x0 slide 0x54134000 mh 0x104264000",
+          "CRASH assetsd pc 0x21674b198 lr 0x225cda5f8 sp 0x16bedecd0 fp 0x16bedecf0 far 0x232fa6e28",
+          "CRASH assetsd bt 0x1e1d904b8 0x225c12f54 0x225c03a4c 0x1d4206afc 0x225c12424 0x225c123d4 0x1e1ccc794 0x1e1ca3d48 0x1e1ca3480 0x1e1cb0c68",
+          "CRASH assetsd reason ns 2 code 0x6: (none)"
+        ],
+        "browser_visual": {
+          "snapshot": "local-device/phone-ui-20261114T053753Z/phone.png",
+          "snapshot_sha256": "b6389123d8889b21280b80c56a8154df183927f25605eb274000f296c3b8c858",
+          "visually_inspected": true,
+          "raw_canvas_visible": false,
+          "scaled_canvas_visible": false,
+          "promoted_canvas_visible": false,
+          "png_canvas_copy_visible": true,
+          "webgl_green_visible": true,
+          "wifi_signal_bars": 1,
+          "limitation": "Correct readback does not establish Canvas display. Screenshot cannot establish scanout FPS."
+        },
+        "wifi_signal_icon_correct": false
+      },
+      "desktop_gestures": "pending",
+      "stable_60fps_verified": false,
+      "source_changes": [
+        "Publish BSS before link-up and capture a bounded read-only first-association status.",
+        "Add bounded Canvas texture-role diagnostics and contrasting-color browser tests.",
+        "Expose existing K/E telemetry for backboardd on its existing ten-second timer."
+      ],
+      "continuous_desktop_and_link_loss": {
+        "capture": "local-device/phone-ui-20261114T054354Z",
+        "console_sha256": "2e53e4f7703deb7df47e63e98d6871bc708619c208f5af2d0a83822ba92ea9d0",
+        "beacon_miss_radio_ms": 538897,
+        "disconnected_observed_through_radio_ms": 722400,
+        "rejoin_observed": false,
+        "screenshot_wifi_indicator": "absent",
+        "continuous_desktop_complete": true,
+        "measured_fps": null,
+        "host_event_count": 406,
+        "host_gesture_seconds": 10.031150199996773,
+        "comparison_limit": "Host pacing changed; not a controlled attempt43 versus attempt44 comparison."
+      }
+    },
+    "45": {
+      "boot": {
+        "bluetooth_autostart": false,
+        "root_reflashed": false,
+        "gpt_changed": false,
+        "calibration_changed": false,
+        "wland_sha256": "c3403ab1a749836961ddeca4a75274905ff32f732ab7295f2b03662db3c7c224",
+        "radio_userland_manifest": "out/community-pclm10/radio-userland-link-canvas/build.json",
+        "bss_published_before_link": true,
+        "canvas_trace_installed": true,
+        "existing_commit_timing_enabled": true,
+        "stable_60fps_verified": false,
+        "full_settings_coverage_verified": false,
+        "attempt": "wifi-link-events-20261114-45",
+        "boot_image": "out/community-pclm10/ios16-wifi-auto-45-linux-20261114/boot-sweet.img",
+        "boot_sha256": "16b5fd07d196a56f1308faa79e06b2056f2f56b3aa121b4acd848e037b9e4ea6",
+        "kernel_sha256": "1800f0f42c40e81be88605bf7243e4945967bec0bf717f7aca01d2dbfa0c1bfe",
+        "flashed": true,
+        "observation_in_progress": false,
+        "observer": "local-device/ios16-firstboot-20261114T060046Z",
+        "flash_evidence": "local-device/ios16-wifi-network-20261114T060043Z",
+        "metal_sha256": "760e40bd417372a9bb66294cc013b2f748d8203b72e4dfe6a77bc15ee0a24295",
+        "gpu_userland_manifest": "out/community-pclm10/gpu-userland-canvas-planar/build.json",
+        "rollback_image": "out/community-pclm10/ios16-wifi-auto-44-linux-20261114/boot-sweet.img",
+        "status": "300-second boot, native HTTPS 200 and real Apple80211 LINK-up passed; screenshot now shows three full Wi-Fi bars. Canvas layers still absent and planar imports reject layout. Sustained networking and desktop FPS remain unverified.",
+        "observation_seconds": 300.0,
+        "console_sha256": "1d8f41e4af8b314fbd064e4050948439e849330dd3816a5f60cb0af59e88fd54",
+        "bootfile_entries_committed": 10,
+        "native_https": [
+          {
+            "status": 200,
+            "bytes": 68,
+            "milliseconds": 323
+          }
+        ],
+        "browser_steps": [
+          "HTML served",
+          "js-start",
+          "canvas2d-start",
+          "canvas2d-ok",
+          "canvas2d-copy-start",
+          "WebGL detail copy2d pixel: 255,0,0,255 outside: 0,255,0,255",
+          "canvas2d-copy-ok",
+          "canvas2d-scaled-start",
+          "WebGL detail scaled2d pixel: 255,0,0,255 edge: 255,0,0,255",
+          "canvas2d-scaled-ok",
+          "canvas2d-promoted-start",
+          "canvas2d-promoted-ok",
+          "webgl-start",
+          "WebGL detail renderer: WebKit WebGL",
+          "WebGL detail contextLost: false error: 0 attributes: true",
+          "webgl-ok",
+          "webgl-texture-start",
+          "WebGL detail texel: 0,0,255,255 error: 0",
+          "webgl-texel-ok",
+          "WebGL detail canvas texture: 255,0,0,255 error: 0",
+          "webgl-canvas-ok",
+          "WebGL detail promoted texture: 0,255,255,255 error: 0",
+          "webgl-promoted-ok",
+          "canvas-png-loaded",
+          "60 animation callbacks ms=1141",
+          "done",
+          "collection ended; inspect individual steps and pixels"
+        ],
+        "crashes_observed": [],
+        "apple80211_link_up_observed": true,
+        "planar_surface_imports": [
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=0 result=layout-refused"
+        ],
+        "canvas_display_visually_verified": false,
+        "browser_visual": {
+          "snapshot": "local-device/phone-ui-20261114T060630Z/phone.png",
+          "visually_inspected": true,
+          "snapshot_sha256": "d6c741cdac36a78754dbdd864beb10556891e6a081e2fd165a9e6e1d05670272",
+          "raw_canvas_visible": false,
+          "scaled_canvas_visible": false,
+          "promoted_canvas_visible": false,
+          "png_canvas_copy_visible": true,
+          "webgl_green_visible": true,
+          "wifi_signal_bars": 3,
+          "wifi_signal_icon_correct": true,
+          "limitation": "Static screenshot establishes visible content and icon state, not sustained FPS or reconnect stability."
+        },
+        "wifi_icon_visually_verified": true,
+        "wifi_signal_icon_correct": true
+      },
+      "stable_60fps_verified": false,
+      "source_changes": [
+        "Deduplicate real Apple80211 LINK transitions from firmware and explicit requests.",
+        "Import planar IOSurface textures with per-plane offsets, pitches and retained plane identity.",
+        "Capture assetsd stderr using the existing kernel path."
+      ],
+      "continuous_gesture": {
+        "capture": "local-device/phone-ui-20261114T060950Z",
+        "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T060950Z-metrics.json",
+        "input_sha256": {
+          "result.json": "2a66505558fb8e8662e3ce1bdae4b0d84ffe245b7fec38ce33760d6888a4521e",
+          "console.bin": "ac8f00f7b70ca1dce0e5334f45b5c4c235591faf908702b90f4aa4666c2a4906"
+        },
+        "events": 407,
+        "duration_seconds": 10.042191600005026,
+        "move_request_rate_per_second": 40.50855135516811,
+        "complete_held_display_windows": [
+          {
+            "line": 3742,
+            "byte_offset": 215170,
+            "byte_end": 215240,
+            "host_capture_elapsed_bounds": [
+              30.80969730000652,
+              30.831861900005606
+            ],
+            "inside_held_capture": true,
+            "window_ms": 5000,
+            "swaps": 176,
+            "presents": 173,
+            "copy_average_us": 728,
+            "present_calls_per_second": 34.6,
+            "previous_report": {
+              "line": 3135,
+              "byte_offset": 189847,
+              "host_capture_elapsed_bounds": [
+                25.803869400013355,
+                25.826175900001545
+              ]
+            },
+            "full_window_inside_held_capture": true
+          }
+        ],
+        "complete_held_gpu_windows": [
+          {
+            "line": 3349,
+            "byte_offset": 198673,
+            "byte_end": 198808,
+            "host_capture_elapsed_bounds": [
+              27.587808500000392,
+              27.609720899999957
+            ],
+            "inside_held_capture": true,
+            "submits": 535,
+            "missed": 0,
+            "gpu_ms": 2173,
+            "reported_percent": 43,
+            "longest_us": 10639,
+            "mean_us": 4063,
+            "owners": {
+              "backboardd": {
+                "submits": 382,
+                "gpu_ms": 2030
+              },
+              "present": {
+                "submits": 153,
+                "gpu_ms": 142
+              }
+            },
+            "previous_report": {
+              "line": 2683,
+              "byte_offset": 169024,
+              "host_capture_elapsed_bounds": [
+                22.59013440000126,
+                22.622816600007354
+              ]
+            },
+            "full_window_inside_held_capture": true,
+            "render_gpu_ms_per_present": 13.267973856209151,
+            "render_gpu_ms_per_submit": 5.31413612565445,
+            "render_submits_per_present": 2.496732026143791,
+            "present_gpu_ms_per_submit": 0.9281045751633987
+          }
+        ],
+        "limits": "Present calls are not scanout FPS. Display and GPU windows differ; input measured 40.51 requests/s."
+      }
+    },
+    "46": {
+      "boot": {
+        "attempt": "surface-plane-abi-20261114-46",
+        "boot_image": "out/community-pclm10/ios16-wifi-auto-46-linux-20261114/boot-sweet.img",
+        "boot_sha256": "c84e9cdb53fbe8289b0c0ce819517d3b5d18c4b9a137f0890dcdc351fa12351b",
+        "kernel_sha256": "3d6ece258ff5c31cc023d1ea180fcc1eaa7c81cd5adaffbcb5843f64a3088aec",
+        "adt_bytes": 15415156,
+        "flashed": true,
+        "observation_in_progress": false,
+        "observer": "local-device/ios16-firstboot-20261114T062840Z",
+        "observation_seconds": 300.1,
+        "console_sha256": "fe5ccaa5891a444515d6570222aa8eba513c789792256b2687223e77f70f69af",
+        "bootfile_entries_committed": 10,
+        "wland_sha256": "8b6432b69cdca21da97b7dadb8bd0bc2e72ccedfcd019b5110d9f914e7809d1e",
+        "browser_gpu_frontend_sha256": "8329904b1ab72733144913885c40b9d17b4269b89efc931cf29565142bf308a9",
+        "gpu_userland_manifest": "out/community-pclm10/gpu-userland-canvas-wall/build.json",
+        "radio_userland_manifest": "out/community-pclm10/radio-userland-link-reconnect-diag/build.json",
+        "bluetooth_autostart": false,
+        "wifi_startup_command": "up 0",
+        "root_reflashed": false,
+        "gpt_changed": false,
+        "calibration_changed": false,
+        "private_configuration_secret_logged": false,
+        "radio_up_verified": true,
+        "native_https": [
+          {
+            "status": 200,
+            "bytes": 68,
+            "milliseconds": 373
+          }
+        ],
+        "browser_steps": [
+          "HTML served",
+          "js-start",
+          "canvas2d-start",
+          "canvas2d-ok",
+          "canvas2d-copy-start",
+          "WebGL detail copy2d pixel: 255,0,0,255 outside: 0,255,0,255",
+          "canvas2d-copy-ok",
+          "canvas2d-scaled-start",
+          "WebGL detail scaled2d pixel: 255,0,0,255 edge: 0,255,0,255",
+          "canvas2d-scaled-bad",
+          "canvas2d-promoted-start",
+          "canvas2d-promoted-ok",
+          "webgl-start",
+          "WebGL detail renderer: WebKit WebGL",
+          "WebGL detail contextLost: false error: 0 attributes: true",
+          "webgl-ok",
+          "webgl-texture-start",
+          "WebGL detail texel: 0,0,255,255 error: 0",
+          "webgl-texel-ok",
+          "WebGL detail canvas texture: 255,0,0,255 error: 0",
+          "webgl-canvas-ok",
+          "WebGL detail promoted texture: 0,255,255,255 error: 0",
+          "webgl-promoted-ok",
+          "canvas-png-loaded",
+          "60 animation callbacks ms=1497",
+          "done",
+          "collection ended; inspect individual steps and pixels"
+        ],
+        "apple80211_link_up_observed": true,
+        "planar_surface_imports": [
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=29 sfmt=62336138 plane=0/2 fmt=550 size=1065x282 offset=0 pitch=4288 alpha=1209216/1088 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=29 sfmt=62336138 plane=0/2 fmt=550 size=1065x282 offset=0 pitch=4288 alpha=1209216/1088 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=34 sfmt=62336138 plane=0/2 fmt=550 size=1065x282 offset=0 pitch=4288 alpha=1209216/1088 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=34 sfmt=62336138 plane=0/2 fmt=550 size=1065x282 offset=0 pitch=4288 alpha=1209216/1088 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=35 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=36 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=37 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=38 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=36 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=37 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=38 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=35 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=36 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=37 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=38 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=35 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=36 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=37 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=38 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=35 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok"
+        ],
+        "recovery_diagnostics": [
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0"
+        ],
+        "phase_wall_timing_observed": true,
+        "crashes_observed": [],
+        "canvas_display_visually_verified": true,
+        "wifi_icon_visually_verified": true,
+        "stable_60fps_verified": false,
+        "full_settings_coverage_verified": false,
+        "settings_plan": "device/renoace/settings-tests.json",
+        "rollback_image": "out/community-pclm10/ios16-wifi-auto-45-linux-20261114/boot-sweet.img",
+        "status": "Attempt46 boots, native HTTPS 200 and Canvas/PNG/WebGL layers visibly render; actual Safari Bing homepage renders. Desktop remains about35 present calls/s; scaled-edge synchronization and reconnect acceptance remain open.",
+        "wifi_signal_icon_correct": true,
+        "browser_visual": {
+          "snapshot": "local-device/phone-ui-20261114T063406Z/phone.png",
+          "visually_inspected": true,
+          "snapshot_sha256": "837e6b9828d8db0ca265aa93bc26c3b4548b428bf8d31c7865f17ef53c09d394",
+          "raw_canvas_visible": true,
+          "scaled_canvas_visible": true,
+          "promoted_canvas_visible": true,
+          "canvas_borders_visible": true,
+          "png_canvas_copy_visible": true,
+          "webgl_green_visible": true,
+          "wifi_signal_bars": 3,
+          "wifi_signal_icon_correct": true,
+          "limits": "Static screenshot establishes visible layers, not every pixel, alpha semantics or sustained FPS. Earlier scaled edge getImageData failed despite the later visible red region."
+        },
+        "safari_external_page": {
+          "visually_inspected": true,
+          "snapshot": "local-device/phone-ui-20261114T064937Z/phone.png",
+          "snapshot_sha256": "9612239f40fe8668c46f9910e8c6ecd2c1eb0e941e37a1d989bfdec8ee633b2a",
+          "site": "cn.bing.com",
+          "page": "Bing homepage",
+          "https_lock_icon_visible": true,
+          "background_photo_visible": true,
+          "text_and_search_box_visible": true,
+          "wifi_bars": 3,
+          "limits": "Actual Safari rendering observed; does not establish cache provenance, all websites, throughput or reconnect behavior."
+        },
+        "wifi_stability": {
+          "evidence": "local-device/phone-ui-20261114T064937Z/console.bin",
+          "console_sha256": "5e24d11a2a3bb3077cc51947c5487cab541e12ff6143b804b63c825812bfbbc5",
+          "last_connected_radio_ms": 1477133,
+          "beacon_loss_observed": false,
+          "limits": "Buffered plus live connected-state observations during UI tests; not a continuous Internet or reconnect stress test."
+        }
+      },
+      "desktop_gestures": {
+        "10.0": {
+          "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T063725Z-metrics.json",
+          "metrics_sha256": "9280f16f6d206c17f48db52b2b86d600ff36df10bf493d64ddd285bcae279e33",
+          "capture": "local-device/phone-ui-20261114T063725Z",
+          "input_sha256": {
+            "result.json": "0b023df2d95dbb4ab172986922f8feef72933f8facc5cc3bc7580744d7a2adc4",
+            "console.bin": "675a3ff0af386a6cecd581ea18470d51b3d371391db9810aa309db78ddf48cd6"
+          },
+          "duration_seconds": 10.032447599995066,
+          "input_requests_per_second": 41.04480286499982,
+          "full_held_display_windows": [
+            {
+              "line": 3681,
+              "byte_offset": 216824,
+              "byte_end": 216894,
+              "host_capture_elapsed_bounds": [
+                30.630272700000205,
+                30.651763100002427
+              ],
+              "inside_held_capture": true,
+              "window_ms": 5000,
+              "swaps": 174,
+              "presents": 172,
+              "copy_average_us": 710,
+              "present_calls_per_second": 34.4,
+              "previous_report": {
+                "line": 3077,
+                "byte_offset": 191973,
+                "host_capture_elapsed_bounds": [
+                  25.625927700006287,
+                  25.652516100002686
+                ]
+              },
+              "full_window_inside_held_capture": true
+            }
+          ],
+          "weighted_present_calls_per_second": 34.4,
+          "limits": "Present calls are not scanout FPS. Serial ACK pacing limits the input rate. Wall timing includes waiting and preemption."
+        },
+        "30": {
+          "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T064316Z-metrics.json",
+          "metrics_sha256": "4f4fb9279ae86a1be0bceb390f4f26c345773e6c1db36713915b44fc23c9c322",
+          "capture": "local-device/phone-ui-20261114T064316Z",
+          "input_sha256": {
+            "result.json": "1b520fe866b7bc33738f5d0c7d1c05346f7d969b62308a676a02cde670c63ab8",
+            "console.bin": "b921e81c43dd3649770aaed7419cf53eaaf6b3e7399349afbeb1c571df552d3f"
+          },
+          "duration_seconds": 30.024945400000433,
+          "input_requests_per_second": 40.59280396720787,
+          "full_held_display_windows": [
+            {
+              "line": 8857,
+              "byte_offset": 545384,
+              "byte_end": 545454,
+              "host_capture_elapsed_bounds": [
+                29.887183300001197,
+                29.915765400000964
+              ],
+              "inside_held_capture": true,
+              "window_ms": 5000,
+              "swaps": 165,
+              "presents": 162,
+              "copy_average_us": 699,
+              "present_calls_per_second": 32.4,
+              "previous_report": {
+                "line": 8067,
+                "byte_offset": 507566,
+                "host_capture_elapsed_bounds": [
+                  24.903180299996166,
+                  24.920194999998785
+                ]
+              },
+              "full_window_inside_held_capture": true
+            },
+            {
+              "line": 9457,
+              "byte_offset": 570112,
+              "byte_end": 570182,
+              "host_capture_elapsed_bounds": [
+                34.90903049999906,
+                34.93140570000105
+              ],
+              "inside_held_capture": true,
+              "window_ms": 5000,
+              "swaps": 181,
+              "presents": 177,
+              "copy_average_us": 672,
+              "present_calls_per_second": 35.4,
+              "previous_report": {
+                "line": 8857,
+                "byte_offset": 545384,
+                "host_capture_elapsed_bounds": [
+                  29.887183300001197,
+                  29.915765400000964
+                ]
+              },
+              "full_window_inside_held_capture": true
+            },
+            {
+              "line": 10117,
+              "byte_offset": 599661,
+              "byte_end": 599731,
+              "host_capture_elapsed_bounds": [
+                39.91046240000287,
+                39.932937499994296
+              ],
+              "inside_held_capture": true,
+              "window_ms": 5000,
+              "swaps": 186,
+              "presents": 181,
+              "copy_average_us": 716,
+              "present_calls_per_second": 36.2,
+              "previous_report": {
+                "line": 9457,
+                "byte_offset": 570112,
+                "host_capture_elapsed_bounds": [
+                  34.90903049999906,
+                  34.93140570000105
+                ]
+              },
+              "full_window_inside_held_capture": true
+            },
+            {
+              "line": 10718,
+              "byte_offset": 624450,
+              "byte_end": 624520,
+              "host_capture_elapsed_bounds": [
+                44.899629000006826,
+                44.926582800006145
+              ],
+              "inside_held_capture": true,
+              "window_ms": 5000,
+              "swaps": 182,
+              "presents": 177,
+              "copy_average_us": 701,
+              "present_calls_per_second": 35.4,
+              "previous_report": {
+                "line": 10117,
+                "byte_offset": 599661,
+                "host_capture_elapsed_bounds": [
+                  39.91046240000287,
+                  39.932937499994296
+                ]
+              },
+              "full_window_inside_held_capture": true
+            },
+            {
+              "line": 11378,
+              "byte_offset": 654186,
+              "byte_end": 654256,
+              "host_capture_elapsed_bounds": [
+                49.89199839999492,
+                49.920506299997214
+              ],
+              "inside_held_capture": true,
+              "window_ms": 5000,
+              "swaps": 178,
+              "presents": 177,
+              "copy_average_us": 674,
+              "present_calls_per_second": 35.4,
+              "previous_report": {
+                "line": 10718,
+                "byte_offset": 624450,
+                "host_capture_elapsed_bounds": [
+                  44.899629000006826,
+                  44.926582800006145
+                ]
+              },
+              "full_window_inside_held_capture": true
+            }
+          ],
+          "weighted_present_calls_per_second": 34.96,
+          "limits": "Present calls are not scanout FPS. Serial ACK pacing limits the input rate. Wall timing includes waiting and preemption."
+        }
+      },
+      "stable_60fps_verified": false,
+      "source_changes": [
+        "Write IOSurface plane stride at the iOS16 ABI offset +0x10.",
+        "Import combined color/alpha planes through the pinned GPU runtime.",
+        "Measure compositor phase wall time using existing aggregate telemetry.",
+        "Report radio scan/join state on the existing thirty-second statistics path."
+      ],
+      "desktop_visible_after_first_gesture": {
+        "snapshot": "local-device/phone-ui-20261114T063900Z/phone.png",
+        "sha256": "8833e442d93855086b6f28f881d229c6150bbf6f2ff8492368933022bf6d8fc4",
+        "visually_inspected": true,
+        "wifi_bars": 3,
+        "user_dark_appearance_preserved": true
+      }
+    },
+    "47": {
+      "boot": {
+        "attempt": "empty-argument-retain-20261114-47",
+        "boot_image": "out/community-pclm10/ios16-wifi-auto-47-linux-20261114/boot-sweet.img",
+        "boot_sha256": "687e3ce898ff5eb10ffba813da29a85f907441c2f774d338eb6278ff2fc3ea0b",
+        "kernel_sha256": "3d6ece258ff5c31cc023d1ea180fcc1eaa7c81cd5adaffbcb5843f64a3088aec",
+        "adt_bytes": 15416148,
+        "flashed": true,
+        "observation_in_progress": false,
+        "observer": "local-device/ios16-firstboot-20261114T073248Z",
+        "observation_seconds": 300.1,
+        "console_sha256": "2d28e926487e084ef185b78974e2f728fa481953fcfee9b7499bcb82ca2eb22d",
+        "bootfile_entries_committed": 10,
+        "wland_sha256": "8b6432b69cdca21da97b7dadb8bd0bc2e72ccedfcd019b5110d9f914e7809d1e",
+        "browser_gpu_frontend_sha256": "00611d834ee9ba4f4b895b42b4201a0a5898363a8286f88cad1c5e58dd6749d4",
+        "gpu_userland_manifest": "out/community-pclm10/gpu-userland-empty-retain/build.json",
+        "radio_userland_manifest": "out/community-pclm10/radio-userland-link-reconnect-diag/build.json",
+        "bluetooth_autostart": false,
+        "wifi_startup_command": "up 0",
+        "root_reflashed": false,
+        "gpt_changed": false,
+        "calibration_changed": false,
+        "private_configuration_secret_logged": false,
+        "radio_up_verified": true,
+        "native_https": [
+          {
+            "status": 200,
+            "bytes": 69,
+            "milliseconds": 1911
+          }
+        ],
+        "browser_steps": [
+          "HTML served",
+          "js-start",
+          "canvas2d-start",
+          "canvas2d-ok",
+          "canvas2d-copy-start",
+          "WebGL detail copy2d pixel: 255,0,0,255 outside: 0,255,0,255",
+          "canvas2d-copy-ok",
+          "canvas2d-scaled-start",
+          "WebGL detail scaled2d pixel: 255,0,0,255 edge: 255,0,0,255",
+          "canvas2d-scaled-ok",
+          "canvas2d-promoted-start",
+          "canvas2d-promoted-ok",
+          "webgl-start",
+          "WebGL detail renderer: WebKit WebGL",
+          "WebGL detail contextLost: false error: 0 attributes: true",
+          "webgl-ok",
+          "webgl-texture-start",
+          "WebGL detail texel: 0,0,255,255 error: 0",
+          "webgl-texel-ok",
+          "WebGL detail canvas texture: 255,0,0,255 error: 0",
+          "webgl-canvas-ok",
+          "WebGL detail promoted texture: 0,255,255,255 error: 0",
+          "webgl-promoted-ok",
+          "canvas-png-loaded",
+          "60 animation callbacks ms=1459",
+          "done",
+          "collection ended; inspect individual steps and pixels"
+        ],
+        "apple80211_link_up_observed": true,
+        "planar_surface_imports": [
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=25 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=23 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=25 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok"
+        ],
+        "recovery_diagnostics": [
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0"
+        ],
+        "phase_wall_timing_observed": true,
+        "crashes_observed": [],
+        "canvas_display_visually_verified": false,
+        "wifi_icon_visually_verified": true,
+        "stable_60fps_verified": false,
+        "full_settings_coverage_verified": false,
+        "settings_plan": "device/renoace/settings-tests.json",
+        "rollback_image": "out/community-pclm10/ios16-wifi-auto-46-linux-20261114/boot-sweet.img",
+        "status": "Attempt47 boots and native HTTPS200 passes. Actual desktop visible; controlled 30s drag averages33.2 present calls/s versus46 at35.0. No demonstrated performance improvement; full Settings and native reconnect remain pending."
+      },
+      "desktop_gestures": {
+        "30": {
+          "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T074402Z-metrics.json",
+          "metrics_sha256": "7aba3045a7b3b50f69e392c073f9f8de1eb0c6290c7aa34c7cf1ec3d31b2a9d4",
+          "capture": "local-device/phone-ui-20261114T074402Z",
+          "input_sha256": {
+            "result.json": "9702aa8ec2696ae54db524f87ae476036e955f6b4e6affc2e128bb9e175eab0a",
+            "console.bin": "2108a207770e33b8a0a51fee80faba01cb3ad251adc9d69333476e725bbe5b1c"
+          },
+          "duration_seconds": 30.031259099996532,
+          "input_requests_per_second": 40.95993080092202,
+          "full_held_display_windows": [
+            {
+              "line": 5279,
+              "byte_offset": 312469,
+              "byte_end": 312539,
+              "host_capture_elapsed_bounds": [
+                31.645558700009133,
+                31.673053700011224
+              ],
+              "inside_held_capture": true,
+              "window_ms": 5000,
+              "swaps": 158,
+              "presents": 153,
+              "copy_average_us": 674,
+              "present_calls_per_second": 30.6,
+              "previous_report": {
+                "line": 4506,
+                "byte_offset": 275762,
+                "host_capture_elapsed_bounds": [
+                  26.650857200002065,
+                  26.670367900005658
+                ]
+              },
+              "full_window_inside_held_capture": true
+            },
+            {
+              "line": 5884,
+              "byte_offset": 337362,
+              "byte_end": 337432,
+              "host_capture_elapsed_bounds": [
+                36.64653760001238,
+                36.669369200011715
+              ],
+              "inside_held_capture": true,
+              "window_ms": 4999,
+              "swaps": 165,
+              "presents": 162,
+              "copy_average_us": 706,
+              "present_calls_per_second": 32.40648129625925,
+              "previous_report": {
+                "line": 5279,
+                "byte_offset": 312469,
+                "host_capture_elapsed_bounds": [
+                  31.645558700009133,
+                  31.673053700011224
+                ]
+              },
+              "full_window_inside_held_capture": true
+            },
+            {
+              "line": 6538,
+              "byte_offset": 366602,
+              "byte_end": 366672,
+              "host_capture_elapsed_bounds": [
+                41.64330250000057,
+                41.67115220001142
+              ],
+              "inside_held_capture": true,
+              "window_ms": 5000,
+              "swaps": 163,
+              "presents": 161,
+              "copy_average_us": 712,
+              "present_calls_per_second": 32.2,
+              "previous_report": {
+                "line": 5884,
+                "byte_offset": 337362,
+                "host_capture_elapsed_bounds": [
+                  36.64653760001238,
+                  36.669369200011715
+                ]
+              },
+              "full_window_inside_held_capture": true
+            },
+            {
+              "line": 7138,
+              "byte_offset": 391224,
+              "byte_end": 391294,
+              "host_capture_elapsed_bounds": [
+                46.654521700009354,
+                46.676922300001024
+              ],
+              "inside_held_capture": true,
+              "window_ms": 5000,
+              "swaps": 172,
+              "presents": 168,
+              "copy_average_us": 679,
+              "present_calls_per_second": 33.6,
+              "previous_report": {
+                "line": 6538,
+                "byte_offset": 366602,
+                "host_capture_elapsed_bounds": [
+                  41.64330250000057,
+                  41.67115220001142
+                ]
+              },
+              "full_window_inside_held_capture": true
+            },
+            {
+              "line": 7797,
+              "byte_offset": 420639,
+              "byte_end": 420709,
+              "host_capture_elapsed_bounds": [
+                51.66897140000947,
+                51.69628730000113
+              ],
+              "inside_held_capture": true,
+              "window_ms": 4999,
+              "swaps": 188,
+              "presents": 186,
+              "copy_average_us": 682,
+              "present_calls_per_second": 37.20744148829766,
+              "previous_report": {
+                "line": 7138,
+                "byte_offset": 391224,
+                "host_capture_elapsed_bounds": [
+                  46.654521700009354,
+                  46.676922300001024
+                ]
+              },
+              "full_window_inside_held_capture": true
+            }
+          ],
+          "weighted_present_calls_per_second": 33.202656212497,
+          "wall_analysis": "out/community-pclm10/agent-performance-analysis/continuous-20261114T074402Z-active-wall.json",
+          "wall_analysis_sha256": "2205acfbeba5f0b09a8ca20ea9b4fd0c1abf002853eee95a0175dfc6eedce8d5",
+          "commits_in_wall_intervals": 689,
+          "wall": {
+            "draw": {
+              "n": 50292,
+              "total_us": 6813399,
+              "us_per_call": 135.47679551419708,
+              "us_per_commit": 9888.822931785196
+            },
+            "enc-new": {
+              "n": 6779,
+              "total_us": 781981,
+              "us_per_call": 115.35344446083494,
+              "us_per_commit": 1134.9506531204645
+            },
+            "enc-end": {
+              "n": 6779,
+              "total_us": 2776209,
+              "us_per_call": 409.530756748783,
+              "us_per_commit": 4029.33091436865
+            },
+            "cb-new": {
+              "n": 689,
+              "total_us": 16714,
+              "us_per_call": 24.258345428156748,
+              "us_per_commit": 24.258345428156748
+            },
+            "finish": {
+              "n": 689,
+              "total_us": 553773,
+              "us_per_call": 803.7343976777939,
+              "us_per_commit": 803.7343976777939
+            },
+            "handlers": {
+              "n": 689,
+              "total_us": 3883,
+              "us_per_call": 5.635703918722787,
+              "us_per_commit": 5.635703918722787
+            },
+            "tail": {
+              "n": 689,
+              "total_us": 597571,
+              "us_per_call": 867.3018867924528,
+              "us_per_commit": 867.3018867924528
+            }
+          },
+          "limits": "Present calls are not scanout FPS. One sample per build does not establish significance or physical clock/thermal state; no improvement demonstrated."
+        }
+      },
+      "stable_60fps_verified": false,
+      "source_changes": [
+        "Skip empty ArgumentTable retain memo work; nonempty resource lifetimes remain unchanged.",
+        "Kernel, Turnip, Wi-Fi, boot arguments and identity match the installed attempt46."
+      ],
+      "rejected_capture": {
+        "capture": "local-device/phone-ui-20261114T073842Z",
+        "reason": "Home consumer key did not establish the desktop. Zero active backboardd commits; excluded from performance comparison."
+      },
+      "desktop_visible_before_gesture": {
+        "snapshot": "local-device/phone-ui-20261114T074128Z/phone.png",
+        "sha256": "921d17b288f217597117ac78497c66a76cec3c3b81575a1f98db0bbeb90b7373",
+        "visually_inspected": true,
+        "wifi_bars": 3,
+        "appearance_setting_not_modified_by_test": true,
+        "appearance_persistence_verified": false
+      },
+      "comparison_to_46": {
+        "baseline_present_calls_per_second": 34.96,
+        "candidate_present_calls_per_second": 33.202656212497,
+        "speedup_demonstrated": false,
+        "baseline_draw_ms_per_commit": 9.32699309392265,
+        "candidate_draw_ms_per_commit": 9.888822931785196
+      }
+    },
+    "48": {
+      "boot": {
+        "attempt": "draw-phases-wifi-cancel-20261114-48",
+        "boot_image": "out/community-pclm10/ios16-wifi-auto-48-linux-20261114/boot-sweet.img",
+        "boot_sha256": "5fd895b9ec959c244f94f7bd28ead39801529172939040fcccc6f29c5c49e911",
+        "kernel_sha256": "bda3adec65cf029ca512530e5af2d8fcc3eef5cd1868542ada8224e6a5b2d0bd",
+        "adt_bytes": 15418304,
+        "flashed": true,
+        "observation_in_progress": false,
+        "observer": "local-device/ios16-firstboot-20261114T084811Z",
+        "observation_seconds": 300.1,
+        "console_sha256": "49848737253a285400b8088677df481d675876583242ed5a538bad197106c656",
+        "bootfile_entries_committed": 10,
+        "wland_sha256": "5392f4411839eecbed9399c047ae571ac5215e9ddd83f2ca3e61560fd10b503e",
+        "browser_gpu_frontend_sha256": "21c51cfbb3db32a854d5b29b4dafca38835d6b4a1e80588766915da4e20d137d",
+        "gpu_userland_manifest": "out/community-pclm10/gpu-userland-draw-phases/build.json",
+        "radio_userland_manifest": "out/community-pclm10/agent-wifi-reconnect-46/build.json",
+        "bluetooth_autostart": false,
+        "wifi_startup_command": "up 0",
+        "root_reflashed": false,
+        "gpt_changed": false,
+        "calibration_changed": false,
+        "private_configuration_secret_logged": false,
+        "radio_up_verified": true,
+        "native_https": [
+          {
+            "status": 200,
+            "bytes": 69,
+            "milliseconds": 1791
+          }
+        ],
+        "browser_steps": [
+          "HTML served",
+          "js-start",
+          "canvas2d-start",
+          "canvas2d-ok",
+          "canvas2d-copy-start",
+          "WebGL detail copy2d pixel: 255,0,0,255 outside: 0,255,0,255",
+          "canvas2d-copy-ok",
+          "canvas2d-scaled-start",
+          "WebGL detail scaled2d pixel: 255,0,0,255 edge: 255,0,0,255",
+          "canvas2d-scaled-ok",
+          "canvas2d-promoted-start",
+          "canvas2d-promoted-ok",
+          "webgl-start",
+          "WebGL detail renderer: WebKit WebGL",
+          "WebGL detail contextLost: false error: 0 attributes: true",
+          "webgl-ok",
+          "webgl-texture-start",
+          "WebGL detail texel: 0,0,255,255 error: 0",
+          "webgl-texel-ok",
+          "WebGL detail canvas texture: 255,0,0,255 error: 0",
+          "webgl-canvas-ok",
+          "WebGL detail promoted texture: 0,255,255,255 error: 0",
+          "webgl-promoted-ok",
+          "canvas-png-loaded",
+          "60 animation callbacks ms=1720",
+          "done",
+          "HTML served",
+          "js-start",
+          "canvas2d-start",
+          "canvas2d-ok",
+          "canvas2d-copy-start",
+          "WebGL detail copy2d pixel: 255,0,0,255 outside: 0,255,0,255",
+          "canvas2d-copy-ok",
+          "canvas2d-scaled-start",
+          "WebGL detail scaled2d pixel: 255,0,0,255 edge: 255,0,0,255",
+          "canvas2d-scaled-ok",
+          "canvas2d-promoted-start",
+          "canvas2d-promoted-ok",
+          "webgl-start",
+          "WebGL detail renderer: WebKit WebGL",
+          "WebGL detail contextLost: false error: 0 attributes: true",
+          "webgl-ok",
+          "webgl-texture-start",
+          "WebGL detail texel: 0,0,255,255 error: 0",
+          "webgl-texel-ok",
+          "WebGL detail canvas texture: 255,0,0,255 error: 0",
+          "webgl-canvas-ok",
+          "WebGL detail promoted texture: 0,255,255,255 error: 0",
+          "webgl-promoted-ok",
+          "canvas-png-loaded",
+          "60 animation callbacks ms=1077",
+          "done",
+          "collection ended; inspect individual steps and pixels"
+        ],
+        "apple80211_link_up_observed": true,
+        "planar_surface_imports": [
+          "PCLM10 SURFACE IMPORT: sid=19 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=19 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=19 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=19 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=21 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=20 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=19 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=22 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=38 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=40 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=41 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=42 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=38 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=42 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=41 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok",
+          "PCLM10 SURFACE IMPORT: sid=40 sfmt=62336138 plane=0/2 fmt=550 size=732x133 offset=0 pitch=2944 alpha=391552/768 result=ok"
+        ],
+        "recovery_diagnostics": [
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0",
+          "PCLM10 RECOVERY: ce_up=1 scan_started=1 scanning=0 scan_asked=0 scans=1 join_pending=0 result=0 next_scan_ms=0"
+        ],
+        "phase_wall_timing_observed": true,
+        "six_draw_phases_observed": true,
+        "osm_readonly_diagnostics": [
+          "SWEET CPUFREQ: pwrcl (A55 x4) pre CORE_DCVS_CTRL=0x00000000",
+          "SWEET CPUFREQ: pwrcl (A55 x4) pre desired[0]=15",
+          "SWEET CPUFREQ: pwrcl (A55 x4) pre desired[1]=15",
+          "SWEET CPUFREQ: pwrcl (A55 x4) pre desired[2]=15",
+          "SWEET CPUFREQ: pwrcl (A55 x4) pre desired[3]=15",
+          "SWEET CPUFREQ: pwrcl (A55 x4) table (MHz, *=1-core boost): 300 403 499 576 672 768 844 940 1036 1113 1209 1305 1382 1478 1555 1632 1708 1785",
+          "SWEET CPUFREQ: pwrcl (A55 x4) index 15 -> 17 (1785 MHz), reads back 17",
+          "SWEET CPUFREQ: perfcl (A76 x3) pre CORE_DCVS_CTRL=0x00000000",
+          "SWEET CPUFREQ: perfcl (A76 x3) pre desired[0]=0",
+          "SWEET CPUFREQ: perfcl (A76 x3) pre desired[1]=0",
+          "SWEET CPUFREQ: perfcl (A76 x3) pre desired[2]=0",
+          "SWEET CPUFREQ: perfcl (A76 x3) table (MHz, *=1-core boost): 710 825 940 1056 1171 1286 1401 1497 1612 1708 1804 1920 2016 2131 2227 2323 2419",
+          "SWEET CPUFREQ: perfcl (A76 x3) index 0 -> 9 (1708 MHz), reads back 9",
+          "SWEET CPUFREQ: perfpcl (A76 prime) pre CORE_DCVS_CTRL=0x00000000",
+          "SWEET CPUFREQ: perfpcl (A76 prime) pre desired[0]=0",
+          "SWEET CPUFREQ: perfpcl (A76 prime) table (MHz, *=1-core boost): 825 940 1056 1171 1286 1401 1497 1612 1708 1804 1920 2016 2131 2227 2323 2419 2534 2649 2745 2841 2956",
+          "SWEET CPUFREQ: perfpcl (A76 prime) index 0 -> 8 (1708 MHz), reads back 8"
+        ],
+        "wifi_poweroff_fix_installed": true,
+        "wifi_poweroff_runtime_verified": false,
+        "crashes_observed": [
+          "CRASH syncdefaultsd[118] sig 10 code 0x100000002 sub 0x231125b50 slide 0x4f3d8000 mh 0x1004b0000",
+          "CRASH syncdefaultsd pc 0x231125b50 lr 0x1d059efe4 sp 0x16f9d3890 fp 0x16f9d39b0 far 0x231125b50",
+          "CRASH syncdefaultsd bt 0x1d058026c 0x1d059bac4 0x1dd2d4234 0x1dd1e61b0 0x1dd1e467c 0x1dd1e4814 0x1dd211a74 0x1dd2046d4 0x1dd20452c 0x1dd2a3950",
+          "CRASH syncdefaultsd map (far inside) 0x230000000-0x231edc000 prot 3/3 tag 35",
+          "CRASH syncdefaultsd reason ns 2 code 0xa: (none)",
+          "CRASH assetsd[269] sig 6 code 0x0 sub 0x0 slide 0x4f3d8000 mh 0x102d20000",
+          "CRASH assetsd pc 0x2119ef198 lr 0x220f7e5f8 sp 0x16d27ecd0 fp 0x16d27ecf0 far 0x22e24ae28",
+          "CRASH assetsd bt 0x1dd0344b8 0x220eb6f54 0x220ea7a4c 0x1cf4aaafc 0x220eb6424 0x220eb63d4 0x1dcf70794 0x1dcf47d48 0x1dcf47480 0x1dcf54c68",
+          "CRASH assetsd reason ns 2 code 0x6: (none)"
+        ],
+        "canvas_display_visually_verified": false,
+        "wifi_icon_visually_verified": false,
+        "stable_60fps_verified": false,
+        "full_settings_coverage_verified": false,
+        "settings_plan": "device/renoace/settings-tests.json",
+        "rollback_image": "out/community-pclm10/ios16-wifi-auto-47-linux-20261114/boot-sweet.img",
+        "status": "Attempt48 boot and installer completed; browser display and active desktop acceptance pending."
+      },
+      "desktop_gestures": {
+        "capture": "local-device/phone-ui-20261114T085330Z",
+        "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T085330Z-metrics.json",
+        "metrics_sha256": "0361d4f8e7dcf55128af2b92eb6b09a216557cc1d049f456d1da1ac90ed45136",
+        "wall_analysis": "out/community-pclm10/agent-performance-analysis/continuous-20261114T085330Z-active-wall.json",
+        "wall_analysis_sha256": "b81e944db5cc691da413a83e116806d0d9721fe98a3614f1b25a49a8071bf6ef",
+        "screenshot": "local-device/phone-ui-20261114T085330Z/phone.png",
+        "screenshot_sha256": "49bd292242c253b19f7e6758c5cfd7fb6b92985dce85c262e5f1c75c9cbfc9bd",
+        "desktop_visually_confirmed": true,
+        "wifi_icon_visually_confirmed": true,
+        "appearance_setting_not_modified_by_test": true,
+        "move_requests_per_second": 43.5432716496524,
+        "full_display_windows": [
+          {
+            "line": 1161,
+            "byte_offset": 53889,
+            "byte_end": 53959,
+            "host_capture_elapsed_bounds": [
+              31.11305960000027,
+              31.135774900001707
+            ],
+            "inside_held_capture": true,
+            "window_ms": 5000,
+            "swaps": 167,
+            "presents": 166,
+            "copy_average_us": 677,
+            "present_calls_per_second": 33.2,
+            "previous_report": {
+              "line": 683,
+              "byte_offset": 37135,
+              "host_capture_elapsed_bounds": [
+                26.11230649999925,
+                26.13401399999566
+              ]
+            },
+            "full_window_inside_held_capture": true
+          },
+          {
+            "line": 1680,
+            "byte_offset": 74154,
+            "byte_end": 74224,
+            "host_capture_elapsed_bounds": [
+              36.11066109999956,
+              36.13244760000089
+            ],
+            "inside_held_capture": true,
+            "window_ms": 5000,
+            "swaps": 154,
+            "presents": 154,
+            "copy_average_us": 633,
+            "present_calls_per_second": 30.8,
+            "previous_report": {
+              "line": 1161,
+              "byte_offset": 53889,
+              "host_capture_elapsed_bounds": [
+                31.11305960000027,
+                31.135774900001707
+              ]
+            },
+            "full_window_inside_held_capture": true
+          },
+          {
+            "line": 2297,
+            "byte_offset": 99328,
+            "byte_end": 99398,
+            "host_capture_elapsed_bounds": [
+              41.10232959999121,
+              41.12424849999661
+            ],
+            "inside_held_capture": true,
+            "window_ms": 5000,
+            "swaps": 163,
+            "presents": 160,
+            "copy_average_us": 687,
+            "present_calls_per_second": 32.0,
+            "previous_report": {
+              "line": 1680,
+              "byte_offset": 74154,
+              "host_capture_elapsed_bounds": [
+                36.11066109999956,
+                36.13244760000089
+              ]
+            },
+            "full_window_inside_held_capture": true
+          },
+          {
+            "line": 2817,
+            "byte_offset": 119788,
+            "byte_end": 119858,
+            "host_capture_elapsed_bounds": [
+              46.1185470999917,
+              46.145738999999594
+            ],
+            "inside_held_capture": true,
+            "window_ms": 5000,
+            "swaps": 161,
+            "presents": 161,
+            "copy_average_us": 648,
+            "present_calls_per_second": 32.2,
+            "previous_report": {
+              "line": 2297,
+              "byte_offset": 99328,
+              "host_capture_elapsed_bounds": [
+                41.10232959999121,
+                41.12424849999661
+              ]
+            },
+            "full_window_inside_held_capture": true
+          },
+          {
+            "line": 3296,
+            "byte_offset": 136588,
+            "byte_end": 136658,
+            "host_capture_elapsed_bounds": [
+              51.112017899999046,
+              51.13419199999771
+            ],
+            "inside_held_capture": true,
+            "window_ms": 4999,
+            "swaps": 169,
+            "presents": 167,
+            "copy_average_us": 679,
+            "present_calls_per_second": 33.406681336267255,
+            "previous_report": {
+              "line": 2817,
+              "byte_offset": 119788,
+              "host_capture_elapsed_bounds": [
+                46.1185470999917,
+                46.145738999999594
+              ]
+            },
+            "full_window_inside_held_capture": true
+          }
+        ],
+        "weighted_present_calls_per_second": 32.32129285171407,
+        "commits_in_wall_intervals": 649,
+        "wall": {
+          "draw": {
+            "n": 47051,
+            "total_us": 6526255,
+            "us_per_call": 138.7059786189454,
+            "us_per_commit": 10055.862865947613
+          },
+          "enc-new": {
+            "n": 6321,
+            "total_us": 751508,
+            "us_per_call": 118.890681854137,
+            "us_per_commit": 1157.9476117103236
+          },
+          "enc-end": {
+            "n": 6321,
+            "total_us": 2578666,
+            "us_per_call": 407.95222274956495,
+            "us_per_commit": 3973.2912172573187
+          },
+          "cb-new": {
+            "n": 649,
+            "total_us": 20747,
+            "us_per_call": 31.96764252696456,
+            "us_per_commit": 31.96764252696456
+          },
+          "finish": {
+            "n": 649,
+            "total_us": 482371,
+            "us_per_call": 743.2526964560863,
+            "us_per_commit": 743.2526964560863
+          },
+          "handlers": {
+            "n": 649,
+            "total_us": 3544,
+            "us_per_call": 5.460708782742681,
+            "us_per_commit": 5.460708782742681
+          },
+          "tail": {
+            "n": 649,
+            "total_us": 522424,
+            "us_per_call": 804.9676425269646,
+            "us_per_commit": 804.9676425269646
+          }
+        },
+        "draw_phases": {
+          "status": "available",
+          "complete_intervals": 2,
+          "report_lines": [
+            [
+              1207,
+              2341
+            ],
+            [
+              2341,
+              3407
+            ]
+          ],
+          "excluded_intervals": [],
+          "commits": 649,
+          "completed": 649,
+          "roots": 47051,
+          "nested": 0,
+          "phases": {
+            "prepare": {
+              "n": 47051,
+              "total_us": 1331341,
+              "us_per_call": 28.295700410193195,
+              "ms_per_commit": 2.0513728813559324
+            },
+            "instantiate": {
+              "n": 47051,
+              "total_us": 1441464,
+              "us_per_call": 30.636203268793437,
+              "ms_per_commit": 2.2210539291217257
+            },
+            "state": {
+              "n": 47051,
+              "total_us": 583126,
+              "us_per_call": 12.393487917366262,
+              "ms_per_commit": 0.8984992295839753
+            },
+            "bind": {
+              "n": 47051,
+              "total_us": 1007563,
+              "us_per_call": 21.41427387303139,
+              "ms_per_commit": 1.5524853620955317
+            },
+            "record": {
+              "n": 47051,
+              "total_us": 1115345,
+              "us_per_call": 23.705022209942403,
+              "ms_per_commit": 1.7185593220338984
+            },
+            "retain": {
+              "n": 47051,
+              "total_us": 837257,
+              "us_per_call": 17.7946696138233,
+              "ms_per_commit": 1.2900724191063175
+            }
+          },
+          "phase_sum_us": 6316096,
+          "phase_sum_ms_per_commit": 9.73204314329738,
+          "outer_draw": {
+            "n": 47051,
+            "total_us": 6526255,
+            "us_per_call": 138.7059786189454,
+            "us_per_commit": 10055.862865947613
+          },
+          "outer_draw_n_minus_roots": 0,
+          "outer_minus_phase_us": 210159,
+          "outer_minus_phase_ms_per_commit": 0.3238197226502311
+        },
+        "limits": "Calling wall times, not CPU/GPU time. Present calls are not scanout FPS. One sample per build; clock/thermal state and timing perturbation are unmeasured."
+      },
+      "stable_60fps_verified": false,
+      "source_changes": [
+        "Add backboardd six-phase draw timing while retaining the attempt47 empty ArgumentTable optimization.",
+        "Kernel forwards Wi-Fi power-off, supplies experimental AKS wrap/unwrap compatibility and reads OSM diagnostics. Wland cancels queued/active associations. Turnip, boot arguments, identity and appearance settings are unchanged."
+      ],
+      "comparison_to_47": {
+        "baseline_present_calls_per_second": 33.202656212497,
+        "candidate_present_calls_per_second": 32.32129285171407,
+        "baseline_draw_ms_per_commit": 9.888822931785196,
+        "candidate_draw_ms_per_commit": 10.055862865947613,
+        "speedup_demonstrated": false
+      }
+    }
+  },
+  "attempt53": {
+    "case": "desktop-continuous-drag",
+    "attempt": 53,
+    "capture": "local-device/phone-ui-20261114T122321Z",
+    "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T122321Z-metrics.json",
+    "phone_screenshot": "local-device/phone-ui-20261114T122321Z/phone.png",
+    "visual_desktop_verified": true,
+    "appearance_changed": false,
+    "gesture_seconds": 30.02104560000589,
+    "full_display_windows": 5,
+    "present_calls_per_second": 27.841113644545782,
+    "present_calls_are_panel_fps": false,
+    "complete_mtl_intervals": 2,
+    "outer_draw_ms_per_commit": 11.681280918727914,
+    "input_requests_per_second": 42.09342868643266,
+    "comparison_to48": {
+      "baseline_present_calls_per_second": 32.32129285171407,
+      "change_percent": -13.861386138613863,
+      "baseline_outer_draw_ms_per_commit": 10.055862865947613,
+      "speedup_demonstrated": false,
+      "limits": "One gesture per image. Clock/thermal state and timing perturbation not independently measured; sample does not isolate E/P policy from GPU metadata, battery and USB changes."
+    },
+    "stable_60fps_verified": false
+  },
+  "attempt55": {
+    "case": "desktop-continuous-drag",
+    "attempt": 55,
+    "capture": "local-device/phone-ui-20261114T132528Z",
+    "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T132528Z-metrics.json",
+    "visual_desktop_verified": true,
+    "phone_screenshot": "local-device/phone-ui-20261114T132528Z/phone.png",
+    "phone_screenshot_sha256": "f84928d80d0d934e261c631082d13eb667dce3cc485aabf7a11c496f088546b7",
+    "gesture_seconds": 30.03535429999465,
+    "full_display_windows": 5,
+    "present_calls_per_second": 29.282342587406994,
+    "present_calls_are_panel_fps": false,
+    "complete_mtl_intervals": 2,
+    "commits": 587,
+    "outer_draw_ms_per_commit": 11.55258262350937,
+    "encoder_end_ms_per_commit": 4.677606473594548,
+    "speedup_demonstrated": false,
+    "diagnostics_control_tested_on_phone": false,
+    "limits": [
+      "Diagnostic-only change; observed call-rate variation does not demonstrate an optimization.",
+      "Thread CPU counters progressed; sampling edges include CPU-accounting overhead. Granularity/control overhead remain unqualified.",
+      "Actual panelFPS and physical thermal/clock state unmeasured."
+    ]
+  },
+  "writer54_desktop_test": {
+    "case": "desktop-continuous-drag",
+    "attempt": 54,
+    "capture": "local-device/phone-ui-20261114T135928Z",
+    "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T135928Z-metrics.json",
+    "metrics_sha256": "5e275b636610cb781dffb3cfd87c23262b523dd28a09d38415ac6b02f13dbfce",
+    "phone_screenshot": "local-device/phone-ui-20261114T135928Z/phone.png",
+    "visual_desktop_verified": true,
+    "wifi_icon_visually_present": true,
+    "full_display_windows": 5,
+    "present_calls_per_second": 28.56114244569783,
+    "present_calls_are_panel_fps": false,
+    "complete_mtl_intervals": 2,
+    "commits": 576,
+    "wall_ms_per_commit": {
+      "draw": 11.507277777777777,
+      "enc-new": 1.2682986111111112,
+      "enc-end": 4.785664930555556,
+      "cb-new": 0.04188368055555556,
+      "finish": 1.174001736111111,
+      "handlers": 0.005756944444444445,
+      "tail": 1.242421875
+    },
+    "performance_improvement_verified": false,
+    "limits": [
+      "One capture; no measured panel FPS or physical thermal/clock qualification.",
+      "55 enabled an extra CPU sampling probe; 54 uses writer frontend with that probe absent. This is not a controlled single-variable optimization comparison.",
+      "Writer completion stress/concurrency/owner-death cases have not been accepted on hardware."
+    ]
+  },
+  "field57_desktop_test": {
+    "case": "desktop-continuous-drag",
+    "attempt": 57,
+    "capture": "local-device/phone-ui-20261114T145354Z",
+    "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T145354Z-metrics.json",
+    "metrics_sha256": "736719748c111509e83bee2083969d178e48f991418343bf23c0221d9bfba1e2",
+    "phone_screenshot": "local-device/phone-ui-20261114T145354Z/phone.png",
+    "visual_desktop_verified": true,
+    "wifi_icon_visually_present": true,
+    "full_display_windows": 5,
+    "present_calls_per_second": 29.4399124591965,
+    "present_calls_are_panel_fps": false,
+    "complete_mtl_intervals": 2,
+    "commits": 583,
+    "wall_ms_per_commit": {
+      "draw": 11.170264150943396,
+      "enc-new": 1.278435677530017,
+      "enc-end": 4.431457975986278,
+      "cb-new": 0.03121269296740995,
+      "finish": 1.1791492281303602,
+      "handlers": 0.005742710120068611,
+      "tail": 1.2455728987993138
+    },
+    "performance_improvement_verified": false,
+    "limits": [
+      "One capture; panel FPS and physical temperature/frequency unmeasured.",
+      "Same kernel, frontend source, Turnip and profiling as54; input delivery rate, starting page and physical state are not established equal.",
+      "Writer completion stress/concurrency/owner-death cases are not accepted on hardware."
+    ]
+  },
+  "defer66_desktop_test": {
+    "attempt": 66,
+    "case": "desktop-continuous-drag",
+    "capture": "local-device/phone-ui-20261114T161141Z",
+    "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T161141Z-metrics.json",
+    "metrics_sha256": "b670ae94bdf88195e5f614d061d39e2bd09aacbbdcde5bf355c529f6289037b2",
+    "phone_screenshot": "local-device/phone-ui-20261114T161141Z/phone.png",
+    "visual_desktop_verified": true,
+    "full_display_windows": 5,
+    "present_calls_per_second": 37.53447655594196,
+    "present_calls_are_panel_fps": false,
+    "complete_mtl_intervals": 2,
+    "commits": 754,
+    "wall_ms_per_commit": {
+      "draw": 0.28177453580901857,
+      "enc-new": 8.310993368700265,
+      "enc-end": 0.051866047745358086,
+      "cb-new": 0.04236074270557029,
+      "finish": 1.4531498673740053,
+      "handlers": 0.011807692307692309,
+      "tail": 1.5264084880636606
+    },
+    "draw_api_and_runtime_phase_timing_share_thread": false,
+    "comparison": {
+      "historical_attempt": 57,
+      "historical_capture": "local-device/phone-ui-20261114T145354Z",
+      "historical_present_calls_per_second": 29.4399124591965,
+      "observed_increase_percent": 27.495204369117832,
+      "same_visible_desktop_layout": true,
+      "historical_input_request_rate_per_second": 43.26,
+      "current_input_request_rate_per_second": 42.327413772802345,
+      "controlled_thermal_frequency_equality": false,
+      "immediate_preflash_capture_excluded": "No valid active display windows; user reported black panel"
+    },
+    "performance_improvement_verified": false,
+    "limits": [
+      "One active capture; no controlled A/B, measured physical frequency/temperature or panel FPS.",
+      "Draw/end API times now measure enqueueing; worker phases must not be subtracted from caller wall times.",
+      "Commit recording-drain time is not independently instrumented."
+    ]
+  },
+  "deferpass69_desktop_test": {
+    "attempt": 69,
+    "capture": "local-device/phone-ui-20261114T170122Z",
+    "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T170122Z-metrics.json",
+    "full_display_windows": 5,
+    "present_calls_per_second": 37.68150726029042,
+    "windows": [
+      {
+        "window_ms": 4999,
+        "presents": 189,
+        "present_calls_per_second": 37.80756151230246
+      },
+      {
+        "window_ms": 5000,
+        "presents": 188,
+        "present_calls_per_second": 37.6
+      },
+      {
+        "window_ms": 5000,
+        "presents": 188,
+        "present_calls_per_second": 37.6
+      },
+      {
+        "window_ms": 5000,
+        "presents": 189,
+        "present_calls_per_second": 37.8
+      },
+      {
+        "window_ms": 5000,
+        "presents": 188,
+        "present_calls_per_second": 37.6
+      }
+    ],
+    "input_move_requests_per_second": 42.70156657813722,
+    "complete_mtl_intervals": 2,
+    "commits": 754,
+    "wall_ms_per_commit": {
+      "draw": 0.614286472148541,
+      "enc-new": 0.462026525198939,
+      "enc-end": 0.1279283819628647,
+      "cb-new": 0.042152519893899204,
+      "finish": 1.3604787798408489,
+      "handlers": 0.012757294429708223,
+      "tail": 1.4515888594164454
+    },
+    "present_calls_are_panel_fps": false,
+    "performance_improvement_verified": false
+  }
+}

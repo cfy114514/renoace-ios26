@@ -1,0 +1,50 @@
+{
+  "attempt": 230,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native230-from221-linux-20261118/boot-sweet.img",
+  "boot_sha256": "20c2899384169036cf29d37614b629d709f7bb40615cbd02b2c846bf5835df57",
+  "kernel_sha256": "e2f5ed654ff73b15e13d01dcc96df2f971965c9bc3d3081fc0d9b033e1c41667",
+  "previous_runtime": "device/renoace/runtime221-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback221-from-native226-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "0fd73e8bdd8e75cbade1b8b3f4d4f6f3614a143bd579774947e3ea95eebb76e2",
+  "flash_record": "local-device/ios16-native-230-20261118T142458Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T142501Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "backboardd_opened_adreno640": true,
+  "wifi": {
+    "kernel_rssi_bounds": {"version": 1, "minimum_dbm": -128, "maximum_dbm": 0, "threshold_dbm": -77},
+    "threshold_provenance": "Conservative single-value compatibility default based on AOSP entry thresholds",
+    "off_capture": "local-device/phone-ui-20261118T142719Z",
+    "on_capture": "local-device/phone-ui-20261118T142723Z",
+    "confirmed_power_off_then_on": true,
+    "native_candidate_rssi_dbm": -65,
+    "native_selected_threshold_dbm": -77,
+    "native_set20_result": 0,
+    "join_done_result": 0,
+    "native_autojoin_verified": true,
+    "configd_non_link_local_ipv4_assigned": true,
+    "configd_default_gateway_installed": true,
+    "fresh_https_after_autojoin_verified": false
+  },
+  "cpu": {
+    "runtime_capture": "local-device/phone-ui-20261118T142707Z/console.bin",
+    "draw": {"mode": "fixed", "priority": 54, "bucket": 0, "preferred_cluster": "E"},
+    "job": {"mode": "timeshare", "priority": 37, "bucket": 2, "preferred_cluster": "P"},
+    "perfcontrol_registered": false,
+    "p_cores_available": 4,
+    "explicit_cluster_binding": false,
+    "compositor_preference_changed": false
+  },
+  "bluetooth": {
+    "initializer_result": 108,
+    "reported_supported_commands_byte18_bit3": 0,
+    "last_command_opcode": "0x0c31",
+    "last_command_complete_parameter_bytes": 4,
+    "last_command_complete_status": 0,
+    "next_optional_command_0c5b_seen": false,
+    "scan_and_pairing_verified": false
+  },
+  "physical_charging_soc_temperature_verified": false
+}

@@ -7,7 +7,8 @@
 
 #define SE 0x00c8c000ull
 #define GCC 0x00100000ull
-#define RCG (GCC + 0x1e278)
+/* PCLM10 live DT binds SE13 to wrapper2 S3; S1 belongs to SE18. */
+#define RCG (GCC + 0x1e4d8)
 #define VOTE (GCC + 0x52014)
 #define EAST 0x03500000ull
 #define BIT(n) (1u << (n))
@@ -94,7 +95,7 @@ static int drain_rx(struct bt_uart *u)
     return -EIO;
 }
 
-static int speed(struct bt_uart *u, unsigned baud)
+int bt_uart_speed(struct bt_uart *u, unsigned baud)
 {
     /* Both rates divide the stock 7.3728 MHz root exactly, at 32x oversampling. */
     if (baud != 2400 && baud != 115200) return -EINVAL;
@@ -108,7 +109,7 @@ static int speed(struct bt_uart *u, unsigned baud)
     return 0;
 }
 
-static int flow(struct bt_uart *u, int enabled)
+int bt_uart_flow(struct bt_uart *u, int enabled)
 {
     if (update(u, SE + 0x25c, BIT(1), enabled ? 0 : BIT(1))) return -EIO;
     return write32(u, SE + 0x2ac, enabled ? 0 : BIT(31) | BIT(1));
@@ -117,8 +118,13 @@ static int flow(struct bt_uart *u, int enabled)
 static int clocks(struct bt_uart *u)
 {
     uint32_t dfs, cfg, m, n, status;
-    if (update(u, VOTE, 0, BIT(1) | BIT(2) | BIT(5)) ||
-        read32(u, SE + STATUS, &status) || read32(u, RCG + 0x14, &dfs)) return -EIO;
+    fprintf(stderr, "PCLM10 UART: enabling SE13 clocks\n");
+    if (update(u, VOTE, 0, BIT(1) | BIT(2) | BIT(7))) return -EIO;
+    /* Accessing an unclocked SE can hang the SoC before it can report an error. */
+    int rc = wait_clear(u, GCC + 0x1e004, BIT(31));
+    if (!rc) rc = wait_clear(u, GCC + 0x1e4d4, BIT(31));
+    if (rc) return rc;
+    if (read32(u, SE + STATUS, &status) || read32(u, RCG + 0x14, &dfs)) return -EIO;
     fprintf(stderr, "PCLM10 UART: status=%#x dfs=%#x\n", status, dfs);
     if (status & (BIT(0) | BIT(12))) return -EBUSY;
     if (dfs & 1) {
@@ -133,13 +139,13 @@ static int clocks(struct bt_uart *u)
         if (write32(u, RCG + 8, 384) || write32(u, RCG + 12, ~(15625u - 384u) & 0xffff) ||
             write32(u, RCG + 16, ~15625u & 0xffff) ||
             update(u, RCG + 4, 0x10371f, 0x2601) || update(u, RCG, 0, 1)) return -EIO;
-        int rc = wait_clear(u, RCG, 1);
+        rc = wait_clear(u, RCG, 1);
         if (rc) return rc;
     }
     /* s_ahb has HW clock gating, so its idle CLK_OFF bit is not a failure. */
-    int rc = wait_clear(u, GCC + 0x1e004, BIT(31));
+    rc = wait_clear(u, GCC + 0x1e004, BIT(31));
     if (rc) return rc;
-    return wait_clear(u, GCC + 0x1e274, BIT(31));
+    return wait_clear(u, GCC + 0x1e4d4, BIT(31));
 }
 
 int bt_uart_open(struct bt_uart *u)
@@ -161,6 +167,7 @@ int bt_uart_open(struct bt_uart *u)
         u->tx_depth < 4 || u->rx_depth < 4) return -ENOTSUP;
     for (unsigned gpio = 43; gpio <= 46; ++gpio) {
         uint64_t pa = EAST + gpio * 0x1000ull;
+        fprintf(stderr, "PCLM10 UART: configuring GPIO%u at %#llx\n", gpio, (unsigned long long)pa);
         /* Live DT: 2 mA, CTS/RX no bias, RTS pull-down, TX pull-up. */
         unsigned bias = gpio == 44 ? 1 : gpio == 45 ? 3 : 0;
         if (update(u, pa, 0x1ff, (1u << 2) | bias)) return -EIO;
@@ -177,10 +184,12 @@ int bt_uart_open(struct bt_uart *u)
         {0x294, 160}, {0x2a4, 0}, {0x2a8, 0}, {0x2ac, 0},
         {0x80c, 2}, {0x810, u->rx_depth / 2}, {0x814, u->rx_depth - 2},
     };
+    fprintf(stderr, "PCLM10 UART: initializing FIFO registers\n");
     if (update(u, SE + 0x28, 0, 0x7f) || update(u, SE + 0xe30, 0, 0xf)) return -EIO;
     for (unsigned i = 0; i < sizeof(init) / sizeof(init[0]); ++i)
         if (write32(u, SE + init[i].reg, init[i].value)) return -EIO;
-    return speed(u, 115200);
+    fprintf(stderr, "PCLM10 UART: starting RX at 115200\n");
+    return bt_uart_speed(u, 115200);
 }
 
 int bt_uart_write(struct bt_uart *u, const uint8_t *data, size_t size, unsigned timeout_ms)
@@ -263,14 +272,14 @@ int bt_uart_power_on(struct bt_uart *u)
     if (rc) return -rc;
     delay_ms(10);
     const uint8_t off_pulse = 0xc0, on_pulse = 0xfc;
-    if ((rc = speed(u, 2400)) || (rc = flow(u, 0)) ||
-        (rc = bt_uart_write(u, &off_pulse, 1, 100)) || (rc = flow(u, 1))) return rc;
+    if ((rc = bt_uart_speed(u, 2400)) || (rc = bt_uart_flow(u, 0)) ||
+        (rc = bt_uart_write(u, &off_pulse, 1, 100)) || (rc = bt_uart_flow(u, 1))) return rc;
     delay_ms(10);
-    if ((rc = speed(u, 115200)) || (rc = flow(u, 0)) ||
-        (rc = bt_uart_write(u, &on_pulse, 1, 100)) || (rc = flow(u, 1))) return rc;
+    if ((rc = bt_uart_speed(u, 115200)) || (rc = bt_uart_flow(u, 0)) ||
+        (rc = bt_uart_write(u, &on_pulse, 1, 100)) || (rc = bt_uart_flow(u, 1))) return rc;
     delay_ms(100);
     /* Reopen RX after the power pulse, as Linux qca_port_reopen does. */
-    return speed(u, 115200);
+    return bt_uart_speed(u, 115200);
 }
 
 int bt_uart_close(struct bt_uart *u)

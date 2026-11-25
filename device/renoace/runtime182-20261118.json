@@ -1,0 +1,68 @@
+{
+  "attempt": 182,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native182-from178-linux-20261118/boot-sweet.img",
+  "boot_sha256": "11f9cb375b79dd5c2c34c576c73579df52ff8d42b6f5d0be9cfd6230f4b0acd3",
+  "kernel_sha256": "2af54283636d2289d2ea32a020a1b222b3575fa03974fd08aa8a95b074656fa9",
+  "previous_runtime": "device/renoace/runtime178-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback178-from-native182-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "c69c317eb3e893735c3775ed54de9d489c6cc64370079277b3fae2050c5f0757",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-182-20261118T112658Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T112701Z",
+  "observation_elapsed_seconds": 20.1,
+  "installer_files": 28,
+  "panic_marker_observed": false,
+  "changed_bootfiles": ["bootfile,wifi-policy125"],
+  "wifi_policy125_dylib_sha256": "a970c6d6baa8e40fe1e7341959ebbc5947c9e4e9848e74742134d1420456d443",
+  "wifi_policy181_main_image_guard_passed": true,
+  "wifi_policy181_install_status": 7,
+  "wifi_policy181_valid_mask": 31,
+  "wifi_policy125_hook_installed": false,
+  "wifi_policy181_cached_text_fileoff_guard_failure_reproduced_offline": true,
+  "fresh_internet_before_wifi_toggle": {
+    "console": "local-device/phone-ui-20261118T113054Z/console.bin",
+    "https_http_status": 200,
+    "bing_http_status": 200,
+    "bing_bytes": 124697
+  },
+  "wifi_native_autojoin_after_off_on": {
+    "before": "local-device/phone-ui-20261118T113403Z",
+    "off": "local-device/phone-ui-20261118T113550Z",
+    "on": "local-device/phone-ui-20261118T113635Z",
+    "observation_seconds_before_screenshot": 18,
+    "scan_verified": true,
+    "native_set20_received": false,
+    "autojoin_succeeded": false
+  },
+  "wifi_manual_saved_network_rejoin": {
+    "capture": "local-device/phone-ui-20261118T113808Z",
+    "native_set20_request_bytes": 592,
+    "join_done_result": 0,
+    "connection_checkmark_and_icon": true,
+    "interface_address_configured": true,
+    "password_reentry_needed": false,
+    "fresh_https_after_rejoin_verified": false
+  },
+  "bluetooth_patch_request": {
+    "file": "qca/crbtfw01.tlv",
+    "vfs_stage": "open",
+    "errno": 2,
+    "version_tuple_measured": false
+  },
+  "bluetooth_operational_verified": false,
+  "visual_desktop_verified": true,
+  "settings_root_opened": true,
+  "home_wake183_live_capture": "local-device/phone-ui-20261118T114128Z",
+  "home_wake183_desktop_verified": true,
+  "gpu_userland_identical_to178": true,
+  "gpu_performance_improvement_verified": false,
+  "memory_snapshot": {
+    "capture": "local-device/phone-ui-20261118T113808Z/console.bin",
+    "total_mib": 6542,
+    "free_gib": 3.2401580810546875,
+    "wired_mib": 699.265625,
+    "compressor_mib": 0
+  },
+  "physical_charging_soc_temperature_verified": false
+}

@@ -1,0 +1,650 @@
+{
+  "boot_sha256": "e10b09d6c6c6fe7f0802914bd548cae918ff092a60e1679dedeb19caa68f162b",
+  "source_boot_sha256": "ba8147d83b181ccfb5d37888632da0b885825d74d007ac0b9cd56d4d628b3796",
+  "kernel_sha256": "e70880b4f020abd76ee0a400c460fbb7087cd24dc92f28c4bb6df4fea20ab83d",
+  "rollback_kernel_sha256": "c0c3618356fe681fea69a9d1e1d9ce0f2519663f418b2b057ca03a07a6b67308",
+  "rollback_sha256": "ba8147d83b181ccfb5d37888632da0b885825d74d007ac0b9cd56d4d628b3796",
+  "metal_sha256": "89208039e7d5a4874f5cdabb29b292f999635e69ad1b70c433ae1715e8b7c43d",
+  "turnip_sha256": "e8ab5fc958faaff6639500de30a1a3318fcd3502b99ef8004a20795837aab461",
+  "metal_seal_sha256": "e4156b3ac1216a27337ecb33192e4b62d9045ba0bcc22aa5d0f5c166d5bc3b74",
+  "btctl_sha256": "56af3a76468e30c756d50843b86b41ba4819b6960dbd58b8217e8de3252d4d44",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "sweet_a6xx_o_sha256": "851a6c4f9ce140515ad6f59d31e3482ca2a3fb79531e9dac376445a62ea5369c",
+  "sweet_gpu_o_sha256": "33c2716a705558f6d73dd5519d9834cd37a6899a67055906094c34d34eebc1a8",
+  "framebuffer_cpo_sha256": "01603f48ce571defecd2c8b8574538d39b668ff68da7ef7539dd93e08010b31c",
+  "redwood_apple80211_o_sha256": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+  "uipc_socket_o_sha256": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048",
+  "exception_o_sha256": "4da1bdc8ed1a3eb9954ff43c48de8b9f2ced953da05145c5db0ed337fac2e69e",
+  "sweet_cpufreq_o_sha256": "bfbacf2dfc8f157e4522ac39a52ec867b8c28545116cdfdd00750aff6e828ed9",
+  "sweet_amfi_o_sha256": "fae0220a8f336e272ade44ad45d78ef9b122c1050517d94924b6e15fad020a41",
+  "kern_exec_o_sha256": "891bd45fd7f56664988f794106bd49f651589210f0723e5edb6a86b85501d092",
+  "SweetBattery_cpo_sha256": "c9ed3186388ff87a32c7c826430b2e7b9cb43c98aa2231ddc1709ef34127e94e",
+  "attempt": 501,
+  "flashed": true,
+  "device_tested": true,
+  "trial_passed": true,
+  "previous_runtime": "device/renoace/runtime500-20261124.json",
+  "previous_trial_rolled_back": "device/renoace/runtime497-20261124.json",
+  "runtime_record": "device/renoace/runtime501-20261124.json",
+  "receipt_mirror": "out/community-pclm10/combined-native501/runtime501-20261124.json",
+  "boot_image": "out/community-pclm10/combined-native501/candidate-501-from-500/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native501/rollback-500-from-501/boot-sweet.img",
+  "confirmed_reboot_record": "local-device/ios16-confirmed-reboot-20261124T095025Z/result.json",
+  "flash_record": "local-device/ios16-native-501-20261124T095123Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "kernel_changed": true,
+  "changed_kernel_objects": [
+    {
+      "line": 1063,
+      "object": "out/community-pclm10/display-90hz501/SweetFramebuffer501.cpo",
+      "sha256": "01603f48ce571defecd2c8b8574538d39b668ff68da7ef7539dd93e08010b31c",
+      "replaces": "display-dbuf500/SweetFramebuffer500.cpo"
+    }
+  ],
+  "package_validation": "out/community-pclm10/combined-native501/package-validation.json",
+  "kernel_build": "out/community-pclm10/combined-kernel501/build.json",
+  "display_90hz501_build": "out/community-pclm10/display-90hz501/build.json",
+  "display_dbuf500_build": "out/community-pclm10/display-dbuf500/build.json",
+  "sandbox_build": "out/community-pclm10/apps-sandbox499/build.json",
+  "wifi_build": "out/community-pclm10/wifi-ps496/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "parked_in_live_ios": true,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261124T095126Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "trial501": {
+    "preflight_capture": "local-device/ios16-firstboot-20261124T094933Z/xnu-usb-console.bin",
+    "preflight_capture_sha256": "46fe735c2c54034cd60f68c28c0f90aa1edffb581896c567163fd04ad1c2ad76",
+    "preflight_status_ok": true,
+    "preflight_stage500_last_dbuf": "PCLM10 DBUF500: stat active=1 flips=107890 retires=107888 busy_drop=15880 coalesced=1 resets=0 front=1 te_ok=1 te_samples=190374 line=27 phase_us=187",
+    "preflight_vbat_mv": 7675,
+    "preflight_soc_percent": 42,
+    "preflight_temp_cc": 3380,
+    "boot_capture": "local-device/ios16-firstboot-20261124T095126Z/xnu-usb-console.bin",
+    "boot_capture_sha256": "9c6ee6343b1d5f0ef44d7de6cb3ee4e38d053f575915e6cbcc298c98a42b223c",
+    "installer_committed": "PCLM10 INSTALL: COMMITTED 28 files; calibration/GPT untouched",
+    "gpu_ready": true,
+    "rpmh_poison_count": 0,
+    "device_lost_count": 0,
+    "firstboot_batt495": [
+      "PCLM10 BATT495: grace=2 nack_retry=1",
+      "PCLM10 BATT495: se15-nack-retry detail=0x3022c31",
+      "PCLM10 BATT495: se15-nack-retry detail=0x2022c31"
+    ],
+    "firstboot_batt344_count": 1,
+    "firstboot_gpu498": [
+      "SWEET GPU: PCLM10 GPU498: cold_wake lvl=1->4 khz=499200 kind=2 therm=0 n=1"
+    ],
+    "firstboot_te501": [
+      "PCLM10 TE501: smmu scr0=0x2f0406 idr0=0x4c017e5e idr1=0x60000038 smr=94 cb=56 verdict=1 sec_iso=1 slots=5/5/5/5 states=3/3/3/3",
+      "PCLM10 TE501: smmu_cb ttbr0=0x0/0x0/0x0/0x0 dispcc gdsc=0xf822f000 ahb=0x0",
+      "PCLM10 TE501: mdp vig0=540x2400@0x9d000000+0x10e0 vig1=540x2400@0x9d000000 delta=0 ctl0=0x0/0x0 intr=0x0/0x100 intr2=0x0/0x0",
+      "PCLM10 TE501: intf1 tear_ctrl=0x0 tear_en=0x1 vsync=0x180085 h=0xffff wr=0x960 int_cnt=0x962 start=0x961 rdirq=0x960 line=0x3 auto=0x80000001 auto_st=0x0 tintr=0x0/0x0",
+      "PCLM10 TE501: preflight geom=1 tear=1 auto=1 optA_20m=1 optB_kmem=1 reason=none"
+    ],
+    "firstboot_hz501_note": "Initial HZ501: te_probe / locked and DBUF501: arm lines emitted during early boot before observe-wifi attached at te_samples=2786; runtime DBUF501: stat confirms hz=90 te_us=11168 te_hz=90.",
+    "firstboot_dbuf501_summary": {
+      "stat_count": 40,
+      "first_stat": "PCLM10 DBUF501: stat active=1 flips=0 retires=0 busy_drop=0 coalesced=0 resets=0 front=0 te_ok=1 te_samples=2786 line=143 phase_us=662 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+      "last_stat": "PCLM10 DBUF501: stat active=1 flips=38 retires=38 busy_drop=2 coalesced=0 resets=0 front=0 te_ok=1 te_samples=6296 line=2400 phase_us=11111 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+      "last_parsed": {
+        "active": 1,
+        "flips": 38,
+        "retires": 38,
+        "busy_drop": 2,
+        "coalesced": 0,
+        "resets": 0,
+        "front": 0,
+        "te_ok": 1,
+        "te_samples": 6296,
+        "line": 2400,
+        "phase_us": 11111,
+        "hz": 90,
+        "te_us": 11168,
+        "te_hz": 90,
+        "d_frm": 0,
+        "d_inthi": 0
+      },
+      "defer_single_count": 0,
+      "fallback_single_count": 0,
+      "auto_fallback_60_count": 0
+    },
+    "firstboot_display_summary": {
+      "window_count": 5,
+      "max_swaps": 17,
+      "max_presents": 15,
+      "copy_avg_us_range": [
+        847,
+        2215
+      ],
+      "lines": [
+        "PCLM10 DISPLAY: window=1001 ms swaps=3 presents=2 copy-avg=2215 us",
+        "PCLM10 DISPLAY: window=1001 ms swaps=2 presents=3 copy-avg=1515 us",
+        "PCLM10 DISPLAY: window=1000 ms swaps=17 presents=15 copy-avg=847 us",
+        "PCLM10 DISPLAY: window=1001 ms swaps=5 presents=5 copy-avg=860 us",
+        "PCLM10 DISPLAY: window=1000 ms swaps=13 presents=13 copy-avg=855 us"
+      ]
+    },
+    "firstboot_stale_te498_te499_te500_dbuf500_count": 0,
+    "firstboot_sweet_fb_selectors": [
+      "SWEET FB: backboardd sel 57 in 0/0 out 1/0 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 15 in 2/0 out 1/0 -> 0x0 async=0 in0=0x0 in1=0x10 st0=0x0",
+      "SWEET FB: backboardd sel 22 in 1/0 out 0/0 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 8 in 0/0 out 2/0 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 28 in 0/0 out 1/0 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 29 in 0/0 out 0/8 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 33 in 1/0 out 0/0 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 79 in 2/0 out 0/1580 -> 0x0 async=0 in0=0x4d in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 74 in 1/0 out 1/64 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 12 in 1/0 out 0/0 -> 0x0 async=0 in0=0x1 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 6 in 3/0 out 0/0 -> 0x0 async=0 in0=0x0 in1=0x80000003 st0=0x0",
+      "SWEET FB: GPU present not used: no enabled surface layer",
+      "SWEET FB: backboardd sel 27 in 0/0 out 0/3084 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 17 in 0/3084 out 0/0 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 84 in 0/4 out 0/0 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 50 in 2/0 out 0/0 -> 0x0 async=0 in0=0x10000 in1=0x0 st0=0x0",
+      "SWEET FB: thermalmonitord sel 78 in 2/1788 out 0/0 -> 0x0 async=0 in0=0x2 in1=0x0 st0=0x400000001",
+      "SWEET FB: backboardd sel 68 in 1/8 out 0/0 -> 0x0 async=0 in0=0x7 in1=0x0 st0=0x200000",
+      "SWEET FB: backboardd sel 4 in 0/0 out 1/0 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x0",
+      "SWEET FB: backboardd sel 5 in 0/1132 out 0/0 -> 0x0 async=0 in0=0x0 in1=0x0 st0=0x3a7ef9bc",
+      "SWEET FB: backboardd sel 3 in 2/0 out 1/0 -> 0x0 async=0 in0=0x465 in1=0x984 st0=0x0",
+      "SWEET FB: backboardd sel 55 in 1/72 out 0/0 -> 0x0 async=0 in0=0x9 in1=0x0 st0=0x100000000",
+      "SWEET FB: usb screenshot stride=4352 updated=1",
+      "SWEET FB: frames now scaled to fit by the GPU (panel stride 4352)"
+    ],
+    "firstboot_sandbox499": [
+      "PCLM10 SANDBOX499: op15 batches=1 entries=3 mapped=1 maps=1 tag=4 sample=com.apple.containermanagerd.2",
+      "PCLM10 SANDBOX499: op15 batches=3 entries=3 mapped=1 maps=2 tag=4 sample=com.apple.TVRemoteUIService",
+      "PCLM10 SANDBOX499: op15 batches=5 entries=3 mapped=1 maps=3 tag=4 sample=com.apple.AppStore",
+      "PCLM10 SANDBOX499: op15 batches=7 entries=3 mapped=1 maps=4 tag=4 sample=com.apple.ShortcutsUI",
+      "PCLM10 SANDBOX499: op15 batches=9 entries=3 mapped=1 maps=5 tag=4 sample=com.apple.shortcuts.runtime",
+      "PCLM10 SANDBOX499: op15 batches=11 entries=3 mapped=1 maps=6 tag=4 sample=com.apple.Batteries",
+      "PCLM10 SANDBOX499: op4_miss pid=29 proc=assistantd csid=com.apple.assistantd id=<none> maps=197",
+      "PCLM10 SANDBOX499: op4_miss pid=164 proc=FamilyControlsAg csid=com.apple.FamilyControlsAgent id=<none> maps=242",
+      "PCLM10 SANDBOX499: spawn_profile pid=204 prof=plugin csid=com.apple.Fitness.FitnessWidget -> pending maps=242",
+      "PCLM10 SANDBOX499: spawn_profile pid=206 prof=plugin csid=com.apple.PeopleViewService.LockScreenPeopleWidget-iOS -> pending maps=242",
+      "PCLM10 SANDBOX499: spawn_profile pid=207 prof=plugin csid=com.apple.weather.widget -> pending maps=242",
+      "PCLM10 SANDBOX499: spawn_profile pid=208 prof=plugin csid=com.apple.mobilenotes.WidgetExtension -> pending maps=242",
+      "PCLM10 SANDBOX499: spawn_profile pid=209 prof=plugin csid=com.apple.Maps.GeneralMapsWidget -> pending maps=242",
+      "PCLM10 SANDBOX499: op4_miss pid=206 proc=LockScreenPeople csid=com.apple.PeopleViewService.LockScreenPeopleWidget-iOS id=com.apple.PeopleViewService.LockScreenPeopleWidget-iOS maps=242",
+      "PCLM10 SANDBOX499: op4_miss pid=204 proc=FitnessWidget csid=com.apple.Fitness.FitnessWidget id=com.apple.Fitness.FitnessWidget maps=242",
+      "PCLM10 SANDBOX499: op4_miss pid=209 proc=GeneralMapsWidge csid=com.apple.Maps.GeneralMapsWidget id=com.apple.Maps.GeneralMapsWidget maps=242",
+      "PCLM10 SANDBOX499: op4_miss pid=29 proc=assistantd csid=com.apple.assistantd id=<none> maps=242",
+      "PCLM10 SANDBOX499: op4_miss pid=208 proc=com.apple.mobile csid=com.apple.mobilenotes.WidgetExtension id=com.apple.mobilenotes.WidgetExtension maps=242",
+      "PCLM10 SANDBOX499: op4_miss pid=207 proc=WeatherWidget csid=com.apple.weather.widget id=com.apple.weather.widget maps=242",
+      "PCLM10 SANDBOX499: spawn_profile pid=218 prof=plugin csid=com.apple.stocks.widget -> pending maps=242",
+      "PCLM10 SANDBOX499: spawn_profile pid=219 prof=plugin csid=com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension -> pending maps=242",
+      "PCLM10 SANDBOX499: spawn_profile pid=220 prof=plugin csid=com.apple.mobilecal.CalendarWidgetExtension -> pending maps=242"
+    ],
+    "firstboot_dvfs495": "SWEET DVFS495: floor_pwr=300 gpu_min_pct=35 gpu_bst_pct=45 sdp_cap=1400 sdp_tb=0 bat_1t=1804 ddr_low_ms=300",
+    "firstboot_mtlbuffer_adopted": [
+      "MTL2[58 backboardd]: native-metal: MTLBuffer adopted",
+      "MTL2[26 SpringBoard]: native-metal: MTLBuffer adopted"
+    ],
+    "firstboot_crashes_sig6_pluginkit": 0,
+    "firstboot_crashes_sig9_timeout": [
+      "FitnessWidget[204] reason ns 7 code 0x3: extension check-in timeout",
+      "LockScreenPeople[206] reason ns 7 code 0x3: extension check-in timeout",
+      "WeatherWidget[207] reason ns 7 code 0x3: extension check-in timeout",
+      "com.apple.mobile[208] reason ns 7 code 0x3: extension check-in timeout",
+      "GeneralMapsWidge[209] reason ns 7 code 0x3: extension check-in timeout",
+      "StocksWidget[218] reason ns 7 code 0x3: extension check-in timeout",
+      "NewsToday2[221] reason ns 7 code 0x3: extension check-in timeout",
+      "TipsWidget[222] reason ns 7 code 0x3: extension check-in timeout",
+      "PhotosReliveWidg[230] reason ns 7 code 0x3: extension check-in timeout",
+      "WeatherWidget[231] reason ns 7 code 0x3: extension check-in timeout",
+      "com.apple.mobile[240] reason ns 7 code 0x3: extension check-in timeout"
+    ],
+    "firstboot_power_available": true,
+    "firstboot_power_note": null,
+    "wifi_steady_65s": {
+      "capture": "local-device/ios16-firstboot-20261124T095318Z/xnu-usb-console.bin",
+      "capture_sha256": "9069c3a680826ad47dc4c3a4f9abfaa889e49b14302bdd358a930d0e9f388ad0",
+      "observation_elapsed_seconds": 65.1,
+      "wifi_link_up": "|wland| [ 30505] bridge: link up 'Xiaomi_B4F4'",
+      "dhcp_add_address_lines": [
+        "SWEET NET: configd en0 add address 192.168.31.109",
+        "SWEET NET: configd en0 add address 192.168.31.109"
+      ],
+      "join278_timeout_count": 0,
+      "rpmh_poison_count": 0,
+      "device_lost_count": 0,
+      "panic_count": 0,
+      "batt344_count": 0,
+      "apple80211_sets383_lines": 1,
+      "connectx_necp_lines": 4,
+      "status_ok_count": 3,
+      "sandbox499_lines": [
+        "PCLM10 SANDBOX499: op4_csid_hit pid=323 proc=MobileCal csid=com.apple.mobilecal -> /private/var/mobile/Containers/Data/Application/9F75A152-0CE0-432C-A844-CD17510BFFD2",
+        "PCLM10 SANDBOX499: op4_csid_hit pid=339 proc=MobileSafari csid=com.apple.mobilesafari -> /private/var/mobile/Containers/Data/Application/DA24F9E3-ED94-4156-9FD6-5B6317DEA63F",
+        "PCLM10 SANDBOX499: op4_csid_hit pid=338 proc=MobileTimer csid=com.apple.mobiletimer -> /private/var/mobile/Containers/Data/Application/F4D24B01-064F-4160-A4D9-F71D9166C3C0",
+        "PCLM10 SANDBOX499: op4_csid_hit pid=340 proc=Weather csid=com.apple.weather -> /private/var/mobile/Containers/Data/Application/67404282-EE59-40BC-9369-F23B127FD63E"
+      ],
+      "dbuf501_summary": {
+        "stat_count": 89,
+        "first_stat": "PCLM10 DBUF501: stat active=1 flips=38 retires=38 busy_drop=2 coalesced=0 resets=0 front=0 te_ok=1 te_samples=8816 line=64 phase_us=296 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+        "last_stat": "PCLM10 DBUF501: stat active=1 flips=83 retires=83 busy_drop=4 coalesced=0 resets=0 front=1 te_ok=1 te_samples=16736 line=169 phase_us=782 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+        "last_parsed": {
+          "active": 1,
+          "flips": 83,
+          "retires": 83,
+          "busy_drop": 4,
+          "coalesced": 0,
+          "resets": 0,
+          "front": 1,
+          "te_ok": 1,
+          "te_samples": 16736,
+          "line": 169,
+          "phase_us": 782,
+          "hz": 90,
+          "te_us": 11168,
+          "te_hz": 90,
+          "d_frm": 0,
+          "d_inthi": 0
+        },
+        "defer_single_count": 0,
+        "fallback_single_count": 0,
+        "auto_fallback_60_count": 0
+      },
+      "display_summary": {
+        "window_count": 5,
+        "max_swaps": 23,
+        "max_presents": 22,
+        "copy_avg_us_range": [
+          590,
+          762
+        ],
+        "lines": [
+          "PCLM10 DISPLAY: window=1001 ms swaps=1 presents=1 copy-avg=625 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=19 presents=18 copy-avg=590 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=23 presents=22 copy-avg=668 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=3 presents=3 copy-avg=633 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=1 presents=1 copy-avg=762 us"
+        ]
+      },
+      "appex_pluginkit_sig6_total": 0,
+      "crashes_total": 0,
+      "autojoin_status56_internet_sync_verified": {
+        "initial_boot_outcome_5_present": true,
+        "request_144_outcome_0_valid_15": true,
+        "request_191_outcome_0_error_code_0": true,
+        "ended_unix_s": 1795514053.955
+      },
+      "autojoin_status56_lines": [
+        "|autojoin-status56| {\"request\":144,\"schema\":1001,\"seq\":0,\"elapsed_ms\":593.835,\"outcome\":5,\"stage\":8,\"valid\":0,\"service_type\":3,\"trigger\":0,\"state\":0,\"started_unix_s\":0.000,\"ended_unix_s\":0.000,\"duration_s\":0.000,\"attempt_count\":0,\"error_class\":1,\"error_domain\":2,\"error_code\":",
+        "|autojoin-status56| {\"seq\":0,\"elapsed_ms\":936.867,\"outcome\":5,\"stage\":8,\"valid\":0,\"service_type\":3,\"request\":191,\"schema\":1002,\"cached\":1,\"same_run_verified\":0,\"metric_error_class\":0,\"metric_error_domain\":0,\"metric_error_code\":0,\"error_class\":1,\"error_domain\":2,\"error_code\":2",
+        "|autojoin-status56| {\"request\":144,\"schema\":1001,\"seq\":0,\"elapsed_ms\":215.570,\"outcome\":0,\"stage\":8,\"valid\":15,\"service_type\":3,\"trigger\":40,\"state\":0,\"started_unix_s\":151.016,\"ended_unix_s\":1795514053.955,\"duration_s\":1795513902.939,\"attempt_count\":0,\"error_class\":0,\"error_d",
+        "|autojoin-status56| {\"seq\":0,\"elapsed_ms\":348.844,\"outcome\":0,\"stage\":8,\"valid\":1,\"service_type\":3,\"request\":191,\"schema\":1002,\"cached\":1,\"same_run_verified\":0,\"metric_error_class\":1,\"metric_error_domain\":2,\"metric_error_code\":1,\"error_class\":0,\"error_domain\":0,\"error_code\":0"
+      ],
+      "meter376_lines": [
+        "PCLM10 METER376 polls=12 elapsed_ms=58191 power=external ext/off/unk=12/0/0 valid=11 pos/zero/neg=0/0/11 raw_ma_sum/min/max/avg=-581/-94/-23/-52 soc=42@12 temp_cc=3330@12",
+        "PCLM10 METER376 polls=12 elapsed_ms=55955 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=1/0/11 raw_ma_sum/min/max/avg=-864/-167/27/-72 soc=42@12 temp_cc=3320@12"
+      ],
+      "cap395_lines": [
+        "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=42 status=4/4 word=626/1518 raw_mAh=1252/3036 std_mAh=1252/3036 est=0/0",
+        "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=42 status=4/4 word=625/1518 raw_mAh=1250/3036 std_mAh=1250/3036 est=0/0"
+      ]
+    },
+    "maps_3d_pure_touch": {
+      "note": "Unlocked 6-step pure-touch Maps 3D stress sequence (home -> home -> tap Maps 916,1410 -> swipe 540,1300->220,1300 -> swipe 240,1300->680,1300 -> home) with zero screenshots/snapshots at 90Hz.",
+      "captures": [
+        "local-device/phone-ui-20261124T095625Z/console.bin",
+        "local-device/phone-ui-20261124T095637Z/console.bin",
+        "local-device/phone-ui-20261124T095649Z/console.bin",
+        "local-device/phone-ui-20261124T095702Z/console.bin",
+        "local-device/phone-ui-20261124T095713Z/console.bin",
+        "local-device/phone-ui-20261124T095723Z/console.bin"
+      ],
+      "capture_sha256s": {
+        "phone-ui-20261124T095625Z": "a319b11cb02927962877527b218d099beb10734664c4d1fe4bba6bdceb18fe02",
+        "phone-ui-20261124T095637Z": "6c350b0bbabb93e2e98128c1dc6e7235137fda4f1899f0409558321c5d2b8e75",
+        "phone-ui-20261124T095649Z": "f95ff0082ed598032b5258292ada1b9ca608911b7fa371647caa8f15655f32ba",
+        "phone-ui-20261124T095702Z": "168287e1aa92f2ef622f2152aa0d4aeae5ebabdecc2bd3bc60d4ab072d2d619d",
+        "phone-ui-20261124T095713Z": "9d33d19055b785450bceb85cfc9078d1fdea54687240fdae8ad63d9f2fdd13a5",
+        "phone-ui-20261124T095723Z": "b360a884776b324bd983ba6cbeb754651c18e303742350da67699b003b59708e"
+      },
+      "screenshot_or_snapshot_used": false,
+      "mtlbuffer_adopted_processes": [
+        "MTL2[356 Maps]: native-metal: MTLBuffer adopted"
+      ],
+      "buffer_is_not_a_mtlbuffer_count": 0,
+      "crashes_total": 0,
+      "pluginkit_sig6_count": 0,
+      "device_lost_count": 0,
+      "rpmh_poison_count": 0,
+      "panic_count": 0,
+      "batt344_count": 0,
+      "fb493_lines": [
+        "PCLM10 FB493: multi-layer GPU present layers=2 mask=0x7 active=0x3 swap=521"
+      ],
+      "sandbox499_lines": [
+        "PCLM10 SANDBOX499: op4_csid_hit pid=356 proc=Maps csid=com.apple.Maps -> /private/var/mobile/Containers/Data/Application/4EA3158A-E2A9-4FE1-902B-04BBBE56A2FC"
+      ],
+      "display_max_swaps": 42,
+      "display_max_presents": 42,
+      "dbuf501_stat_count": 116,
+      "dbuf501_first_stat": "PCLM10 DBUF501: stat active=1 flips=84 retires=84 busy_drop=4 coalesced=0 resets=0 front=0 te_ok=1 te_samples=21596 line=161 phase_us=745 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+      "dbuf501_last_stat": "PCLM10 DBUF501: stat active=1 flips=719 retires=718 busy_drop=52 coalesced=0 resets=0 front=1 te_ok=1 te_samples=32126 line=105 phase_us=486 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+      "dbuf501_defer_single_count": 0,
+      "dbuf501_fallback_single_count": 0,
+      "auto_fallback_60_count": 0,
+      "gpu258_kind4_slow_count": 0,
+      "per_step_stats": {
+        "phone-ui-20261124T095625Z": {
+          "gmem_samples": 0,
+          "gmem_ms_avg": null,
+          "gmem_ms_range": null,
+          "tile_load_samples": 0,
+          "tile_load_ms_avg": null,
+          "copy_max_us_range": [
+            533,
+            1246
+          ],
+          "display_max_swaps": 42,
+          "display_max_presents": 42,
+          "display_copy_avg_us_range": [
+            533,
+            843
+          ],
+          "dbuf501_first": "PCLM10 DBUF501: stat active=1 flips=84 retires=84 busy_drop=4 coalesced=0 resets=0 front=0 te_ok=1 te_samples=21596 line=161 phase_us=745 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf501_last": "PCLM10 DBUF501: stat active=1 flips=222 retires=222 busy_drop=9 coalesced=0 resets=0 front=0 te_ok=1 te_samples=26906 line=32 phase_us=148 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0"
+        },
+        "phone-ui-20261124T095637Z": {
+          "gmem_samples": 0,
+          "gmem_ms_avg": null,
+          "gmem_ms_range": null,
+          "tile_load_samples": 0,
+          "tile_load_ms_avg": null,
+          "copy_max_us_range": [
+            557,
+            6316
+          ],
+          "display_max_swaps": 32,
+          "display_max_presents": 32,
+          "display_copy_avg_us_range": [
+            541,
+            809
+          ],
+          "dbuf501_first": "PCLM10 DBUF501: stat active=1 flips=242 retires=242 busy_drop=9 coalesced=0 resets=0 front=0 te_ok=1 te_samples=27086 line=100 phase_us=462 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf501_last": "PCLM10 DBUF501: stat active=1 flips=381 retires=381 busy_drop=13 coalesced=0 resets=0 front=1 te_ok=1 te_samples=27986 line=173 phase_us=800 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0"
+        },
+        "phone-ui-20261124T095649Z": {
+          "gmem_samples": 11,
+          "gmem_ms_avg": 12.406,
+          "gmem_ms_range": [
+            7.161,
+            16.811
+          ],
+          "tile_load_samples": 22,
+          "tile_load_ms_avg": 0.065,
+          "copy_max_us_range": [
+            640,
+            2316
+          ],
+          "display_max_swaps": 41,
+          "display_max_presents": 40,
+          "display_copy_avg_us_range": [
+            554,
+            813
+          ],
+          "dbuf501_first": "PCLM10 DBUF501: stat active=1 flips=391 retires=391 busy_drop=13 coalesced=0 resets=0 front=1 te_ok=1 te_samples=28076 line=35 phase_us=162 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf501_last": "PCLM10 DBUF501: stat active=1 flips=509 retires=509 busy_drop=34 coalesced=0 resets=0 front=1 te_ok=1 te_samples=29246 line=244 phase_us=1129 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0"
+        },
+        "phone-ui-20261124T095702Z": {
+          "gmem_samples": 4,
+          "gmem_ms_avg": 17.321,
+          "gmem_ms_range": [
+            15.691,
+            21.617
+          ],
+          "tile_load_samples": 8,
+          "tile_load_ms_avg": 0.125,
+          "copy_max_us_range": [
+            1239,
+            2531
+          ],
+          "display_max_swaps": 23,
+          "display_max_presents": 23,
+          "display_copy_avg_us_range": [
+            985,
+            1616
+          ],
+          "dbuf501_first": "PCLM10 DBUF501: stat active=1 flips=509 retires=509 busy_drop=34 coalesced=0 resets=0 front=1 te_ok=1 te_samples=29336 line=165 phase_us=763 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf501_last": "PCLM10 DBUF501: stat active=1 flips=540 retires=540 busy_drop=35 coalesced=0 resets=0 front=0 te_ok=1 te_samples=30146 line=2400 phase_us=11111 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0"
+        },
+        "phone-ui-20261124T095713Z": {
+          "gmem_samples": 3,
+          "gmem_ms_avg": 17.927,
+          "gmem_ms_range": [
+            16.031,
+            20.393
+          ],
+          "tile_load_samples": 6,
+          "tile_load_ms_avg": 0.122,
+          "copy_max_us_range": [
+            1680,
+            1795
+          ],
+          "display_max_swaps": 16,
+          "display_max_presents": 15,
+          "display_copy_avg_us_range": [
+            1390,
+            1420
+          ],
+          "dbuf501_first": "PCLM10 DBUF501: stat active=1 flips=540 retires=540 busy_drop=35 coalesced=0 resets=0 front=0 te_ok=1 te_samples=30326 line=2400 phase_us=11111 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf501_last": "PCLM10 DBUF501: stat active=1 flips=568 retires=568 busy_drop=35 coalesced=0 resets=0 front=0 te_ok=1 te_samples=31136 line=216 phase_us=999 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0"
+        },
+        "phone-ui-20261124T095723Z": {
+          "gmem_samples": 0,
+          "gmem_ms_avg": null,
+          "gmem_ms_range": null,
+          "tile_load_samples": 0,
+          "tile_load_ms_avg": null,
+          "copy_max_us_range": [
+            656,
+            1540
+          ],
+          "display_max_swaps": 42,
+          "display_max_presents": 42,
+          "display_copy_avg_us_range": [
+            553,
+            1518
+          ],
+          "dbuf501_first": "PCLM10 DBUF501: stat active=1 flips=568 retires=568 busy_drop=35 coalesced=0 resets=0 front=0 te_ok=1 te_samples=31226 line=255 phase_us=1180 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf501_last": "PCLM10 DBUF501: stat active=1 flips=719 retires=718 busy_drop=52 coalesced=0 resets=0 front=1 te_ok=1 te_samples=32126 line=105 phase_us=486 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0"
+        }
+      }
+    },
+    "idle45_and_park": {
+      "note": "45s idle observation (no power-button command exists in renoace_phone_ui.py) followed by home park on live iOS desktop.",
+      "idle45_capture": "local-device/ios16-firstboot-20261124T095749Z/xnu-usb-console.bin",
+      "idle45_capture_sha256": "20b93d9d4d4133e97746b950654df9d0346042fd8499df61d5779e4d868d0656",
+      "idle45_elapsed_seconds": 45.0,
+      "auto_standby_triggered": false,
+      "auto_standby_note": "auto_standby_not_triggered_within_45s",
+      "wake_reapply_lines": [],
+      "idle45_dbuf501_summary": {
+        "stat_count": 69,
+        "first_stat": "PCLM10 DBUF501: stat active=1 flips=839 retires=839 busy_drop=52 coalesced=0 resets=0 front=1 te_ok=1 te_samples=33206 line=184 phase_us=851 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+        "last_stat": "PCLM10 DBUF501: stat active=1 flips=1520 retires=1520 busy_drop=52 coalesced=0 resets=0 front=0 te_ok=1 te_samples=39326 line=65 phase_us=300 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+        "last_parsed": {
+          "active": 1,
+          "flips": 1520,
+          "retires": 1520,
+          "busy_drop": 52,
+          "coalesced": 0,
+          "resets": 0,
+          "front": 0,
+          "te_ok": 1,
+          "te_samples": 39326,
+          "line": 65,
+          "phase_us": 300,
+          "hz": 90,
+          "te_us": 11168,
+          "te_hz": 90,
+          "d_frm": 0,
+          "d_inthi": 0
+        },
+        "defer_single_count": 0,
+        "fallback_single_count": 0,
+        "auto_fallback_60_count": 0
+      },
+      "idle45_display_summary": {
+        "window_count": 69,
+        "max_swaps": 11,
+        "max_presents": 11,
+        "copy_avg_us_range": [
+          535,
+          901
+        ],
+        "lines": [
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=742 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=684 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=639 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=557 us",
+          "PCLM10 DISPLAY: window=1002 ms swaps=10 presents=10 copy-avg=565 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=564 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=552 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=563 us",
+          "PCLM10 DISPLAY: window=1002 ms swaps=10 presents=10 copy-avg=765 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=664 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=11 presents=11 copy-avg=580 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=546 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=583 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=575 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=901 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=542 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=535 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=641 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=594 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=596 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=589 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=536 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=567 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=550 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=544 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=588 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=555 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=599 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=587 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=562 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=600 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=543 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=549 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=540 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=558 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=541 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=567 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=570 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=589 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=585 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=617 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=558 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=542 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=539 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=550 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=568 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=559 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=561 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=590 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=635 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=612 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=568 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=554 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=556 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=551 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=554 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=543 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=558 us",
+          "PCLM10 DISPLAY: window=1002 ms swaps=11 presents=10 copy-avg=599 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=617 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=603 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=582 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=570 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=550 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=540 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=548 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=560 us",
+          "PCLM10 DISPLAY: window=1001 ms swaps=10 presents=10 copy-avg=547 us",
+          "PCLM10 DISPLAY: window=1000 ms swaps=10 presents=10 copy-avg=572 us"
+        ]
+      },
+      "park_home_metrics": {
+        "captures": [
+          "local-device/phone-ui-20261124T095854Z/console.bin"
+        ],
+        "capture_sha256s": {
+          "phone-ui-20261124T095854Z": "568fa23cbe9238c5ccfac9ade91312af85593967444777f46ae3ea9cbf907c11"
+        },
+        "screenshot_or_snapshot_used": false,
+        "mtlbuffer_adopted_processes": [],
+        "buffer_is_not_a_mtlbuffer_count": 0,
+        "crashes_total": 0,
+        "pluginkit_sig6_count": 0,
+        "device_lost_count": 0,
+        "rpmh_poison_count": 0,
+        "panic_count": 0,
+        "batt344_count": 0,
+        "fb493_lines": [],
+        "sandbox499_lines": [],
+        "display_max_swaps": 31,
+        "display_max_presents": 31,
+        "dbuf501_stat_count": 11,
+        "dbuf501_first_stat": "PCLM10 DBUF501: stat active=1 flips=1530 retires=1530 busy_drop=52 coalesced=0 resets=0 front=0 te_ok=1 te_samples=39416 line=228 phase_us=1055 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+        "dbuf501_last_stat": "PCLM10 DBUF501: stat active=1 flips=1670 retires=1669 busy_drop=58 coalesced=0 resets=0 front=0 te_ok=1 te_samples=40316 line=159 phase_us=736 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+        "dbuf501_defer_single_count": 0,
+        "dbuf501_fallback_single_count": 0,
+        "auto_fallback_60_count": 0,
+        "gpu258_kind4_slow_count": 0,
+        "per_step_stats": {
+          "phone-ui-20261124T095854Z": {
+            "gmem_samples": 0,
+            "gmem_ms_avg": null,
+            "gmem_ms_range": null,
+            "tile_load_samples": 0,
+            "tile_load_ms_avg": null,
+            "copy_max_us_range": [
+              546,
+              1266
+            ],
+            "display_max_swaps": 31,
+            "display_max_presents": 31,
+            "display_copy_avg_us_range": [
+              539,
+              684
+            ],
+            "dbuf501_first": "PCLM10 DBUF501: stat active=1 flips=1530 retires=1530 busy_drop=52 coalesced=0 resets=0 front=0 te_ok=1 te_samples=39416 line=228 phase_us=1055 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0",
+            "dbuf501_last": "PCLM10 DBUF501: stat active=1 flips=1670 retires=1669 busy_drop=58 coalesced=0 resets=0 front=0 te_ok=1 te_samples=40316 line=159 phase_us=736 hz=90 te_us=11168 te_hz=90 d_frm=0 d_inthi=0"
+          }
+        }
+      },
+      "crashes_total": 0,
+      "pluginkit_sig6_count": 0,
+      "panic_count": 0,
+      "device_lost_count": 0
+    },
+    "pluginkit_sig6_total_stage501": 0,
+    "power_at_park": {
+      "vbat_mv": 7662,
+      "vsys_mv": 7712,
+      "soc_percent": 41,
+      "temp_cc": 3300,
+      "cap395_word": "620/1518",
+      "cap395_mah": "1240/3036",
+      "meter376_latest_raw_ma_avg": -70,
+      "mp2650_latest_line": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=7662 vsys=7712 vbus=4525 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+      "meter376_latest_line": "PCLM10 METER376 polls=12 elapsed_ms=55920 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=0/0/12 raw_ma_sum/min/max/avg=-851/-79/-67/-70 soc=41@12 temp_cc=3300@12",
+      "cap395_latest_line": "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=41 status=4/4 word=620/1518 raw_mAh=1240/3036 std_mAh=1240/3036 est=0/0"
+    }
+  }
+}

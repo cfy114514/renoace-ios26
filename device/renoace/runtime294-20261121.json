@@ -1,0 +1,122 @@
+{
+  "attempt": 294,
+  "previous_runtime": "device/renoace/runtime293-20261120.json",
+  "runtime_record": "device/renoace/runtime294-20261121.json",
+  "flashed": true,
+  "boot_image": "out/community-pclm10/gpu-merged294/candidate-294-from-293/boot-sweet.img",
+  "boot_sha256": "890becc3c8cef86f268e29ce5ddc34247d14272ac8df28a4d131f38c38fd906e",
+  "source_boot_sha256": "3d67639d8ee8fe308596fdd4780b6dd3d27a487aa083b74b78ef2e8465189dec",
+  "kernel_sha256": "59cd0c6a52f3c2ff7c6ac196e9514a6139ddefed033ded08e1075624439477e9",
+  "rollback_image": "out/community-pclm10/gpu-merged294/rollback-293/boot-sweet.img",
+  "rollback_sha256": "3d67639d8ee8fe308596fdd4780b6dd3d27a487aa083b74b78ef2e8465189dec",
+  "flash_record": "local-device/ios16-native-294-20261120T160637Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "observer": "local-device/ios16-firstboot-20261120T160640Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "gpu_performance_improvement_verified": false,
+  "physical_fps_measured": false,
+  "gpu_safari_input_trial": {
+    "actions": {
+      "home": {
+        "capture": "local-device/phone-ui-20261120T160809Z",
+        "host_offset": 30532,
+        "acked": 4,
+        "action_error": null,
+        "resets_before_input": 0,
+        "resets_after_input": 0,
+        "backboard_lost_rows_after_input": 0,
+        "display_windows": [
+          [
+            1000,
+            30
+          ],
+          [
+            999,
+            55
+          ],
+          [
+            1000,
+            18
+          ]
+        ],
+        "fault_rows": []
+      },
+      "tap": {
+        "capture": "local-device/phone-ui-20261120T160815Z",
+        "host_offset": 492,
+        "acked": 2,
+        "action_error": "SHOTNEXT timed out; no automatic retry",
+        "resets_before_input": 0,
+        "resets_after_input": 1,
+        "backboard_lost_rows_after_input": 2003,
+        "display_windows": [
+          [
+            999,
+            1
+          ],
+          [
+            1000,
+            23
+          ],
+          [
+            1000,
+            41
+          ],
+          [
+            1000,
+            34
+          ],
+          [
+            1000,
+            8
+          ],
+          [
+            1000,
+            6
+          ],
+          [
+            1000,
+            14
+          ],
+          [
+            1000,
+            39
+          ],
+          [
+            1000,
+            11
+          ]
+        ],
+        "fault_rows": [
+          "SWEET GPU: v2 fence wait: GPU hang or fault (fence 636, done 631, smmu fsr 0 far 278ace0b319e fsynr0 70449): reset",
+          "SWEET GPU: PCLM10 GPU263: epoch=0 oldest=632 tracked=1 kind=3 ibs=2 dwords=48654",
+          "SWEET GPU: PCLM10 GPU264: epoch=0 oldest=632 stable=1 matches=1 ib=1 words=48501 left=47253 cp-fault=0 cp-int=0 cp-protect=0 cp-status=8185c30e",
+          "SWEET GPU: PCLM10 GPU268: epoch=0 oldest=632 attempts=18 samples=18 moves=0 stop=0 first-ib=1 first-left=47253 first-ms=104 high-ib=1 low-left=47253 last-ms=965 move-ms=0"
+        ]
+      },
+      "swipe": {
+        "capture": "local-device/phone-ui-20261120T160924Z",
+        "host_offset": 4515,
+        "acked": 18,
+        "action_error": null,
+        "resets_before_input": 0,
+        "resets_after_input": 0,
+        "backboard_lost_rows_after_input": 57,
+        "display_windows": [
+          [
+            1000,
+            1
+          ]
+        ],
+        "fault_rows": []
+      }
+    },
+    "visually_verified": false,
+    "frames_expressed_as": "display presents per logged window; not panel frames",
+    "timing_scope": "input boundaries use host console receipt offsets, not GPU execution times"
+  }
+}

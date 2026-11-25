@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-15",
+  "status": "OFFLINE_POLICY_AND_BOOTSTRAP_CANDIDATES_NOT_A_WORKING_BLUETOOTH_DRIVER",
+  "phone_operations": false,
+  "phone_hold_instruction": "继续清，手机上先不动",
+  "installed_state_record_remains_attempt": 74,
+  "kernel67_baseline_sha256": "d98a46e793888cb2ec29560540919f900df268180a585eb2beda3b6b6a9349fc",
+  "policy_sources": {
+    "sweet_pmem.c": {
+      "path": "out/community-pclm10/bt-owner91/source/sweet_pmem.c",
+      "sha256": "8d8e772bf308ff6b584aea6b50764b78911bd94791a4a4aaf59202926c22638f"
+    },
+    "sweet_rpmh.c": {
+      "path": "out/community-pclm10/bt-owner91/source/sweet_rpmh.c",
+      "sha256": "e4cbbc8b3cb3ec42c2f4ac70c2176d596e82283ae6ad32057f64a23bddeb7b06"
+    },
+    "sweet_touch.c": {
+      "path": "out/community-pclm10/bt-owner91/source/sweet_touch.c",
+      "sha256": "98188253fcc76ed4b1a8b84ffe4c67e446c8c80f8432ed60f0b04bc7a61985cc"
+    }
+  },
+  "policy_patch": "out/community-pclm10/bt-owner91/wcn-ownership91.patch",
+  "native_tests": {
+    "record": "out/community-pclm10/bt-owner91/policy-tests.json",
+    "legacy_baseline_combinations": 16,
+    "clock_updates_under_mutex": 30000,
+    "sanitizers": [
+      "ASan",
+      "UBSan"
+    ],
+    "complete_pmem_io_loop_host_executed": true,
+    "old_page_guard_negative_rejected": true,
+    "hardware_providers_mocked": true
+  },
+  "kernel_target": {
+    "record": "out/community-pclm10/bt-owner91/target-check.json",
+    "complete_sources_compiled": 3,
+    "full_link_passed": true,
+    "undefined_externals": 0,
+    "link_only_macho": "out/community-pclm10/bt-owner91/wcn-policy-protocol67.macho",
+    "sha256": "cfc1fe2b893f90444d91b130780cfc092247d4e28f05031e87fb37339974e039",
+    "boot_image": false,
+    "owner_or_automatic_startup_added": false,
+    "cached_kernel_or_inputs_modified": false
+  },
+  "review": "out/community-pclm10/bt-owner91/review-resolution.json",
+  "shutdown_binding": {
+    "record": "out/community-pclm10/bt-owner91/review/power-binding/POWER_BINDING.md",
+    "three_rail_order": [
+      "ldoa7",
+      "ldoc2",
+      "ldoc11"
+    ],
+    "bt_rfclk2_consumer_order_proven": false,
+    "unsupported_plan_returns": "ENOTSUP before any disable, retaining all held state",
+    "full_shutdown_verified": false
+  },
+  "bootstrap90": {
+    "source": "out/community-pclm10/bt-bluetool90/BlueTool-bootstrap.c",
+    "candidate": "out/community-pclm10/bt-bluetool90/BlueTool-bootstrap.arm64.ios16",
+    "bytes": 68704,
+    "sha256": "c4e615556c31720d8a61c518e896095cc7aca123c895249bc36f4666df9de30e",
+    "report": "out/community-pclm10/bt-bluetool90/CANDIDATE.md",
+    "audit": "out/community-pclm10/bt-bluetool90/candidate-audit.json",
+    "arm64_ios16_compiled_and_linked": true,
+    "code_signature": "ad-hoc CodeDirectory integrity checked; no entitlement or trust grant",
+    "actual_ios16_cache_imports_verified": 28,
+    "manufacturer_29_is_configuration_not_measured_identity": true,
+    "deepsleep_success_is_not_boot_success": true,
+    "installed": false,
+    "kernel_owner_connected": false
+  },
+  "gpu83_unchanged_and_unflashed": true,
+  "hardware_verified": false,
+  "hci_version_verified": false,
+  "native_bluetooth_connected": false,
+  "remaining": [
+    "Persistent exclusive FIFO UART owner and error-safe complete shutdown",
+    "RFCLK2 BT consumer/acquire/release/order evidence",
+    "Real controller ROM/firmware/baud and successful HCI initialization",
+    "Actual iOS native stack service permissions, scanning, pairing, BLE and audio",
+    "GPU83 and Wi-Fi77 fresh phone acceptance after hold is lifted"
+  ]
+}

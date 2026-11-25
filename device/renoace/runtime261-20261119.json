@@ -1,0 +1,167 @@
+{
+  "attempt": 261,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native261-from258-linux-20261119/boot-sweet.img",
+  "boot_sha256": "bfad13f9cd959143ca521f148d1d6539b292f2e0410f9187cbcbe0cbad7b70ac",
+  "kernel_sha256": "c8d7d9cda87b4e2dc8f6d7cd254f3cca839e4de9751d24ee476a3c864194f97f",
+  "previous_runtime": "device/renoace/runtime258-20261119.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback258-from-native260-linux-20261119/boot-sweet.img",
+  "rollback_sha256": "2104864452157d8b9e99ae1c104977bd9e8da1682659e0455eae83c65835277c",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-261-20261119T111201Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261119T111203Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "gpu": {
+    "scene_captures": {
+      "home": "local-device/phone-ui-20261119T111342Z",
+      "entry": "local-device/phone-ui-20261119T111347Z",
+      "exit": "local-device/phone-ui-20261119T111353Z"
+    },
+    "ui_effect_visually_verified": false,
+    "timestamped_scene_records": {
+      "entry": {
+        "timestamped_records": 42,
+        "display_waits": [
+          {
+            "epoch": 0,
+            "fence": 218,
+            "queue_us": 19182,
+            "display_gpu_us": 1018,
+            "webkit_observed_overlap_us": 0,
+            "webkit_fences": []
+          },
+          {
+            "epoch": 0,
+            "fence": 358,
+            "queue_us": 140670,
+            "display_gpu_us": 962,
+            "webkit_observed_overlap_us": 139063,
+            "webkit_fences": [
+              355
+            ]
+          },
+          {
+            "epoch": 0,
+            "fence": 360,
+            "queue_us": 126213,
+            "display_gpu_us": 910,
+            "webkit_observed_overlap_us": 122629,
+            "webkit_fences": [
+              355
+            ]
+          },
+          {
+            "epoch": 0,
+            "fence": 367,
+            "queue_us": 106371,
+            "display_gpu_us": 947,
+            "webkit_observed_overlap_us": 104744,
+            "webkit_fences": [
+              364
+            ]
+          },
+          {
+            "epoch": 0,
+            "fence": 369,
+            "queue_us": 92155,
+            "display_gpu_us": 926,
+            "webkit_observed_overlap_us": 88581,
+            "webkit_fences": [
+              364
+            ]
+          },
+          {
+            "epoch": 0,
+            "fence": 373,
+            "queue_us": 144073,
+            "display_gpu_us": 943,
+            "webkit_observed_overlap_us": 144070,
+            "webkit_fences": [
+              372
+            ]
+          },
+          {
+            "epoch": 0,
+            "fence": 376,
+            "queue_us": 130679,
+            "display_gpu_us": 980,
+            "webkit_observed_overlap_us": 128224,
+            "webkit_fences": [
+              372
+            ]
+          },
+          {
+            "epoch": 0,
+            "fence": 380,
+            "queue_us": 88214,
+            "display_gpu_us": 914,
+            "webkit_observed_overlap_us": 88062,
+            "webkit_fences": [
+              379
+            ]
+          },
+          {
+            "epoch": 1,
+            "fence": 392,
+            "queue_us": 48002,
+            "display_gpu_us": 944,
+            "webkit_observed_overlap_us": 48001,
+            "webkit_fences": [
+              391
+            ]
+          },
+          {
+            "epoch": 1,
+            "fence": 395,
+            "queue_us": 148886,
+            "display_gpu_us": 935,
+            "webkit_observed_overlap_us": 148883,
+            "webkit_fences": [
+              394
+            ]
+          }
+        ]
+      },
+      "exit": {
+        "timestamped_records": 10,
+        "display_waits": [
+          {
+            "epoch": 1,
+            "fence": 409,
+            "queue_us": 196877,
+            "display_gpu_us": 977,
+            "webkit_observed_overlap_us": 196876,
+            "webkit_fences": [
+              408
+            ]
+          },
+          {
+            "epoch": 1,
+            "fence": 410,
+            "queue_us": 164543,
+            "display_gpu_us": 969,
+            "webkit_observed_overlap_us": 163563,
+            "webkit_fences": [
+              408
+            ]
+          }
+        ]
+      }
+    },
+    "longest_logged_webkit_gpu_us": 273175,
+    "longest_logged_webkit_fence": 411,
+    "recovery": {
+      "initiator": "present",
+      "highest_submitted": 390,
+      "highest_completed": 384,
+      "smmu_fsr": 0,
+      "soft_reset_cp_init_return": 0,
+      "cause_established": false
+    },
+    "pacing_marker_observed": false,
+    "panel_fps_verified": false,
+    "matched_workload_before_after": false
+  }
+}

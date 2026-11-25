@@ -1,0 +1,81 @@
+{
+  "attempt": 282,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native282-from278-linux-20261119/boot-sweet.img",
+  "boot_sha256": "57ee9e502e521dc20ab5060fd85dd8abeafcf7b348d6b58d0a6c303b01854a06",
+  "kernel_sha256": "6946458e9014f67f091afc8daedc5d225b95d90e0b9ed82e4cdd6b19054c3184",
+  "wland_sha256": "10eb8a479113393ebe026c4a093d58c3c2f91f2b50095f24acc9af420e926373",
+  "previous_runtime": "device/renoace/runtime278-20261119.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback278-from-native282-linux-20261119/boot-sweet.img",
+  "rollback_sha256": "c8e820f47753bb1f6633e684e6dc68de633b56ecab68a4dbd6e80896716e3f41",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-282-20261119T144934Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261119T144936Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "usb_status_verified": true,
+  "springboard_startup_observed": true,
+  "visual_desktop_verified": false,
+  "visual_safari": "local-device/phone-ui-20261119T145152Z/phone.png",
+  "battery": {
+    "fastboot_voltage_mv": 3583,
+    "fastboot_soc_ok": false,
+    "external_input_observed": true,
+    "pack_charge_unavailable_observed": true,
+    "pack_current_and_soc_verified": false,
+    "next_fastboot_voltage_mv": 3495,
+    "next_fastboot_soc_ok": false,
+    "recovery_transition_record": "out/community-pclm10/native283-recovery-transition.json",
+    "latest_fastboot_voltage_mv": 3413,
+    "latest_fastboot_soc_ok": false,
+    "latest_fastboot_transition": "local-device/ios16-confirmed-reboot-20261119T150337Z/result.json"
+  },
+  "gpu": {
+    "diagnostics": "GPU275/GPU277/GPU279",
+    "boot_safari_capture": "local-device/phone-ui-20261119T145152Z/console.bin",
+    "boot_safari_fence_reset": {
+      "fence": 618,
+      "done": 617,
+      "smmu_fsr": 0,
+      "soft_reset_result": 0,
+      "opcode_detail_observed": false
+    },
+    "exit_gesture_capture": "local-device/phone-ui-20261119T145241Z/console.bin",
+    "exit_gesture_present": {
+      "fence": 638,
+      "queue_us": 140549,
+      "gpu_us": 967,
+      "jobs_ahead": 4
+    },
+    "preceding_compositor_gpu_us": [
+      51104,
+      89759
+    ],
+    "exit_gesture_attribution": "out/community-pclm10/gpu-compositor285/HANDOFF.md",
+    "tlb_sync_candidate": "out/community-pclm10/native283-package-validation.json",
+    "performance_fix_verified": false
+  },
+  "wifi": {
+    "diagnostics": "JOIN278",
+    "boot_browser_http_status": 200,
+    "boot_network_capture": "local-device/phone-ui-20261119T145152Z/console.bin",
+    "current_autojoin_verified": false,
+    "expired_ap_fix_runtime_verified": false
+  },
+  "cpu": {
+    "capture": "local-device/phone-ui-20261119T145152Z/console.bin",
+    "fixed_priority_draw_preferred_cluster": "efficiency",
+    "recording_worker_preferred_cluster": "performance",
+    "scheduling_latency_improvement_verified": false
+  },
+  "bluetooth": {
+    "firmware_boot_and_uart_registration_observed": true,
+    "first_exit_capture": "local-device/phone-ui-20261119T145152Z/console.bin",
+    "first_exit_status": 1,
+    "assertion_id": 0,
+    "uart_reset_followed_exit": true,
+    "scanning_and_pairing_verified": false
+  },
+  "combined_gpu_power_candidate": "out/community-pclm10/native287-package-validation.json"
+}

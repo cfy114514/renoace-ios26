@@ -1,0 +1,137 @@
+{
+  "date_local": "2026-11-16",
+  "boot_attempt": 134,
+  "capture": "local-device/phone-ui-20261115T160644Z",
+  "console_sha256": "e1819da9cb21de347a29200db6601b1aa537e9b6ee439f33fc91d993b47dc004",
+  "source": "live public HOST_VM_INFO64, host_page_size, hw.memsize via signed MEM135",
+  "total_MiB": 6542.0,
+  "total_GiB": 6.388671875,
+  "free_includes_speculative": true,
+  "reclaimable_counts_not_added_to_free": true,
+  "samples": [
+    {
+      "raw": {
+        "v": 15,
+        "kr": 0,
+        "pk": 0,
+        "sr": 0,
+        "se": 0,
+        "n": 38,
+        "x": 0,
+        "t0": 2089382836,
+        "t1": 2089384161,
+        "total": 6859784192,
+        "pb": 16384,
+        "f": 249448,
+        "a": 101179,
+        "i": 28997,
+        "w": 38971,
+        "c": 0,
+        "u": 1053,
+        "sp": 72631
+      },
+      "sizes": {
+        "free_including_speculative": {
+          "pages": 249448,
+          "MiB": 3897.625,
+          "GiB": 3.8062744140625
+        },
+        "active": {
+          "pages": 101179,
+          "MiB": 1580.921875,
+          "GiB": 1.5438690185546875
+        },
+        "inactive": {
+          "pages": 28997,
+          "MiB": 453.078125,
+          "GiB": 0.4424591064453125
+        },
+        "wired": {
+          "pages": 38971,
+          "MiB": 608.921875,
+          "GiB": 0.5946502685546875
+        },
+        "compressor": {
+          "pages": 0,
+          "MiB": 0.0,
+          "GiB": 0.0
+        },
+        "purgeable": {
+          "pages": 1053,
+          "MiB": 16.453125,
+          "GiB": 0.0160675048828125
+        },
+        "speculative_subset_of_free": {
+          "pages": 72631,
+          "MiB": 1134.859375,
+          "GiB": 1.1082611083984375
+        }
+      }
+    },
+    {
+      "raw": {
+        "v": 15,
+        "kr": 0,
+        "pk": 0,
+        "sr": 0,
+        "se": 0,
+        "n": 38,
+        "x": 0,
+        "t0": 3249431028,
+        "t1": 3249432616,
+        "total": 6859784192,
+        "pb": 16384,
+        "f": 243304,
+        "a": 105074,
+        "i": 31238,
+        "w": 38964,
+        "c": 0,
+        "u": 1051,
+        "sp": 73069
+      },
+      "sizes": {
+        "free_including_speculative": {
+          "pages": 243304,
+          "MiB": 3801.625,
+          "GiB": 3.7125244140625
+        },
+        "active": {
+          "pages": 105074,
+          "MiB": 1641.78125,
+          "GiB": 1.603302001953125
+        },
+        "inactive": {
+          "pages": 31238,
+          "MiB": 488.09375,
+          "GiB": 0.476654052734375
+        },
+        "wired": {
+          "pages": 38964,
+          "MiB": 608.8125,
+          "GiB": 0.59454345703125
+        },
+        "compressor": {
+          "pages": 0,
+          "MiB": 0.0,
+          "GiB": 0.0
+        },
+        "purgeable": {
+          "pages": 1051,
+          "MiB": 16.421875,
+          "GiB": 0.0160369873046875
+        },
+        "speculative_subset_of_free": {
+          "pages": 73069,
+          "MiB": 1141.703125,
+          "GiB": 1.1149444580078125
+        }
+      }
+    }
+  ],
+  "home_touch_acknowledged": true,
+  "visual_desktop_rechecked": false,
+  "api_caching_or_throttling_possible": true,
+  "per_process_footprints_collected": false,
+  "synchronized_lag_pressure_measurement_done": false,
+  "conclusion": "These running-system samples do not support global RAM exhaustion as the main cause of lag. Wired is current locked occupancy, not a fixed kernel RAM limit."
+}

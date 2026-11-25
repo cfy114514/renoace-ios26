@@ -1,0 +1,24 @@
+{
+  "evidence": "local-device/ios16-firstboot-20261113T153855Z",
+  "counts": {
+    "committed": 416,
+    "local_commit_failures": 0,
+    "completed": 416,
+    "pipelines": 124,
+    "notices": 8,
+    "render_passes": 2301,
+    "draw_calls": 16881,
+    "large_passes": 861,
+    "largest_pass_kpixels": 2697,
+    "compute_dispatches": 0,
+    "blits": 8
+  },
+  "function_validation_errors": 0,
+  "kernel_gpu_fault_lines": [],
+  "physical_display_visual_acceptance": false,
+  "stable_60fps_verified": false,
+  "wifi_operational": false,
+  "bluetooth_operational": false,
+  "sample_scope": "Initial GPU sample before the user enabled Bold Text; not a full-boot stability result",
+  "subsequent_regression_record": "device/renoace/gpu-bold-text-20261113.json"
+}

@@ -1,0 +1,546 @@
+{
+  "boot_sha256": "0faeb70a6216cabe07f196d13b8afbfe26fd2cc9aa9cb002114acad429c9af00",
+  "source_boot_sha256": "115b0d04b6258515e768cf43b76e4aaf4436ad176ca5db7af01fc43b6debdab0",
+  "kernel_sha256": "1ed8cff5ab5ec5e30ee80f1ec1f1441aa251d40da39b83defc1673528cc4205e",
+  "rollback_kernel_sha256": "4cd3e81f89fc906c61ce83c1df3a0d1a99f5f0d0dc2737f4e74397dbffba8d29",
+  "rollback_sha256": "115b0d04b6258515e768cf43b76e4aaf4436ad176ca5db7af01fc43b6debdab0",
+  "metal_sha256": "89208039e7d5a4874f5cdabb29b292f999635e69ad1b70c433ae1715e8b7c43d",
+  "turnip_sha256": "e8ab5fc958faaff6639500de30a1a3318fcd3502b99ef8004a20795837aab461",
+  "metal_seal_sha256": "e4156b3ac1216a27337ecb33192e4b62d9045ba0bcc22aa5d0f5c166d5bc3b74",
+  "btctl_sha256": "56af3a76468e30c756d50843b86b41ba4819b6960dbd58b8217e8de3252d4d44",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "sweet_touch_o_sha256": "1babf4a0e82a3e749fb4a79f0a06c7d91a93d9e5bb2580db3afcfbbf20182e62",
+  "sweet_a6xx_o_sha256": "94750a916441977bd353a9a9829841df4c7a9b41d824a253d1f7ce8636baec98",
+  "sweet_gpu_o_sha256": "f94097e225c9fbee8530e17e9f41ce98a175212a5d99bfe393f3a292aca84c99",
+  "framebuffer_cpo_sha256": "86a64aac4ee3a11af70f0e96548b65d09d1717d30d8310c6d06f75e886a784fa",
+  "redwood_apple80211_o_sha256": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+  "uipc_socket_o_sha256": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048",
+  "exception_o_sha256": "4da1bdc8ed1a3eb9954ff43c48de8b9f2ced953da05145c5db0ed337fac2e69e",
+  "sweet_cpufreq_o_sha256": "314e643c858b5f6b91800ac7ff9005449291d9a8012a318481926b15959a1688",
+  "sweet_amfi_o_sha256": "fae0220a8f336e272ade44ad45d78ef9b122c1050517d94924b6e15fad020a41",
+  "kern_exec_o_sha256": "891bd45fd7f56664988f794106bd49f651589210f0723e5edb6a86b85501d092",
+  "SweetBattery_cpo_sha256": "c9ed3186388ff87a32c7c826430b2e7b9cb43c98aa2231ddc1709ef34127e94e",
+  "attempt": 505,
+  "flashed": true,
+  "device_tested": true,
+  "trial_passed": true,
+  "previous_runtime": "device/renoace/runtime504-20261124.json",
+  "previous_trial_rolled_back": "device/renoace/runtime497-20261124.json",
+  "runtime_record": "device/renoace/runtime505-20261124.json",
+  "receipt_mirror": "out/community-pclm10/combined-native505/runtime505-20261124.json",
+  "boot_image": "out/community-pclm10/combined-native505/candidate-505-from-504/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native505/rollback-504-from-505/boot-sweet.img",
+  "confirmed_reboot_record": "local-device/ios16-confirmed-reboot-20261124T125419Z/result.json",
+  "flash_record": "local-device/ios16-native-505-20261124T125534Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "kernel_changed": true,
+  "changed_kernel_objects": [
+    {
+      "line": 359,
+      "object": "out/community-pclm10/perf-90fps505/sweet_gpu505.o",
+      "sha256": "f94097e225c9fbee8530e17e9f41ce98a175212a5d99bfe393f3a292aca84c99",
+      "replaces": "gpu-hfi503/sweet_gpu503.o"
+    },
+    {
+      "line": 366,
+      "object": "out/community-pclm10/perf-90fps505/sweet_cpufreq505.o",
+      "sha256": "314e643c858b5f6b91800ac7ff9005449291d9a8012a318481926b15959a1688",
+      "replaces": "power-dvfs495/sweet_cpufreq495.o"
+    }
+  ],
+  "package_validation": "out/community-pclm10/combined-native505/package-validation.json",
+  "kernel_build": "out/community-pclm10/combined-kernel505/build.json",
+  "perf_90fps505_build": "out/community-pclm10/perf-90fps505/build.json",
+  "touch_fast504_build": "out/community-pclm10/touch-fast504/build.json",
+  "gpu_hfi503_build": "out/community-pclm10/gpu-hfi503/build.json",
+  "display_cadisplay502_build": "out/community-pclm10/display-cadisplay502/build.json",
+  "display_90hz501_build": "out/community-pclm10/display-90hz501/build.json",
+  "display_dbuf500_build": "out/community-pclm10/display-dbuf500/build.json",
+  "sandbox_build": "out/community-pclm10/apps-sandbox499/build.json",
+  "wifi_build": "out/community-pclm10/wifi-ps496/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "parked_in_live_ios": true,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261124T125537Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "trial505": {
+    "preflight_capture": "local-device/ios16-firstboot-20261124T125310Z/xnu-usb-console.bin",
+    "preflight_capture_sha256": "b2313a29fb5a06b0633ffa477096a6fd66d87515b37eeab8e1938d8c6e4fdb14",
+    "preflight_status_ok": true,
+    "preflight_stage504_last_dbuf": "PCLM10 DBUF502: stat active=1 flips=18861 retires=18861 busy_drop=331 coalesced=3 resets=0 front=1 te_ok=1 te_samples=162176 line=186 phase_us=861 hz=90 te_us=11177 te_hz=89 d_frm=0 d_inthi=0",
+    "preflight_stage504_last_dvfs": "SWEET DVFS371: off=0 bst=0 u=33/55/0 pwr=300 perf=1171 prime=825 gpu=427 ddr=1 tr=7174/4519",
+    "preflight_stage504_gpu_transitions_max": 4519,
+    "preflight_stage504_cadence_lines": [
+      "SWEET TOUCH: S3706 cadence armed bus+report=4958 us period=5555 us fast=1 irq122_idle=0 irq122_act=1"
+    ],
+    "preflight_vbat_mv": 7525,
+    "preflight_soc_percent": 28,
+    "preflight_temp_cc": 3190,
+    "boot_capture": "local-device/ios16-firstboot-20261124T125537Z/xnu-usb-console.bin",
+    "boot_capture_sha256": "8d712ca28f6c0dcb9f358498a2c39b292301cced3cb0ce5a10c8bc7b0cfd5688",
+    "installer_committed": "PCLM10 INSTALL: COMMITTED 28 files; calibration/GPT untouched",
+    "s3706_fast_boot_probe_err0": true,
+    "s3706_fallback_count_total": 0,
+    "cadence_runtime_log_observed": true,
+    "cadence_runtime_lines": [
+      "SWEET TOUCH: S3706 cadence armed bus+report=3608 us period=5555 us fast=1 irq122_idle=0 irq122_act=0"
+    ],
+    "cadence_observation_note": "Observed real S3706 fast-bitbang 180 Hz cadence log in local-device/ios16-firstboot-20261124T125727Z/xnu-usb-console.bin L426 ('SWEET TOUCH: S3706 cadence armed bus+report=3608 us period=5555 us fast=1 irq122_idle=0 irq122_act=0', with 0 fallbacks); preflight 125310Z L2209 also captured Stage 504 cadence ('bus+report=4958 us period=5555 us fast=1 irq122_act=1'). Automated HID UI scripts bypass touch_synaptics via touch_hid_emit, so pure-HID captures have cadence_lines=[].",
+    "firstboot_dvfs505": "SWEET DVFS505: floor_pwr=300 gpu_min_pct=35 gpu_bst_pct=45 sdp_cap=1400 sdp_tb=1 bat_1t=1804 ddr_low_ms=300 prime_floor=1497 gpu_tick_ms=50",
+    "firstboot_dvfs371_lines": [
+      "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=585 ddr=0 tr=3/2 gpct=0 gmax_us=0 over=0",
+      "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=427 ddr=0 tr=3/8 gpct=0 gmax_us=0 over=0",
+      "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=499 ddr=0 tr=3/14 gpct=0 gmax_us=0 over=0",
+      "SWEET DVFS371: off=0 bst=2 u=100/100/100 pwr=1785 perf=2419 prime=2956 gpu=675 ddr=1 tr=12/18 gpct=21 gmax_us=10244 over=1",
+      "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=675 ddr=0 tr=15/19 gpct=0 gmax_us=0 over=0"
+    ],
+    "firstboot_perf_max_mhz": 2419,
+    "firstboot_prime_max_mhz": 2956,
+    "firstboot_gpu_max_mhz": 675,
+    "firstboot_touch_summary": {
+      "line_count": 40,
+      "selected_line": "SWEET TOUCH: selected Synaptics S3706, 1080x2400, poll=10ms irq-hint=0",
+      "haptic_lines": [
+        "SWEET HAPTIC: AW8697 probe err=0 id=0x97 sda98=1 scl99=1",
+        "SWEET HAPTIC: AW8697 initialized and boot tap played (glb=0->0)"
+      ],
+      "fallback_count": 0,
+      "cadence_lines": []
+    },
+    "gpu_ready": true,
+    "rpmh_poison_count": 0,
+    "device_lost_count": 0,
+    "hfi_no_ack_count": 0,
+    "firstboot_gpu498": [
+      "SWEET GPU: PCLM10 GPU498: cold_wake lvl=1->4 khz=499200 kind=2 therm=0 n=1"
+    ],
+    "firstboot_te502": [
+      "PCLM10 TE502: smmu scr0=0x2f0406 idr0=0x4c017e5e idr1=0x60000038 smr=94 cb=56 verdict=1 sec_iso=1 slots=5/5/5/5 states=3/3/3/3",
+      "PCLM10 TE502: smmu_cb ttbr0=0x0/0x0/0x0/0x0 dispcc gdsc=0xf822f000 ahb=0x0",
+      "PCLM10 TE502: mdp vig0=540x2400@0x9d000000+0x10e0 vig1=540x2400@0x9d000000 delta=0 ctl0=0x0/0x0 intr=0x0/0x100 intr2=0x0/0x0",
+      "PCLM10 TE502: intf1 tear_ctrl=0x0 tear_en=0x1 vsync=0x180085 h=0xffff wr=0x960 int_cnt=0x1056 start=0x961 rdirq=0x960 line=0x960 auto=0x80000001 auto_st=0x0 tintr=0x0/0x0",
+      "PCLM10 TE502: preflight geom=1 tear=1 auto=1 optA_20m=1 optB_kmem=1 reason=none"
+    ],
+    "firstboot_dbuf502_summary": {
+      "stat_count": 40,
+      "first_stat": "PCLM10 DBUF502: stat active=1 flips=0 retires=0 busy_drop=0 coalesced=0 resets=0 front=0 te_ok=1 te_samples=2786 line=143 phase_us=662 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+      "last_stat": "PCLM10 DBUF502: stat active=1 flips=34 retires=34 busy_drop=1 coalesced=0 resets=0 front=1 te_ok=1 te_samples=6296 line=69 phase_us=319 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+      "last_parsed": {
+        "active": 1,
+        "flips": 34,
+        "retires": 34,
+        "busy_drop": 1,
+        "coalesced": 0,
+        "resets": 0,
+        "front": 1,
+        "te_ok": 1,
+        "te_samples": 6296,
+        "line": 69,
+        "phase_us": 319,
+        "hz": 90,
+        "te_us": 11157,
+        "te_hz": 90,
+        "d_frm": 0,
+        "d_inthi": 0
+      }
+    },
+    "firstboot_display_summary": {
+      "window_count": 3,
+      "max_swaps": 35,
+      "max_presents": 30,
+      "copy_avg_us_range": [
+        792,
+        2990
+      ],
+      "lines": [
+        "PCLM10 DISPLAY: window=999 ms swaps=3 presents=3 copy-avg=2990 us",
+        "PCLM10 DISPLAY: window=1000 ms swaps=1 presents=1 copy-avg=792 us",
+        "PCLM10 DISPLAY: window=1000 ms swaps=35 presents=30 copy-avg=870 us"
+      ]
+    },
+    "firstboot_stale_markers_count": 0,
+    "firstboot_bt_state_on": [
+      "|bluetoothd| Update Dynamic Store with state On\t value 1"
+    ],
+    "firstboot_crashes_sig6_pluginkit": 0,
+    "wifi_steady_65s": {
+      "capture": "local-device/ios16-firstboot-20261124T125727Z/xnu-usb-console.bin",
+      "capture_sha256": "d53b301334b8d5ce4def884a4801e0b38c01199931912f33a7a34b75491fe19e",
+      "observation_elapsed_seconds": 65.0,
+      "wifi_link_up": "|wland| [ 24380] bridge: link up 'Xiaomi_B4F4'",
+      "dhcp_add_address_lines": [
+        "SWEET NET: configd en0 add address 192.168.31.109",
+        "SWEET NET: configd en0 add address 192.168.31.109"
+      ],
+      "bt361_lines": [
+        "[BT361] stat tx=51 scfg=9 son=9 soff=8 inq=0 adv=74 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=54 scfg=10 son=10 soff=9 inq=0 adv=85 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=57 scfg=11 son=11 soff=10 inq=0 adv=105 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=60 scfg=12 son=12 soff=11 inq=0 adv=121 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=63 scfg=13 son=13 soff=12 inq=0 adv=141 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=66 scfg=14 son=14 soff=13 inq=0 adv=156 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=66 scfg=14 son=14 soff=13 inq=0 adv=165 inqr=0 err=0 last=2042/0",
+        "[BT361] stat tx=69 scfg=15 son=15 soff=14 inq=0 adv=187 inqr=0 err=0 last=2042/0"
+      ],
+      "rpmh_poison_count": 0,
+      "device_lost_count": 0,
+      "hfi_no_ack_count": 0,
+      "panic_count": 0,
+      "dbuf502_summary": {
+        "stat_count": 97,
+        "first_stat": "PCLM10 DBUF502: stat active=1 flips=52 retires=52 busy_drop=2 coalesced=0 resets=0 front=1 te_ok=1 te_samples=7916 line=2400 phase_us=11111 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+        "last_stat": "PCLM10 DBUF502: stat active=1 flips=1328 retires=1327 busy_drop=537 coalesced=6 resets=0 front=1 te_ok=1 te_samples=16556 line=180 phase_us=833 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+        "last_parsed": {
+          "active": 1,
+          "flips": 1328,
+          "retires": 1327,
+          "busy_drop": 537,
+          "coalesced": 6,
+          "resets": 0,
+          "front": 1,
+          "te_ok": 1,
+          "te_samples": 16556,
+          "line": 180,
+          "phase_us": 833,
+          "hz": 90,
+          "te_us": 11157,
+          "te_hz": 90,
+          "d_frm": 0,
+          "d_inthi": 0
+        }
+      },
+      "display_summary": {
+        "window_count": 64,
+        "max_swaps": 68,
+        "max_presents": 54,
+        "copy_avg_us_range": [
+          535,
+          25956
+        ]
+      },
+      "dvfs371_lines": [
+        "SWEET DVFS371: off=0 bst=0 u=100/97/99 pwr=1382 perf=1286 prime=1286 gpu=675 ddr=0 tr=106/24 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=100/73/3 pwr=1382 perf=1286 prime=825 gpu=675 ddr=0 tr=143/24 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=100/34/0 pwr=1382 perf=1286 prime=825 gpu=499 ddr=1 tr=159/26 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=0/12/100 pwr=1209 perf=1286 prime=1286 gpu=499 ddr=1 tr=191/34 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=3 u=100/83/54 pwr=1785 perf=2419 prime=1497 gpu=675 ddr=1 tr=293/37 gpct=79 gmax_us=16277 over=1",
+        "SWEET DVFS371: off=0 bst=3 u=100/56/11 pwr=1785 perf=2227 prime=1497 gpu=675 ddr=1 tr=348/37 gpct=73 gmax_us=18215 over=1",
+        "SWEET DVFS371: off=0 bst=3 u=100/63/28 pwr=1785 perf=2419 prime=1497 gpu=675 ddr=1 tr=385/37 gpct=97 gmax_us=7480 over=0",
+        "SWEET DVFS371: off=0 bst=2 u=100/100/99 pwr=1785 perf=2016 prime=2227 gpu=585 ddr=1 tr=415/45 gpct=80 gmax_us=10040 over=1",
+        "SWEET DVFS371: off=0 bst=3 u=100/99/97 pwr=1785 perf=2419 prime=2956 gpu=675 ddr=1 tr=445/48 gpct=100 gmax_us=64395 over=1",
+        "SWEET DVFS371: off=0 bst=3 u=78/92/79 pwr=1785 perf=2016 prime=2227 gpu=585 ddr=1 tr=459/49 gpct=86 gmax_us=21513 over=1",
+        "SWEET DVFS371: off=0 bst=0 u=100/25/0 pwr=1382 perf=710 prime=825 gpu=499 ddr=1 tr=491/52 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=100/62/5 pwr=1382 perf=1056 prime=825 gpu=345 ddr=0 tr=507/79 gpct=15 gmax_us=4329 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=100/96/1 pwr=1382 perf=1286 prime=825 gpu=499 ddr=1 tr=520/106 gpct=5 gmax_us=1703 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=100/100/0 pwr=1382 perf=1286 prime=825 gpu=427 ddr=1 tr=535/132 gpct=0 gmax_us=0 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=4/19/100 pwr=300 perf=940 prime=1286 gpu=345 ddr=0 tr=568/160 gpct=14 gmax_us=4062 over=0",
+        "SWEET DVFS371: off=0 bst=0 u=11/53/0 pwr=300 perf=1804 prime=825 gpu=499 ddr=1 tr=621/184 gpct=0 gmax_us=0 over=0"
+      ],
+      "cadence_lines": [
+        "SWEET TOUCH: S3706 cadence armed bus+report=3608 us period=5555 us fast=1 irq122_idle=0 irq122_act=0"
+      ],
+      "autojoin_status56_lines": [
+        "|autojoin-status56| MEM135 v=15 kr=0 pk=0 sr=0 se=0 n=38 x=0 t0=2392707992 t1=2392710096 total=6322913280 pb=16384 f=198446 a=109962 i=37928 w=39493 c=0 u=1474 sp=71088",
+        "|autojoin-status56| WIFI_ENV147 t=0 e=0 pid=42 n=1 present=1 exact=1",
+        "|autojoin-status56| {\"request\":144,\"schema\":1001,\"seq\":0,\"elapsed_ms\":199.582,\"outcome\":5,\"stage\":8,\"valid\":0,\"service_type\":3,\"trigger\":0,\"state\":0,\"started_unix_s\":0.000,\"ended_unix_s\":0.000,\"duration_s\":0.000,\"attempt_count\":0,\"error_class\":1,\"error_domain\":2,\"error_code\":",
+        "|autojoin-status56| 6}",
+        "|autojoin-status56| {\"seq\":0,\"elapsed_ms\":377.835,\"outcome\":5,\"stage\":8,\"valid\":0,\"service_type\":3,\"request\":191,\"schema\":1002,\"cached\":1,\"same_run_verified\":0,\"metric_error_class\":0,\"metric_error_domain\":0,\"metric_error_code\":0,\"error_class\":1,\"error_domain\":2,\"error_code\":2",
+        "|autojoin-status56| 2}",
+        "|autojoin-status56| CPU317 valid=1 host0=2392840412 host1=2412102958 ms=1003.3 cpus=8 idle=357 user=362 sys=73 nice=0 busy_pct=54.92",
+        "|autojoin-status56| CPU323 listed=269 first=268 paired=268 err=0 cores=siriinferenced/1.334,CalendarWidgetEx/0.966,SpringBoard/0.420",
+        "|autojoin-status56| MEM135 v=15 kr=0 pk=0 sr=0 se=0 n=38 x=0 t0=3565970032 t1=3565975651 total=6322913280 pb=16384 f=167332 a=121231 i=52512 w=44733 c=0 u=2931 sp=67928",
+        "|autojoin-status56| WIFI_ENV147 t=0 e=0 pid=42 n=1 present=1 exact=1",
+        "|autojoin-status56| {\"request\":144,\"schema\":1001,\"seq\":0,\"elapsed_ms\":188.809,\"outcome\":0,\"stage\":8,\"valid\":15,\"service_type\":3,\"trigger\":40,\"state\":0,\"started_unix_s\":148.183,\"ended_unix_s\":1795525104.195,\"duration_s\":1795524956.012,\"attempt_count\":0,\"error_class\":0,\"error_d",
+        "|autojoin-status56| omain\":0,\"error_code\":0}",
+        "|autojoin-status56| {\"seq\":0,\"elapsed_ms\":299.141,\"outcome\":0,\"stage\":8,\"valid\":1,\"service_type\":3,\"request\":191,\"schema\":1002,\"cached\":1,\"same_run_verified\":0,\"metric_error_class\":1,\"metric_error_domain\":2,\"metric_error_code\":1,\"error_class\":0,\"error_domain\":0,\"error_code\":0",
+        "|autojoin-status56| }",
+        "|autojoin-status56| CPU317 valid=1 host0=3566363931 host1=3585641561 ms=1004.0 cpus=8 idle=642 user=121 sys=29 nice=0 busy_pct=18.94",
+        "|autojoin-status56| CPU323 listed=290 first=289 paired=289 err=0 cores=coreduetd/0.909,backboardd/0.172,autojoin-status5/0.139",
+        "|autojoin-status56| CD390 elevated cores=0.968"
+      ],
+      "meter376_lines": [
+        "PCLM10 METER376 polls=12 elapsed_ms=56596 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=0/0/12 raw_ma_sum/min/max/avg=-848/-174/-30/-70 soc=28@12 temp_cc=3170@12",
+        "PCLM10 METER376 polls=12 elapsed_ms=55890 power=mixed ext/off/unk=11/1/0 valid=11 pos/zero/neg=0/0/11 raw_ma_sum/min/max/avg=-4822/-721/-67/-438 soc=27@12 temp_cc=3190@12"
+      ],
+      "cap395_lines": [
+        "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=28 status=4/4 word=416/1518 raw_mAh=832/3036 std_mAh=832/3036 est=0/0",
+        "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=27 status=4/4 word=409/1518 raw_mAh=818/3036 std_mAh=818/3036 est=0/0"
+      ],
+      "mp2650_last": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7500 vsys=7537 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+    },
+    "maps_3d_pure_touch": {
+      "note": "Unlocked 6-step pure-touch Maps 3D sequence (home -> home -> tap Maps 916,1410 -> swipe 540,1300->220,1300 -> swipe 240,1300->680,1300 -> home) with zero screenshots/snapshots; tap launch peaked swaps=66 / presents=52 vs Stage 504 (45, 42) with Gold=2419 MHz, Prime=2534 MHz, GPU=675 MHz.",
+      "captures": [
+        "local-device/phone-ui-20261124T125924Z/console.bin",
+        "local-device/phone-ui-20261124T125936Z/console.bin",
+        "local-device/phone-ui-20261124T125948Z/console.bin",
+        "local-device/phone-ui-20261124T125958Z/console.bin",
+        "local-device/phone-ui-20261124T130008Z/console.bin",
+        "local-device/phone-ui-20261124T130019Z/console.bin"
+      ],
+      "capture_sha256s": {
+        "phone-ui-20261124T125924Z": "52622a72e68329e70fea183127ff660fddc02ed9e9b9b820646828c156bc7d89",
+        "phone-ui-20261124T125936Z": "8dc929f7581836f75c4bfdcc61122813009ff4dcdddb5a3588bb631f82087097",
+        "phone-ui-20261124T125948Z": "b75bd74631a9b9cedf28b41692315043cd8464fff4057f21bf69b9e3e2c32e05",
+        "phone-ui-20261124T125958Z": "8377f93d649a376a76bdb456de43af1bcab5ecd95a29598c29c9cb0d6d9219a8",
+        "phone-ui-20261124T130008Z": "b7f20a88d011ed4085c06a854dc798d1f20f8d4030ae8e13c788947d52170e98",
+        "phone-ui-20261124T130019Z": "491a97e21b1e01a857d7c3211a2a305af458a9e99e87516758d90263abde6a78"
+      },
+      "screenshot_or_snapshot_used": false,
+      "crashes_total": 0,
+      "device_lost_count": 0,
+      "hfi_no_ack_count": 0,
+      "panic_count": 0,
+      "fallback_count": 0,
+      "display_max_swaps": 66,
+      "display_max_presents": 52,
+      "perf_max_mhz": 2419,
+      "prime_max_mhz": 2534,
+      "gpu_max_mhz": 675,
+      "per_step_stats": {
+        "phone-ui-20261124T125924Z": {
+          "display_max_swaps": 38,
+          "display_max_presents": 35,
+          "display_copy_avg_us_range": [
+            587,
+            1098
+          ],
+          "dvfs371_perf_max_mhz": 1286,
+          "dvfs371_prime_max_mhz": 2534,
+          "dvfs371_gpu_max_mhz": 499,
+          "dvfs371_lines": [
+            "SWEET DVFS371: off=0 bst=2 u=14/68/19 pwr=300 perf=940 prime=2534 gpu=499 ddr=1 tr=863/389 gpct=21 gmax_us=4442 over=0",
+            "SWEET DVFS371: off=0 bst=0 u=8/59/0 pwr=300 perf=1286 prime=825 gpu=427 ddr=1 tr=889/415 gpct=0 gmax_us=0 over=0"
+          ],
+          "dbuf502_first": "PCLM10 DBUF502: stat active=1 flips=1729 retires=1728 busy_drop=543 coalesced=6 resets=0 front=0 te_ok=1 te_samples=19436 line=185 phase_us=856 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf502_last": "PCLM10 DBUF502: stat active=1 flips=1911 retires=1911 busy_drop=553 coalesced=6 resets=0 front=0 te_ok=1 te_samples=20516 line=34 phase_us=157 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "gpu_dvfs_transitions_max": 415,
+          "hfi_no_ack_count": 0,
+          "fallback_count": 0,
+          "cadence_lines": []
+        },
+        "phone-ui-20261124T125936Z": {
+          "display_max_swaps": 36,
+          "display_max_presents": 34,
+          "display_copy_avg_us_range": [
+            720,
+            907
+          ],
+          "dvfs371_perf_max_mhz": 1286,
+          "dvfs371_prime_max_mhz": 825,
+          "dvfs371_gpu_max_mhz": 427,
+          "dvfs371_lines": [
+            "SWEET DVFS371: off=0 bst=0 u=51/87/51 pwr=300 perf=1286 prime=825 gpu=345 ddr=0 tr=915/442 gpct=0 gmax_us=0 over=0",
+            "SWEET DVFS371: off=0 bst=0 u=4/100/8 pwr=300 perf=1286 prime=825 gpu=427 ddr=1 tr=935/462 gpct=5 gmax_us=1915 over=0"
+          ],
+          "dbuf502_first": "PCLM10 DBUF502: stat active=1 flips=1922 retires=1922 busy_drop=553 coalesced=6 resets=0 front=1 te_ok=1 te_samples=20606 line=2400 phase_us=11111 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf502_last": "PCLM10 DBUF502: stat active=1 flips=2089 retires=2089 busy_drop=560 coalesced=6 resets=0 front=0 te_ok=1 te_samples=21596 line=52 phase_us=240 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "gpu_dvfs_transitions_max": 462,
+          "hfi_no_ack_count": 0,
+          "fallback_count": 0,
+          "cadence_lines": []
+        },
+        "phone-ui-20261124T125948Z": {
+          "display_max_swaps": 66,
+          "display_max_presents": 52,
+          "display_copy_avg_us_range": [
+            666,
+            1209
+          ],
+          "dvfs371_perf_max_mhz": 2419,
+          "dvfs371_prime_max_mhz": 825,
+          "dvfs371_gpu_max_mhz": 675,
+          "dvfs371_lines": [
+            "SWEET DVFS371: off=0 bst=2 u=10/91/0 pwr=300 perf=2419 prime=825 gpu=675 ddr=1 tr=1021/502 gpct=0 gmax_us=0 over=0"
+          ],
+          "dbuf502_first": "PCLM10 DBUF502: stat active=1 flips=2100 retires=2100 busy_drop=560 coalesced=6 resets=0 front=1 te_ok=1 te_samples=21686 line=2400 phase_us=11111 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf502_last": "PCLM10 DBUF502: stat active=1 flips=2220 retires=2220 busy_drop=618 coalesced=6 resets=0 front=1 te_ok=1 te_samples=22406 line=224 phase_us=1037 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "gpu_dvfs_transitions_max": 502,
+          "hfi_no_ack_count": 0,
+          "fallback_count": 0,
+          "cadence_lines": []
+        },
+        "phone-ui-20261124T125958Z": {
+          "display_max_swaps": 11,
+          "display_max_presents": 9,
+          "display_copy_avg_us_range": [
+            1019,
+            1562
+          ],
+          "dvfs371_perf_max_mhz": 1286,
+          "dvfs371_prime_max_mhz": 825,
+          "dvfs371_gpu_max_mhz": 675,
+          "dvfs371_lines": [
+            "SWEET DVFS371: off=0 bst=0 u=2/100/0 pwr=300 perf=1286 prime=825 gpu=675 ddr=0 tr=1076/507 gpct=0 gmax_us=0 over=0"
+          ],
+          "dbuf502_first": "PCLM10 DBUF502: stat active=1 flips=2220 retires=2220 busy_drop=618 coalesced=6 resets=0 front=1 te_ok=1 te_samples=22586 line=216 phase_us=999 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf502_last": "PCLM10 DBUF502: stat active=1 flips=2234 retires=2234 busy_drop=654 coalesced=6 resets=0 front=1 te_ok=1 te_samples=23396 line=179 phase_us=828 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "gpu_dvfs_transitions_max": 507,
+          "hfi_no_ack_count": 0,
+          "fallback_count": 0,
+          "cadence_lines": []
+        },
+        "phone-ui-20261124T130008Z": {
+          "display_max_swaps": 13,
+          "display_max_presents": 9,
+          "display_copy_avg_us_range": [
+            1011,
+            1048
+          ],
+          "dvfs371_perf_max_mhz": 1286,
+          "dvfs371_prime_max_mhz": 825,
+          "dvfs371_gpu_max_mhz": 675,
+          "dvfs371_lines": [
+            "SWEET DVFS371: off=0 bst=0 u=63/86/0 pwr=300 perf=1286 prime=825 gpu=675 ddr=0 tr=1127/511 gpct=0 gmax_us=0 over=0"
+          ],
+          "dbuf502_first": "PCLM10 DBUF502: stat active=1 flips=2234 retires=2234 busy_drop=654 coalesced=6 resets=0 front=1 te_ok=1 te_samples=23486 line=162 phase_us=749 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf502_last": "PCLM10 DBUF502: stat active=1 flips=2251 retires=2251 busy_drop=716 coalesced=6 resets=0 front=0 te_ok=1 te_samples=24386 line=206 phase_us=953 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "gpu_dvfs_transitions_max": 511,
+          "hfi_no_ack_count": 0,
+          "fallback_count": 0,
+          "cadence_lines": []
+        },
+        "phone-ui-20261124T130019Z": {
+          "display_max_swaps": 55,
+          "display_max_presents": 45,
+          "display_copy_avg_us_range": [
+            587,
+            1079
+          ],
+          "dvfs371_perf_max_mhz": 2227,
+          "dvfs371_prime_max_mhz": 2131,
+          "dvfs371_gpu_max_mhz": 675,
+          "dvfs371_lines": [
+            "SWEET DVFS371: off=0 bst=2 u=21/69/53 pwr=403 perf=2227 prime=2131 gpu=675 ddr=1 tr=1212/515 gpct=93 gmax_us=14927 over=1",
+            "SWEET DVFS371: off=0 bst=0 u=2/100/1 pwr=300 perf=1286 prime=825 gpu=499 ddr=1 tr=1260/536 gpct=14 gmax_us=4241 over=0"
+          ],
+          "dbuf502_first": "PCLM10 DBUF502: stat active=1 flips=2251 retires=2251 busy_drop=716 coalesced=6 resets=0 front=0 te_ok=1 te_samples=24476 line=171 phase_us=791 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf502_last": "PCLM10 DBUF502: stat active=1 flips=2431 retires=2431 busy_drop=765 coalesced=6 resets=0 front=0 te_ok=1 te_samples=25376 line=130 phase_us=601 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "gpu_dvfs_transitions_max": 536,
+          "hfi_no_ack_count": 0,
+          "fallback_count": 0,
+          "cadence_lines": []
+        }
+      }
+    },
+    "desktop_swipe_90fps": {
+      "note": "Pure SpringBoard desktop 6-round horizontal swipe burst (zero screenshots). Reached peak swaps=66 / presents=55 (Stage 504 was 61 / 54), flips delta +1049 (Stage 504 +940), Gold unlocked to 2419 MHz, Prime unlocked to 2745 MHz, GPU at 675 MHz, and reverted to 1286/825 MHz when bst=0. Measured busy_drop delta=+301 (765->1066) at gmax_us=14088..14787 over=1 because synchronous clean_dcache64 + 2-slot dbuf502 saturated at faster CPU submission -> validates perf-dcache507 target.",
+      "captures": [
+        "local-device/phone-ui-20261124T130031Z/console.bin"
+      ],
+      "capture_sha256s": {
+        "phone-ui-20261124T130031Z": "7d5150ac06fea14fae5cb1a5ccb98273d3dd4b1c970476255c72ccdc3f80221a"
+      },
+      "screenshot_or_snapshot_used": false,
+      "crashes_total": 0,
+      "device_lost_count": 0,
+      "hfi_no_ack_count": 0,
+      "panic_count": 0,
+      "fallback_count": 0,
+      "display_max_swaps": 66,
+      "display_max_presents": 55,
+      "flips_delta": 1049,
+      "busy_drop_delta": 301,
+      "perf_max_mhz": 2419,
+      "prime_max_mhz": 2745,
+      "gpu_max_mhz": 675,
+      "per_step_stats": {
+        "phone-ui-20261124T130031Z": {
+          "display_max_swaps": 66,
+          "display_max_presents": 55,
+          "display_copy_avg_us_range": [
+            534,
+            951
+          ],
+          "dvfs371_perf_max_mhz": 2419,
+          "dvfs371_prime_max_mhz": 2745,
+          "dvfs371_gpu_max_mhz": 675,
+          "dvfs371_lines": [
+            "SWEET DVFS371: off=0 bst=0 u=43/68/8 pwr=300 perf=1286 prime=825 gpu=499 ddr=1 tr=1289/561 gpct=1 gmax_us=930 over=0",
+            "SWEET DVFS371: off=0 bst=0 u=17/67/23 pwr=300 perf=1286 prime=825 gpu=427 ddr=1 tr=1312/587 gpct=0 gmax_us=0 over=0",
+            "SWEET DVFS371: off=0 bst=0 u=4/71/43 pwr=300 perf=1286 prime=825 gpu=345 ddr=0 tr=1353/614 gpct=5 gmax_us=1864 over=0",
+            "SWEET DVFS371: off=0 bst=0 u=16/49/4 pwr=300 perf=1286 prime=825 gpu=345 ddr=0 tr=1381/639 gpct=7 gmax_us=4043 over=0",
+            "SWEET DVFS371: off=0 bst=2 u=2/80/2 pwr=300 perf=1171 prime=825 gpu=675 ddr=1 tr=1422/661 gpct=9 gmax_us=3972 over=0",
+            "SWEET DVFS371: off=0 bst=2 u=15/80/50 pwr=300 perf=2419 prime=2131 gpu=675 ddr=1 tr=1468/663 gpct=43 gmax_us=14787 over=1",
+            "SWEET DVFS371: off=0 bst=2 u=33/72/55 pwr=300 perf=2419 prime=2745 gpu=675 ddr=1 tr=1505/663 gpct=0 gmax_us=0 over=0",
+            "SWEET DVFS371: off=0 bst=2 u=17/75/51 pwr=300 perf=2419 prime=2131 gpu=675 ddr=1 tr=1547/663 gpct=100 gmax_us=14088 over=1",
+            "SWEET DVFS371: off=0 bst=0 u=26/72/2 pwr=300 perf=1286 prime=825 gpu=427 ddr=1 tr=1580/676 gpct=4 gmax_us=1334 over=0"
+          ],
+          "dbuf502_first": "PCLM10 DBUF502: stat active=1 flips=2453 retires=2453 busy_drop=765 coalesced=6 resets=0 front=0 te_ok=1 te_samples=25556 line=225 phase_us=1041 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf502_last": "PCLM10 DBUF502: stat active=1 flips=3502 retires=3502 busy_drop=1066 coalesced=6 resets=0 front=1 te_ok=1 te_samples=29606 line=2400 phase_us=11111 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "gpu_dvfs_transitions_max": 676,
+          "hfi_no_ack_count": 0,
+          "fallback_count": 0,
+          "cadence_lines": []
+        }
+      },
+      "meter376_lines": [
+        "PCLM10 METER376 polls=12 elapsed_ms=55908 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=0/0/12 raw_ma_sum/min/max/avg=-1941/-732/-38/-161 soc=27@12 temp_cc=3180@12"
+      ],
+      "cap395_lines": [
+        "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=27 status=4/4 word=406/1518 raw_mAh=812/3036 std_mAh=812/3036 est=0/0"
+      ]
+    },
+    "park_home_metrics": {
+      "note": "Final home park after Stage 505 stress: flips=3693 retires=3693 resets=0, tr=1659/748, 0 hfi_no_ack, 0 fallback, 0 panic.",
+      "captures": [
+        "local-device/phone-ui-20261124T130118Z/console.bin"
+      ],
+      "capture_sha256s": {
+        "phone-ui-20261124T130118Z": "f6d336ca8f6e5761cdf8c71b38cbb2d755c50d6cc9626ed046874dfae1304681"
+      },
+      "screenshot_or_snapshot_used": false,
+      "crashes_total": 0,
+      "device_lost_count": 0,
+      "hfi_no_ack_count": 0,
+      "panic_count": 0,
+      "fallback_count": 0,
+      "per_step_stats": {
+        "phone-ui-20261124T130118Z": {
+          "display_max_swaps": 39,
+          "display_max_presents": 36,
+          "display_copy_avg_us_range": [
+            536,
+            1143
+          ],
+          "dvfs371_perf_max_mhz": 1286,
+          "dvfs371_prime_max_mhz": 1056,
+          "dvfs371_gpu_max_mhz": 499,
+          "dvfs371_lines": [
+            "SWEET DVFS371: off=0 bst=0 u=15/79/5 pwr=300 perf=1286 prime=825 gpu=427 ddr=1 tr=1599/701 gpct=0 gmax_us=0 over=0",
+            "SWEET DVFS371: off=0 bst=0 u=14/76/0 pwr=300 perf=1056 prime=1056 gpu=499 ddr=1 tr=1634/722 gpct=2 gmax_us=1409 over=0",
+            "SWEET DVFS371: off=0 bst=0 u=7/81/0 pwr=300 perf=1286 prime=825 gpu=499 ddr=1 tr=1659/748 gpct=0 gmax_us=0 over=0"
+          ],
+          "dbuf502_first": "PCLM10 DBUF502: stat active=1 flips=3525 retires=3524 busy_drop=1066 coalesced=6 resets=0 front=0 te_ok=1 te_samples=29786 line=52 phase_us=240 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "dbuf502_last": "PCLM10 DBUF502: stat active=1 flips=3693 retires=3693 busy_drop=1078 coalesced=6 resets=0 front=0 te_ok=1 te_samples=30686 line=34 phase_us=157 hz=90 te_us=11157 te_hz=90 d_frm=0 d_inthi=0",
+          "gpu_dvfs_transitions_max": 748,
+          "hfi_no_ack_count": 0,
+          "fallback_count": 0,
+          "cadence_lines": []
+        }
+      }
+    },
+    "power_at_park": {
+      "vbat_mv": 7525,
+      "vsys_mv": 7562,
+      "soc_percent": 27,
+      "temp_cc": 3180,
+      "cap395_word": "406/1518",
+      "cap395_mah": "812/3036",
+      "meter376_latest_raw_ma_avg": -161,
+      "mp2650_latest_line": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7525 vsys=7562 vbus=4525 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+      "meter376_latest_line": "PCLM10 METER376 polls=12 elapsed_ms=55908 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=0/0/12 raw_ma_sum/min/max/avg=-1941/-732/-38/-161 soc=27@12 temp_cc=3180@12",
+      "cap395_latest_line": "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=27 status=4/4 word=406/1518 raw_mAh=812/3036 std_mAh=812/3036 est=0/0"
+    }
+  }
+}

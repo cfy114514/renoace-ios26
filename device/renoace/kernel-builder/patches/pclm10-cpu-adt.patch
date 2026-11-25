@@ -1,0 +1,15 @@
+--- a/scripts/mkadt-sweet-pclm10.py
++++ b/scripts/mkadt-sweet-pclm10.py
+@@ -133,9 +133,9 @@
+                     ("compatible", cstr("qcom,kryo470") + cstr("qcom,kryo485") + cstr("ARM,v8")),
+                     ("reg", u32(core << 8)),
+                     ("cpu-id", u32(core)),
+-                    ("cluster-id", u32(0)),
+-                    ("cluster-type", u32(0)),
+-                    ("die-cluster-id", u32(0)),
++                    ("cluster-id", u32(0 if core < 4 else 1)),
++                    ("cluster-type", u32(ord("E") if core < 4 else ord("P"))),
++                    ("die-cluster-id", u32(0 if core < 4 else 1)),
+                     ("cluster-core-id", u32(core)),
+                     ("l2-cache-id", u32(core)),
+                     ("l3-cache-id", u32(0)),

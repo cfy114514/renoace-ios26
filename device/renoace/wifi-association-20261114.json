@@ -1,0 +1,20 @@
+{
+  "observer": "local-device/ios16-firstboot-20261113T172408Z",
+  "console_sha256": "c67614d91d0bf2bbc7d390d5c540be1c6dd66c9d4a32b401ba89a907593231ca",
+  "observation_seconds": 300.1,
+  "boot_image_sha256": "0b5f2876cde555ad9e7aa5418d079f63e5a784b48a300690461c59436cd2602e",
+  "native_wifi_radio_hello_verified": true,
+  "scan_result_answers": 441,
+  "wpa2_association_verified": true,
+  "ipv4_dhcp_verified": false,
+  "last_stats": {
+    "sent_frames": 0,
+    "received_frames": 400,
+    "received_bytes": 197578
+  },
+  "user_report": "Can associate but cannot obtain an IP address",
+  "springboard_execs": 1,
+  "preferences_crash_observed": true,
+  "bluetooth_autostart": false,
+  "verification_note": "Userland stdout sent to /dev/console was not captured; initial helper marker assertion failed. Kernel radio handshake and association independently verified. Next image uses default null descriptors and sweetnull tee."
+}

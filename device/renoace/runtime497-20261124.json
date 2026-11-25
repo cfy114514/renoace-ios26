@@ -1,0 +1,133 @@
+{
+  "attempt": 497,
+  "flashed": true,
+  "device_tested": true,
+  "trial_passed": false,
+  "rolled_back_to_stage": 496,
+  "rollback_runtime_verified": true,
+  "currently_installed_stage_after_rollback": 496,
+  "previous_runtime": "device/renoace/runtime496-20261124.json",
+  "restored_runtime": "device/renoace/runtime496-20261124.json",
+  "runtime_record": "device/renoace/runtime497-20261124.json",
+  "receipt_mirror": "out/community-pclm10/combined-native497/runtime497-20261124.json",
+  "boot_image": "out/community-pclm10/combined-native497/candidate-497-from-496/boot-sweet.img",
+  "boot_sha256": "82d2437531a1c73bec41ad956906ea752616ca6b40a20a1acb6a8f6364e8ce5d",
+  "source_boot_sha256": "7eaa25e61a84fda636bc80fb77f2236b7e1b877e9079cc20eada729c0bfbf79c",
+  "rollback_image": "out/community-pclm10/combined-native497/rollback-496-from-497/boot-sweet.img",
+  "rollback_sha256": "8fb1511220f6766d6df15eca11bff797a568dee1cbe7cf44d5008022f4b34aed",
+  "kernel_sha256": "2a300d415d7abf94a3826ebccc126c2df158020305c741ce1ccf561755b8806b",
+  "rollback_kernel_sha256": "3dae757f0798f79d6b786fa22de9c1cbd427425ae795ae4606a0a6e72c296c47",
+  "wland_sha256": "16d0228b43e5e1627e448d6126d014fe4da66fb5e500b805a0611ce4b0a39f51",
+  "rollback_wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "changed_bootfiles": [
+    "bootfile,wland"
+  ],
+  "changed_kernel_objects": {
+    "redwood_apple80211496.o": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+    "sweet_amfi497.o": "8ff9da98ea67d46aa4f5adda5cb9b9a980695116c2d12d2977044c5e3ea9dce9",
+    "uipc_socket496.o": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048"
+  },
+  "kernel_build": "out/community-pclm10/combined-kernel497/build.json",
+  "wifi_build": "out/community-pclm10/wifi-ps496/build.json",
+  "wifi_build_sha256": "bf3b6c1e27d7ca906171268fcf7cabc84c942092e52afd599214b2d58c8ec806",
+  "sandbox_build": "out/community-pclm10/apps-sandbox497/build.json",
+  "sandbox_build_sha256": "51fbdec59cf27116e760283656fdb62f82bb3dc851ccdab184f85c9b5fea0630",
+  "package_validation": "out/community-pclm10/combined-native497/package-validation.json",
+  "installer_files": 28,
+  "flash_record": "local-device/ios16-native-497-20261124T043527Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261124T043529Z",
+  "recovery_reboot_confirmed": "local-device/ios16-confirmed-reboot-20261124T044458Z/result.json",
+  "rollback_record": "local-device/ios16-rollback-496-from-497-20261124T044552Z/result.json",
+  "rollback_firstboot_observer": "local-device/ios16-firstboot-20261124T044554Z",
+  "rollback_wifi_recovery_observer": "local-device/ios16-firstboot-20261124T044734Z",
+  "parked_in_live_ios": true,
+  "final_device_mode": "ios",
+  "trial497": {
+    "firstboot_043529Z": {
+      "capture": "local-device/ios16-firstboot-20261124T043529Z/xnu-usb-console.bin",
+      "installer_wland_commit": "PCLM10 INSTALL: /private/var/local/bin/wland bytes=301504 result=0",
+      "panic_marker_observed": false,
+      "device_lost_count": 0,
+      "rpmh_poison_count": 0,
+      "sig6_count": 0,
+      "sets383_count": 0,
+      "mtlbuffer_adopted_count": 2,
+      "meter376_raw_ma_avg": 1,
+      "soc_percent": 57,
+      "temp_cc": 3200
+    },
+    "ui_and_photos_captures": {
+      "captures": [
+        "local-device/phone-ui-20261124T043720Z/console.bin",
+        "local-device/phone-ui-20261124T043732Z/console.bin",
+        "local-device/phone-ui-20261124T043744Z/console.bin"
+      ],
+      "sig6_counts": [
+        12,
+        9,
+        0
+      ],
+      "wifi_policy_log": "|wland| PCLM10 WIFI496: policy ps=1 backoff=1 qdss_off=1",
+      "wifi_qdss_log": "|wland| [ 18604] PCLM10 WIFI496: qdss clock off after tftp done",
+      "meter376_043732Z_raw_ma_avg": -144,
+      "cap395_043732Z": "soc=57 status=4/4 word=863/1518 raw_mAh=1726/3036 std_mAh=1726/3036",
+      "temp_cc_range": [
+        3210,
+        3210
+      ]
+    },
+    "steady_044014Z": {
+      "capture": "local-device/ios16-firstboot-20261124T044014Z/xnu-usb-console.bin",
+      "sets383_count": 0,
+      "apple80211_423_suppressed": "apple80211: wifid gets 423 (?), value 0, 0 bytes: REFUSED (suppressed 1)",
+      "connectx_suppressed": "connectx() - failed necp_set_socket_domain_attributes (suppressed 40)",
+      "appex_sig6_count": 54,
+      "wifi_link_up": "|wland| [ 27507] bridge: link up 'Xiaomi_B4F4'",
+      "wifi_poll_backoff": [
+        "|wland| wland: quiet connected poll 2 ms",
+        "|wland| wland: quiet connected poll 5 ms"
+      ],
+      "wifi_regression": [
+        "|wland| [ 57131] radio: join: roam event, reason 2, rssi 49 (state 5)",
+        "|wland| [ 57131] radio: join: link lost (beacon miss)",
+        "|wland| [ 57132] net: link lost, joining again in 3 s",
+        "|wland| [ 69399] radio: JOIN278 stop scan=0xa002 requestor=0xa001",
+        "|wland| [ 72420] radio: JOIN278 timeout phase=scan-stop state=0 scanning=1 scan=0xa002"
+      ],
+      "meter376_raw_ma_avg_series": [
+        -83,
+        -81,
+        -59
+      ],
+      "soc_percent": 57,
+      "temp_cc_range": [
+        3220,
+        3240
+      ]
+    },
+    "rollback_to_496": {
+      "flash_record": "local-device/ios16-rollback-496-from-497-20261124T044552Z/result.json",
+      "firstboot_capture": "local-device/ios16-firstboot-20261124T044554Z/xnu-usb-console.bin",
+      "firstboot_wland_commit": "PCLM10 INSTALL: /private/var/local/bin/wland bytes=300496 result=0",
+      "firstboot_panic_marker_observed": false,
+      "firstboot_device_lost_count": 0,
+      "firstboot_rpmh_poison_count": 0,
+      "firstboot_mtlbuffer_adopted_count": 2,
+      "wifi_recovery_capture": "local-device/ios16-firstboot-20261124T044734Z/xnu-usb-console.bin",
+      "wifi_link_up": "|wland| [ 34283] bridge: link up 'Xiaomi_B4F4'",
+      "route_restored": "SWEET NET: configd route add 192.168.31.109 gw 0.0.0.0 ifindex 0 flags 0x901",
+      "meter376_raw_ma_avg": -75,
+      "soc_percent": 57,
+      "temp_cc": 3250
+    },
+    "verdict": {
+      "kernel_objects_verified_win": [
+        "redwood_apple80211496.o (eliminated apple80211 wifid sets 383 spam)",
+        "uipc_socket496.o (rate-limited connectx necp errors)"
+      ],
+      "blocking_regression": "wifi-ps496/wland QDSS-off + 5 ms quiet connected poll dropped beacons and triggered permanent JOIN278 scan-stop timeout",
+      "secondary_unresolved": "PlugInKit+0x18d5c appex sig 6 still occurred 75 times (12+9+54) under sweet_amfi497.o"
+    }
+  }
+}

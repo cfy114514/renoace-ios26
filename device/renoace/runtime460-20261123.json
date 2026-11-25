@@ -1,0 +1,93 @@
+{
+  "attempt": 460,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime456-20261123.json",
+  "runtime_record": "device/renoace/runtime460-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native460/runtime460-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native460/candidate-460-from-456/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native460/rollback-456-from-460/boot-sweet.img",
+  "boot_sha256": "1d7c48ed3ea2d3e9622a4fdebe63b39892265be3c91f1149aa5e714b141db200",
+  "source_boot_sha256": "b105952d8ee9c9ed01034530bd1d9ce1c7bbefab80d5ad65e9bf9fe08150e304",
+  "kernel_sha256": "b370327b65869d8c9b674ae54594da955c653ec5b33fcb9ffc7debc297ece06c",
+  "rollback_kernel_sha256": "d2b5670c4d31a6d977ca44652fbe7a3cb25e316cfb84a87b824cd820e03b06ae",
+  "rollback_sha256": "b105952d8ee9c9ed01034530bd1d9ce1c7bbefab80d5ad65e9bf9fe08150e304",
+  "flash_record": "local-device/ios16-native-460-20261123T090647Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "package_validation": "out/community-pclm10/combined-native460/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "live-ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261123T090649Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "metal_sha256": "409e30ad85ebd6f47579b7b8578a19194aa51b55237789f89b6ab71f12da10b0",
+  "turnip_sha256": "185454bde1264655afc6ecd9cedce8fcdf9278ad523c6061a444a7f0908ca0bf",
+  "metal_seal_sha256": "5d23c5e12eb473ca7def3928d72a194ebd2fc869a51496ee9af9f7224e43d4ec",
+  "btctl_sha256": "714d321c90120b1998ea56e593680efab846c7e8cc1aa946759393c078780d21",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "pre_flash_recovery_record": null,
+  "pre_flash_twrp_log": null,
+  "recovery_record": null,
+  "post_trial_live_ios_log": null,
+  "post_trial_live_ios_record": null,
+  "kernel_build": "out/community-pclm10/combined-kernel460/build.json",
+  "trial460": {
+    "capture": "local-device/ios16-firstboot-20261123T090649Z/xnu-usb-console.bin",
+    "gpu_ready": true,
+    "display_progress": true,
+    "protection_expected_and_startup_accepted": true,
+    "explicit_register_dumps_captured": false,
+    "hwcg_enabled": false,
+    "ifpc_enabled": false,
+    "records": [
+      {
+        "line": 956,
+        "record": "SWEET GPU: [GPU227] failure=0 phys=0xc7004000 end=0x23fe04000 pool=0x240000000 gpu_ready=1"
+      },
+      {
+        "line": 1049,
+        "record": "SWEET GPU: PCLM10 OOB441: first_release epoch=0 tail=3"
+      },
+      {
+        "line": 1052,
+        "record": "SWEET GPU: PCLM10 OOB441: first_reacquire epoch=0 tail=3"
+      },
+      {
+        "line": 1418,
+        "record": "PCLM10 DISPLAY: window=1000 ms swaps=1 presents=0 copy-avg=0 us"
+      },
+      {
+        "line": 1454,
+        "record": "PCLM10 DISPLAY: window=1044 ms swaps=2 presents=3 copy-avg=27404 us"
+      },
+      {
+        "line": 1495,
+        "record": "PCLM10 DISPLAY: window=1000 ms swaps=1 presents=1 copy-avg=8106 us"
+      },
+      {
+        "line": 1868,
+        "record": "PCLM10 DISPLAY: window=1000 ms swaps=1 presents=1 copy-avg=9244 us"
+      },
+      {
+        "line": 2006,
+        "record": "PCLM10 DISPLAY: window=999 ms swaps=25 presents=22 copy-avg=1034 us"
+      },
+      {
+        "line": 2057,
+        "record": "PCLM10 DISPLAY: window=999 ms swaps=1 presents=1 copy-avg=797 us"
+      },
+      {
+        "line": 2116,
+        "record": "PCLM10 DISPLAY: window=1000 ms swaps=8 presents=8 copy-avg=2003 us"
+      }
+    ]
+  }
+}

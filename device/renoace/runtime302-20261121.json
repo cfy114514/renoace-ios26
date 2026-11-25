@@ -1,0 +1,51 @@
+{
+  "attempt": 302,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime299-20261121.json",
+  "runtime_record": "device/renoace/runtime302-20261121.json",
+  "boot_image": "out/community-pclm10/ios16-clock302-from299/boot-sweet.img",
+  "boot_sha256": "8836b48941b063b7e44d70234ab2da1dfd4ea3b73d29520ae266ee082cd97dd9",
+  "kernel_sha256": "35d9fdbf78d84f5bb1509e5effde2aa3d5fc317c9e021695f39fc97d5eacaddc",
+  "source_boot_sha256": "52ee072f2962db51ead55c07d498b2fa81d961762dc5a06acd1dde1a22dde7e3",
+  "rollback_image": "out/community-pclm10/ios16-rollback299-from302/boot-sweet.img",
+  "rollback_sha256": "bcc05a86e24b7336f16b1016ec709512e8fde73f331bb64e919253231926e82b",
+  "flash_record": "local-device/ios16-native-302-20261120T164753Z/result.json",
+  "changed_bootfiles": [
+    "bootfile,wland"
+  ],
+  "installer_files": 28,
+  "observer": "local-device/ios16-firstboot-20261120T164756Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "physical_fps_measured": false,
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "clock_only_observations": {
+    "local-device/ios16-firstboot-20261120T164756Z/xnu-usb-console.bin": {
+      "net_clock_spawn": 0,
+      "clock_result_log": 0,
+      "safari_preference_log": 0,
+      "browser_net_log": 0,
+      "safari_dispatch_log": 0,
+      "mobile_safari_exec": 0
+    },
+    "local-device/ios16-scene-capture-20261120T164930Z/console.bin": {
+      "net_clock_spawn": 0,
+      "clock_result_log": 0,
+      "safari_preference_log": 0,
+      "browser_net_log": 0,
+      "safari_dispatch_log": 0,
+      "mobile_safari_exec": 1
+    },
+    "local-device/ios16-scene-capture-20261120T165230Z/console.bin": {
+      "net_clock_spawn": 0,
+      "clock_result_log": 0,
+      "safari_preference_log": 0,
+      "browser_net_log": 0,
+      "safari_dispatch_log": 0,
+      "mobile_safari_exec": 0
+    }
+  },
+  "clock_only_runtime_verified": false
+}

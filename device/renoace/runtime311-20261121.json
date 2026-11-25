@@ -1,0 +1,757 @@
+{
+  "attempt": 311,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime309-20261121.json",
+  "runtime_record": "device/renoace/runtime311-20261121.json",
+  "boot_image": "out/community-pclm10/gpu-primary311/candidate-311-from-309/boot-sweet.img",
+  "boot_sha256": "cee350bf3974471255ccf3e66d8e335c4fb23f57da46613c1bff56f1e9a711e3",
+  "kernel_sha256": "e7db1dc2a88235712951dc37f42ddca3242cdfbfccb2134a16e2a46ad757d812",
+  "source_boot_sha256": "cc0aaa72d6d6f50bb34413299c828ec976bc5b0258bd89cc66a599f262080b91",
+  "rollback_image": "out/community-pclm10/gpu-primary311/rollback-309/boot-sweet.img",
+  "rollback_sha256": "00591e60d961d2e4484f6efe00ed5bec8611d90db2ed9e03d4452f21c401fe5d",
+  "flash_record": "local-device/ios16-native-311-20261120T172500Z/result.json",
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "installer_files": 28,
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "metal_sha256": "92fe47de3ac052cbd7117cea2ee28ecdac18213b09b9b2f19897db01aefd0b64",
+  "turnip_sha256": "47082b3ef9974688e5199a89f9bcdf927d15ded658908598a78a3bee0d712cd5",
+  "gpu_build_record": "out/community-pclm10/gpu-primary311/build.json",
+  "observer": "local-device/ios16-firstboot-20261120T172503Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "physical_fps_measured": false,
+  "safari_trial": {
+    "home": {
+      "capture": "local-device/phone-ui-20261120T172635Z",
+      "console_bytes": 35311,
+      "fresh_status_after": true,
+      "device_lost_markers": 0,
+      "rows": [],
+      "timed_jobs": []
+    },
+    "entry": {
+      "capture": "local-device/phone-ui-20261120T172641Z",
+      "console_bytes": 24765,
+      "fresh_status_after": true,
+      "device_lost_markers": 0,
+      "rows": [],
+      "timed_jobs": [
+        [
+          292,
+          2,
+          4,
+          5,
+          4516,
+          19759,
+          3118,
+          0
+        ],
+        [
+          293,
+          1,
+          5,
+          1,
+          173,
+          16934,
+          979,
+          0
+        ],
+        [
+          543,
+          3,
+          0,
+          5,
+          92210,
+          2,
+          27656,
+          0
+        ],
+        [
+          553,
+          3,
+          0,
+          3,
+          299088,
+          7,
+          91674,
+          0
+        ],
+        [
+          555,
+          3,
+          0,
+          6,
+          155854,
+          2,
+          45037,
+          0
+        ],
+        [
+          557,
+          3,
+          0,
+          6,
+          139736,
+          2,
+          36055,
+          0
+        ],
+        [
+          561,
+          3,
+          0,
+          1,
+          113979,
+          7,
+          28741,
+          0
+        ],
+        [
+          564,
+          3,
+          0,
+          1,
+          241203,
+          7,
+          74024,
+          0
+        ],
+        [
+          566,
+          3,
+          0,
+          1,
+          125399,
+          7,
+          35146,
+          0
+        ],
+        [
+          568,
+          3,
+          0,
+          4,
+          112626,
+          8,
+          28581,
+          0
+        ],
+        [
+          570,
+          3,
+          0,
+          6,
+          240822,
+          2,
+          64982,
+          0
+        ],
+        [
+          584,
+          3,
+          0,
+          4,
+          299146,
+          7,
+          97122,
+          0
+        ],
+        [
+          587,
+          3,
+          0,
+          1,
+          241203,
+          7,
+          73916,
+          0
+        ],
+        [
+          589,
+          3,
+          0,
+          4,
+          241203,
+          7,
+          74572,
+          0
+        ],
+        [
+          591,
+          3,
+          0,
+          4,
+          240822,
+          7,
+          76102,
+          0
+        ],
+        [
+          593,
+          3,
+          0,
+          6,
+          240822,
+          2,
+          65230,
+          0
+        ],
+        [
+          596,
+          3,
+          0,
+          1,
+          65535,
+          7,
+          25629,
+          0
+        ],
+        [
+          597,
+          3,
+          0,
+          1,
+          114231,
+          7,
+          29669,
+          0
+        ],
+        [
+          600,
+          3,
+          0,
+          1,
+          65535,
+          7,
+          25135,
+          0
+        ],
+        [
+          601,
+          3,
+          0,
+          1,
+          114231,
+          7,
+          29848,
+          0
+        ],
+        [
+          604,
+          3,
+          0,
+          1,
+          65535,
+          8,
+          25193,
+          0
+        ],
+        [
+          605,
+          3,
+          0,
+          1,
+          114231,
+          7,
+          29775,
+          0
+        ],
+        [
+          608,
+          3,
+          0,
+          1,
+          65535,
+          7,
+          25183,
+          0
+        ],
+        [
+          609,
+          3,
+          0,
+          1,
+          114231,
+          7,
+          29747,
+          0
+        ],
+        [
+          612,
+          3,
+          0,
+          1,
+          65532,
+          7,
+          25494,
+          0
+        ],
+        [
+          613,
+          3,
+          0,
+          1,
+          113855,
+          7,
+          28974,
+          0
+        ]
+      ]
+    },
+    "exit": {
+      "capture": "local-device/phone-ui-20261120T172651Z",
+      "console_bytes": 13565,
+      "fresh_status_after": true,
+      "device_lost_markers": 0,
+      "rows": [],
+      "timed_jobs": [
+        [
+          624,
+          2,
+          0,
+          12,
+          182742,
+          5,
+          136200,
+          0
+        ],
+        [
+          625,
+          1,
+          1,
+          1,
+          173,
+          132098,
+          935,
+          0
+        ],
+        [
+          628,
+          2,
+          1,
+          16,
+          133987,
+          7358,
+          91780,
+          0
+        ],
+        [
+          629,
+          2,
+          2,
+          16,
+          61178,
+          99108,
+          50059,
+          0
+        ],
+        [
+          630,
+          2,
+          3,
+          16,
+          9394,
+          149140,
+          5291,
+          0
+        ],
+        [
+          631,
+          2,
+          4,
+          1,
+          153,
+          154403,
+          4,
+          0
+        ],
+        [
+          632,
+          1,
+          4,
+          1,
+          173,
+          136445,
+          989,
+          0
+        ],
+        [
+          640,
+          2,
+          0,
+          10,
+          168989,
+          3,
+          125968,
+          0
+        ],
+        [
+          645,
+          2,
+          4,
+          6,
+          1338,
+          18859,
+          100,
+          0
+        ],
+        [
+          709,
+          2,
+          0,
+          16,
+          178888,
+          5,
+          135506,
+          0
+        ],
+        [
+          710,
+          2,
+          1,
+          5,
+          7177,
+          135476,
+          1945,
+          0
+        ],
+        [
+          711,
+          2,
+          2,
+          4,
+          22575,
+          117519,
+          3486,
+          0
+        ],
+        [
+          712,
+          1,
+          3,
+          1,
+          173,
+          113925,
+          926,
+          0
+        ],
+        [
+          713,
+          2,
+          4,
+          3,
+          3135,
+          106011,
+          511,
+          0
+        ],
+        [
+          714,
+          1,
+          5,
+          1,
+          173,
+          98489,
+          911,
+          0
+        ],
+        [
+          715,
+          2,
+          6,
+          3,
+          3135,
+          91769,
+          513,
+          0
+        ],
+        [
+          720,
+          2,
+          0,
+          16,
+          178915,
+          4,
+          132636,
+          0
+        ],
+        [
+          721,
+          2,
+          1,
+          5,
+          7177,
+          132604,
+          1943,
+          0
+        ],
+        [
+          722,
+          2,
+          2,
+          3,
+          32439,
+          117168,
+          5312,
+          0
+        ],
+        [
+          723,
+          1,
+          3,
+          1,
+          173,
+          120821,
+          943,
+          0
+        ],
+        [
+          724,
+          2,
+          4,
+          3,
+          2713,
+          109994,
+          476,
+          0
+        ],
+        [
+          725,
+          1,
+          5,
+          1,
+          173,
+          106057,
+          935,
+          0
+        ],
+        [
+          726,
+          2,
+          6,
+          3,
+          2715,
+          87543,
+          478,
+          0
+        ],
+        [
+          727,
+          2,
+          7,
+          3,
+          2715,
+          70166,
+          459,
+          0
+        ]
+      ]
+    },
+    "return": {
+      "capture": "local-device/phone-ui-20261120T172658Z",
+      "console_bytes": 155473,
+      "fresh_status_after": true,
+      "device_lost_markers": 0,
+      "rows": [
+        "GPU307: reject=wait epoch=0 fence=841 reason=reset-lost",
+        "GPU264: epoch=0 oldest=841 stable=1 matches=1 ib=1 words=110131 left=109267 cp-fault=0 cp-int=0 cp-protect=0 cp-status=8185c30e",
+        "GPU268: epoch=0 oldest=841 attempts=8 samples=8 moves=0 stop=0 first-ib=1 first-left=109267 first-ms=102 high-ib=1 low-left=109267 last-ms=457 move-ms=0",
+        "GPU301: submit=25 fence=788 at=2 count=1 total=4 primary=first cmd=2 entry=0 known-mask=1 start-mask=1",
+        "GPU301: submit=25 fence=794 at=3 count=1 total=4 primary=first cmd=3 entry=0 known-mask=1 start-mask=1",
+        "GPU301: submit=26 fence=795 at=0 count=2 total=42 primary=first cmd=0 entry=0 known-mask=3 start-mask=3",
+        "GPU301: submit=26 fence=796 at=2 count=1 total=42 primary=first cmd=2 entry=0 known-mask=1 start-mask=1",
+        "GPU301: submit=26 fence=802 at=3 count=2 total=42 primary=first cmd=3 entry=0 known-mask=3 start-mask=3",
+        "GPU301: submit=26 fence=807 at=5 count=1 total=42 primary=first cmd=5 entry=0 known-mask=1 start-mask=1",
+        "GPU301: submit=26 fence=813 at=6 count=3 total=42 primary=first cmd=6 entry=0 known-mask=7 start-mask=7",
+        "GPU301: submit=26 fence=817 at=9 count=2 total=42 primary=first cmd=9 entry=0 known-mask=3 start-mask=1",
+        "GPU301: submit=26 fence=821 at=11 count=3 total=42 primary=first cmd=10 entry=0 known-mask=7 start-mask=7",
+        "GPU301: submit=26 fence=822 at=14 count=2 total=42 primary=first cmd=13 entry=0 known-mask=3 start-mask=1",
+        "GPU301: submit=26 fence=828 at=16 count=3 total=42 primary=first cmd=14 entry=0 known-mask=3 start-mask=3",
+        "GPU301: submit=26 fence=833 at=19 count=1 total=42 primary=unknown cmd=-1 entry=-1 known-mask=0 start-mask=0",
+        "GPU301: submit=26 fence=835 at=20 count=1 total=42 primary=unknown cmd=-1 entry=-1 known-mask=0 start-mask=0",
+        "GPU301: submit=26 fence=836 at=21 count=3 total=42 primary=unknown cmd=-1 entry=-1 known-mask=0 start-mask=0",
+        "GPU301: submit=26 fence=837 at=24 count=1 total=42 primary=unknown cmd=-1 entry=-1 known-mask=0 start-mask=0",
+        "GPU301: submit=26 fence=841 at=25 count=1 total=42 primary=unknown cmd=-1 entry=-1 known-mask=0 start-mask=0",
+        "recover: soft reset + CP init -> 0"
+      ],
+      "timed_jobs": [
+        [
+          733,
+          2,
+          0,
+          16,
+          178915,
+          4,
+          131704,
+          0
+        ],
+        [
+          734,
+          2,
+          1,
+          5,
+          7177,
+          131673,
+          1953,
+          0
+        ],
+        [
+          750,
+          1,
+          4,
+          1,
+          173,
+          87869,
+          990,
+          0
+        ],
+        [
+          756,
+          1,
+          4,
+          1,
+          173,
+          57747,
+          983,
+          0
+        ],
+        [
+          773,
+          1,
+          4,
+          1,
+          173,
+          150434,
+          1110,
+          0
+        ],
+        [
+          780,
+          1,
+          3,
+          1,
+          173,
+          130821,
+          1048,
+          0
+        ],
+        [
+          793,
+          1,
+          5,
+          1,
+          173,
+          214306,
+          1011,
+          0
+        ],
+        [
+          801,
+          1,
+          5,
+          1,
+          173,
+          197495,
+          994,
+          0
+        ],
+        [
+          806,
+          1,
+          4,
+          1,
+          173,
+          150186,
+          991,
+          0
+        ],
+        [
+          810,
+          1,
+          3,
+          1,
+          173,
+          203921,
+          954,
+          0
+        ],
+        [
+          812,
+          1,
+          5,
+          1,
+          173,
+          312480,
+          963,
+          0
+        ],
+        [
+          816,
+          1,
+          5,
+          1,
+          173,
+          285040,
+          930,
+          0
+        ],
+        [
+          823,
+          1,
+          1,
+          1,
+          173,
+          61473,
+          937,
+          0
+        ],
+        [
+          826,
+          1,
+          4,
+          1,
+          173,
+          169245,
+          980,
+          0
+        ],
+        [
+          829,
+          1,
+          5,
+          1,
+          173,
+          269456,
+          939,
+          0
+        ],
+        [
+          832,
+          1,
+          5,
+          1,
+          173,
+          122497,
+          804,
+          0
+        ],
+        [
+          840,
+          1,
+          3,
+          1,
+          173,
+          160329,
+          961,
+          0
+        ]
+      ]
+    }
+  }
+}

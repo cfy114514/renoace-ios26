@@ -1,0 +1,179 @@
+{
+  "boot_sha256": "109b5b9b733d2b1ed04fe95ccda4e0d5da5d0280f6064f0cd042fd9e32d7664a",
+  "source_boot_sha256": "8ce5df12d6c25ab375b405e9eeadb2fa024512e93d3057d9b32675eed4376790",
+  "kernel_sha256": "74e26c5f3d0ef7100fbae39b35508027175f7cbde22c86dc3c39b2ba5c295265",
+  "rollback_kernel_sha256": "0151f803f9d61471fc9b7b5d474731f17461910d34a0217f1ef35792f826b064",
+  "rollback_sha256": "f0e697c6beb30cff3f612b5ab8abe2b803ecf21724c311a141b07cbb60a10483",
+  "metal_sha256": "a5e0a106192021bc7d375551860eadac03eefe8cb62b30cdbad121ae8c36f4ab",
+  "turnip_sha256": "fb3c5bf0071c636e2bc804da93ce27879f17b813cc43a3254f05785fa302cd3f",
+  "metal_seal_sha256": "551a38b4d278c13aa7a943919ef4cea8eb246f8b30f2b3f8812c08db13eb57c0",
+  "btctl_sha256": "56af3a76468e30c756d50843b86b41ba4819b6960dbd58b8217e8de3252d4d44",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "framebuffer_cpo_sha256": "bc0536a3c384bf29eb6fcc0baabe825eacc56806edd9c0cff39cd7c535b49aa8",
+  "attempt": 491,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime490-20261123.json",
+  "runtime_record": "device/renoace/runtime491-20261124.json",
+  "receipt_mirror": "out/community-pclm10/combined-native491/runtime491-20261124.json",
+  "boot_image": "out/community-pclm10/combined-native491/candidate-491-from-490/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native491/rollback-490-from-491/boot-sweet.img",
+  "flash_record": "local-device/ios16-native-491-20261124T021117Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "kernel_changed": true,
+  "changed_kernel_objects": [
+    "L1063:fb-fast491/SweetFramebuffer491.cpo"
+  ],
+  "package_validation": "out/community-pclm10/combined-native491/package-validation.json",
+  "kernel_build": "out/community-pclm10/combined-kernel491/build.json",
+  "gpu_build": "out/community-pclm10/combined-native491/gpu-build/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "parked_in_live_ios": true,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261124T021119Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "trial491": {
+    "boot_capture": "local-device/ios16-firstboot-20261124T021119Z/xnu-usb-console.bin",
+    "gpu_ready": true,
+    "rpmh_poison_count": 0,
+    "maps_launch": {
+      "capture": "local-device/phone-ui-20261124T021319Z/console.bin",
+      "phase_analysis": "out/community-pclm10/combined-native491/maps-launch-phases.json",
+      "mapsbo484_43mib_allocations": 0,
+      "mapsgpu484_gmem_ms": [
+        9.561,
+        9.461,
+        8.283,
+        8.306,
+        21.844,
+        11.989,
+        11.537,
+        11.5,
+        1.27,
+        0.76,
+        1.273,
+        0.762
+      ],
+      "mapsgpu484_sysmem_draw_stream_ms": [],
+      "gpu258_kind4_us": [],
+      "oom_count": 0,
+      "failed_locally_count": 0,
+      "gpu_hang_count": 0,
+      "pool_peak_mb": 132,
+      "display251_copy_max_us_range": [
+        577,
+        10299
+      ]
+    },
+    "maps_drag": {
+      "captures": [
+        "local-device/phone-ui-20261124T021449Z/console.bin",
+        "local-device/phone-ui-20261124T021458Z/console.bin"
+      ],
+      "gpu258_kind4_us": [
+        32723,
+        32603,
+        32540,
+        32842,
+        33328,
+        33327,
+        27526
+      ],
+      "mapsbo484_allocations": 0,
+      "sysmem_draw_stream_hits": 0,
+      "oom_count": 0,
+      "failed_locally_count": 0,
+      "gpu_hang_count": 0,
+      "pool_peak_mb": 192,
+      "display251_copy_max_us_range": [
+        972,
+        25391
+      ]
+    },
+    "fb491_samples": {
+      "compose_swaps": [
+        {
+          "capture": "launch",
+          "swap": 174,
+          "compose_us": 9091,
+          "store_us": 1173
+        },
+        {
+          "capture": "drag1",
+          "swap": 176,
+          "compose_us": 12279,
+          "store_us": 1638
+        },
+        {
+          "capture": "drag1",
+          "swap": 177,
+          "compose_us": 9819,
+          "store_us": 1923
+        },
+        {
+          "capture": "drag1",
+          "swap": 178,
+          "compose_us": 7282,
+          "store_us": 1978
+        }
+      ],
+      "shadow_dirty_rows": [
+        {
+          "swap": 174,
+          "dirty_rows": 2400,
+          "total_rows": 2400
+        },
+        {
+          "swap": 176,
+          "dirty_rows": 2400,
+          "total_rows": 2400
+        },
+        {
+          "swap": 177,
+          "dirty_rows": 1509,
+          "total_rows": 2400
+        },
+        {
+          "swap": 178,
+          "dirty_rows": 1509,
+          "total_rows": 2400
+        }
+      ],
+      "physical_flicker_still_requires_two_layer_gpu_or_te_sync": true
+    },
+    "safari_open_and_scroll": {
+      "captures": [
+        "local-device/phone-ui-20261124T021617Z/console.bin",
+        "local-device/phone-ui-20261124T021628Z/console.bin"
+      ],
+      "exec_safari": 1,
+      "webkit_gpu_crash": 0,
+      "safari_crash": 0,
+      "oom_count": 0,
+      "pool_peak_mb": 233,
+      "display251_copy_max_us_range": [
+        615,
+        1356
+      ]
+    },
+    "power_at_park": {
+      "mp2650_vbat_mv": 7912,
+      "soc_percent": 63,
+      "temp_cc": 3200,
+      "active_screen_on_meter376_avg_ma": -61
+    }
+  }
+}

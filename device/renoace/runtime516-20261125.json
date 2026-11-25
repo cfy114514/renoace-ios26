@@ -1,0 +1,186 @@
+{
+  "boot_sha256": "6869176fb4ab4c9ed66e3de82dd5a7ccd8f41a5183070f21847e1b0950b94203",
+  "source_boot_sha256": "466d26210d72e0a4e41d7adebb3927f211fb3e9f50ccb9581c42a2b61ed2d569",
+  "kernel_sha256": "add4a500088e4edc330b6b8b1901136867423343d8d2449d27ec5709d9ea5bb1",
+  "rollback_kernel_sha256": "add4a500088e4edc330b6b8b1901136867423343d8d2449d27ec5709d9ea5bb1",
+  "rollback_sha256": "7903431557d888ae05fc378dd1175fbd7577efcf0cfbd5479c84d347379f7434",
+  "metal_sha256": "89208039e7d5a4874f5cdabb29b292f999635e69ad1b70c433ae1715e8b7c43d",
+  "turnip_sha256": "e8ab5fc958faaff6639500de30a1a3318fcd3502b99ef8004a20795837aab461",
+  "metal_seal_sha256": "e4156b3ac1216a27337ecb33192e4b62d9045ba0bcc22aa5d0f5c166d5bc3b74",
+  "btctl_sha256": "2aaeacb29ae77cb8af28b58fd20d7ff94808613d168dd2fca65811cc7e5963f3",
+  "wland_sha256": "0881146d0737588f9aacf6e8b5068b9bc3d5b2c4f8e270fb924c0e6fdd5de894",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "sweet_touch_o_sha256": "1babf4a0e82a3e749fb4a79f0a06c7d91a93d9e5bb2580db3afcfbbf20182e62",
+  "sweet_a6xx_o_sha256": "94750a916441977bd353a9a9829841df4c7a9b41d824a253d1f7ce8636baec98",
+  "sweet_gpu_o_sha256": "b5f179edc6b933b3a137ac379c4cd7384a4b096696418f36be843c9d3ee5dac4",
+  "framebuffer_cpo_sha256": "5239855ae9de9aed07eb47fb819e6e7eed4059a5b31005181d385300b4acfab7",
+  "redwood_apple80211_o_sha256": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+  "uipc_socket_o_sha256": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048",
+  "exception_o_sha256": "4da1bdc8ed1a3eb9954ff43c48de8b9f2ced953da05145c5db0ed337fac2e69e",
+  "sweet_cpufreq_o_sha256": "314e643c858b5f6b91800ac7ff9005449291d9a8012a318481926b15959a1688",
+  "sweet_amfi_o_sha256": "fae0220a8f336e272ade44ad45d78ef9b122c1050517d94924b6e15fad020a41",
+  "kern_exec_o_sha256": "891bd45fd7f56664988f794106bd49f651589210f0723e5edb6a86b85501d092",
+  "SweetBattery_cpo_sha256": "c9ed3186388ff87a32c7c826430b2e7b9cb43c98aa2231ddc1709ef34127e94e",
+  "perf_90fps505_build": "out/community-pclm10/perf-90fps505/build.json",
+  "touch_fast504_build": "out/community-pclm10/touch-fast504/build.json",
+  "gpu_hfi503_build": "out/community-pclm10/gpu-hfi503/build.json",
+  "display_cadisplay502_build": "out/community-pclm10/display-cadisplay502/build.json",
+  "display_90hz501_build": "out/community-pclm10/display-90hz501/build.json",
+  "display_dbuf500_build": "out/community-pclm10/display-dbuf500/build.json",
+  "sandbox_build": "out/community-pclm10/apps-sandbox499/build.json",
+  "wifi_build": "out/community-pclm10/wifi-ps496/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "gnss_wland506_build": "out/community-pclm10/gnss-wland506/build.json",
+  "gnss_btctl506_build": "out/community-pclm10/gnss-btctl506/build.json",
+  "perf_dcache507_build": "out/community-pclm10/perf-dcache507/build.json",
+  "bt_owner_kernel508_build": "out/community-pclm10/bt-owner-kernel508/build.json",
+  "probe_sha256": "4bdfa482a1be8de7ec742c6755be3a7d679406092a4fdf0435d57b47c1459e5b",
+  "btctl_build": "out/community-pclm10/fw-runner514/build.json",
+  "probe_build": "out/community-pclm10/bt-probe506/build.json",
+  "gnss_sha256": "256bbc46b1bcd937a2eb574cac3e502c434a8f02a45e968bea821ee5b7046803",
+  "gnss_bridge_build": "out/community-pclm10/gnss-locationd508/build.json",
+  "kernel_build": "out/community-pclm10/combined-kernel513-se4-audio/build.json",
+  "rollback_kernel_build": "out/community-pclm10/combined-kernel513-se4-audio/build.json",
+  "rollback_btctl_sha256": "2aaeacb29ae77cb8af28b58fd20d7ff94808613d168dd2fca65811cc7e5963f3",
+  "slpi_probe509_sha256": "d7668057d4db7a2317a2dd061038133b7ec0ddd5ef1f77b6066e9b037e3929fe",
+  "adsp_probe509_sha256": "f6bdb9fc0e71157c3bf972217b07c648f1afbf231adff7102ee96e62bfebad23",
+  "rollback_slpi_probe509_sha256": "a4a4e280a6699a197398d0acb143cf6b9d197d68d94f572e41e4f851c819e4e7",
+  "rollback_adsp_probe509_sha256": "29342508c1d6fcc05d7447374c25a3a31c27b1190f6f5be35cdc6bbc27fe7679",
+  "attempt": 516,
+  "flashed": true,
+  "device_tested": true,
+  "trial_passed": false,
+  "previous_runtime": "device/renoace/runtime515-20261125.json",
+  "runtime_record": "device/renoace/runtime516-20261125.json",
+  "receipt_mirror": "out/community-pclm10/combined-native516/runtime516-20261125.json",
+  "boot_image": "out/community-pclm10/combined-native516/candidate-516-from-515/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native516/rollback-515-from-516/boot-sweet.img",
+  "flash_record": "local-device/ios16-native-516-20261124T234159Z/result.json",
+  "installer_files": 30,
+  "kernel_changed": false,
+  "changed_kernel_objects": 0,
+  "changed_bootfiles": [
+    "bootfile,slpi-probe509",
+    "bootfile,adsp-probe509"
+  ],
+  "package_validation": "out/community-pclm10/combined-native516/package-validation.json",
+  "observer": "local-device/ios16-firstboot-20261124T234202Z",
+  "final_device_mode": "recovery",
+  "parked_in_recovery": true,
+  "recovery_mode_verified": true,
+  "twrp_power_at_park": {
+    "status": "Charging",
+    "voltage_now": "4203000",
+    "temp": "275",
+    "capacity": "88",
+    "current_now": "-91"
+  },
+  "stage516_retained": true,
+  "trial516": {
+    "raw_evidence": [
+      {
+        "path": "local-device/ios16-preflash-recovery-20261124T234054Z/twrp-power.txt",
+        "bytes": 74,
+        "sha256": "5fc0ecd5198ec8b5156e2daf608167cadffa5520f8632ade09c614601020f70c"
+      },
+      {
+        "path": "local-device/ios16-native-516-20261124T234159Z/result.json",
+        "bytes": 678,
+        "sha256": "73f51666cbf3e81ca62518e4b30a2aba976c62f2a8704f507f12a0072e2172a9"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T234202Z/xnu-usb-console.bin",
+        "bytes": 283162,
+        "sha256": "375641988c03b02cde7f3b890f33c520576f397ef672c1b92c7ac8c75e214025"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T234202Z/stage516-slpi-lines.txt",
+        "bytes": 3503,
+        "sha256": "7c66a86b57e75df6064623c3a30f80a912a732d306faeba351caa17b8da8b12b"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T234202Z/stage516-adsp-lines.txt",
+        "bytes": 2460,
+        "sha256": "61e192c18756919d5e99a6d4d48bb67cdb4098e2c5a8d1e245275db0edb015c6"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T234546Z/result.json",
+        "bytes": 359,
+        "sha256": "1c1dab6a999cc023c8c039ca5d15b2a56d5c73b5a5e1474a3e7daec6bcde3303"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T234546Z/twrp-power.txt",
+        "bytes": 92,
+        "sha256": "eae40b1d8959cbe53a443057870db604b45f7b83dff4438f0bbdae60904e1a8f"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T234546Z/twrp-boot-readback.txt",
+        "bytes": 114,
+        "sha256": "3df87df833f0293414004aed181ae95d2b8908971eb8de556e68da7ac0263eb6"
+      }
+    ],
+    "core_baseline": {
+      "installer": true,
+      "kernel_replay": true,
+      "boot513": true,
+      "wifi_dhcp": true,
+      "se1": true,
+      "bt_kernel": true,
+      "bt_runner": true,
+      "gnss_runner": true,
+      "display_90hz": true,
+      "slpi_install": true,
+      "adsp_install": true,
+      "incidents_zero": true,
+      "privacy": true,
+      "join278_zero": true
+    },
+    "wifi_join278_count": 0,
+    "incident_counts": {
+      "panic": 0,
+      "fatal": 0,
+      "watchdog": 0,
+      "installer_error": 0
+    },
+    "privacy": {
+      "forwarder_line_count": 47,
+      "forwarder_unredacted_uuid_count": 0,
+      "forwarder_crashReporterKey_count": 0
+    },
+    "slpi_sampling_and_cleanup_verified": false,
+    "adsp_muted_handshake_and_cleanup_verified": false,
+    "slpi_diagnostic": [
+      "|btctl| [SLPI512] slpi_qrtr: rx=21 hello=1 peer=9 ver=1 ns=18 see=1@9:12 tx_i=16 qmi_rsp=2 qmi_ind=0 svcs=0x42@9:3,0x1004@9:13,0x2b@9:2,0xf@9:1,0xf@9:9,0x190@9:12,0x33@9:6,0x33@9:11",
+      "|btctl| [SLPI512] SLPI session: duration_s=5 rate_hz=50 rc=-60 stop_rc=0 shutdown_rc=0 signal=0",
+      "|btctl| [SLPI512] gyro: suid_found=0 attr_received=0 name_present=0 vendor_present=0 type_present=0 availability_known=0 available=0 subscribed=0 samples=0 stop_ack=0",
+      "|btctl| [SLPI512] accel: suid_found=0 attr_received=0 name_present=0 vendor_present=0 type_present=0 availability_known=0 available=0 subscribed=0 samples=0 stop_ack=0",
+      "|btctl| [SLPI512] done rc=1 exit=1 sig=0 timed_out=0 lines=21 dropped=0 truncated=0 err=0 unreaped=0"
+    ],
+    "adsp_diagnostic": [
+      "|btctl| [ADSP513] ADSP509: SMP2P ready, APR AVCS and AFE RX 0x9030 acknowledged; muted",
+      "|btctl| [ADSP513] ADSP509 diag: step=observe rc=-4 cleanup=0 cx_idx=7 cx_lvl=416 qmp_off=0x128 qmp_sz=728 smp2p=0x6 glink=1 apr=1 avcs=1 afe=1 eproto=none gcmd=9/4/0x4 arx=4 aop=...",
+      "|btctl| [ADSP513] done rc=124 exit=143 sig=0 timed_out=1 lines=6 dropped=0 truncated=1 err=0 unreaped=0"
+    ],
+    "preflash_power": {
+      "status": "Charging",
+      "voltage_now": "4213000",
+      "temp": "265",
+      "capacity": "88",
+      "current_now": "-104"
+    },
+    "boot_partition": "/dev/block/sde11",
+    "boot_readback_bytes": 80257024,
+    "boot_sha256_matches": true,
+    "qualification": {
+      "trial_passed": false,
+      "hygiene": {
+        "pyc": 0,
+        "__pycache__": 0,
+        "png": 0,
+        "text_crlf": 0
+      }
+    }
+  }
+}

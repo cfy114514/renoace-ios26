@@ -15,6 +15,26 @@ import zlib
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def boot_reservations(blob):
+    if len(blob) < 40:
+        raise ValueError("truncated FDT header")
+    magic, total, _, _, offset = struct.unpack_from(">5I", blob)
+    if magic != 0xd00dfeed or not 40 <= total <= len(blob) or offset < 40 or offset % 8:
+        raise ValueError("invalid FDT reservation header")
+    result = []
+    while offset + 16 <= total:
+        address, size = struct.unpack_from(">QQ", blob, offset)
+        offset += 16
+        if address == size == 0:
+            return result
+        if not size or address + size > 1 << 64:
+            raise ValueError("invalid FDT reservation extent")
+        result.append({"node": f"<fdt-reserve-map:{len(result)}>",
+                       "source": "live FDT header; may include transient boot allocations",
+                       "ranges": [{"address": hex(address), "size": hex(size)}]})
+    raise ValueError("unterminated FDT reservation map")
+
+
 def main():
     evidence = ROOT / "local-device" / (ROOT / "local-device/latest.txt").read_text().strip()
     if evidence.parent != ROOT / "local-device":
@@ -78,7 +98,7 @@ def main():
         "cpu": {"count": 8, "features_reported_by_linux": features, "paca_reported": "paca" in features, "pacg_reported": "pacg" in features, "native_el1_pauth_tested": False,
                 "dt_cpu_regs": [n.u32s("reg") for n in node("/cpus").children if n.name.startswith("cpu@")], "psci_method": node("/psci").str("method")},
         "memory": {"banks": registers(node("/memory")), "note": "Bank extents include reserved regions; do not use as allocator free ranges.",
-                   "reservations": [{"node": n.path, "ranges": registers(n)} for n in node("/reserved-memory").children if "reg" in n.props]},
+                   "reservations": [{"node": n.path, "ranges": registers(n)} for n in node("/reserved-memory").children if "reg" in n.props] + boot_reservations(blob)},
         "interrupts": {"gic": registers(node("/soc/interrupt-controller@17a00000")), "timer_hz": node("/soc/timer").u32s("clock-frequency")[0], "timer_interrupt_cells": node("/soc/timer").u32s("interrupts")},
         "display": {"component_report": "SOFEF03F_M / samsung1024", "node": panel.path, "mode": panel.str("qcom,mdss-dsi-panel-type"),
                     "timings": [{"width": n.u32s("qcom,mdss-dsi-panel-width")[0], "height": n.u32s("qcom,mdss-dsi-panel-height")[0], "refresh_hz": n.u32s("qcom,mdss-dsi-panel-framerate")[0]} for n in timings.children],

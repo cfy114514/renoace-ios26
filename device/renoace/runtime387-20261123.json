@@ -1,0 +1,237 @@
+{
+  "attempt": 387,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime382-20261123.json",
+  "runtime_record": "device/renoace/runtime387-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native387/runtime387-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native387/candidate-387-from-382/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native387/rollback-382-from-387/boot-sweet.img",
+  "boot_sha256": "3ab74cbb32900dbbed99ca65f5aeb149eae972ab8cc92f4c0bc1c40f69616550",
+  "source_boot_sha256": "35e6b7f5b7ab989cf984ec0763f4c9cd2e9a953e68238d66310a3dc330df235c",
+  "kernel_sha256": "70074cb0acc36953a967d417fc200897808e1e0effc04ce512a40d6304f0b829",
+  "rollback_kernel_sha256": "70074cb0acc36953a967d417fc200897808e1e0effc04ce512a40d6304f0b829",
+  "rollback_sha256": "12b26eec71f85d550b65faf0551294132ac00244ae9060ce299f4440bc2efe6e",
+  "flash_record": "local-device/ios16-native-387-20261122T174456Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [
+    "bootfile,autojoin-status56",
+    "bootfile,wland"
+  ],
+  "package_validation": "out/community-pclm10/combined-native387/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "live-ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261122T174459Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 21.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "metal_sha256": "409e30ad85ebd6f47579b7b8578a19194aa51b55237789f89b6ab71f12da10b0",
+  "turnip_sha256": "185454bde1264655afc6ecd9cedce8fcdf9278ad523c6061a444a7f0908ca0bf",
+  "metal_seal_sha256": "5d23c5e12eb473ca7def3928d72a194ebd2fc869a51496ee9af9f7224e43d4ec",
+  "btctl_sha256": "79fa21f537e6961560930c6260b35889ad903ab020106fcedd2f3307479ed193",
+  "wland_sha256": "f556ca75d893276a1fd162549893e66abe88ac2f7c25597450563e73fa653655",
+  "launchd_cache_sha256": "e8272c66953838ef4c82cbb8effb7523d2ebbd49e918c5a92cfbd37f91a83a83",
+  "autojoin_status56_sha256": "d5328ec78e0f2952881ee0ec9b0c5d2ea4e300a6d80b08ed0ff79b776fec4d5f",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "pre_flash_recovery_record": null,
+  "pre_flash_twrp_log": null,
+  "recovery_record": null,
+  "post_trial_live_ios_log": null,
+  "post_trial_live_ios_record": null,
+  "kernel_build": "out/community-pclm10/combined-kernel382/build.json",
+  "standby387": {
+    "capture": "local-device/ios16-lock387-20261122T174629Z",
+    "queued": true,
+    "standby_offset": 232168,
+    "exit_during_measurement": false,
+    "complete_windows": [
+      {
+        "elapsed_ms": 56924,
+        "external": 12,
+        "valid": 12,
+        "positive": 8,
+        "zero": 0,
+        "negative": 4,
+        "sum_min_max_mean_ma": [
+          73,
+          -14,
+          22,
+          6
+        ],
+        "soc_at_poll": "60@12",
+        "temp_cc_at_poll": "3400@12"
+      },
+      {
+        "elapsed_ms": 56966,
+        "external": 12,
+        "valid": 12,
+        "positive": 11,
+        "zero": 0,
+        "negative": 1,
+        "sum_min_max_mean_ma": [
+          250,
+          -7,
+          31,
+          20
+        ],
+        "soc_at_poll": "60@12",
+        "temp_cc_at_poll": "3390@12"
+      },
+      {
+        "elapsed_ms": 56970,
+        "external": 12,
+        "valid": 12,
+        "positive": 12,
+        "zero": 0,
+        "negative": 0,
+        "sum_min_max_mean_ma": [
+          317,
+          11,
+          32,
+          26
+        ],
+        "soc_at_poll": "60@12",
+        "temp_cc_at_poll": "3370@12"
+      },
+      {
+        "elapsed_ms": 56980,
+        "external": 12,
+        "valid": 12,
+        "positive": 12,
+        "zero": 0,
+        "negative": 0,
+        "sum_min_max_mean_ma": [
+          342,
+          21,
+          32,
+          28
+        ],
+        "soc_at_poll": "60@12",
+        "temp_cc_at_poll": "3360@12"
+      },
+      {
+        "elapsed_ms": 56797,
+        "external": 12,
+        "valid": 11,
+        "positive": 10,
+        "zero": 0,
+        "negative": 1,
+        "sum_min_max_mean_ma": [
+          280,
+          -15,
+          33,
+          25
+        ],
+        "soc_at_poll": "60@12",
+        "temp_cc_at_poll": "3340@12"
+      }
+    ],
+    "observed_off_states": [
+      [
+        0,
+        257,
+        0
+      ]
+    ],
+    "first_window_excluded": true,
+    "long_term_capacity_gain_verified": false,
+    "wifi_radio_samples_state_tx_done_tx_failed_rx": [
+      [
+        5,
+        848,
+        4,
+        1202
+      ],
+      [
+        5,
+        882,
+        4,
+        1512
+      ],
+      [
+        5,
+        895,
+        4,
+        1893
+      ],
+      [
+        5,
+        941,
+        4,
+        2190
+      ],
+      [
+        5,
+        1114,
+        10,
+        2692
+      ],
+      [
+        5,
+        1140,
+        10,
+        2979
+      ],
+      [
+        5,
+        1199,
+        10,
+        3410
+      ],
+      [
+        5,
+        1234,
+        10,
+        3716
+      ],
+      [
+        5,
+        1251,
+        11,
+        4073
+      ],
+      [
+        5,
+        1264,
+        11,
+        4436
+      ],
+      [
+        5,
+        1275,
+        12,
+        4805
+      ],
+      [
+        5,
+        1378,
+        13,
+        5164
+      ],
+      [
+        5,
+        1394,
+        13,
+        5536
+      ]
+    ],
+    "wifi_both_counters_advanced_while_associated": true,
+    "cpu_busy_percent_samples": [
+      57.74,
+      51.88,
+      18.63,
+      17.64,
+      18.49,
+      20.4
+    ],
+    "gpu_service_busy_percent_samples": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

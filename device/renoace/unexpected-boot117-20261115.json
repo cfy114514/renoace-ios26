@@ -1,0 +1,24 @@
+{
+  "attempt": 117,
+  "unexpected_boot_observed": true,
+  "assistant_reboot_requested_in_interval": false,
+  "previous_capture": "local-device/phone-ui-20261115T131814Z",
+  "new_capture": "local-device/phone-ui-20261115T132724Z",
+  "console_sha256": "9ead415d572b7611fce3f50d57385933de9f2c720673e4a01da1b8bee108288d",
+  "console_bytes": 8625265,
+  "installer_commit_marker_offset": 1273,
+  "wland_boot_marker_offset": 71244,
+  "captured_panic_marker": false,
+  "previous_status_poll": 106273,
+  "new_status_poll": 78358,
+  "screenshot_foreground": "local browser GPU probe, not the intended Wi-Fi page",
+  "wifi_navigation_verified": false,
+  "cause_verified": false,
+  "gpu_change_causation_verified": false,
+  "battery_charging_or_physical_button_cause_verified": false,
+  "kernel_boot_evidence": "New root installer commit marker after prior capture consumed its startup log; poll counter decreased.",
+  "limits": [
+    "No panic reason captured. USB re-enumeration by itself was not treated as proof of reboot.",
+    "Source-equivalent selector guard does not prove all system stability;117 is not declared stable."
+  ]
+}

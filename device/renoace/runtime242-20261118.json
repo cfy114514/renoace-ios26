@@ -1,0 +1,43 @@
+{
+  "attempt": 242,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native242-from239-linux-20261118/boot-sweet.img",
+  "boot_sha256": "d259d595a0566e619c6a5c8cf1fea286e1803c9f9a0fee05933a968ad2c52438",
+  "kernel_sha256": "13d12ea6392d73c0c3b1d33a1cecbf67ff8f4ce2443dc1e88cf0bf5878929a11",
+  "previous_runtime": "device/renoace/runtime239-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback239-from-native242-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "a90c25ba0b139d0b9f5873705d45c4ad06ff0395295e439406f36e2e87cb1307",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-242-20261118T150857Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T150900Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "gpu": {
+    "metal_sha256": "ef918704a85a4ab7b054a5078815d62e3af8fa02413de04d4d5120745f679863",
+    "build": "out/community-pclm10/gpu-cpu-bundle240/build.json",
+    "external_pool_mib": 640,
+    "gpu_ready_at_first_bo": true,
+    "backboardd_opened_adreno640": true,
+    "warm_capture": "local-device/phone-ui-20261118T151035Z/console.bin",
+    "webkit_gpu_opened_adreno640": true,
+    "logged_global_pool_peak_mib": 546,
+    "global_pool_allocation_refusal_seen": false,
+    "compositor_reserve_refusal_seen": false,
+    "webkit_cap_refusal": {"request_mib": 10, "process_held_mib": 252, "global_free_mib": 293},
+    "panel_fps_improvement_verified": false
+  },
+  "cpu": {
+    "deferred_fifo_worker_notifications_split": true,
+    "effective_draw_core_preference_reassigned": false,
+    "latency_improvement_measured": false
+  },
+  "bluetooth": {
+    "patched_daemon_retained": true,
+    "later_voicetrigger_initialization_seen": true,
+    "former_assertion_exit_recaptured": false,
+    "native_scan_and_pairing_verified": false
+  },
+  "autojoin_driver_and_policy_retained_from": "device/renoace/runtime230-20261118.json",
+  "physical_charging_soc_temperature_verified": false
+}

@@ -1,0 +1,782 @@
+{
+  "attempt": 347,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime346-20261121.json",
+  "runtime_record": "device/renoace/runtime347-20261121.json",
+  "boot_image": "out/community-pclm10/combined-native347/candidate-347-from-346/boot-sweet.img",
+  "boot_sha256": "bd13d9d3b4fec2bf7a90e3c5300bfffd39327705c5e881ea23306efc8eb422bf",
+  "source_boot_sha256": "54d81cca996dedfc1cc902ae5bdafe5d7163e8ee88c7ce2fe75fdf3011f8bfca",
+  "rollback_image": "out/community-pclm10/combined-native347/rollback-346-from-347/boot-sweet.img",
+  "rollback_sha256": "d6fddd08013e44da91a1c4cd784b946d18a06537d4896ac738883162584dc0de",
+  "kernel_sha256": "89424fc941209453fcdf20d15c748c3560b2f7b16bd133a68763d31684a5498f",
+  "metal_sha256": "74a1dc905bdc23deb6328f123e2bf4cda9fff538c8a5ba81b1e5c4c128917764",
+  "turnip_sha256": "007883d823fc05e02a1462e21765aab5d0c8da74460dd82e6a277f1a19a93bac",
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "gpu_build_record": "out/community-pclm10/gpu-fix347/build.json",
+  "installer_files": 28,
+  "flash_record": "local-device/ios16-native-347-20261121T142017Z/result.json",
+  "flash_log": "out/community-pclm10/combined-native347/flash347-run.log",
+  "observer": "local-device/ios16-firstboot-20261121T142020Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "startup_elapsed_seconds": 60.8,
+  "elapsed_seconds": 80.8,
+  "firstboot_console_bytes": 177495,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "cpu_probe_build": "out/community-pclm10/cpu-owners328/build.json",
+  "kernel_build": "out/community-pclm10/battery-kernel346/build.json",
+  "package_validation": "out/community-pclm10/combined-native347/package-validation.json",
+  "battery_telemetry": {
+    "bootargs_sweetbattery": false,
+    "default_enabled_on_pclm10": true,
+    "unknown_battery_semantics_preserved": true,
+    "unplugged_gate_host_verified": true,
+    "battery_reading_measured": true,
+    "physical_charging_soc_temperature_verified": true,
+    "mp2650_346_count": 29,
+    "mp2650_346_summary": {
+      "ok_count": 29,
+      "wr_count": 29,
+      "chg_1_count": 29,
+      "wdt_1_count": 29,
+      "r14_zero_count": 29,
+      "rev": "0xb",
+      "r00": "0xa",
+      "r04": "0x68",
+      "r08": "0x16",
+      "r09": "0x5c",
+      "r0a": "0x36",
+      "r0f": "0xa",
+      "r13_values": {
+        "0x1b": 25,
+        "0x3b": 4
+      },
+      "r14": "0",
+      "chg": 1,
+      "wdt": 1,
+      "fv": 4370,
+      "blk": "0",
+      "vbat_mv_min": 7562,
+      "vbat_mv_max": 7712,
+      "vsys_mv_min": 7575,
+      "vsys_mv_max": 7737,
+      "vbus_mv_min": 4475,
+      "vbus_mv_max": 4550,
+      "ibus_ma_min": 425,
+      "ibus_ma_max": 506,
+      "ichg_ma_min": 0,
+      "ichg_ma_max": 0
+    },
+    "hardware_probes": {
+      "se15_gcc343": [
+        "PCLM10 SE15_GCC343 valid=1 reason=0 missing_votes=0 branches_off=0 s_hwcg=1 vote=0x0000020f s5_cbcr=0x00004220 m_ahb_cbcr=0000000000 s_ahb_cbcr=0x80000002 s5_rcgr=0000000000"
+      ],
+      "se15_pads343": [
+        "PCLM10 SE15_PADS343 valid=1 g27_ctl=00000007 g27_io=00000001 g27_intr=000000e2 g28_ctl=00000007 g28_io=00000001 g28_intr=000000e2"
+      ],
+      "se1_pads343": [
+        "PCLM10 SE1_PADS343 valid=1 g114_ctl=00000007 g114_io=00000001 g114_intr=000000e2 g115_ctl=00000007 g115_io=00000001 g115_intr=000000e2"
+      ],
+      "se1_184": [
+        "PCLM10 SE1_184 valid=1 reason=0x90 gcc_reads=5 se_reads=0 vote=0x04024bc0 s1=0x00004220 m_ahb=0000000000 s_ahb=0x80000002 rcgr=0000000000",
+        "PCLM10 SE1_184 missing_votes=0 branches_off=0x4 s1_fsm=0 m_fsm=0 s_fsm=0 s_hwcg=1 root_off=0 updating=0"
+      ],
+      "power140": [
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1"
+      ],
+      "power159": [
+        "PCLM10 POWER159 limits fcc=10/1/0 fv=77/1/0 icl=32/1/0 aicl=208/1/0",
+        "PCLM10 POWER159 protect jeita=223/1/0 adc=191/1/0 therm=19/1/0",
+        "PCLM10 POWER159 wd cfg=0/1/0 bite=12/1/0",
+        "PCLM10 POWER159 usb apsd=17/1/0 result=1/1/0"
+      ],
+      "sweet_battery": [
+        "SWEET BATTERY: SPMI arb=0x50000000 APIDs=512, observer reads only",
+        "SWEET BATTERY: gauge 38% 3818mV (min=3817mV) temp=2560 raw_ma=-267 linux_ma=267 external=1 charging=1 type=0xffa5"
+      ],
+      "mp2650_346": [
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7712 vsys=7725 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7600 vsys=7637 vbus=4525 ibus=425 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7687 vbus=4525 ibus=443 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7587 vsys=7625 vbus=4525 ibus=462 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7650 vsys=7700 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7662 vsys=7712 vbus=4525 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7675 vsys=7712 vbus=4500 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7700 vsys=7737 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7612 vsys=7662 vbus=4525 ibus=431 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7650 vsys=7687 vbus=4525 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7675 vbus=4525 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7650 vbus=4525 ibus=443 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7650 vsys=7650 vbus=4500 ibus=431 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7675 vbus=4525 ibus=462 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7650 vsys=7662 vbus=4550 ibus=437 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7562 vsys=7575 vbus=4475 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7612 vsys=7625 vbus=4525 ibus=468 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7625 vsys=7662 vbus=4500 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=7600 vsys=7625 vbus=4550 ibus=468 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7675 vbus=4475 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7612 vsys=7650 vbus=4500 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=7625 vsys=7675 vbus=4525 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7675 vbus=4550 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=7625 vsys=7675 vbus=4550 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7600 vsys=7612 vbus=4500 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7625 vsys=7675 vbus=4550 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=7625 vsys=7650 vbus=4525 ibus=500 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7625 vsys=7675 vbus=4525 ibus=506 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7625 vsys=7675 vbus=4550 ibus=500 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+      ],
+      "batt344_fail_lines": [],
+      "power266_unavailable_lines": []
+    },
+    "findings": [
+      "Stage 347 carried forward unchanged battery-kernel346 and achieved 29/29 MP2650 @ 0x5c closed-loop RMW + readback writes across firstboot, all 7 Safari UI steps, and recovery window (ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b(x25)/0x3b(x4) r14=0 chg=1 wdt=1 fv=4370 blk=0).",
+      "SWEET BATTERY published live gauge charging telemetry on firstboot: SWEET BATTERY: gauge 38% 3818mV (min=3817mV) temp=2560 raw_ma=-267 linux_ma=267 external=1 charging=1 type=0xffa5, with 0 BATT344 and 0 POWER266 errors.",
+      "TWRP battery state held 38% Charging across the entire Stage 347 flash + 7-step UI stress + direct RECOVERY cycle (pre347: 38%, 3880000 uV, -124 mA, 25.5 C, usb=481 mA -> post347: 38%, 3859000 uV, -99 mA, 27.3 C, usb=481 mA)."
+    ]
+  },
+  "scene_trial": {
+    "captures": {
+      "unlock": "local-device/phone-ui-20261121T142222Z",
+      "entry": "local-device/phone-ui-20261121T142228Z",
+      "scroll1": "local-device/phone-ui-20261121T142238Z",
+      "scroll2": "local-device/phone-ui-20261121T142246Z",
+      "scroll3": "local-device/phone-ui-20261121T142255Z",
+      "exit": "local-device/phone-ui-20261121T142304Z",
+      "reentry": "local-device/phone-ui-20261121T142311Z"
+    },
+    "command_logs": {
+      "unlock": "out/community-pclm10/combined-native347/trial-unlock.log",
+      "entry": "out/community-pclm10/combined-native347/trial-entry.log",
+      "scroll1": "out/community-pclm10/combined-native347/trial-scroll1.log",
+      "scroll2": "out/community-pclm10/combined-native347/trial-scroll2.log",
+      "scroll3": "out/community-pclm10/combined-native347/trial-scroll3.log",
+      "exit": "out/community-pclm10/combined-native347/trial-exit.log",
+      "reentry": "out/community-pclm10/combined-native347/trial-reentry.log"
+    },
+    "note_headless_ui_steps": "All 7 UI steps (unlock, entry, scroll1, scroll2, scroll3, exit, reentry) executed cleanly without --screenshot (exit code 0). entry activated GPU347 S2D and completed without reset (eliminating Stage 346 entry fence 1223 kind=3 reset and reducing GPU345 B16 and GPU344 B2D to 0). However, scroll1 still triggered a GPU hang or fault soft reset on fence 769 / oldest=766 (kind=2, ibs=3, dwords=7950, ib=0 left=1350 cp-status=8300430e, rbbm status 800005, lost=4, epoch 0->1, followed by 121 DeviceLost lines across scroll1..exit).",
+    "matched": {
+      "reported_submissions": 8,
+      "matched_full_top_level": [
+        {
+          "fence": 724,
+          "kind": 3,
+          "ibs": 4,
+          "dwords": 9145,
+          "queue_us": 3,
+          "gpu_us": 47378
+        },
+        {
+          "fence": 726,
+          "kind": 3,
+          "ibs": 4,
+          "dwords": 7777,
+          "queue_us": 7,
+          "gpu_us": 40440
+        },
+        {
+          "fence": 749,
+          "kind": 2,
+          "ibs": 16,
+          "dwords": 20969,
+          "queue_us": 3,
+          "gpu_us": 56852
+        },
+        {
+          "fence": 753,
+          "kind": 2,
+          "ibs": 8,
+          "dwords": 14241,
+          "queue_us": 5,
+          "gpu_us": 52662
+        },
+        {
+          "fence": 755,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8180,
+          "queue_us": 5,
+          "gpu_us": 52380
+        },
+        {
+          "fence": 757,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 7950,
+          "queue_us": 3984,
+          "gpu_us": 49446
+        },
+        {
+          "fence": 760,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 7950,
+          "queue_us": 30488,
+          "gpu_us": 48734
+        },
+        {
+          "fence": 763,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 7948,
+          "queue_us": 4395,
+          "gpu_us": 48783
+        }
+      ],
+      "full_top_level_without_unique_timing": []
+    },
+    "gpu347_s2d_lines": [
+      "|com.apple.WebKit.GPU| GPU347 S2D: w=679 h=70 sp=2752 dp=2752 blk=4 bytes=190120 si=0 di=2"
+    ],
+    "gpu345_b16_lines": [],
+    "gpu345_u1d_lines": [
+      "|backboardd| GPU345 U1D: w=388 h=12 pitch=1552 rem=0 blk=4 pipe=105 vk=44",
+      "|backboardd| GPU345 U1D: w=388 h=12 pitch=1552 rem=0 blk=4 pipe=105 vk=44"
+    ],
+    "gpu345h_lines": [
+      "SWEET GPU: PCLM10 GPU345H: fence=724 kind=3 ibs=4 dwords=9145 queue-us=3 gpu-us=47378",
+      "SWEET GPU: PCLM10 GPU345H: fence=726 kind=3 ibs=4 dwords=7777 queue-us=7 gpu-us=40440",
+      "SWEET GPU: PCLM10 GPU345H: fence=749 kind=2 ibs=16 dwords=20969 queue-us=3 gpu-us=56852",
+      "SWEET GPU: PCLM10 GPU345H: fence=753 kind=2 ibs=8 dwords=14241 queue-us=5 gpu-us=52662",
+      "SWEET GPU: PCLM10 GPU345H: fence=755 kind=2 ibs=3 dwords=8180 queue-us=5 gpu-us=52380",
+      "SWEET GPU: PCLM10 GPU345H: fence=757 kind=2 ibs=3 dwords=7950 queue-us=3984 gpu-us=49446",
+      "SWEET GPU: PCLM10 GPU345H: fence=760 kind=2 ibs=3 dwords=7950 queue-us=30488 gpu-us=48734",
+      "SWEET GPU: PCLM10 GPU345H: fence=763 kind=2 ibs=3 dwords=7948 queue-us=4395 gpu-us=48783"
+    ],
+    "gpu344_lines": [],
+    "gpu344_u2d_lines": [],
+    "gpu322_lines": [],
+    "gpu318_lines": [],
+    "slow_sample_count": 5,
+    "slow_samples": [
+      {
+        "fence": 724,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 3,
+        "gpu_us": 47378,
+        "ibs": 4,
+        "words": 9145
+      },
+      {
+        "fence": 726,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 7,
+        "gpu_us": 40440,
+        "ibs": 4,
+        "words": 7777
+      },
+      {
+        "fence": 710,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 3,
+        "gpu_us": 34479,
+        "ibs": 4,
+        "words": 6728
+      },
+      {
+        "fence": 736,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 3,
+        "gpu_us": 25776,
+        "ibs": 4,
+        "words": 6312
+      },
+      {
+        "fence": 759,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 19724,
+        "gpu_us": 25084,
+        "ibs": 4,
+        "words": 5978
+      }
+    ],
+    "kind1_sample_count": 6,
+    "kind1_samples_top5": [
+      {
+        "fence": 756,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 49717,
+        "gpu_us": 1112,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 752,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 58131,
+        "gpu_us": 1056,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 758,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 48775,
+        "gpu_us": 952,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 765,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 45590,
+        "gpu_us": 944,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 761,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 57318,
+        "gpu_us": 939,
+        "ibs": 1,
+        "words": 173
+      }
+    ],
+    "kind2_sample_count": 8,
+    "kind2_samples_top5": [
+      {
+        "fence": 749,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 56852,
+        "ibs": 16,
+        "words": 20969
+      },
+      {
+        "fence": 753,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 5,
+        "gpu_us": 52662,
+        "ibs": 8,
+        "words": 14241
+      },
+      {
+        "fence": 755,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 5,
+        "gpu_us": 52380,
+        "ibs": 3,
+        "words": 8180
+      },
+      {
+        "fence": 757,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3984,
+        "gpu_us": 49446,
+        "ibs": 3,
+        "words": 7950
+      },
+      {
+        "fence": 763,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 4395,
+        "gpu_us": 48783,
+        "ibs": 3,
+        "words": 7948
+      }
+    ],
+    "longest_gpu258_us": 56852,
+    "longest_kind1_gpu258_us": 1112,
+    "longest_kind2_gpu258_us": 56852,
+    "longest_kind3_gpu258_us": 47378,
+    "longest_5s_us": 56852,
+    "reset_lines": [
+      "SWEET GPU: v2 fence wait: GPU hang or fault (fence 769, done 765, smmu fsr 0 far 7de4e03359e fsynr0 70549): reset",
+      "SWEET GPU: v2 fence wait: rb rptr 1acf wptr 1acf, ib1 00000010064d8000 rem 546, ib2 0000001000048000 rem 0, rbbm status 800005, sqe stat 0",
+      "SWEET GPU: PCLM10 GPU263: epoch=0 oldest=766 tracked=1 kind=2 ibs=3 dwords=7950",
+      "SWEET GPU: PCLM10 GPU264: epoch=0 oldest=766 stable=1 matches=0 ib=0 words=0 left=1350 cp-fault=0 cp-int=0 cp-protect=0 cp-status=8300430e",
+      "SWEET GPU: ring me_init: rptr 9 wptr 9 status 1 int 0 hwfault 0 cp_status1 1000000 idle",
+      "SWEET GPU: zap: resume rc 0",
+      "SWEET GPU: ring secure mode off: rptr b wptr b status 1 int 0 hwfault 0 cp_status1 1000000 idle",
+      "SWEET GPU: recover: soft reset + CP init -> 0",
+      "PCLM10 GPU307: reject=wait epoch=0 fence=768 reason=reset-lost",
+      "PCLM10 GPU307: reject=wait epoch=0 fence=769 reason=reset-lost"
+    ],
+    "devicelost_total": 121,
+    "devicelost_by_step": {
+      "firstboot": 0,
+      "unlock": 0,
+      "entry": 0,
+      "scroll1": 13,
+      "scroll2": 51,
+      "scroll3": 52,
+      "exit": 5,
+      "reentry": 0,
+      "recovery": 0
+    },
+    "gpu340_lines": [
+      "MTL2[288 com.apple.WebKit.GPU]: GPU340: unused rows=1905 bytes=4500 pitch=4544 result=active-raw-bgr"
+    ],
+    "gpu329_lines": [],
+    "gpu338_b1_lines": [],
+    "gpu338_u1_lines": [],
+    "gpu336_lines": [],
+    "activity": {
+      "firstboot": [
+        "|autojoin-status56| CPU317 valid=1 host0=900060653 host1=958370232 ms=3037.0 cpus=8 idle=11 user=1371 sys=1046 nice=0 busy_pct=99.55",
+        "|autojoin-status56| CPU323 listed=0 first=0 paired=0 err=12 cores=-/-1.000,-/-1.000,-/-1.000",
+        "SWEET GPU: 5s: 7 submits (0 missed), GPU busy 0 ms (0%), longest 35 us, mean 8 us; present 2/0ms backboardd 5/0ms",
+        "SWEET GPU: 5s: 6 submits (0 missed), GPU busy 10 ms (0%), longest 3071 us, mean 1770 us; backboardd 3/7ms present 3/2ms",
+        "SWEET GPU: 5s: 2 submits (0 missed), GPU busy 0 ms (0%), longest 582 us, mean 293 us; SpringBoard 2/0ms"
+      ],
+      "unlock": [
+        "SWEET GPU: 5s: 44 submits (0 missed), GPU busy 137 ms (0%), longest 7673 us, mean 3122 us; backboardd 25/119ms present 19/17ms",
+        "SWEET GPU: 5s: 52 submits (0 missed), GPU busy 45 ms (0%), longest 9276 us, mean 882 us; backboardd 27/23ms present 25/22ms",
+        "|autojoin-status56| CPU317 valid=1 host0=2121079269 host1=2141493989 ms=1063.3 cpus=8 idle=334 user=382 sys=120 nice=0 busy_pct=60.05",
+        "|autojoin-status56| CPU323 listed=219 first=218 paired=218 err=0 cores=vmd/1.017,aggregated/0.964,coreduetd/0.934",
+        "SWEET GPU: 5s: 2 submits (0 missed), GPU busy 3 ms (0%), longest 3050 us, mean 1997 us; backboardd 1/3ms present 1/0ms"
+      ],
+      "entry": [
+        "SWEET GPU: 5s: 257 submits (0 missed), GPU busy 848 ms (15%), longest 9884 us, mean 3302 us; backboardd 143/739ms present 114/109ms",
+        "SWEET GPU: 5s: 333 submits (0 missed), GPU busy 599 ms (9%), longest 8864 us, mean 1800 us; backboardd 200/474ms present 131/124ms MobileSafari 1/0ms com.apple.WebKit 1/0ms"
+      ],
+      "scroll1": [
+        "SWEET GPU: 5s: 62 submits (0 missed), GPU busy 807 ms (16%), longest 56852 us, mean 13028 us; com.apple.WebKit 43/471ms backboardd 11/328ms present 8/7ms"
+      ],
+      "scroll2": [
+        "SWEET GPU: 5s: 52 submits (0 missed), GPU busy 47 ms (0%), longest 973 us, mean 908 us; present 52/47ms"
+      ],
+      "scroll3": [
+        "SWEET GPU: 5s: 217 submits (0 missed), GPU busy 196 ms (2%), longest 975 us, mean 904 us; present 217/196ms"
+      ],
+      "exit": [
+        "SWEET GPU: 5s: 103 submits (0 missed), GPU busy 91 ms (1%), longest 1013 us, mean 884 us; present 103/91ms"
+      ],
+      "reentry": [
+        "SWEET GPU: 5s: 6 submits (0 missed), GPU busy 0 ms (0%), longest 890 us, mean 158 us; present 1/0ms backboardd 5/0ms",
+        "|autojoin-status56| CPU317 valid=1 host0=3309952563 host1=3329568476 ms=1021.7 cpus=8 idle=309 user=387 sys=113 nice=0 busy_pct=61.80",
+        "|autojoin-status56| CPU323 listed=227 first=226 paired=226 err=0 cores=bluetoothd/0.955,SpringBoard/0.938,vmd/0.873",
+        "SWEET GPU: 5s: 241 submits (0 missed), GPU busy 166 ms (3%), longest 3539 us, mean 690 us; backboardd 122/54ms present 119/112ms"
+      ]
+    },
+    "limits": "gpu-fix347 GPU347 S2D coalesced 1 row-blit submission in entry (w=679 h=70 sp=2752 dp=2752 bytes=190120 si=0 di=2) and eliminated Stage 346 GPU345 B16 / GPU344 B2D and entry kind=3 fence 1223 hang; however scroll1 still encountered a GPU hang/fault soft reset at fence 769 (done 765, oldest=766, kind=2, ibs=3, dwords=7950, ib1 rem 546, ib=0 words=0 left=1350 cp-status=8300430e, rbbm status 800005, lost=4, epoch 0->1) followed by 121 DeviceLost refusals (WebKit.GPU and backboardd). gpu_performance_improvement_verified, actual_panel_fps_verified, and long_stability_verified remain false."
+  },
+  "utilization": {
+    "cpu": [
+      {
+        "host0": 900060653,
+        "host1": 958370232,
+        "cores": 8,
+        "busy_pct": 99.55,
+        "containing_gpu_window": null
+      },
+      {
+        "host0": 2121079269,
+        "host1": 2141493989,
+        "cores": 8,
+        "busy_pct": 60.05,
+        "containing_gpu_window": 5
+      },
+      {
+        "host0": 3309952563,
+        "host1": 3329568476,
+        "cores": 8,
+        "busy_pct": 61.8,
+        "containing_gpu_window": 13
+      }
+    ],
+    "gpu": [
+      {
+        "host0": 904078906,
+        "host1": 1073508007,
+        "window_ms": 8824.432343,
+        "completed": 7,
+        "missed": 0,
+        "untimed": 2,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.001
+      },
+      {
+        "host0": 1073508007,
+        "host1": 1170226265,
+        "window_ms": 5037.40927,
+        "completed": 6,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.211
+      },
+      {
+        "host0": 1170226265,
+        "host1": 1283957363,
+        "window_ms": 5923.494687,
+        "completed": 2,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.01
+      },
+      {
+        "host0": 1283957363,
+        "host1": 1701674153,
+        "window_ms": 21756.082812,
+        "completed": 44,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.631
+      },
+      {
+        "host0": 1701674153,
+        "host1": 1917779968,
+        "window_ms": 11255.511197,
+        "completed": 52,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.408
+      },
+      {
+        "host0": 1917779968,
+        "host1": 2387980475,
+        "window_ms": 24489.609739,
+        "completed": 2,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.016
+      },
+      {
+        "host0": 2387980475,
+        "host1": 2491055381,
+        "window_ms": 5368.484687,
+        "completed": 257,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 15.808
+      },
+      {
+        "host0": 2491055381,
+        "host1": 2608375483,
+        "window_ms": 6110.421979,
+        "completed": 333,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 9.813
+      },
+      {
+        "host0": 2608375483,
+        "host1": 2704426830,
+        "window_ms": 5002.674322,
+        "completed": 62,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 4,
+        "epoch0": 0,
+        "epoch1": 1,
+        "timed_service_pct": 16.147
+      },
+      {
+        "host0": 2704426830,
+        "host1": 2843628841,
+        "window_ms": 7250.104739,
+        "completed": 52,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 1,
+        "epoch1": 1,
+        "timed_service_pct": 0.651
+      },
+      {
+        "host0": 2843628841,
+        "host1": 3010014866,
+        "window_ms": 8665.938802,
+        "completed": 217,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 1,
+        "epoch1": 1,
+        "timed_service_pct": 2.266
+      },
+      {
+        "host0": 3010014866,
+        "host1": 3174836882,
+        "window_ms": 8584.48,
+        "completed": 103,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 1,
+        "epoch1": 1,
+        "timed_service_pct": 1.061
+      },
+      {
+        "host0": 3174836882,
+        "host1": 3305323730,
+        "window_ms": 6796.19,
+        "completed": 6,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 1,
+        "epoch1": 1,
+        "timed_service_pct": 0.014
+      },
+      {
+        "host0": 3305323730,
+        "host1": 3401393674,
+        "window_ms": 5003.642916,
+        "completed": 241,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 1,
+        "epoch1": 1,
+        "timed_service_pct": 3.327
+      }
+    ],
+    "process_rankings": [
+      "CPU323 listed=0 first=0 paired=0 err=12 cores=-/-1.000,-/-1.000,-/-1.000",
+      "CPU323 listed=219 first=218 paired=218 err=0 cores=vmd/1.017,aggregated/0.964,coreduetd/0.934",
+      "CPU323 listed=227 first=226 paired=226 err=0 cores=bluetoothd/0.955,SpringBoard/0.938,vmd/0.873"
+    ],
+    "process_rankings_structured": [
+      {
+        "listed": 0,
+        "first": 0,
+        "paired": 0,
+        "error": 12,
+        "processes": []
+      },
+      {
+        "listed": 219,
+        "first": 218,
+        "paired": 218,
+        "error": 0,
+        "processes": [
+          {
+            "name": "vmd",
+            "cores": 1.017
+          },
+          {
+            "name": "aggregated",
+            "cores": 0.964
+          },
+          {
+            "name": "coreduetd",
+            "cores": 0.934
+          }
+        ]
+      },
+      {
+        "listed": 227,
+        "first": 226,
+        "paired": 226,
+        "error": 0,
+        "processes": [
+          {
+            "name": "bluetoothd",
+            "cores": 0.955
+          },
+          {
+            "name": "SpringBoard",
+            "cores": 0.938
+          },
+          {
+            "name": "vmd",
+            "cores": 0.873
+          }
+        ]
+      }
+    ],
+    "copy_sources": [],
+    "gpu340_active_raw_bgr_observed": true,
+    "interleave_record_observed": false,
+    "current_capture_files": [
+      "local-device/ios16-firstboot-20261121T142020Z/xnu-usb-console.bin",
+      "local-device/phone-ui-20261121T142222Z/console.bin",
+      "local-device/phone-ui-20261121T142228Z/console.bin",
+      "local-device/phone-ui-20261121T142238Z/console.bin",
+      "local-device/phone-ui-20261121T142246Z/console.bin",
+      "local-device/phone-ui-20261121T142255Z/console.bin",
+      "local-device/phone-ui-20261121T142304Z/console.bin",
+      "local-device/phone-ui-20261121T142311Z/console.bin",
+      "local-device/ios16-confirmed-recovery-20261121T142331Z/console.bin"
+    ]
+  },
+  "power_and_recovery": {
+    "pre_flash_twrp_log": "out/community-pclm10/combined-native347/pre347-twrp.txt",
+    "pre_flash_twrp": {
+      "capacity_percent": 38,
+      "status": "Charging",
+      "voltage_now_uv": 3880000,
+      "current_now_ma": -124,
+      "temp_tenths_c": 255,
+      "usb_input_current_now_ma": 481
+    },
+    "pre_flash_bootloader": {
+      "battery_voltage_mv": 3826,
+      "battery_soc_ok": "yes"
+    },
+    "post_trial_recovery_directory": "local-device/ios16-confirmed-recovery-20261121T142331Z",
+    "post_trial_recovery_record": "local-device/ios16-confirmed-recovery-20261121T142331Z/result.json",
+    "post_trial_recovery_log": "out/community-pclm10/combined-native347/post347-recovery.log",
+    "recovery_protocol": {
+      "command": "RECOVERY",
+      "ack_line": "SXNU1R a234e43f61e52835 00000063 RECOVERY OK state=queued eeddcfc8",
+      "fresh_hello_verified": true,
+      "fresh_status_verified": true,
+      "recovery_sent": true,
+      "recovery_acknowledged": true,
+      "usb_disconnect_observed": true,
+      "exact_target_recovery_observed": true,
+      "target_serial": "5790640e",
+      "flash_performed": false,
+      "previous_console_sha256": "52a0436bdf2baa4347900770d83709d53039f2232385a94a796ed3b663675131"
+    },
+    "final_device_mode": "recovery",
+    "final_recovery_sysfs_log": "out/community-pclm10/combined-native347/post347-twrp.txt",
+    "final_recovery_sysfs": {
+      "capacity_percent": 38,
+      "status": "Charging",
+      "voltage_now_uv": 3859000,
+      "current_now_ma": -99,
+      "temp_tenths_c": 273,
+      "usb_input_current_now_ma": 481
+    }
+  }
+}

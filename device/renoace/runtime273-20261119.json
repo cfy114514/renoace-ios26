@@ -1,0 +1,80 @@
+{
+  "attempt": 273,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native273-from264-linux-20261119/boot-sweet.img",
+  "boot_sha256": "900949041967fa94a95c965343e8a902f1d343552ad0a56bd871bf43d724772c",
+  "kernel_sha256": "0b3e4675cf9354518f1b5e008caf2b871605413f67c02fcee1746d8941cb05e2",
+  "previous_runtime": "device/renoace/runtime264-20261119.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback264-from-native273-linux-20261119/boot-sweet.img",
+  "rollback_sha256": "15ac6833b400082c1a604e7424173eb5ae4879de4b03c9dc60216223669f1f7d",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-273-20261119T125522Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261119T125525Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "battery": {
+    "unavailable_message_observed": true,
+    "status_bar_visual_verified": true,
+    "pack_current_and_soc_verified": false,
+    "status_bar_observed": "red low battery icon without numeric reading",
+    "screenshot": "local-device/phone-ui-20261119T125916Z/phone.png"
+  },
+  "gpu": {
+    "scene_captures": {
+      "home": "local-device/phone-ui-20261119T125724Z",
+      "entry": "local-device/phone-ui-20261119T125729Z",
+      "exit": "local-device/phone-ui-20261119T125733Z"
+    },
+    "safari_process_observed": true,
+    "ui_effect_visually_verified": false,
+    "stalls": [
+      {
+        "epoch": 0,
+        "oldest": 1062,
+        "attempts": 18,
+        "samples": 18,
+        "moves": 0,
+        "stop": 0,
+        "first-ib": 1,
+        "first-left": 109267,
+        "first-ms": 101,
+        "high-ib": 1,
+        "low-left": 109267,
+        "last-ms": 961,
+        "move-ms": 0,
+        "ib_words": 110131,
+        "consumed_at_observation": 864
+      },
+      {
+        "epoch": 1,
+        "oldest": 1071,
+        "attempts": 8,
+        "samples": 8,
+        "moves": 0,
+        "stop": 0,
+        "first-ib": 1,
+        "first-left": 109203,
+        "first-ms": 105,
+        "high-ib": 1,
+        "low-left": 109203,
+        "last-ms": 467,
+        "move-ms": 0,
+        "ib_words": 110131,
+        "consumed_at_observation": 928
+      }
+    ],
+    "client_fence_loss_signal_observed": true,
+    "measured_impact_on_latency_verified": false,
+    "panel_fps_verified": false,
+    "safari_visible_after_scene_capture": true,
+    "successful_navigation_to_home_after_exit_gesture_verified": false
+  },
+  "next_trial": {
+    "candidate": 277,
+    "flashed": false,
+    "package": "out/community-pclm10/native277-package-validation.json",
+    "reboot_record": "local-device/ios16-confirmed-reboot-20261119T131642Z/result.json",
+    "latest_observed_mode": "USB disconnected; target absent in fastboot, XNU and Recovery during bounded follow-up"
+  }
+}

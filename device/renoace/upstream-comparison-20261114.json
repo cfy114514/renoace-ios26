@@ -1,0 +1,340 @@
+{
+  "date_china": "2026-11-14",
+  "recorded_utc": "2026-11-14T12:34:09.986907+00:00",
+  "scope": "Attempt53 installed: upstream CPU/BSS/metadata retained;300s boot, native HTTPS200, desktop screenshot verified. No GPU speedup in held desktop gesture; USB physical fault recovery and radio persistence unverified.",
+  "source_comparisons": {
+    "cpu": "out/community-pclm10/agent-cpu-scheduler-review/UPSTREAM-COMPARISON.md",
+    "wifi": "out/community-pclm10/agent-wifi-power-intent/UPSTREAM-COMPARISON.md",
+    "gpu_runtime": "out/community-pclm10/gpu-userland-bind-metadata/UPSTREAM-COMPARISON.md"
+  },
+  "adopted": {
+    "cpu": {
+      "upstream_repository": "vildangil/UniXNU-Dizi-Ruan",
+      "commit": "ae959a119c26b088c211c6548851bd4b8bf73cdf",
+      "source_path": "patches/xnu/zzyf-sheng-amp.patch",
+      "local_patch": "device/renoace/kernel-builder/patches/pclm10-edge-fallback.patch",
+      "basis": "Topology-derived initial P preference and boot-pset fallback, adapted to8796 and E4/P4; provider/binding and background semantics retained. Upstream hardware claims are qualified in comparison report."
+    },
+    "wifi": {
+      "upstream_repository": "NWylynko/ios-flame",
+      "commit": "745c4341af86089efb0df851fa8a27fb8face624",
+      "source_path": "xnu/patches/0124-flame-surf10-webcontent-only-link-bss.patch",
+      "local_patch": "device/renoace/wifi/upstream-0124-wlan-retention.patch",
+      "basis": "Retain linked-BSS metadata while a scan list is replaced; same original four WLAN hunks."
+    },
+    "gpu": {
+      "local_patch": "references/ios-flame/phone/metal2/bridge/patches/0105-reuse-bind-metadata.patch",
+      "basis": "Reuse per-draw CPU metadata vector capacity while refreshing contents; frozen48 frontend/headers/Turnip preserved."
+    }
+  },
+  "upstream_gpu_head_observed": "219f01365dc4c8eb346816c405b5b17403793764",
+  "retained_gpu_source_pin": "720ef1ce9ae2a2068999a8675717418b9416283e",
+  "not_backported": {
+    "3fd1f6672b57685a1a72cc26ea0544e54e2440ee": "Copied-host-buffer sync facilities absent from the frozen direct-host-import path; cannot transplant its gating alone.",
+    "6e88d181dd3640a267c74c22cb4a3ce113a75813": "Cold pipeline warming does not eliminate work in the accepted steady gesture windows, which had zero pipeline creations."
+  },
+  "kernel50_build": {
+    "kernel_sha256": "fa18d662b9532cac0018461eabb976bb8289abb79e8d8e21ea9ce5daee78e7d8",
+    "bytes": 16270472,
+    "predecessor_kernel_sha256": "1e5e00464cf081f96cf8efdb956a8e3a474b27685dc588e1ba03e5c5ec1dd49e",
+    "sources": {
+      "bsd/dev/flame_wlan.c": {
+        "before": "1289aced2e7c431b06a9481c2b4376fc332d270a3dde7fcc87487dfd8df7f8f0",
+        "after": "987ea155037ff3eb2a2c3ac34c4ffc3ac361639749137be2b9b081e599f7da64"
+      }
+    },
+    "only_changed_kernel_inputs": [
+      "bsd/dev/flame_wlan.c"
+    ],
+    "upstream_patch": "ios-flame@745c434:0124 WLAN-only",
+    "retains_e4_p4_policy_from49": true,
+    "requires_paired_e4_p4_adt": true,
+    "cpu_frequency_policy_changed": false,
+    "writer_sync_included": false,
+    "hardware_verified": false,
+    "recipe_sha256": "98804a351f8fcbb79a920a9c5e3cc07ed1ddcd2cfb01219cf15059fb688b3fdf"
+  },
+  "pending_image": {
+    "path": "out/community-pclm10/ios16-wifi-auto-53-linux-20261114/boot-sweet.img",
+    "sha256": "7968ee5cae8c6d251e974f1f244b5816066e2b4330e925e9b646d42c3e3c9b89",
+    "bytes": 80257024,
+    "adt_bytes": 15429072,
+    "kernel_sha256": "8c6d848977799ee8df1fc3aca54350d4c0ebc0d9dd83f70d6e1daf0f0cceefb8",
+    "metal_sha256": "40e5c6c2649362f5089c649c3669bfac54ff9ebea22c38709b84dbafa610a33e",
+    "paired_e4_p4_adt_verified": true,
+    "unchanged_radio_payloads_verified": true,
+    "unchanged_bootargs_verified": true,
+    "package_validation_passed": true,
+    "flashed": true,
+    "hardware_verified": false,
+    "performance_improvement_verified": false,
+    "battery_pmic_power_observer": true,
+    "battery_gauge_enabled": false,
+    "real_soc_verified": false,
+    "usb_unplug_runtime_verified": false,
+    "rollback_image": "out/community-pclm10/ios16-rollback-48-from51-linux-20261114/boot-sweet.img",
+    "validation_record": "out/community-pclm10/attempt53-package-validation.json",
+    "preparation_recipe": "out/community-pclm10/prepare-attempt53.py",
+    "usb_error_recovery_revision": 53,
+    "usb_error_recovery_hardware_verified": false,
+    "usb_physical_reconnect_verified": false,
+    "usb_phy_cold_start_implemented": false,
+    "review": "out/community-pclm10/agent-usb53-review/REVIEW.md",
+    "usb_production_test": "tools/tests/test_renoace_usb_recovery.py",
+    "usb_native_mock_scenarios_passed": 26,
+    "additional_clang_boundary_cases_passed": 9,
+    "full_standalone_checks_passed": false,
+    "initial_boot_verified": true,
+    "visual_desktop_verified": true,
+    "runtime_record": "device/renoace/runtime53-20261114.json",
+    "performance_record": "out/community-pclm10/desktop53-summary.json"
+  },
+  "device_boundary": {
+    "latest_actual_boot_attempt": 53,
+    "xnu_cdc_present": true,
+    "target_fastboot_present": false,
+    "disconnect_cause_known": false,
+    "reboot_or_flash_sent_this_turn": true,
+    "last_phone_capture": "local-device/phone-ui-20261114T122828Z",
+    "post_rejoin_external_safari_verified": false,
+    "last_read_only_inventory_utc": "2026-11-14T11:25:39.178274+00:00",
+    "user_reports_depleted_battery": true,
+    "current_usb_control_verified": true,
+    "external_safari_navigation_verified53": true,
+    "latest_wifi_state": 5,
+    "latest_wifi_radio_ms": 1623490,
+    "wifi_runtime_record": "device/renoace/wifi53-20261114.json"
+  },
+  "retained_recovery": "out/community-pclm10/ios16-wifi-auto-48-linux-20261114/boot-sweet.img",
+  "offline_followups": {
+    "usb_recovery": {
+      "report": "out/community-pclm10/agent-usb-reenumeration-review/HANDOFF.md",
+      "candidate_applied": false,
+      "production_scenarios": 26,
+      "ring_and_command_error_regressions_reproduced": true,
+      "endpoint_lifecycle_gap_remains": true,
+      "current_disconnect_cause_verified": false,
+      "user_reports_depleted_battery": true
+    },
+    "gpu_padded_writer_contract": {
+      "report": "out/community-pclm10/agent-linear-layout-review/REVIEW.md",
+      "baseline": "Includes local0101; not pristine720ef",
+      "baseline_tests": {
+        "passed": 16,
+        "failed": 2
+      },
+      "isolated_restore_tests": {
+        "passed": 18,
+        "failed": 0
+      },
+      "applied_to50": false,
+      "device_performance_verified": false,
+      "risk": "0101 broadens padded-writer aliasing beyond the pinned generic contract; restoring it can add shadow-copy cost. No phone data corruption was established."
+    },
+    "battery_measurement_guard": {
+      "report": "out/community-pclm10/agent-battery-board-review/HANDOFF.md",
+      "patch": "device/renoace/kernel-builder/patches/pclm10-battery-measurement-guard.patch",
+      "previous_source_sha256": "d9c0165f21eb957f73b9250ebd7d7ea3c13aa53b1efd89368060b822854469e0",
+      "normalized_to_lf": true,
+      "production_poll_test": "tools/tests/test_renoace_battery_measurement_guard.py",
+      "native_cpp_poll_scenarios_passed": 9,
+      "old_branch_negative_control_reproduced": true,
+      "sanitizers": "ASan/UBSan",
+      "kernel_rebuilt": false,
+      "flashed": false,
+      "hardware_sampling_enabled": false,
+      "real_soc_or_charging_verified": false,
+      "register_followup": "out/community-pclm10/agent-battery-board-review/REGISTER-FOLLOWUP.md",
+      "vendor_source_manifest": "out/community-pclm10/battery-vendor-source/sources.json",
+      "runtime_gauge_type_verified": false,
+      "bus_ownership_verified": false,
+      "historical_preparer": "tools/prepare_renoace_gpu.py:apply_battery_measurement_guard",
+      "guarded_source_sha256": "d118b2e169cfde147981977b00b95cc6db4a72bb0041653c425ecbc88ec399d6",
+      "status": "Historical guard, superseded by canonical battery_power51. Current poll regression has15 scenarios.",
+      "superseded_by": "offline_followups.battery_power51"
+    },
+    "battery_power51": {
+      "source_directory": "device/renoace/battery",
+      "preparer": "tools/prepare_renoace_gpu.py:apply_battery",
+      "compiled_source_sha256": {
+        "iokit/Kernel/arm/SweetBattery.cpp": "126fde7c1cd6357bc7aba5257f3b94c4cb7128ccddf2e45b68ee802de5869105",
+        "iokit/Kernel/arm/pclm10_battery_gpio.h": "6e8dab1c81a0a8f79c13eac7b34027f655e88dbfe16afc2b615d4eb999d920d7",
+        "iokit/Kernel/arm/pclm10_battery_gauge.h": "d344f2e578e4951a675c4d3bc03566bc1f35242ae797385bd672ed7a8f3d2dee",
+        "bsd/dev/sweet_spmi.c": "7f44b8d6339ea23cdea32d1f402b27ab7ea289496af6a8af2dcb504c019717ab"
+      },
+      "vendor_source_manifest": "out/community-pclm10/battery-vendor-source/sources.json",
+      "source_notes": "device/renoace/battery/SOURCE-NOTES.md",
+      "native_tests": {
+        "suites_passed": 3,
+        "gpio_mock_scenarios": 13,
+        "gauge_mock_scenarios": 59,
+        "production_poll_mock_scenarios": 15,
+        "false_measurement_negative_control_reproduced": true,
+        "sanitizers": "ASan/UBSan"
+      },
+      "kernel_rebuilt": true,
+      "package_validation": {
+        "recorded_utc": "2026-11-14T11:25:03.348241+00:00",
+        "package51_sha256": "26e1b4e997acef163270f251b405e57c5b19c9831f465b46ff6d2814f24a5d88",
+        "rollback_sha256": "016d14625e68ad34d722ccb850a7417ba31bea65359fff9e861386bf1b252677",
+        "android_ids_valid": true,
+        "embedded_fat_payloads_equal": true,
+        "all_ten_bootfile_digests_valid": true,
+        "adt_and_kernel_within_16mib": true,
+        "chained_kernel_fixups_absent": true,
+        "paired_e4_p4_verified": true,
+        "only_kernel_changed_from50": true,
+        "rollback_only_changes_predecessors_in48_adt": true,
+        "rollback_file_bodies_equal_verified48": true,
+        "rollback_accepts51_root_file_hashes": true,
+        "gauge_bootarg_absent": true,
+        "source48_and50_unchanged": true,
+        "device_commands_sent": false,
+        "hardware_verified": false,
+        "rollback_runtime_verified": false
+      },
+      "default_pmic_power_polling": true,
+      "poll_interval_ms": 5000,
+      "gauge_default_enabled": false,
+      "vooc_permission_implemented": false,
+      "runtime_gauge_type_verified": false,
+      "bus_ownership_verified": false,
+      "temperature_physical_validity_verified": false,
+      "current_polarity_verified": false,
+      "real_capacity_verified": false,
+      "orderly_critical_shutdown_verified": false,
+      "initial_soc_and_capacity_remain_estimated": true,
+      "flashed": false,
+      "hardware_verified": false
+    }
+  },
+  "superseded_pending_image50": {
+    "path": "out/community-pclm10/ios16-wifi-auto-50-linux-20261114/boot-sweet.img",
+    "sha256": "ca42f9653d73e5c2fb15ea4a5eefe48f4ac5ee0f38e1608da264b481024e7f9b",
+    "bytes": 80257024,
+    "adt_bytes": 15429072,
+    "kernel_sha256": "fa18d662b9532cac0018461eabb976bb8289abb79e8d8e21ea9ce5daee78e7d8",
+    "metal_sha256": "40e5c6c2649362f5089c649c3669bfac54ff9ebea22c38709b84dbafa610a33e",
+    "paired_e4_p4_adt_verified": true,
+    "unchanged_radio_payloads_verified": true,
+    "unchanged_bootargs_verified": true,
+    "package_validation_passed": true,
+    "flashed": false,
+    "hardware_verified": false,
+    "performance_improvement_verified": false,
+    "flash_helper": "out/community-pclm10/flash-attempt50.py",
+    "read_only_validation": "python out/community-pclm10/flash-attempt50.py auto-50 --validate-only"
+  },
+  "kernel51_build": {
+    "kernel_sha256": "d32bd7cf6e86e4e80efe04cc25509cd8a3a7b39a0cbb354f2e55fe4dd322359e",
+    "bytes": 16270296,
+    "predecessor_kernel_sha256": "fa18d662b9532cac0018461eabb976bb8289abb79e8d8e21ea9ce5daee78e7d8",
+    "previous_battery_source_sha256": "d9c0165f21eb957f73b9250ebd7d7ea3c13aa53b1efd89368060b822854469e0",
+    "only_changed_kernel_inputs": [
+      "iokit/Kernel/arm/SweetBattery.cpp",
+      "iokit/Kernel/arm/pclm10_battery_gpio.h",
+      "iokit/Kernel/arm/pclm10_battery_gauge.h"
+    ],
+    "power_source_sha256": {
+      "iokit/Kernel/arm/SweetBattery.cpp": "126fde7c1cd6357bc7aba5257f3b94c4cb7128ccddf2e45b68ee802de5869105",
+      "iokit/Kernel/arm/pclm10_battery_gpio.h": "6e8dab1c81a0a8f79c13eac7b34027f655e88dbfe16afc2b615d4eb999d920d7",
+      "iokit/Kernel/arm/pclm10_battery_gauge.h": "d344f2e578e4951a675c4d3bc03566bc1f35242ae797385bd672ed7a8f3d2dee",
+      "bsd/dev/sweet_spmi.c": "7f44b8d6339ea23cdea32d1f402b27ab7ea289496af6a8af2dcb504c019717ab"
+    },
+    "newly_tracked_unchanged_sources": {
+      "bsd/dev/sweet_spmi.c": "7f44b8d6339ea23cdea32d1f402b27ab7ea289496af6a8af2dcb504c019717ab",
+      "pexpert/qcom_usb_debug/usb/Dwc3.c": "712355058340360eaf22529a803faf75953296739ec701d363cc59e9c8da4f73",
+      "pexpert/qcom_usb_debug/usb/Dwc3.h": "b5c502f256c2b01ba50f452309e6e61b98831db4099a4ee935fc1ec3fc1676ee",
+      "pexpert/qcom_usb_debug/usb/Dwc3Regs.h": "2ceb1e04662f2e65dd05a3a990cf39014feef19f177c11414ed15345c5ffc18d"
+    },
+    "retains_e4_p4_policy_from50": true,
+    "requires_paired_e4_p4_adt": true,
+    "cpu_frequency_policy_changed": false,
+    "writer_sync_included": false,
+    "default_pmic_power_observer": true,
+    "gauge_default_enabled": false,
+    "real_soc_verified": false,
+    "usb_unplug_runtime_verified": false,
+    "hardware_verified": false,
+    "recipe_sha256": "ad7562d345ba7903a5d5c8178d2feae336400db66b9cceebae5ab0f8efbbc24d",
+    "builder_sha256": "f2e8440f6cdbbad87aa27310fd6c64ad3063de562c901143b2520e89d1867af3"
+  },
+  "root_file_aware_rollback51": {
+    "path": "out/community-pclm10/ios16-rollback-48-from51-linux-20261114/boot-sweet.img",
+    "sha256": "016d14625e68ad34d722ccb850a7417ba31bea65359fff9e861386bf1b252677",
+    "restores48_file_bytes": true,
+    "accepts50_or51_root_predecessors": true,
+    "runtime_verified": false,
+    "predecessor_hashes_compatible_with53": true
+  },
+  "superseded_pending_image51": {
+    "path": "out/community-pclm10/ios16-wifi-auto-51-linux-20261114/boot-sweet.img",
+    "sha256": "26e1b4e997acef163270f251b405e57c5b19c9831f465b46ff6d2814f24a5d88",
+    "bytes": 80257024,
+    "adt_bytes": 15429072,
+    "kernel_sha256": "d32bd7cf6e86e4e80efe04cc25509cd8a3a7b39a0cbb354f2e55fe4dd322359e",
+    "metal_sha256": "40e5c6c2649362f5089c649c3669bfac54ff9ebea22c38709b84dbafa610a33e",
+    "paired_e4_p4_adt_verified": true,
+    "unchanged_radio_payloads_verified": true,
+    "unchanged_bootargs_verified": true,
+    "package_validation_passed": true,
+    "flashed": false,
+    "hardware_verified": false,
+    "performance_improvement_verified": false,
+    "battery_pmic_power_observer": true,
+    "battery_gauge_enabled": false,
+    "real_soc_verified": false,
+    "usb_unplug_runtime_verified": false,
+    "rollback_image": "out/community-pclm10/ios16-rollback-48-from51-linux-20261114/boot-sweet.img",
+    "validation_record": "out/community-pclm10/attempt51-package-validation.json",
+    "preparation_recipe": "out/community-pclm10/prepare-attempt51.py"
+  },
+  "kernel53_build": {
+    "kernel_sha256": "8c6d848977799ee8df1fc3aca54350d4c0ebc0d9dd83f70d6e1daf0f0cceefb8",
+    "bytes": 16270272,
+    "predecessor_kernel_sha256": "750a8b4ea14d6baab2143ae0305f8509fa54819a1fe62e3d81c51f7d89913337",
+    "only_changed_kernel_inputs": [
+      "pexpert/qcom_usb_debug/usb/Dwc3.c",
+      "pexpert/qcom_usb_debug/kernel/QcomXnuUsbDebug.c"
+    ],
+    "sources": {
+      "pexpert/qcom_usb_debug/usb/Dwc3.c": {
+        "before": "5e1332a5252db1067dcaf4c6619acd380ce11da60ceef2508fee65d5e6492899",
+        "after": "38e14139a3fe1c6cf4e2f81900e3e5ac965925bcc05c383be34cb00833631929"
+      },
+      "pexpert/qcom_usb_debug/usb/Dwc3.h": {
+        "before": "7447614e25f40f69aa5b05e28e700645d7d359e5f12ffc926e0e353ae9226cba",
+        "after": "7447614e25f40f69aa5b05e28e700645d7d359e5f12ffc926e0e353ae9226cba"
+      },
+      "pexpert/qcom_usb_debug/kernel/QcomXnuUsbDebug.c": {
+        "before": "b4a4c2b6e8ddadf2a1e3c51818547f8bff8e14f3aa64164546337d45ffdd7895",
+        "after": "7d7ec6a5307a6388f768f95c7e47c9ae59a5fe25017ff0ceae4a47f24cd44d82"
+      }
+    },
+    "retains_e4_p4_policy_from52": true,
+    "requires_paired_e4_p4_adt": true,
+    "cpu_frequency_policy_changed": false,
+    "writer_sync_included": false,
+    "default_pmic_power_observer": true,
+    "gauge_default_enabled": false,
+    "usb_core_error_recovery_changed": true,
+    "review52_pending_halt_and_false_success_fixed": true,
+    "usb_halt_and_start_poll_bound_us": 10000,
+    "usb_physical_disconnect_path_changed": false,
+    "usb_phy_cold_start_implemented": false,
+    "hardware_verified": false,
+    "patch_sha256": "a5f204f65023b3fc50af18c5c21ed0ff2cee1cc4c0ae6e7be225a2b1a3f0f12c",
+    "recipe_sha256": "3545ef08ae4944e30fcc0dbee52c7ede5023868ee457a403f7fdfed8f744c937",
+    "build_log": "out/community-pclm10/attempt53-kernel-build-b.log",
+    "export_note": "Full build/link and input guards passed; initial export hit readonly host mount. Exported same cache without rebuilding, with cache mounted readonly."
+  },
+  "usb_recovery53": {
+    "source_review52": "out/community-pclm10/agent-usb52-review/REVIEW.md",
+    "source_review53": "out/community-pclm10/agent-usb53-review/REVIEW.md",
+    "validation": "out/community-pclm10/usb-recovery53/validation.json",
+    "package_validation": "out/community-pclm10/attempt53-package-validation.json",
+    "kernel52_built_but_not_packaged": true,
+    "hardware_verified": false,
+    "cold_boot_and_control_sessions_verified": true
+  }
+}

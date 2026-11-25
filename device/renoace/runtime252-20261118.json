@@ -1,0 +1,32 @@
+{
+  "attempt": 252,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native252-from251-linux-20261118/boot-sweet.img",
+  "boot_sha256": "5de0fe42961172939aa9ca1b0eb89a526eeefaeb5c15380b182c675344442247",
+  "kernel_sha256": "5a764a51f51d175a0d05f4e81b8faada97219db0cba99732b66be183f7e2ef34",
+  "previous_runtime": "device/renoace/runtime251-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-display251-from247-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "1e7a0c7d54ae8656075dc57bad4a24e7cf238da6550c32d58648f7dc14573413",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-252-20261118T155112Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T155115Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "gpu": {
+    "build": "out/community-pclm10/gpu-scene252/build252.json",
+    "scene_capture": "local-device/ios16-scene-capture-20261118T155243Z",
+    "pool_mib": 640,
+    "client_cap_mib": 352,
+    "compositor_reserve_mib": 160,
+    "compositor_reserve_check_atomic_with_allocation": true,
+    "webkit_client_cap_refusal": {"request_mib": 10, "client_held_mib": 347, "global_free_mib": 206},
+    "logged_webkit_client_peak_mib": 351,
+    "scene_present_max_us": 135310,
+    "scene_tick_gap_max_us": 135328,
+    "scene_tick": 5520,
+    "adjacent_gpu_summary_longest_submit_us": 156526,
+    "same_gpu_submit_confirmed_as_cause": false,
+    "physical_panel_fps_verified": false
+  }
+}

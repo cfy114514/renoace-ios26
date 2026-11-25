@@ -1,0 +1,120 @@
+{
+  "attempt": 305,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime302-20261121.json",
+  "runtime_record": "device/renoace/runtime305-20261121.json",
+  "boot_image": "out/community-pclm10/gpu-combined305/candidate-305-from-302/boot-sweet.img",
+  "boot_sha256": "f3fb574f2b70cd25c8cd32ba26557b799cfbb3c4a623fd41f075237d6ecd0e4c",
+  "kernel_sha256": "a15406216de3a910a096925a50ab8329c88f78ce58f8931913e7e81c799d7dea",
+  "source_boot_sha256": "8836b48941b063b7e44d70234ab2da1dfd4ea3b73d29520ae266ee082cd97dd9",
+  "rollback_image": "out/community-pclm10/gpu-combined305/rollback-302/boot-sweet.img",
+  "rollback_sha256": "1868bb3ba780958879e3c89c507660cc42f4e722d5bc38e68431738b0fcf3dce",
+  "flash_record": "local-device/ios16-native-305-20261120T165635Z/result.json",
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "installer_files": 28,
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "metal_sha256": "f0e0aac7e139c1055ad8d0aec5e89cce0b1da8eba8f23d497abcc3f84bc3952f",
+  "turnip_sha256": "aa3b91a24d53c49e6db61dd73202708c8e0147fe711abc3be5940f97ed40e9df",
+  "gpu_build_record": "out/community-pclm10/gpu-boundary301/build.json",
+  "observer": "local-device/ios16-firstboot-20261120T165638Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.4,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "physical_fps_measured": false,
+  "clock_only": {
+    "capture": "local-device/phone-ui-20261120T165810Z",
+    "clock_child_started": true,
+    "utc_set": true,
+    "safari_preference_marker_count": 0,
+    "browser_url_dispatch_marker_count": 0,
+    "mobile_safari_exec_observed": true
+  },
+  "manual_safari": {
+    "captures": [
+      "local-device/phone-ui-20261120T165810Z",
+      "local-device/phone-ui-20261120T165816Z",
+      "local-device/phone-ui-20261120T165826Z",
+      "local-device/phone-ui-20261120T165854Z"
+    ],
+    "first_entry_max_successful_prior_wait_us": 94986,
+    "followup_entry": {
+      "first_touch_byte": 223677,
+      "epoch": 0,
+      "oldest_fence": 816,
+      "ib_index_one_based": 1,
+      "ib_dwords": 114231,
+      "fetch_dwords": 416,
+      "submit": 19,
+      "entry_index_zero_based": 47,
+      "entries_total": 67,
+      "known_primary": false,
+      "a2d_pair_identified": false,
+      "hang_samples": 18,
+      "sample_first_ms": 101,
+      "sample_last_ms": 960,
+      "hardware_soft_reset_completed": true,
+      "device_lost_lines_in_full_capture": 20069,
+      "screenshot_complete": false
+    },
+    "displayed_panel_fps_verified": false,
+    "timed_jobs": [
+      {
+        "capture": "local-device/phone-ui-20261120T165816Z",
+        "reported_jobs": [
+          {
+            "fence": 604,
+            "kind": 3,
+            "ahead": 0,
+            "ibs": 1,
+            "dwords": 262143,
+            "queue_us": 7,
+            "gpu_us": 94825,
+            "epoch": 0
+          }
+        ]
+      },
+      {
+        "capture": "local-device/phone-ui-20261120T165854Z",
+        "reported_jobs": [
+          {
+            "fence": 785,
+            "kind": 3,
+            "ahead": 0,
+            "ibs": 1,
+            "dwords": 241203,
+            "queue_us": 7,
+            "gpu_us": 76611,
+            "epoch": 0
+          },
+          {
+            "fence": 805,
+            "kind": 1,
+            "ahead": 5,
+            "ibs": 1,
+            "dwords": 173,
+            "queue_us": 182125,
+            "gpu_us": 941,
+            "epoch": 0
+          }
+        ]
+      }
+    ],
+    "post_reset": {
+      "capture": "local-device/ios16-scene-capture-20261120T170209Z",
+      "device_lost_marker_count": 23628,
+      "last_reported_presents_per_window": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "host_interval_includes_buffered_console": true
+    }
+  }
+}

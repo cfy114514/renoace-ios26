@@ -1,0 +1,126 @@
+{
+  "boot_sha256": "8ce5df12d6c25ab375b405e9eeadb2fa024512e93d3057d9b32675eed4376790",
+  "source_boot_sha256": "f08d20a5080104033a86f5c2bdac9cdf4e8a8d1b0c3fd6b89891b0615d6fa2c5",
+  "kernel_sha256": "0151f803f9d61471fc9b7b5d474731f17461910d34a0217f1ef35792f826b064",
+  "rollback_kernel_sha256": "508b27a39264dc8fd87d335ef814836a3aca8b91a66da42457d4ade492b5295f",
+  "rollback_sha256": "1a3919f7b2b7484703e833b99b78cb36d49f2e2808554c72c104ee59b6a64291",
+  "metal_sha256": "cfe5cdf37c848ad32973a89af89661a651f2a24324fd969192372824585480bc",
+  "turnip_sha256": "fee9001eb074696713087d9ce07b19ac960c29b63675787d42a67f29291f6184",
+  "metal_seal_sha256": "edd9a52da5da30217a18aa04ce03c1d505c2274892d21b4bffc45a6dd5ff38a5",
+  "btctl_sha256": "56af3a76468e30c756d50843b86b41ba4819b6960dbd58b8217e8de3252d4d44",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "attempt": 490,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime487-20261123.json",
+  "runtime_record": "device/renoace/runtime490-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native490/runtime490-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native490/candidate-490-from-487/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native490/rollback-487-from-490/boot-sweet.img",
+  "flash_record": "local-device/ios16-native-490-20261123T124453Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "package_validation": "out/community-pclm10/combined-native490/package-validation.json",
+  "kernel_build": "out/community-pclm10/combined-kernel488/build.json",
+  "parked_in_live_ios": true,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261123T124455Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "gpu_build": "out/community-pclm10/combined-native490/gpu-build/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "trial490": {
+    "boot_capture": "local-device/ios16-firstboot-20261123T124455Z/xnu-usb-console.bin",
+    "gpu_ready": true,
+    "maps_launch": "local-device/phone-ui-20261123T124628Z/console.bin",
+    "maps_phase_analysis": "out/community-pclm10/combined-native490/maps-launch-phases.json",
+    "validated_click_started_maps": true,
+    "long_app_fences": [
+      {
+        "fence": 478,
+        "gpu_us": 68904
+      },
+      {
+        "fence": 491,
+        "gpu_us": 69138
+      },
+      {
+        "fence": 506,
+        "gpu_us": 68874
+      },
+      {
+        "fence": 520,
+        "gpu_us": 69104
+      },
+      {
+        "fence": 525,
+        "gpu_us": 64607
+      },
+      {
+        "fence": 532,
+        "gpu_us": 66420
+      },
+      {
+        "fence": 534,
+        "gpu_us": 66837
+      },
+      {
+        "fence": 541,
+        "gpu_us": 66583
+      },
+      {
+        "fence": 548,
+        "gpu_us": 66998
+      },
+      {
+        "fence": 555,
+        "gpu_us": 66732
+      },
+      {
+        "fence": 562,
+        "gpu_us": 66808
+      },
+      {
+        "fence": 573,
+        "gpu_us": 67101
+      },
+      {
+        "fence": 580,
+        "gpu_us": 66695
+      }
+    ],
+    "maps_direct_selected_rows": 0,
+    "sampled_maps_render_rejected_for": "side-effects",
+    "maps_attachment": {
+      "bytes_before_kernel_rounding": 45322240,
+      "width": 1125,
+      "height": 2436,
+      "vulkan_format": 50,
+      "samples": 4,
+      "lazy": true,
+      "load": false,
+      "store": true,
+      "render_mode": "gmem"
+    },
+    "cached_compose_samples": [
+      {
+        "swap": 252,
+        "compose_us": 21451,
+        "store_us": 1366
+      }
+    ],
+    "physical_flicker_resolved": null,
+    "zoom_capture": "local-device/ios16-scene-capture-20261123T124704Z/console.bin"
+  }
+}

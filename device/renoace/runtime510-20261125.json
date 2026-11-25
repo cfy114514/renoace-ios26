@@ -1,0 +1,1479 @@
+{
+  "boot_sha256": "bfd72ed6683fa6b098b76489edab66eda7f13040d468cacfafd1f3e64442fdeb",
+  "source_boot_sha256": "c8b686ade94891fcc9e2bc5bd5b9115662e6955fe56b88f3ed81c002f1a20141",
+  "kernel_sha256": "a3df7b7089f58ee67996392970bd32247a77a875461239b7e5a6baeaff75a852",
+  "rollback_kernel_sha256": "a3df7b7089f58ee67996392970bd32247a77a875461239b7e5a6baeaff75a852",
+  "rollback_sha256": "aae6ab71f04b927f72fd0cdf578f4a4875581662456a37aeb9f3e94818d12ae6",
+  "metal_sha256": "89208039e7d5a4874f5cdabb29b292f999635e69ad1b70c433ae1715e8b7c43d",
+  "turnip_sha256": "e8ab5fc958faaff6639500de30a1a3318fcd3502b99ef8004a20795837aab461",
+  "metal_seal_sha256": "e4156b3ac1216a27337ecb33192e4b62d9045ba0bcc22aa5d0f5c166d5bc3b74",
+  "btctl_sha256": "56508aee41b2bd8d604332db9c689cebdb707082224a26402db0cebcf8d71622",
+  "wland_sha256": "0881146d0737588f9aacf6e8b5068b9bc3d5b2c4f8e270fb924c0e6fdd5de894",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "sweet_touch_o_sha256": "1babf4a0e82a3e749fb4a79f0a06c7d91a93d9e5bb2580db3afcfbbf20182e62",
+  "sweet_a6xx_o_sha256": "94750a916441977bd353a9a9829841df4c7a9b41d824a253d1f7ce8636baec98",
+  "sweet_gpu_o_sha256": "b5f179edc6b933b3a137ac379c4cd7384a4b096696418f36be843c9d3ee5dac4",
+  "framebuffer_cpo_sha256": "5239855ae9de9aed07eb47fb819e6e7eed4059a5b31005181d385300b4acfab7",
+  "redwood_apple80211_o_sha256": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+  "uipc_socket_o_sha256": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048",
+  "exception_o_sha256": "4da1bdc8ed1a3eb9954ff43c48de8b9f2ced953da05145c5db0ed337fac2e69e",
+  "sweet_cpufreq_o_sha256": "314e643c858b5f6b91800ac7ff9005449291d9a8012a318481926b15959a1688",
+  "sweet_amfi_o_sha256": "fae0220a8f336e272ade44ad45d78ef9b122c1050517d94924b6e15fad020a41",
+  "kern_exec_o_sha256": "891bd45fd7f56664988f794106bd49f651589210f0723e5edb6a86b85501d092",
+  "SweetBattery_cpo_sha256": "c9ed3186388ff87a32c7c826430b2e7b9cb43c98aa2231ddc1709ef34127e94e",
+  "kernel_build": "out/community-pclm10/combined-kernel509/build.json",
+  "perf_90fps505_build": "out/community-pclm10/perf-90fps505/build.json",
+  "touch_fast504_build": "out/community-pclm10/touch-fast504/build.json",
+  "gpu_hfi503_build": "out/community-pclm10/gpu-hfi503/build.json",
+  "display_cadisplay502_build": "out/community-pclm10/display-cadisplay502/build.json",
+  "display_90hz501_build": "out/community-pclm10/display-90hz501/build.json",
+  "display_dbuf500_build": "out/community-pclm10/display-dbuf500/build.json",
+  "sandbox_build": "out/community-pclm10/apps-sandbox499/build.json",
+  "wifi_build": "out/community-pclm10/wifi-ps496/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "gnss_wland506_build": "out/community-pclm10/gnss-wland506/build.json",
+  "gnss_btctl506_build": "out/community-pclm10/gnss-btctl506/build.json",
+  "perf_dcache507_build": "out/community-pclm10/perf-dcache507/build.json",
+  "bt_owner_kernel508_build": "out/community-pclm10/bt-owner-kernel508/build.json",
+  "probe_sha256": "4bdfa482a1be8de7ec742c6755be3a7d679406092a4fdf0435d57b47c1459e5b",
+  "btctl_build": "out/community-pclm10/gnss-runner510/build.json",
+  "probe_build": "out/community-pclm10/bt-probe506/build.json",
+  "changed_bootfiles": [
+    "bootfile,btctl",
+    "bootfile,gnss-locd-bridge508"
+  ],
+  "attempt": 510,
+  "flashed": true,
+  "device_tested": true,
+  "trial_passed": false,
+  "previous_runtime": "device/renoace/runtime509-20261125.json",
+  "runtime_record": "device/renoace/runtime510-20261125.json",
+  "receipt_mirror": "out/community-pclm10/combined-native510/runtime510-20261125.json",
+  "boot_image": "out/community-pclm10/combined-native510/candidate-510-from-509/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native510/rollback-509-from-510/boot-sweet.img",
+  "flash_record": "local-device/ios16-native-510-20261124T163901Z/result.json",
+  "installer_files": 29,
+  "kernel_changed": false,
+  "changed_kernel_objects": [],
+  "package_validation": "out/community-pclm10/combined-native510/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": true,
+  "final_device_mode": "recovery",
+  "recovery_mode_verified": true,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261124T163904Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "recovery_reboot_record": "local-device/ios16-confirmed-recovery-20261124T164310Z/result.json",
+  "twrp_power_at_park": {
+    "capacity": 41,
+    "status": "Charging",
+    "voltage_now": 3874000,
+    "current_now": -27,
+    "temp": 273,
+    "usb/input_current_now": 475
+  },
+  "parked_in_recovery": true,
+  "gnss_sha256": "256bbc46b1bcd937a2eb574cac3e502c434a8f02a45e968bea821ee5b7046803",
+  "gnss_bridge_build": "out/community-pclm10/gnss-locationd508/build.json",
+  "stage510_flashed": true,
+  "trial510": {
+    "raw_evidence": [
+      {
+        "path": "local-device/ios16-preflash-recovery-20261124T163740Z/twrp-power.txt",
+        "bytes": 115,
+        "sha256": "8ff8d25cf75d51ea633f89bcf9628664207cb8d6fcd3cac4203a51132fa45ba0"
+      },
+      {
+        "path": "local-device/ios16-native-510-20261124T163901Z/fastboot-flash.txt",
+        "bytes": 163,
+        "sha256": "94813333c8bf6e12d1ffc1682887934ccb1225694d1f2c791d5ade41abf0c3d1"
+      },
+      {
+        "path": "local-device/ios16-native-510-20261124T163901Z/result.json",
+        "bytes": 678,
+        "sha256": "6f1763363e54afcc4df37e1655e9fe8a1b9153959f9162cc5f804955a6253db9"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T163904Z/result.json",
+        "bytes": 776,
+        "sha256": "080a80975b0323b77f5cc0517f926ca0748cd73c07a5b5e8b166b7f7b031ea78"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T164026Z/result.json",
+        "bytes": 1287,
+        "sha256": "e4e92fb6680bf80666b5db38e6808f503e9362649a44d5814fcd63c9f75090ad"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T164152Z/result.json",
+        "bytes": 1005,
+        "sha256": "5e4438ab195fb3825076981f9f63ae946f47a673e1d8748502e6769f424920d9"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T164310Z/result.json",
+        "bytes": 359,
+        "sha256": "542fee41a6c828b975ef20ac682e03ad847e94a35b38fed73f53ba32f541e91e"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T164310Z/twrp-power.txt",
+        "bytes": 147,
+        "sha256": "de598be51a699c19e9d75ce550dacd50d7d1ee7298c30e0b3ab7faef36b18c17"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T164310Z/twrp-boot-readback.txt",
+        "bytes": 100,
+        "sha256": "b34bfe2dab97bfcd25d57a6355144205fa78cede6f2be2e98516166e33d3aa44"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+        "bytes": 129734,
+        "sha256": "085689b82b294ebeaf4c7e89236ffed1f6277f1893ecbedb10875580b8101c28"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+        "bytes": 126511,
+        "sha256": "c4bde825550e89afe21a861ef5866402cd9853bc877b7ae2648f65a7dc9f0567"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+        "bytes": 37601,
+        "sha256": "7ebe05c459e1250b81e369ad34c083923112a1ba5c84bf8276a9bb33f415e6ca"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T164310Z/console.bin",
+        "bytes": 13134,
+        "sha256": "12bd44ff2fef9d1623abc29cc76c78cd847d8f7bf4baa21f4829ec92c1045b1c"
+      }
+    ],
+    "package_evidence": [
+      {
+        "path": "out/community-pclm10/combined-native510/candidate-510-from-509/boot-sweet.img",
+        "bytes": 80257024,
+        "sha256": "bfd72ed6683fa6b098b76489edab66eda7f13040d468cacfafd1f3e64442fdeb"
+      },
+      {
+        "path": "out/community-pclm10/combined-native510/rollback-509-from-510/boot-sweet.img",
+        "bytes": 80257024,
+        "sha256": "aae6ab71f04b927f72fd0cdf578f4a4875581662456a37aeb9f3e94818d12ae6"
+      },
+      {
+        "path": "out/community-pclm10/combined-native510/package-validation.json",
+        "bytes": 21413,
+        "sha256": "1d4cf95f75b7539e330b1db16496f67d1c6a3e4283b342051ce354a40a73aa28"
+      },
+      {
+        "path": "out/community-pclm10/combined-kernel509/build.json",
+        "bytes": 11032,
+        "sha256": "824384261803bd2369e6601fbde1dbdf59a514c16c53f0087b483d95a88fff4a"
+      },
+      {
+        "path": "out/community-pclm10/gnss-runner510/build.json",
+        "bytes": 21672,
+        "sha256": "061d009de88180f18defe36350c312caae96ee0d6992e006ba40b9aa5eaca652"
+      },
+      {
+        "path": "out/community-pclm10/gnss-locationd508/build.json",
+        "bytes": 2883,
+        "sha256": "f1c7e65b587f04a16c3353fb739ba0739d420ea4e46028da30cf9a9be2932327"
+      }
+    ],
+    "preflash_gate": {
+      "power": {
+        "state": "recovery",
+        "capacity": 41,
+        "status": "Charging",
+        "voltage_now": 3886000,
+        "current_now": -116,
+        "temp": 261,
+        "usb/input_current_now": 475
+      },
+      "utc_directory_stamp": "20261124T163740Z",
+      "min_voltage_uv": 3750000,
+      "max_temp_deci_c_exclusive": 420,
+      "validator_exit": 0,
+      "validator_marker": "NATIVE510_AND_MATCHED_RECOVERY_VALIDATED",
+      "fastboot_exact_target_verified": true,
+      "fastboot_battery_soc_ok": true
+    },
+    "first_boot": {
+      "port": "COM9",
+      "xnu_userland_boot_observed": true,
+      "kernel": "mach_kernel509",
+      "directory": "local-device/ios16-firstboot-20261124T163904Z",
+      "requested_seconds": 20,
+      "elapsed_seconds": 20.1,
+      "fresh_status_responses": 1,
+      "console_bytes": 129734,
+      "installer_counts": [
+        29
+      ],
+      "installer_error_count": 0,
+      "bridge_written_bytes": 92432,
+      "bt_user_probe506_already_present": true,
+      "calibration_touched": false,
+      "gpt_touched": false,
+      "startup_key_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 8,
+          "text": "Darwin Kernel Version 22.6.0: Sat Nov 14 12:47:51 UTC 2026; root:obj-macos/DEVELOPMENT_ARM64_SWEET"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 597,
+          "text": "exec SpringBoard"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 670,
+          "text": "exec locationd"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 672,
+          "text": "exec wland"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 1283,
+          "text": "exec wland"
+        }
+      ],
+      "installer_key_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 200,
+          "text": "PCLM10 INSTALL: preparing bootfile,btctl bytes=71630"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 204,
+          "text": "PCLM10 INSTALL: preparing bootfile,wland bytes=93720"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 205,
+          "text": "PCLM10 INSTALL: preparing bootfile,btprobe bytes=470"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 206,
+          "text": "PCLM10 INSTALL: preparing bootfile,metal bytes=9960297"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 212,
+          "text": "PCLM10 INSTALL: preparing bootfile,turnip bytes=3503590"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 214,
+          "text": "PCLM10 INSTALL: preparing bootfile,metal-info bytes=389"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 215,
+          "text": "PCLM10 INSTALL: preparing bootfile,metal-seal bytes=609"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 216,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crbtfw11.tlv bytes=21047"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 217,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crbtfw20.tlv bytes=40215"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 218,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crbtfw21.tlv bytes=163144"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 219,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crnv11.bin bytes=1459"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 220,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crnv20.bin bytes=1848"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 221,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crnv21.b44 bytes=2348"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 222,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crnv21.b46 bytes=2348"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 223,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crnv21.b47 bytes=2348"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 224,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crnv21.b55 bytes=2348"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 225,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crnv21.b71 bytes=2348"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 226,
+          "text": "PCLM10 INSTALL: preparing bootfile,fw-crnv21.bin bytes=2290"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 227,
+          "text": "PCLM10 INSTALL: preparing bootfile,wlan-conf bytes=94"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 228,
+          "text": "PCLM10 INSTALL: preparing bootfile,wifi-policy125 bytes=9243"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 229,
+          "text": "PCLM10 INSTALL: preparing bootfile,bluetool-bootstrap90 bytes=4444"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 230,
+          "text": "PCLM10 INSTALL: preparing bootfile,gpu-profiler95 bytes=9221"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 231,
+          "text": "PCLM10 INSTALL: preparing bootfile,gpu-profiler95-job bytes=278"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 232,
+          "text": "PCLM10 INSTALL: preparing bootfile,autojoin-status56 bytes=24257"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 233,
+          "text": "PCLM10 INSTALL: preparing bootfile,autojoin-observer67 bytes=432"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 234,
+          "text": "PCLM10 INSTALL: preparing bootfile,bt-once68-job bytes=343"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 235,
+          "text": "PCLM10 INSTALL: preparing bootfile,launchd-cache bytes=246337"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 236,
+          "text": "PCLM10 INSTALL: preparing bootfile,bt-user-probe506 bytes=24769"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 237,
+          "text": "PCLM10 INSTALL: preparing bootfile,gnss-locd-bridge508 bytes=14004"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 239,
+          "text": "PCLM10 INSTALL: /private/var/local/bin/btctl bytes=250528 result=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 241,
+          "text": "PCLM10 INSTALL: /private/var/local/bin/gnss_locationd_bridge508 bytes=92432 result=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 242,
+          "text": "PCLM10 INSTALL: COMMITTED 29 files; calibration/GPT untouched"
+        }
+      ]
+    },
+    "steady": {
+      "primary": {
+        "directory": "local-device/ios16-firstboot-20261124T164026Z",
+        "requested_seconds": 65,
+        "elapsed_seconds": 65.1,
+        "fresh_status_responses": 3,
+        "console_bytes": 126511
+      },
+      "supplemental": {
+        "directory": "local-device/ios16-firstboot-20261124T164152Z",
+        "requested_seconds": 45,
+        "elapsed_seconds": 45.1,
+        "fresh_status_responses": 2,
+        "console_bytes": 37601
+      },
+      "gnss_done_window": "supplemental",
+      "software_restart_observed": false,
+      "ordered_checkpoint_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 245,
+          "text": "|btctl| [APPS370] DONE moved=0 ls_rc=-1 hal_ok=1 hal_idem=1 hal_rb=0 probe_rc=-4 b7_ok=0 b7_alive=0 osl_rc=0 ips_rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 737,
+          "text": "|btctl| [GNSS506] done pos_ind=15 sv_ind=14 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 944,
+          "text": "|btctl| [BT509] done rc=0 exit=0 sig=0 timed_out=0 lines=71 dropped=0 truncated=16 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 948,
+          "text": "|btctl| [GNSS510] selftest rc=0 exit=0 sig=0 timed_out=0 lines=1 dropped=0 truncated=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 4,
+          "text": "|btctl| [GNSS510] done rc=0 exit=0 sig=0 timed_out=0 lines=7 dropped=0 truncated=0 err=0"
+        }
+      ]
+    },
+    "gnss_locationd_bridge": {
+      "selftest": {
+        "rc": 0,
+        "exit": 0,
+        "sig": 0,
+        "timed_out": 0,
+        "lines": 1,
+        "dropped": 0,
+        "truncated": 0,
+        "err": 0
+      },
+      "runner": {
+        "rc": 0,
+        "exit": 0,
+        "sig": 0,
+        "timed_out": 0,
+        "lines": 7,
+        "dropped": 0,
+        "truncated": 0,
+        "err": 0
+      },
+      "runner_exit_ok": true,
+      "uuid_unredacted_count": 0,
+      "uuid_unredacted_reverse_count": 0,
+      "crash_reporter_key_count": 0,
+      "crash_reporter_key_reverse_count": 0,
+      "cl_simulation": {
+        "corelocation_dlopen_ok": true,
+        "manager_ready": true,
+        "selectors": {
+          "deliv": 1,
+          "rep": 1,
+          "clr": 1,
+          "app": 1,
+          "fls": 1,
+          "start": 1,
+          "stop": 1
+        },
+        "start_location_simulation_observed": false,
+        "stop_location_simulation_observed": false,
+        "locationd_xpc_confirmed": false,
+        "xpc_or_entitlement_denial_count": 0,
+        "bridge_error_count": 0,
+        "related_raw_lines": [
+          {
+            "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+            "line": 918,
+            "text": "|btctl| [BT509] [BT506] osl p=bluetoothd t=02 sub=com.apple.bluetooth msg=Sending XPC message \"CBMsgIdPeripheralDiscovered\" to session \"com.apple.locationd-central-64-54\""
+          }
+        ]
+      },
+      "qmi": {
+        "socket": "/var/run/qrtr.sock",
+        "modem_service": "0x10",
+        "modem_port": "0:4d",
+        "qmi_started": {
+          "sess": 1,
+          "interval": "1000ms"
+        },
+        "rev_rc": null,
+        "reg_rc": 0,
+        "start_rc": 0,
+        "stop_req_rc": 0,
+        "pos_ind": null,
+        "invalid_pos_ind": 12,
+        "sv_ind": null,
+        "bridge_exit": {
+          "connects": 1,
+          "pushed": 0,
+          "dropped": 12,
+          "rate_lim": 0,
+          "stops": "1/1"
+        },
+        "telemetry_note": "qmi_started follows successful registration and start. The bridge exposes neither the revision rc nor raw indication totals. Each dropped count represents an invalid position indication."
+      },
+      "key_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 946,
+          "text": "|btctl| [GNSS510] [GNSS508] SELF_TEST_PASS lat=31.230416 lon=121.470000"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 948,
+          "text": "|btctl| [GNSS510] selftest rc=0 exit=0 sig=0 timed_out=0 lines=1 dropped=0 truncated=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 950,
+          "text": "|btctl| [GNSS510] [GNSS508] cl_sim ready deliv=1 rep=1 clr=1 app=1 fls=1 start=1 stop=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 952,
+          "text": "|btctl| [GNSS510] [GNSS508] bridge_start sock=/var/run/qrtr.sock timeout=12s push_ms=500"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 954,
+          "text": "|btctl| [GNSS510] [GNSS508] service 0x10 at 0:4d"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 957,
+          "text": "|btctl| [GNSS510] [GNSS508] qmi_started sess=1 interval=1000ms"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 2,
+          "text": "|btctl| [GNSS510] [GNSS508] stop_req sess=1 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 3,
+          "text": "|btctl| [GNSS510] [GNSS508] bridge_exit connects=1 pushed=0 dropped=12 rate_lim=0 stops=1/1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 4,
+          "text": "|btctl| [GNSS510] done rc=0 exit=0 sig=0 timed_out=0 lines=7 dropped=0 truncated=0 err=0"
+        }
+      ]
+    },
+    "gnss": {
+      "socket_ready": true,
+      "modem_service": "0x10",
+      "modem_port": "0:4d",
+      "commands_rc": {
+        "rev": 0,
+        "reg": 0,
+        "start": 0,
+        "stop": 0
+      },
+      "indication_counters": {
+        "pos_ind": 15,
+        "sv_ind": 14,
+        "rc": 0
+      },
+      "fix_observed": false,
+      "key_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 360,
+          "text": "|wland| qrtr-mux: listening on /var/run/qrtr.sock (QMI_LOC 0x10 readonly mux)"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 466,
+          "text": "|btctl| [GNSS506] sock_ready waited_ms=26429"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 559,
+          "text": "|btctl| [GNSS506] qrtr service=0x10 at 0:4d"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 569,
+          "text": "|btctl| [GNSS506] rev msg=0x0032 rc=0 result=0 err=0 rev=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 570,
+          "text": "|btctl| [GNSS506] reg rc=0 result=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 571,
+          "text": "|btctl| [GNSS506] start sess=1 rc=0 result=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 574,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 578,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 579,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 586,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 587,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 590,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 591,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 639,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 640,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 643,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 644,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 649,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 650,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 659,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 660,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 704,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 705,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 708,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 709,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 715,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 716,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 719,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 721,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 726,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 727,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 730,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 731,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 734,
+          "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 735,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 736,
+          "text": "|btctl| [GNSS506] stop sess=1 rc=0 result=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 737,
+          "text": "|btctl| [GNSS506] done pos_ind=15 sv_ind=14 rc=0"
+        }
+      ]
+    },
+    "bluetooth_probe": {
+      "runner": {
+        "rc": 0,
+        "exit": 0,
+        "sig": 0,
+        "timed_out": 0,
+        "lines": 71,
+        "dropped": 0,
+        "truncated": 16,
+        "err": 0
+      },
+      "classic": {
+        "dl": 1,
+        "avail": 1,
+        "pwr": 1,
+        "en": 1,
+        "pair": 0,
+        "req": 1,
+        "scan": 1,
+        "inprog": 1,
+        "disc": 2
+      },
+      "ble": {
+        "unique": 0,
+        "pkt": 0,
+        "rssi": "na"
+      },
+      "uuid_unredacted_count": 0,
+      "uuid_unredacted_reverse_count": 0,
+      "crash_reporter_key_count": 0,
+      "crash_reporter_key_reverse_count": 0,
+      "raw_bt509_line_count": 72,
+      "key_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 740,
+          "text": "|btctl| [BT509] [BT506] start timeout_s=15 scan_s=8 adv=0 classic=1 oslog=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 743,
+          "text": "|btctl| [BT509] [BT506] classic tag=init avail=0 pwr=0 en=0 pair=0 scan=0 inprog=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 744,
+          "text": "|btctl| [BT509] [BT506] cb_central state=5(PoweredOn) auth=3 ext_scan=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 745,
+          "text": "|btctl| [BT509] [BT506] cb_central start_scan window_s=8"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 746,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothStateChangedNotification avail=1 pwr=1 en=1 pair=0 scan=0 inprog=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 747,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothAvailabilityChangedNotification avail=1 pwr=1 en=1 pair=0 scan=0 inprog=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 748,
+          "text": "|btctl| [BT509] [BT506] classic tag=avail_notif avail=1 pwr=1 en=1 pair=0 scan=1 inprog=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 749,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothDiscoveryStateChangedNotification avail=1 pwr=1 en=1 pair=0 scan=1 inprog=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 751,
+          "text": "|btctl| [BT509] [BT506] classic_dev idx=0 name=PDA"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 785,
+          "text": "|btctl| [BT509] [BT506] classic_dev idx=1 name=BTstack_[MAC]"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 798,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothDiscoveryStateChangedNotification avail=1 pwr=1 en=1 pair=0 scan=1 inprog=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 799,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothDiscoveryStateChangedNotification avail=1 pwr=1 en=1 pair=0 scan=1 inprog=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 802,
+          "text": "|btctl| [BT509] [BT506] cb_central stop_scan unique=0 pkt=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 877,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothDiscoveryStateChangedNotification avail=1 pwr=1 en=1 pair=0 scan=1 inprog=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 880,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothDiscoveryStateChangedNotification avail=1 pwr=1 en=1 pair=0 scan=1 inprog=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 888,
+          "text": "|btctl| [BT509] [BT506] classic tag=final avail=1 pwr=1 en=1 pair=0 scan=1 inprog=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 889,
+          "text": "|btctl| [BT509] [BT506] classic stop_scan=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 938,
+          "text": "|btctl| [BT509] [BT506] osl_summary seen=19726 allow=2325 rel=1018 dedup=885 drop=85 lines=48 top=parsec-fbf:10808,bluetoothd:2325,wifid:1502,SpringBoard:573"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 939,
+          "text": "|btctl| [BT509] [BT506] ble unique=0 pkt=0 rssi=na"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 940,
+          "text": "|btctl| [BT509] [BT506] adv skipped=1"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 941,
+          "text": "|btctl| [BT509] [BT506] classic dl=1 avail=1 pwr=1 en=1 pair=0 req=1 scan=1 inprog=1 disc=2"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 942,
+          "text": "|btctl| [BT509] [BT506] summary cb=5 ext=0 ble=0 adv_pkt=0 pm=-1 adv=0 err=0 bm=1 pwr=1 en=1 pair=0 cscan=1 cdev=2"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 943,
+          "text": "|btctl| [BT509] [BT506] DONE"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 944,
+          "text": "|btctl| [BT509] done rc=0 exit=0 sig=0 timed_out=0 lines=71 dropped=0 truncated=16 err=0"
+        }
+      ]
+    },
+    "bluetooth_baseline": {
+      "runtime_count": 14,
+      "runtime_all_rc_zero": true,
+      "owner_attach": {
+        "event": 1,
+        "boundary": 0,
+        "rc": 0,
+        "gen": 1,
+        "attached": 1,
+        "tx_pending": 0,
+        "rx_pending": 0,
+        "h4_tx": 240341,
+        "serial_rx": 319,
+        "h4_queued": 0,
+        "h4_delivered": 0
+      },
+      "owner_event2_count": 0,
+      "bt361_err": 0,
+      "bt361_last": {
+        "tx": 131,
+        "scfg": 34,
+        "son": 34,
+        "soff": 33,
+        "inq": 3,
+        "adv": 469,
+        "inqr": 6,
+        "err": 0,
+        "last": "2042/0"
+      },
+      "bt361_adv_range": [
+        0,
+        469
+      ],
+      "key_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 244,
+          "text": "[BT_RUNTIME167] phase=1 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 940,
+          "text": "[BT_RUNTIME167] phase=2 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 941,
+          "text": "[BT_RUNTIME167] phase=3 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 942,
+          "text": "[BT_RUNTIME167] phase=4 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 970,
+          "text": "[BT_RUNTIME167] phase=5 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1025,
+          "text": "[BT_RUNTIME167] phase=6 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1026,
+          "text": "[BT_RUNTIME167] phase=7 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1035,
+          "text": "[BT_RUNTIME167] phase=11 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1677,
+          "text": "[BT_RUNTIME167] phase=12 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1679,
+          "text": "[BT_RUNTIME167] phase=8 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1680,
+          "text": "[BT_RUNTIME167] phase=9 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1681,
+          "text": "[BT_RUNTIME167] phase=10 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1682,
+          "text": "[BT_RUNTIME167] phase=14 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1684,
+          "text": "[BT_RUNTIME167] phase=15 rc=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1695,
+          "text": "[BT_OWNER192] event=1 boundary=0 rc=0 gen=1 attached=1 tx_pending=0 rx_pending=0 h4_tx=240341 serial_rx=319 h4_queued=0 h4_delivered=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1735,
+          "text": "[BT361] evt op=2041 st=0 p0=1 tx=25 adv=0 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1736,
+          "text": "[BT361] evt op=2042 st=0 p0=1 tx=26 adv=0 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1737,
+          "text": "[BT361] rx ev=3e sub=0d pkts=1 rpts=1 tx=26"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1738,
+          "text": "[BT361] evt op=2042 st=0 p0=0 tx=28 adv=1 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1739,
+          "text": "[BT361] evt op=2041 st=0 p0=1 tx=29 adv=1 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1740,
+          "text": "[BT361] evt op=2042 st=0 p0=1 tx=30 adv=1 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1763,
+          "text": "[BT361] evt op=2042 st=0 p0=0 tx=31 adv=5 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1765,
+          "text": "[BT361] evt op=2041 st=0 p0=1 tx=32 adv=5 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1767,
+          "text": "[BT361] evt op=2042 st=0 p0=1 tx=33 adv=5 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1768,
+          "text": "[BT361] evt op=2042 st=0 p0=0 tx=34 adv=5 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1769,
+          "text": "[BT361] evt op=2041 st=0 p0=1 tx=35 adv=5 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1770,
+          "text": "[BT361] evt op=2042 st=0 p0=1 tx=36 adv=5 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1771,
+          "text": "[BT361] evt op=2042 st=0 p0=0 tx=37 adv=8 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1772,
+          "text": "[BT361] evt op=2041 st=0 p0=1 tx=38 adv=8 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1773,
+          "text": "[BT361] evt op=2042 st=0 p0=1 tx=39 adv=8 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1797,
+          "text": "[BT361] evt op=2042 st=0 p0=0 tx=40 adv=9 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1799,
+          "text": "[BT361] evt op=2041 st=0 p0=1 tx=41 adv=9 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1800,
+          "text": "[BT361] evt op=2042 st=0 p0=1 tx=42 adv=9 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1859,
+          "text": "[BT361] evt op=2042 st=0 p0=0 tx=43 adv=19 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1860,
+          "text": "[BT361] evt op=2041 st=0 p0=1 tx=44 adv=19 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1861,
+          "text": "[BT361] evt op=2042 st=0 p0=1 tx=45 adv=19 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1863,
+          "text": "[BT361] evt op=2042 st=0 p0=0 tx=46 adv=21 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1864,
+          "text": "[BT361] evt op=2041 st=0 p0=1 tx=47 adv=21 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1865,
+          "text": "[BT361] evt op=2042 st=0 p0=1 tx=48 adv=21 inqr=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 123,
+          "text": "[BT361] stat tx=49 scfg=8 son=8 soff=8 inq=0 adv=40 inqr=0 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 174,
+          "text": "[BT361] stat tx=57 scfg=11 son=11 soff=10 inq=0 adv=68 inqr=0 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 283,
+          "text": "[BT361] stat tx=60 scfg=12 son=12 soff=11 inq=0 adv=91 inqr=0 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 310,
+          "text": "[BT361] stat tx=66 scfg=14 son=14 soff=13 inq=0 adv=125 inqr=0 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 575,
+          "text": "[BT361] stat tx=72 scfg=16 son=16 soff=15 inq=0 adv=160 inqr=0 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 718,
+          "text": "[BT361] stat tx=75 scfg=17 son=17 soff=16 inq=0 adv=182 inqr=0 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 794,
+          "text": "[BT361] stat tx=86 scfg=20 son=20 soff=19 inq=1 adv=220 inqr=3 err=0 last=0419/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 1409,
+          "text": "[BT361] stat tx=96 scfg=22 son=22 soff=22 inq=3 adv=257 inqr=6 err=0 last=0402/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 66,
+          "text": "[BT361] stat tx=104 scfg=25 son=25 soff=24 inq=3 adv=290 inqr=6 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 156,
+          "text": "[BT361] stat tx=107 scfg=26 son=26 soff=25 inq=3 adv=324 inqr=6 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 192,
+          "text": "[BT361] stat tx=111 scfg=27 son=27 soff=27 inq=3 adv=347 inqr=6 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 209,
+          "text": "[BT361] stat tx=114 scfg=28 son=28 soff=28 inq=3 adv=367 inqr=6 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 233,
+          "text": "[BT361] stat tx=118 scfg=30 son=29 soff=29 inq=3 adv=385 inqr=6 err=0 last=2041/0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 262,
+          "text": "[BT361] stat tx=121 scfg=31 son=30 soff=30 inq=3 adv=403 inqr=6 err=0 last=2041/0"
+        },
+        {
+          "console": "local-device/ios16-confirmed-recovery-20261124T164310Z/console.bin",
+          "line": 62,
+          "text": "[BT361] stat tx=131 scfg=34 son=34 soff=33 inq=3 adv=469 inqr=6 err=0 last=2042/0"
+        }
+      ]
+    },
+    "wifi": {
+      "dhcp_ipv4": [
+        "192.168.31.109"
+      ],
+      "join278_count": 0,
+      "join278_count_by_console": {
+        "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin": 0,
+        "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin": 0,
+        "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin": 0,
+        "local-device/ios16-confirmed-recovery-20261124T164310Z/console.bin": 0
+      },
+      "dhcp_preference_lock_retries": 1,
+      "key_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 1062,
+          "text": "|wland| PCLM10 NET: failed at lock preferences (SCError=3002); radio remains running"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 1273,
+          "text": "|wland| [ 33326] radio: join: associated, waiting for the 4-way handshake"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 1286,
+          "text": "|wland| PCLM10 WIFI STATE: first association net-status spawn error=0; DHCP may still be pending"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 1384,
+          "text": "SWEET NET: configd en0 add address 192.168.31.109"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 1391,
+          "text": "|wland| PCLM10 NET: existing services=2 en0=present"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 1392,
+          "text": "|wland| PCLM10 NET: en0 DHCP preferences committed, applied and read back"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 1406,
+          "text": "SWEET NET: configd en0 add address 192.168.31.109"
+        }
+      ]
+    },
+    "gpu": {
+      "display_samples": 210,
+      "display_frequency_counts": {
+        "hz=90 te_us=11185 te_hz=89": 210
+      },
+      "display_last": {
+        "active": 1,
+        "flips": 183,
+        "retires": 183,
+        "busy_drop": 15,
+        "coalesced": 0,
+        "resets": 0,
+        "front": 1,
+        "te_ok": 1,
+        "te_samples": 23036,
+        "line": 206,
+        "phase_us": 953,
+        "hz": 90,
+        "te_us": 11185,
+        "te_hz": 89,
+        "d_frm": 0,
+        "d_inthi": 0,
+        "drop_gpu": 0,
+        "drop_retire": 15,
+        "retry_rec": 27,
+        "preclean_kb": 0,
+        "preclean_saved_kb": 0
+      },
+      "stage509_display_last": {
+        "hz": 90,
+        "te_us": 11148,
+        "te_hz": 90,
+        "flips": 104,
+        "retires": 104,
+        "resets": 0,
+        "drop_gpu": 0,
+        "drop_retire": 3
+      },
+      "display_counter_max": {
+        "flips": 183,
+        "retires": 183,
+        "resets": 0,
+        "drop_gpu": 0,
+        "drop_retire": 15
+      },
+      "display_key_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 240,
+          "text": "PCLM10 DBUF502: stat active=1 flips=0 retires=0 busy_drop=0 coalesced=0 resets=0 front=0 te_ok=1 te_samples=2786 line=157 phase_us=726 hz=90 te_us=11185 te_hz=89 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=0 retry_rec=0 preclean_kb=0 preclean_saved_kb=0"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+          "line": 791,
+          "text": "PCLM10 DBUF502: stat active=1 flips=55 retires=55 busy_drop=5 coalesced=0 resets=0 front=1 te_ok=1 te_samples=12326 line=2400 phase_us=11111 hz=90 te_us=11185 te_hz=89 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=5 retry_rec=12 preclean_kb=0 preclean_saved_kb=0"
+        },
+        {
+          "console": "local-device/ios16-confirmed-recovery-20261124T164310Z/console.bin",
+          "line": 78,
+          "text": "PCLM10 DBUF502: stat active=1 flips=183 retires=183 busy_drop=15 coalesced=0 resets=0 front=1 te_ok=1 te_samples=23036 line=206 phase_us=953 hz=90 te_us=11185 te_hz=89 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=15 retry_rec=27 preclean_kb=0 preclean_saved_kb=0"
+        }
+      ],
+      "gpu_submit_key_lines": [
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1218,
+          "text": "SWEET GPU: 5s: 7 submits (0 missed), GPU busy 0 ms (0%), longest 30 us, mean 8 us; present 2/0ms backboardd 5/0ms"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1410,
+          "text": "SWEET GPU: 5s: 9 submits (0 missed), GPU busy 21 ms (0%), longest 5692 us, mean 2407 us; backboardd 4/16ms present 5/5ms"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+          "line": 1502,
+          "text": "SWEET GPU: 5s: 1 submits (0 missed), GPU busy 0 ms (0%), longest 19 us, mean 19 us; SpringBoard 1/0ms"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 99,
+          "text": "SWEET GPU: 5s: 123 submits (0 missed), GPU busy 318 ms (6%), longest 14719 us, mean 2592 us; backboardd 67/263ms present 55/55ms com.apple.MapKit 1/0ms"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 139,
+          "text": "SWEET GPU: 5s: 16 submits (0 missed), GPU busy 26 ms (0%), longest 3635 us, mean 1650 us; com.apple.MapKit 16/26ms"
+        },
+        {
+          "console": "local-device/ios16-firstboot-20261124T164152Z/xnu-usb-console.bin",
+          "line": 280,
+          "text": "SWEET GPU: 5s: 2 submits (0 missed), GPU busy 7 ms (0%), longest 6925 us, mean 3931 us; backboardd 1/6ms present 1/0ms"
+        }
+      ],
+      "dcache507_sample_count": 0,
+      "dcache507_verified": false,
+      "dcache507_key_lines": []
+    },
+    "incident_counts": {
+      "panic": 0,
+      "fatal": 0,
+      "watchdog": 0
+    },
+    "panic_config_token_excluded": true,
+    "extension_crash_reason_counts": {
+      "ns 7 code 0x3: extension check-in timeout": 20
+    },
+    "extension_crash_key_lines": [
+      {
+        "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+        "line": 1463,
+        "text": "CRASH FitnessWidget reason ns 7 code 0x3: extension check-in timeout"
+      },
+      {
+        "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+        "line": 1468,
+        "text": "CRASH GeneralMapsWidge reason ns 7 code 0x3: extension check-in timeout"
+      },
+      {
+        "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+        "line": 1474,
+        "text": "CRASH com.apple.mobile reason ns 7 code 0x3: extension check-in timeout"
+      },
+      {
+        "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+        "line": 1840,
+        "text": "CRASH PhotosReliveWidg reason ns 7 code 0x3: extension check-in timeout"
+      },
+      {
+        "console": "local-device/ios16-firstboot-20261124T163904Z/xnu-usb-console.bin",
+        "line": 1846,
+        "text": "CRASH WeatherWidget reason ns 7 code 0x3: extension check-in timeout"
+      },
+      {
+        "console": "local-device/ios16-firstboot-20261124T164026Z/xnu-usb-console.bin",
+        "line": 256,
+        "text": "CRASH CacheDeleteExten reason ns 7 code 0x3: extension check-in timeout"
+      }
+    ],
+    "post_trial_recovery": {
+      "power": {
+        "utc": "2026-11-24T16:43:51.5455040Z",
+        "state": "recovery",
+        "capacity": 41,
+        "status": "Charging",
+        "voltage_now": 3874000,
+        "current_now": -27,
+        "temp": 273,
+        "usb/input_current_now": 475
+      },
+      "boot_readback": {
+        "path": "local-device/ios16-confirmed-recovery-20261124T164310Z/twrp-boot-readback.txt",
+        "bytes": 100,
+        "sha256": "b34bfe2dab97bfcd25d57a6355144205fa78cede6f2be2e98516166e33d3aa44"
+      },
+      "boot_readback_bytes": 80257024,
+      "boot_partition": "/dev/block/sde11",
+      "boot_prefix_sha256": "bfd72ed6683fa6b098b76489edab66eda7f13040d468cacfafd1f3e64442fdeb",
+      "boot_sha256_matches": true
+    },
+    "qualification": {
+      "trial_passed": false,
+      "core_baseline_regression_observed": false,
+      "installer_29_passed": true,
+      "gnss_locationd_injection_verified": false,
+      "classic_discovery_passed": true,
+      "ble_unique": 0,
+      "dcache507_verified": false,
+      "png": 0,
+      "screenshot_used": false,
+      "touch_used": false,
+      "hygiene": {
+        "pyc": 0,
+        "__pycache__": 0,
+        "png": 0,
+        "crlf": 0
+      },
+      "native_crlf_preserved_in_binary_capture": true,
+      "outstanding": [
+        "The bridge dropped 12 invalid position indications and pushed zero. Simulation start, stop and locationd XPC remain unverified.",
+        "The bridge emitted no revision rc or satellite indication count.",
+        "CoreBluetooth reported zero BLE devices, as in the Stage 509 trial.",
+        "No DCACHE507 sample was emitted in these read-only windows.",
+        "The 90 Hz mode stayed active with zero reset or GPU drop. TE telemetry was 11185 us / te_hz=89 and retirement drops reached 15 over 183 flips. Stage 509 recorded 11148 us / te_hz=90 and 3 retirement drops over 104 flips in its observation windows."
+      ]
+    }
+  }
+}

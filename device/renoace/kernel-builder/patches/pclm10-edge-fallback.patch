@@ -1,0 +1,150 @@
+--- a/pexpert/pexpert/arm64/SWEET.h
++++ b/pexpert/pexpert/arm64/SWEET.h
+@@ -13,15 +13,14 @@
+ #define _PEXPERT_ARM64_SWEET_H
+ 
+ #define NO_MONITOR                1
+-#define NO_ECORE                  1
++#define __ARM_AMP__               1
++#define SWEET_PCLM10_EDGE_FALLBACK 1
+ 
+ #define SWEET                     1
+ 
+ /*
+- * All eight cores (six A55 + two A76) as one homogeneous SMP cluster:
+- * cpus=N is clamped here. Same ISA level (ARMv8.2), 64-byte lines, PSCI
+- * CPU_ON; the scheduler does not know the A76s are faster (no AMP/P-E
+- * clusters yet).
++ * PCLM10 candidate: A55 x4 = E, A76 x3 + prime = P; two scheduler sets.
++ * Keep HAS_CLUSTER unset: SM8150 AFF1 numbers cores, not Apple clusters.
+  */
+ #define SWEET_SMP_MAX_CPUS         8
+ 
+--- a/pexpert/pexpert/arm64/board_config.h
++++ b/pexpert/pexpert/arm64/board_config.h
+@@ -102,7 +102,7 @@
+ 
+ #define MAX_L2_CLINE                   6
+ #define MAX_CPUS                       8
+-#define MAX_CPU_CLUSTERS               1
++#define MAX_CPU_CLUSTERS               2
+ 
+ #define CORE_NCTRS                     8 /* Placeholder; KPC is not enabled for this target */
+ 
+--- a/osfmk/kern/sched_clutch.c
++++ b/osfmk/kern/sched_clutch.c
+@@ -1113,6 +1113,28 @@
+ 	queue_init(&clutch_bucket->scb_thread_timeshare_queue);
+ }
+ 
++#if CONFIG_SCHED_EDGE && SWEET && SWEET_PCLM10_EDGE_FALLBACK
++extern bool sweet_pclm10_perfcontrol_registered;
++
++/* Adapted from sheng zzyf-sheng-amp.patch; keep fixed/RT work on the boot default. */
++static uint32_t
++sched_edge_default_preferred_cluster(sched_bucket_t bucket)
++{
++	if (bucket < TH_BUCKET_SHARE_FG || bucket > TH_BUCKET_SHARE_DF ||
++	    os_atomic_load(&sweet_pclm10_perfcontrol_registered, acquire)) {
++		return pset0.pset_cluster_id;
++	}
++	const ml_topology_info_t *topology = ml_get_topology_info();
++	for (unsigned int i = 0; i < topology->num_clusters; i++) {
++		if (topology->clusters[i].cluster_type == CLUSTER_TYPE_P &&
++		    topology->clusters[i].cluster_id < MAX_PSETS) {
++			return topology->clusters[i].cluster_id;
++		}
++	}
++	return pset0.pset_cluster_id;
++}
++#endif
++
+ /*
+  * sched_clutch_bucket_group_init()
+  *
+@@ -1136,7 +1158,11 @@
+ 
+ 	os_atomic_store(&clutch_bucket_group->scbg_timeshare_tick, 0, relaxed);
+ 	os_atomic_store(&clutch_bucket_group->scbg_pri_shift, INT8_MAX, relaxed);
++#if CONFIG_SCHED_EDGE && SWEET && SWEET_PCLM10_EDGE_FALLBACK
++	os_atomic_store(&clutch_bucket_group->scbg_preferred_cluster, sched_edge_default_preferred_cluster(bucket), relaxed);
++#else
+ 	os_atomic_store(&clutch_bucket_group->scbg_preferred_cluster, pset0.pset_cluster_id, relaxed);
++#endif
+ 	/*
+ 	 * All thread groups should be initialized to be interactive; this allows the newly launched
+ 	 * thread groups to fairly compete with already running thread groups.
+@@ -1211,7 +1237,20 @@
+ static uint32_t
+ sched_edge_clutch_bucket_group_preferred_cluster(sched_clutch_bucket_group_t clutch_bucket_group)
+ {
++#if SWEET && SWEET_PCLM10_EDGE_FALLBACK
++	uint32_t cluster_id = os_atomic_load(&clutch_bucket_group->scbg_preferred_cluster, relaxed);
++	if (cluster_id >= MAX_PSETS) {
++		return pset0.pset_cluster_id;
++	}
++	processor_set_t pset = os_atomic_load(&pset_array[cluster_id], acquire);
++	/* Upstream boot fallback, also covering a published but unavailable P pset. */
++	if (pset == PROCESSOR_SET_NULL || pset_available_cpu_count(pset) == 0) {
++		return pset0.pset_cluster_id;
++	}
++	return cluster_id;
++#else
+ 	return os_atomic_load(&clutch_bucket_group->scbg_preferred_cluster, relaxed);
++#endif
+ }
+ 
+ static uint32_t
+@@ -4765,7 +4804,12 @@
+ 	 */
+ 	bitmap_t clutch_bucket_modify_bitmap[BITMAP_LEN(TH_BUCKET_SCHED_MAX)] = {0};
+ 	for (sched_bucket_t bucket = TH_BUCKET_FIXPRI; bucket < TH_BUCKET_SCHED_MAX; bucket++) {
++#if SWEET && SWEET_PCLM10_EDGE_FALLBACK
++		/* Explicit E must replace a stored P even while its effective boot fallback is E. */
++		uint32_t old_preferred_cluster = os_atomic_load(&clutch->sc_clutch_groups[bucket].scbg_preferred_cluster, relaxed);
++#else
+ 		uint32_t old_preferred_cluster = sched_edge_clutch_bucket_group_preferred_cluster(&clutch->sc_clutch_groups[bucket]);
++#endif
+ 		uint32_t new_preferred_cluster = tg_bucket_preferred_cluster[bucket];
+ 		if (old_preferred_cluster != new_preferred_cluster) {
+ 			bitmap_set(clutch_bucket_modify_bitmap, bucket);
+@@ -4777,7 +4821,15 @@
+ 	}
+ 
+ 	for (uint32_t cluster_id = 0; cluster_id < sched_edge_max_clusters; cluster_id++) {
++#if SWEET && SWEET_PCLM10_EDGE_FALLBACK
++		processor_set_t pset = os_atomic_load(&pset_array[cluster_id], acquire);
++		/* A provider may claim an early group before the P pset is published. */
++		if (pset == PROCESSOR_SET_NULL) {
++			continue;
++		}
++#else
+ 		processor_set_t pset = pset_array[cluster_id];
++#endif
+ 		spl_t s = splsched();
+ 		pset_lock(pset);
+ 		/*
+--- a/osfmk/arm/machine_routines_common.c
++++ b/osfmk/arm/machine_routines_common.c
+@@ -169,6 +169,10 @@
+ sched_perfcontrol_thread_group_unblocked_t      sched_perfcontrol_thread_group_unblocked = sched_perfcontrol_thread_group_unblocked_default;
+ boolean_t sched_perfcontrol_thread_shared_rsrc_flags_enabled = false;
+ 
++#if CONFIG_SCHED_EDGE && SWEET && SWEET_PCLM10_EDGE_FALLBACK
++bool sweet_pclm10_perfcontrol_registered;
++#endif
++
+ void
+ sched_perfcontrol_register_callbacks(sched_perfcontrol_callbacks_t callbacks, unsigned long size_of_state)
+ {
+@@ -177,6 +181,10 @@
+ 	if (size_of_state > sizeof(struct perfcontrol_state)) {
+ 		panic("%s: Invalid required state size %lu", __FUNCTION__, size_of_state);
+ 	}
++
++#if CONFIG_SCHED_EDGE && SWEET && SWEET_PCLM10_EDGE_FALLBACK
++	os_atomic_store(&sweet_pclm10_perfcontrol_registered, callbacks != NULL, release);
++#endif
+ 
+ 	if (callbacks) {
+ #if CONFIG_THREAD_GROUPS

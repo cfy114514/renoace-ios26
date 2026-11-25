@@ -1,0 +1,59 @@
+{
+  "attempt": 188,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native188-from182-linux-20261118/boot-sweet.img",
+  "boot_sha256": "ab77aa4444e5ec6cef00a81698f5d4eb1b317c28ff91ea16279646272a3dafb5",
+  "kernel_sha256": "592a68c93e4c7a87a8cacdcb4cd87ec21e91d47d70a52782890444b76d1fb021",
+  "previous_runtime": "device/renoace/runtime182-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback182-from-native188-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "b66300076adbe9910037d7e9ca5ac1feb5e5ac911264ae2bee629bebf10792be",
+  "flash_record": "local-device/ios16-native-188-20261118T115113Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T115116Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "desktop_snapshot": "local-device/phone-ui-20261118T115436Z/phone.png",
+  "wifi_policy186_loaded_and_installed": true,
+  "wifi_policy186_status": 0,
+  "wifi_policy186_valid_mask": 127,
+  "fresh_internet_before_toggle": {
+    "capture": "local-device/phone-ui-20261118T115436Z/console.bin",
+    "https_http_status": 200,
+    "bing_http_status": 200,
+    "bing_bytes": 140312
+  },
+  "wifi_autojoin_after_confirmed_power_cycle": {
+    "off": "local-device/phone-ui-20261118T115800Z",
+    "excluded_wrong_foreground": "local-device/phone-ui-20261118T115851Z",
+    "verified_off_before_second_on": "local-device/phone-ui-20261118T120016Z",
+    "on": "local-device/phone-ui-20261118T120107Z",
+    "observation_seconds_before_screenshot": 20,
+    "policy_allow_trigger8_count": 22,
+    "policy_allow_trigger44_count": 27,
+    "policy_deny_count_after_on": 0,
+    "native_set20_seen": false,
+    "interface_address_assignment_seen": false
+  },
+  "bluetooth_version": {
+    "product": "0000000a",
+    "patch": "6699",
+    "rom": "1001",
+    "soc": "40010224",
+    "patch_requested": "crbtfw01.tlv",
+    "open_errno": 2,
+    "linux_fix": "99b2c531e0e797119ae1b9195a8764ee98b00e65"
+  },
+  "bluetooth_operational_verified": false,
+  "se1_gcc_snapshot": {
+    "valid": true,
+    "gcc_reads": 5,
+    "se_reads": 0,
+    "reason_mask": "0x90",
+    "missing_votes": 0,
+    "branches_off_mask": "0x4",
+    "slave_ahb_hardware_gating_enabled": true
+  },
+  "physical_charging_soc_temperature_verified": false,
+  "gpu_userland_identical_to182": true,
+  "gpu_performance_improvement_verified": false
+}

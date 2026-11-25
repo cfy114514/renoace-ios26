@@ -1,0 +1,97 @@
+{
+  "attempt": 309,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime305-20261121.json",
+  "runtime_record": "device/renoace/runtime309-20261121.json",
+  "boot_image": "out/community-pclm10/gpu-combined309/candidate-309-from-305/boot-sweet.img",
+  "boot_sha256": "cc0aaa72d6d6f50bb34413299c828ec976bc5b0258bd89cc66a599f262080b91",
+  "kernel_sha256": "e7db1dc2a88235712951dc37f42ddca3242cdfbfccb2134a16e2a46ad757d812",
+  "source_boot_sha256": "f3fb574f2b70cd25c8cd32ba26557b799cfbb3c4a623fd41f075237d6ecd0e4c",
+  "rollback_image": "out/community-pclm10/gpu-combined309/rollback-305/boot-sweet.img",
+  "rollback_sha256": "41eddf63b8a8029c89d432caaf4f448ebf3d179a2cd81be948248ad9b42c24ce",
+  "flash_record": "local-device/ios16-native-309-20261120T171750Z/result.json",
+  "changed_bootfiles": [
+    "bootfile,metal"
+  ],
+  "installer_files": 28,
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "metal_sha256": "4d0a17cf875bd8d29164a1a5431a4c7e797d7ac8a50902413ed5b583fa83b3f2",
+  "turnip_sha256": "aa3b91a24d53c49e6db61dd73202708c8e0147fe711abc3be5940f97ed40e9df",
+  "gpu_build_record": "out/community-pclm10/gpu-lost308/build.json",
+  "observer": "local-device/ios16-firstboot-20261120T171753Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "physical_fps_measured": false,
+  "safari_trial": {
+    "first_entry": "local-device/phone-ui-20261120T171938Z",
+    "first_entry_queue_overlap": {
+      "source": "GPU258 device timestamps in first_entry/console.bin, epoch 0",
+      "analysis": "out/community-pclm10/gpu-copy312/join_queue_windows.py",
+      "webkit_fence": 725,
+      "webkit_execution_us": 60643,
+      "compositor_fence": 726,
+      "compositor_queue_us": 54486,
+      "webkit_overlap_with_compositor_queue_us": 54484,
+      "compositor_execution_us": 937,
+      "present_fence": 727,
+      "present_queue_us": 42649,
+      "webkit_overlap_with_present_queue_us": 41707,
+      "present_execution_us": 968,
+      "interpretation": "Completed jobs on the same GPU queue. The waits overlap one another. These timestamps do not identify a Metal draw or measure panel cadence."
+    },
+    "exit": "local-device/phone-ui-20261120T171947Z",
+    "second_entry": "local-device/phone-ui-20261120T172001Z",
+    "fault_fence": 948,
+    "boundary_rows": [
+      "GPU301: submit=27 fence=936 at=0 count=2 total=12 primary=first cmd=0 entry=0 known-mask=3 start-mask=3",
+      "GPU301: submit=27 fence=937 at=2 count=1 total=12 primary=first cmd=2 entry=0 known-mask=1 start-mask=1",
+      "GPU301: submit=27 fence=942 at=3 count=1 total=12 primary=continuation cmd=2 entry=1 known-mask=1 start-mask=0",
+      "GPU301: submit=27 fence=946 at=4 count=4 total=12 primary=first cmd=3 entry=0 known-mask=f start-mask=7",
+      "GPU301: submit=27 fence=948 at=8 count=1 total=12 primary=continuation cmd=5 entry=2 known-mask=1 start-mask=0"
+    ],
+    "a2d_rows": [
+      "GPU303: epoch=0 fence=948 estimate=1008 fetch=1248 pair=1247 prior-blit=1005 prior-pair=986 scan=0",
+      "GPU303: fence=948 prior src=986 dst=992 fmt=75/75 tile=0/0 flags=0/0 samples-log2=0/0 pitch=0/0 wh=1125/1 align-low6=0/0 meta=1536 blit=1005 tail=0",
+      "GPU303: fence=948 prior dst-rect=997 xyxy=7/0/1131/0",
+      "GPU303: fence=948 prior src-rect=1000 xmin/xmax/ymin/ymax=0/1124/0/0",
+      "GPU303: fence=948 near src=1247 dst=1253 fmt=75/75 tile=0/0 flags=0/0 samples-log2=0/0 pitch=0/0 wh=1125/1 align-low6=0/0 meta=1536 blit=1266 tail=0",
+      "GPU303: fence=948 near dst-rect=1258 xyxy=4/0/1128/0",
+      "GPU303: fence=948 near src-rect=1261 xmin/xmax/ymin/ymax=0/1124/0/0"
+    ],
+    "rejection_rows": [
+      "GPU307: reject=wait epoch=0 fence=948 reason=reset-lost",
+      "GPU307: reject=wait epoch=0 fence=954 reason=reset-lost"
+    ],
+    "reset_seen": true,
+    "known_primary_split": {
+      "submit": 27,
+      "total_entries": 12,
+      "primary": 5,
+      "start_index": 6,
+      "faulting_entry_index": 8,
+      "entry_in_primary": 2,
+      "max_possible_span_length": 6,
+      "intervening_fence": 947,
+      "intervening_owner_verified": false
+    },
+    "post_reset_prefix_bytes_analyzed": 5069013,
+    "lost_markers_in_prefix": 7,
+    "later_accepted_entries_for_submit_seen": false,
+    "physical_fps_measured": false,
+    "screenshot": "local-device/phone-ui-20261120T172001Z/phone.png",
+    "screenshot_observation": "Safari Bing page visible in a rounded application switcher card; foreground full-screen not verified.",
+    "lost_markers_full_capture": 259,
+    "gpu_reset_loss_rejection_verified": true,
+    "full_capture_fault_fences": [
+      948,
+      2380
+    ],
+    "full_capture_rejections": [
+      "GPU307: reject=wait epoch=0 fence=948 reason=reset-lost",
+      "GPU307: reject=wait epoch=0 fence=954 reason=reset-lost",
+      "GPU307: reject=wait epoch=1 fence=2380 reason=reset-lost"
+    ]
+  }
+}

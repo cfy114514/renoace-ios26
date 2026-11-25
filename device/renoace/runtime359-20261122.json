@@ -1,0 +1,2088 @@
+{
+  "attempt": 359,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime358-20261121.json",
+  "runtime_record": "device/renoace/runtime359-20261122.json",
+  "receipt_mirror": "out/community-pclm10/combined-native359/runtime359-20261122.json",
+  "boot_image": "out/community-pclm10/combined-native359/candidate-359-from-358/boot-sweet.img",
+  "boot_sha256": "192839714f171a511fa498fc8aa9bfc3abaa31459e47c1426db06ea827d351f7",
+  "source_boot_sha256": "9227a724d0492b24a7b3544ce51c8e232f7596555f11e2f843e88220b1b8fa94",
+  "rollback_image": "out/community-pclm10/combined-native359/rollback-358-from-359/boot-sweet.img",
+  "rollback_sha256": "ccc9c32ad7e02126f8b3cb0daebd5b89dfaca861289d4a9ec563b1613f4696f4",
+  "kernel_sha256": "2454243e30c9fb4e08a88bc0bb34fb7b21c9bf43bd398bbf45b851d448160a0d",
+  "parent_kernel_sha256": "e59829e2e36fcd27f9a8bae9bd8e9cb1ed2b734ac669cf59c6c8977e0bf55891",
+  "kernel_changed": true,
+  "bluetoothd_sha256": "d7ccfd6b19909c8f7b98cb308b0a7504a3ff303f02fa1a0e147c33e821c5ca20",
+  "previous_bluetoothd_sha256": "b3e5872f0f17ecf60d3839dfe12215a3f5eb3982a206e52ca8dbb6e924a0d414",
+  "bluetooth_build_record": "out/community-pclm10/bt-type0-native359/build359.json",
+  "bluetoothd_binary_bytes": 8948576,
+  "metal_sha256": "08ec33403830aef2921eed6015bebf074480f394e0f75a9112ba9b1411c34b31",
+  "turnip_sha256": "b92dbab349b8c6789ea23ee22ab0aa6b0e18ce414653d5159b1ccd4f5edeeebb",
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "bootargs_changed": false,
+  "bootargs_sha256": "42301dcd6497c15b1d76ed218dbdaca83eee177761210988b4e796c3e7eb31de",
+  "rollback_bootargs_sha256": "42301dcd6497c15b1d76ed218dbdaca83eee177761210988b4e796c3e7eb31de",
+  "changed_bootfiles": [
+    "bootfile,bluetoothd235"
+  ],
+  "changed_kernel_inputs": [
+    "qbt_core359.o"
+  ],
+  "gpu_build_record": "out/community-pclm10/gpu-fix353/build.json",
+  "installer_files": 1,
+  "flash_record": "local-device/ios16-native-359-20261122T000708Z/result.json",
+  "validate_log": "out/community-pclm10/combined-native359/validate-native359.log",
+  "flash_log": "out/community-pclm10/combined-native359/flash359-run.log",
+  "flash_live_log": "out/community-pclm10/combined-native359/flash359-live.log",
+  "ui_steps_log": "out/community-pclm10/combined-native359/ui359-steps.log",
+  "observer": "local-device/ios16-firstboot-20261122T000711Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "startup_elapsed_seconds": 61.3,
+  "elapsed_seconds": 81.4,
+  "firstboot_console_bytes": 132513,
+  "firstboot_session": "5bc78f0b77827218",
+  "bootargs_sweetgpufreq_6_observed": true,
+  "installer_commits_observed": false,
+  "installer_commit_note": "PCLM10 INSTALL: lines were omitted from xnu-usb-console.bin during an early USB/serial ring wrap between L193 ('using 7661 buffer headers and 5878 cluster IO buffer headers') and L194 (which began at shared_region dyld_shared_cache_arm64.11, dropping slices .01..10 and PCLM10 INSTALL); therefore installer_commits_observed stays conservatively false matching result.json COMMITTED_1=false. However, live execution of bluetoothd359 is confirmed behaviorally across all 14 captures: bluetoothd[88] published 'Update Dynamic Store with state On value 1' (firstboot:L2129), recorded 0 BT_EXIT195 / 0 BT_ASSERT357 / 0 [BT335] crashes (vs Stage 358's x20=2c8 crash), stayed at gen=1 rc=0 continuously through recovery, logged 0 'burning CPU!' warnings, dropped out of all 4 CPU323 Top-3 rankings, and reduced peak CPU temp from 81.0 C (Stage 358) to 70.9 C (0 thermal throttling).",
+  "gpu_ready_observed": true,
+  "gpu352_firstboot_lines": [
+    "SWEET GPU: [GPU352] perf_lvl=6 khz=675000 hfi_rc=0 gx_gdsc=0xf8222800 pc_eco=0x200200 gfx_max=416"
+  ],
+  "gpu352_hardware_state": {
+    "perf_lvl": 6,
+    "khz": 675000,
+    "hfi_rc": 0,
+    "gx_gdsc": "0xf8222800",
+    "pc_eco": "0x200200",
+    "gfx_max": 416
+  },
+  "pc_dbg_eco_firstboot_observed": false,
+  "panic_marker_observed": false,
+  "cpu_probe_build": "out/community-pclm10/cpu-owners328/build.json",
+  "kernel_build": "out/community-pclm10/wireless-kernel359/build.json",
+  "package_validation": "out/community-pclm10/combined-native359/package-validation.json",
+  "wireless359_telemetry": {
+    "bluetooth": {
+      "pclm10_install_lines_captured": [],
+      "privilege_12000_denied_count": 0,
+      "all_sandbox_privilege_denials_count": 16,
+      "bluetoothd_exec_count": 1,
+      "bluetoothd_server_attached_count": 1,
+      "update_dynamic_store_on_lines": [
+        "|bluetoothd| Update Dynamic Store with state On\t value 1"
+      ],
+      "stayed_gen1_rc0_full_run": true,
+      "bluetoothd_crashes": 0,
+      "bluetoothd_cpu_warning_lines": [],
+      "bt_caller204_lines": [],
+      "bt_assert208_lines": [],
+      "bt_assert357_lines": [],
+      "bt_exit195_lines": [],
+      "bt335_line_count": 0,
+      "bt335_lines": [],
+      "bt_owner192_lines": [
+        "[BT_OWNER192] event=1 boundary=0 rc=0 gen=1 attached=1 tx_pending=0 rx_pending=0 h4_tx=240341 serial_rx=318 h4_queued=0 h4_delivered=0"
+      ],
+      "bt_peer192_lines": [
+        "[BT_PEER192] event=1 n=1 gen=1 rc=0 detail=0 boot=0 flags=1 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0",
+        "[BT_PEER192] event=4 n=1 gen=1 rc=0 detail=1 boot=0 flags=5 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0",
+        "[BT_PEER192] event=4 n=2 gen=1 rc=0 detail=2 boot=0 flags=13 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0",
+        "[BT_PEER192] event=2 n=1 gen=1 rc=0 detail=0 boot=0 flags=13 busy=0 tx_pending=0 rx_pending=0 tx_queued=0 tx_taken=0 rx_queued=0 rx_slotted=0"
+      ],
+      "bt_runtime167_lines": [
+        "[BT_RUNTIME167] phase=2 rc=0",
+        "[BT_RUNTIME167] phase=3 rc=0",
+        "[BT_RUNTIME167] phase=4 rc=0",
+        "[BT_RUNTIME167] phase=5 rc=0",
+        "[BT_RUNTIME167] phase=6 rc=0",
+        "[BT_RUNTIME167] phase=7 rc=0",
+        "[BT_RUNTIME167] phase=11 rc=0",
+        "[BT_RUNTIME167] phase=12 rc=0",
+        "[BT_RUNTIME167] phase=8 rc=0",
+        "[BT_RUNTIME167] phase=9 rc=0",
+        "[BT_RUNTIME167] phase=10 rc=0",
+        "[BT_RUNTIME167] phase=14 rc=0",
+        "[BT_RUNTIME167] phase=15 rc=0"
+      ]
+    },
+    "wifi": {
+      "country_code_get_error6_count": 2,
+      "country_code_set_answered_count": 1,
+      "country_code_refused_count": 0,
+      "country_code_lines": [
+        "apple80211: wifid gets 51 (COUNTRY_CODE), value 0, 3 bytes: error 6",
+        "apple80211: wifid gets 51 (COUNTRY_CODE), value 0, 3 bytes: error 6",
+        "apple80211: wifid sets 51 (COUNTRY_CODE), value 0, 8 bytes (country: CN): answered"
+      ],
+      "wifid_locale_decision_lines": [
+        "|wifid| Locale timer fired",
+        "|wifid| Default locale in use, determine fresh locale",
+        "|wifid| Trying to determine locale (forceCheck 0)...",
+        "|wifid| 2 country code(s) currently advertised by 23 networks",
+        "|wifid| Country <US> IE count 2",
+        "|wifid| Country <CN> IE count 21",
+        "|wifid| Locale from multiple 80211d info: <CN>",
+        "|wifid| Current locale: <(null)>, determined new locale: <CN> using locale source: <multiple 802.11d info>",
+        "|wifid| Attempting to set locale to <CN>",
+        "|wifid| Locale set to: <CN>"
+      ],
+      "sets_383_refused_count": 82,
+      "apple80211_total_lines": 377,
+      "apple80211_refused_total_count": 124,
+      "apple80211_refused_breakdown": {
+        "apple80211: wifid gets 96 (?), value 0, 0 bytes: REFUSED": 1,
+        "apple80211: wifid gets 97 (?), value 0, 16 bytes: REFUSED": 1,
+        "apple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 80,
+        "apple80211: wifid gets 18 (INT_MIT), value 0, 0 bytes: REFUSED": 4,
+        "apple80211: wifid gets 5 (POWERSAVE), value 0, 0 bytes: REFUSED": 4,
+        "apple80211: wifid gets 14 (PHY_MODE), value 0, 12 bytes: REFUSED": 6,
+        "apple80211: wifid gets 8 (RATE), value 0, 0 bytes: REFUSED": 4,
+        "apple80211: wifid gets 57 (MCS), value 0, 0 bytes: REFUSED": 4,
+        "apple80211: wifid gets 17 (NOISE), value 0, 52 bytes: REFUSED": 4,
+        "apple80211: wifid gets 6 (PROTMODE), value 0, 12 bytes: REFUSED": 4,
+        "apple80211: wifid sets 25 (HOST_AP_MODE), value 2, 0 bytes: REFUSED": 1,
+        "apple80211: wifid gets 346 (?), value 0, 1032 bytes: REFUSED": 1,
+        "apple80211: wifianalyticsd gets 14 (PHY_MODE), value 0, 12 bytes: REFUSED": 1,
+        "apple80211: configd gets 387 (?), value 0, 37 bytes: REFUSED": 1,
+        "apple80211: wifid gets 115 (?), value 0, 1288 bytes: REFUSED": 3,
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 1,
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesapple80211: wifid sets 383 (?), value 0, 4104 bytes: REFUSED": 1,
+        "apple80211: wifid sets 422 (?), value 0, 0 bytes: REFUSED": 2,
+        "apple80211: wifid gets 423 (?), value 0, 0 bytes: REFUSED": 1
+      },
+      "association_and_net_lines": [
+        "|wland| qmp: \"{class: clock, res: qdss, val: 1}\" -> acked",
+        "|wland| [ 27219] radio: join: 'Xiaomi_B4F4' a4:39:b3:**:**:** 2457 MHz -45 dBm WPA2",
+        "|wland| [ 27382] radio: join: auth reply status 0",
+        "|wland| [ 27482] radio: join: assoc reply status 0 aid 7",
+        "|wland| [ 27482] radio: join: associated, waiting for the 4-way handshake",
+        "|wland| [ 28623] radio: *** WPA2 keys installed (group key yes, idx 1) ***",
+        "|wland| [ 28623] radio: *** joined 'Xiaomi_B4F4' ***",
+        "|wland| [ 28623] bridge: link up 'Xiaomi_B4F4'",
+        "net: the link (wcn3990) is up",
+        "|wland| PCLM10 WIFI STATE: first association net-status spawn error=0; DHCP may still be pending",
+        "|wland| PCLM10 WIFI STATE: state=4 (4=RUN)",
+        "|wland| PCLM10 WIFI STATE: RSSI version=1 radios=1 unit=0 all=-34 all_ext=-34",
+        "|wland| PCLM10 WIFI STATE: CURRENT_NETWORK version=1 channel=10 flags=0x8a rssi=-34 noise_known=0 noise=0 snr=0",
+        "|wland| PCLM10 WIFI STATE: preferences euid=0 egid=0",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile uid=501 gid=501 mode=0711",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library uid=501 gid=501 mode=0711",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library/Preferences uid=501 gid=501 mode=0755",
+        "|wland| PCLM10 WIFI STATE: stat /private/var/mobile/Library/Preferences/ByHost errno=2",
+        "|wland| PCLM10 NET: en0 DHCP preferences committed, applied and read back",
+        "SWEET NET: configd en0 add address 192.168.31.109"
+      ],
+      "time_sync_observed": true,
+      "time_sync_sample_count": 21,
+      "first_wallclock_sync_line": "connectx() - failed necp_set_socket_domain_attributes|wifid| 2026-11-21 16:08:46.777 wifid[42:582] ",
+      "ntp_lines": [],
+      "redwood_lines": [
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none",
+        "RedwoodWLAN: a user client of type 0 is asked for: there is none"
+      ],
+      "wifi_policy_lines": [
+        "|wifid| WIFI_POLICY125 e=3 s=1 v=0 q=0 t=0 b=0 m0=0 m1=0 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=0 s=0 v=127 q=0 t=0 b=0 m0=840004543 m1=0 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=1 t=8 b=1 m0=1699976998 m1=1700200537 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=2 t=40 b=1 m0=1700764942 m1=1700779133 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=3 t=40 b=1 m0=1700893621 m1=1700898613 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=4 t=40 b=1 m0=1700899499 m1=1700905794 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=5 t=40 b=0 m0=1931875645 m1=1931877304 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=6 t=40 b=0 m0=1931878622 m1=1931879888 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=7 t=40 b=0 m0=1931881005 m1=1931882403 d=0 l=0",
+        "|wifid| WIFI_POLICY125 e=1 s=0 v=127 q=8 t=45 b=1 m0=4005584323 m1=4005590793 d=0 l=0"
+      ],
+      "wifi_filter_lines": [
+        "|wifid| WIFI_FILTER205 e=0 g=1 s=0 q=0 t=0 b=0 m0=839954081 m1=0 l=0",
+        "|wifid| WIFI_FILTER205 e=0 g=2 s=0 q=0 t=0 b=0 m0=839957567 m1=0 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=1 t=8 b=1 m0=1700354703 m1=1700527361 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=1 t=40 b=1 m0=1700786758 m1=1700839355 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=2 t=45 b=1 m0=4005593728 m1=4005604888 l=0",
+        "|wifid| WIFI_FILTER205 e=1 g=1 s=0 q=3 t=45 b=0 m0=4005608703 m1=4005651222 l=0"
+      ],
+      "wifi_rssi_lines": [
+        "|wifid| WIFI_RSSI215 s=0 q=0 rssi=0 min=0 m=840003018 l=0",
+        "WIFI_RSSI_BOUNDS228 q=1 len=16 rc=0"
+      ]
+    }
+  },
+  "cpu356_telemetry": {
+    "cpu354_firstboot_lines": [
+      "SWEET CPU354: want=1 l3=1536/1612MHz(idx=13/13 ctrl=0) pwr=1785/1785MHz(idx=15/17) perf=2419/2419MHz(idx=0/16) prime=2956/2956MHz(idx=0/20)",
+      "SWEET CPU354 L3: 300 403 499 614 710 806 902 998 1075 1171 1267 1344 1440 1536 1612",
+      "SWEET CPU354 TSENS0: trdy=0x9 s1=0x6001f0 s4=0x12001e8 s7=0x1e00264 s10=0x2a001fc s14=0x3a0020b s15=0x3e0018b",
+      "SWEET CPU354 TSENS1: trdy=0x9 s0=0x2001aa s3=0xe001b2 s11=0x2e0019f"
+    ],
+    "cpu355_tbl_lines": [
+      "SWEET CPU355 TBL: pwr=300 403 499 576 672 768 844 940 1036 1113 1209 1305 1382 1478 1555 1632 1708 1785",
+      "SWEET CPU355 TBL: perf=710 825 940 1056 1171 1286 1401 1497 1612 1708 1804 1920 2016 2131 2227 2323 2419",
+      "SWEET CPU355 TBL: prime=825 940 1056 1171 1286 1401 1497 1612 1708 1804 1920 2016 2131 2227 2323 2419 2534 2649 2745 2841 2956"
+    ],
+    "cpu355_plan_lines": [
+      "SWEET CPU355 PLAN: norm=1785/2419/2956 warm=1785/2016/2227 hot=1478/1708/1708 thr=1"
+    ],
+    "cpu355_5s_lines": [
+      "SWEET CPU355 5S: st=0 tr=0 ticks=2 ok=1 cpu=58.5C gpu=43.8C ddr=44.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=5 ok=1 cpu=70.9C gpu=49.2C ddr=52.3C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=8 ok=1 cpu=54.3C gpu=46.9C ddr=48.0C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=16 ok=1 cpu=51.2C gpu=43.0C ddr=42.6C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=23 ok=1 cpu=50.4C gpu=43.8C ddr=43.8C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=31 ok=1 cpu=49.6C gpu=44.6C ddr=44.2C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=33 ok=1 cpu=58.1C gpu=49.6C ddr=48.8C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=36 ok=1 cpu=61.6C gpu=47.3C ddr=48.0C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=41 ok=1 cpu=55.4C gpu=47.7C ddr=47.3C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=45 ok=1 cpu=55.0C gpu=47.3C ddr=46.9C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=50 ok=1 cpu=54.6C gpu=47.7C ddr=46.9C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=55 ok=1 cpu=54.6C gpu=47.7C ddr=47.7C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=60 ok=1 cpu=55.4C gpu=48.0C ddr=47.7C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=64 ok=1 cpu=60.1C gpu=48.0C ddr=48.0C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=68 ok=1 cpu=51.9C gpu=47.3C ddr=46.9C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=73 ok=1 cpu=53.1C gpu=47.7C ddr=46.9C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=78 ok=1 cpu=53.1C gpu=46.9C ddr=46.5C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=82 ok=1 cpu=52.7C gpu=46.5C ddr=46.5C pwr=1785 perf=2419 prime=2956 fs=0",
+      "SWEET CPU355 5S: st=0 tr=0 ticks=91 ok=1 cpu=51.2C gpu=46.9C ddr=46.5C pwr=1785 perf=2419 prime=2956 fs=0"
+    ],
+    "cpu355_therm_lines": [],
+    "thermal_summary": {
+      "samples_5s": 19,
+      "samples_therm": 0,
+      "ok0_count": 0,
+      "failsafe_fs1_count": 0,
+      "failsafe_fs0_count": 19,
+      "ticks_5s_sequence": [
+        2,
+        5,
+        8,
+        16,
+        23,
+        31,
+        33,
+        36,
+        41,
+        45,
+        50,
+        55,
+        60,
+        64,
+        68,
+        73,
+        78,
+        82,
+        91
+      ],
+      "ticks_strictly_increasing": true,
+      "cpu_c_min_max": [
+        49.6,
+        70.9
+      ],
+      "gpu_c_min_max": [
+        43.0,
+        49.6
+      ],
+      "ddr_c_min_max": [
+        42.6,
+        52.3
+      ],
+      "final_therm_line": null,
+      "transition_counts": {}
+    },
+    "cpu223_lines": [
+      "|backboardd| CPU223 job w=0 tid=774 tg=40 cpu=7 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=184",
+      "|backboardd| CPU223 draw w=0 tid=593 tg=40 cpu=7 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=1 tid=774 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=1 tid=593 tg=40 cpu=4 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=2 tid=774 tg=40 cpu=5 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=2 tid=593 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=5 tid=593 tg=40 cpu=4 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=5 tid=774 tg=40 cpu=5 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "connectx() - failed necp_set_socket_domain_attributes|backboardd| CPU223 job w=8 tid=774 tg=40 cpu=5 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=76",
+      "|backboardd| CPU223 draw w=8 tid=593 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 draw w=11 tid=593 tg=40 cpu=5 mode=2 pri=54 base=54 bucket=0 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0",
+      "|backboardd| CPU223 job w=11 tid=774 tg=40 cpu=4 mode=3 pri=37 base=37 bucket=2 dep=0 stored=1 pref=1 pc=0 cb=-1 soft=0 bindcpu=-1 hint=-1 shared=0 ea=4 pa=4 el=0 pl=0"
+    ],
+    "cpu223_summary": {
+      "total": 12,
+      "draw_count": 6,
+      "draw_all_bucket0_stored1_pref1_pcore": true,
+      "draw_cpus": [
+        7,
+        4,
+        5,
+        4,
+        5,
+        5
+      ],
+      "job_count": 6,
+      "job_cpus": [
+        7,
+        4,
+        5,
+        5,
+        5,
+        4
+      ],
+      "job_all_stored1_pref1": true
+    },
+    "aks_total_lines": 13,
+    "aks_ret0_lines": 0,
+    "aks_lines": [
+      "SWEET AKS: AppleKeyStore registered (no passcode, unlocked)",
+      "SWEET AKS: profiled sel 31 arg0 0 in 1/0 out 0/32768 -> 0xe00002c7",
+      "SWEET AKS: sharingd sel 57 arg0 0 in 1/0 out 0/4096 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 32 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 32 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: profiled sel 31 arg0 0 in 1/0 out 0/32768 -> 0xe00002c7",
+      "SWEET AKS: SpringBoard sel 8 arg0 0 in 1/0 out 0/0 -> 0xe00002c7",
+      "SWEET AKS: profiled sel 31 arg0 0 in 1/0 out 0/32768 -> 0xe00002c7"
+    ]
+  },
+  "battery_telemetry": {
+    "bootargs_sweetbattery": false,
+    "default_enabled_on_pclm10": true,
+    "unknown_battery_semantics_preserved": true,
+    "unplugged_gate_host_verified": true,
+    "battery_reading_measured": true,
+    "physical_charging_soc_temperature_verified": true,
+    "mp2650_346_count": 35,
+    "mp2650_346_summary": {
+      "ok_count": 35,
+      "wr_1_count": 35,
+      "wr_0_blocked_count": 0,
+      "chg_1_count": 35,
+      "wdt_1_count": 35,
+      "r14_zero_count": 35,
+      "rev": "0xb",
+      "r00": "0xa",
+      "r04": "0x68",
+      "r08": "0x16",
+      "r09": "0x5c",
+      "r0a": "0x36",
+      "r0f": "0xa",
+      "r13_values": {
+        "0x1b": 31,
+        "0x3b": 4
+      },
+      "r14_values": {
+        "0": 35
+      },
+      "chg_values": {
+        "1": 35
+      },
+      "wdt_values": {
+        "1": 35
+      },
+      "fv_values": {
+        "4370": 35
+      },
+      "blk_values": {
+        "0": 35
+      },
+      "vbat_mv_min": 8187,
+      "vbat_mv_max": 8375,
+      "vsys_mv_min": 8212,
+      "vsys_mv_max": 8412,
+      "vbus_mv_min": 4500,
+      "vbus_mv_max": 4550,
+      "ibus_ma_min": 412,
+      "ibus_ma_max": 506,
+      "ichg_ma_min": 0,
+      "ichg_ma_max": 0
+    },
+    "hardware_probes": {
+      "se15_gcc343": [
+        "PCLM10 SE15_GCC343 valid=1 reason=0 missing_votes=0 branches_off=0 s_hwcg=1 vote=0x0000020f s5_cbcr=0x00004220 m_ahb_cbcr=0000000000 s_ahb_cbcr=0x80000002 s5_rcgr=0000000000"
+      ],
+      "se15_pads343": [
+        "PCLM10 SE15_PADS343 valid=1 g27_ctl=00000007 g27_io=00000001 g27_intr=000000e2 g28_ctl=00000007 g28_io=00000001 g28_intr=000000e2"
+      ],
+      "se1_pads343": [
+        "PCLM10 SE1_PADS343 valid=1 g114_ctl=00000007 g114_io=00000001 g114_intr=000000e2 g115_ctl=00000007 g115_io=00000001 g115_intr=000000e2"
+      ],
+      "se1_184": [
+        "PCLM10 SE1_184 valid=1 reason=0x90 gcc_reads=5 se_reads=0 vote=0x04024bc0 s1=0x00004220 m_ahb=0000000000 s_ahb=0x80000002 rcgr=0000000000",
+        "PCLM10 SE1_184 missing_votes=0 branches_off=0x4 s1_fsm=0 m_fsm=0 s_fsm=0 s_hwcg=1 root_off=0 updating=0"
+      ],
+      "power140": [
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=1/1 path=149/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1",
+        "PCLM10 POWER140 usb=16/1 path=149/1 chg=71/1 err=8/1 temp=0/1"
+      ],
+      "power159": [
+        "PCLM10 POWER159 limits fcc=10/1/0 fv=77/1/0 icl=32/1/0 aicl=208/1/0",
+        "PCLM10 POWER159 protect jeita=223/1/0 adc=191/1/0 therm=19/1/0",
+        "PCLM10 POWER159 wd cfg=0/1/0 bite=12/1/0",
+        "PCLM10 POWER159 usb apsd=17/1/0 result=1/1/0"
+      ],
+      "sweet_battery": [
+        "SWEET BATTERY: SPMI arb=0x50000000 APIDs=512, observer reads only",
+        "SWEET BATTERY: gauge 91% 4170mV (min=4167mV) temp=2640 raw_ma=-201 linux_ma=201 external=1 charging=1 type=0xffa5",
+        "SWEET BATTERY: gauge 91% 4185mV (min=4182mV) temp=2660 raw_ma=-101 linux_ma=101 external=0 charging=0 type=0xffa5"
+      ],
+      "mp2650_346": [
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8362 vsys=8375 vbus=4525 ibus=443 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8225 vsys=8262 vbus=4525 ibus=431 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8300 vsys=8350 vbus=4525 ibus=487 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=8212 vsys=8212 vbus=4525 ibus=468 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8362 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8375 vsys=8412 vbus=4525 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8375 vsys=8400 vbus=4525 ibus=500 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "connectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesconnectx() - failed necp_set_socket_domain_attributesPCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8337 vsys=8375 vbus=4525 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8312 vsys=8350 vbus=4525 ibus=431 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8337 vsys=8400 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8337 vsys=8375 vbus=4525 ibus=462 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=8275 vsys=8300 vbus=4525 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8312 vsys=8350 vbus=4500 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8337 vsys=8337 vbus=4525 ibus=425 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=8250 vsys=8275 vbus=4525 ibus=468 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8362 vbus=4500 ibus=431 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8187 vsys=8275 vbus=4525 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8312 vsys=8375 vbus=4525 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8225 vsys=8250 vbus=4525 ibus=443 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=8325 vsys=8350 vbus=4525 ibus=431 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8237 vsys=8262 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8350 vbus=4500 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8312 vsys=8337 vbus=4525 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8312 vsys=8350 vbus=4550 ibus=425 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8237 vsys=8250 vbus=4500 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8362 vbus=4525 ibus=500 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8362 vbus=4550 ibus=506 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8362 vbus=4525 ibus=487 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8312 vsys=8362 vbus=4550 ibus=468 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8350 vbus=4525 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8312 vsys=8362 vbus=4550 ibus=431 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8350 vbus=4525 ibus=412 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8350 vbus=4550 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8312 vsys=8350 vbus=4525 ibus=468 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+        "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=8325 vsys=8362 vbus=4525 ibus=468 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+      ],
+      "batt344_fail_lines": [],
+      "power266_unavailable_lines": []
+    },
+    "findings": [
+      "Stage 359 completed 35/35 MP2650 @ 0x5c closed-loop RMW + readback writes across firstboot, 12 Safari UI steps, and direct RECOVERY (ok=1 wr=1 chg=1 wdt=1 r14=0 fv=4370 blk=0 rev=0xb, vbat=8187..8375 mV, vbus=4500..4550 mV, ibus=412..506 mA).",
+      "Zero BATT344 and zero POWER266 errors occurred across all 14 captures; all 5 POWER140 lines had path=149/1 chg=71/1 err=8/1 temp=0/1 (4 usb=16/1 and 1 usb=1/1 at firstboot:L2130).",
+      "TWRP sysfs transitioned from pre359 (91%, Charging, 4224000 uV, -102 mA, 26.3 C, usb_current_max=500000 uA, USB) to post359 (91%, Charging, 4199000 uV, -88 mA, 28.4 C, usb_current_max=500000 uA, USB) after flashing, 12-step UI stress, and direct RECOVERY; battery temp rise was only +2.1 C (28.4 C max, well below 42 C)."
+    ]
+  },
+  "scene_trial": {
+    "captures": {
+      "unlock": "local-device/phone-ui-20261122T000900Z/console.bin",
+      "entry": "local-device/phone-ui-20261122T000907Z/console.bin",
+      "scroll1": "local-device/phone-ui-20261122T000916Z/console.bin",
+      "scroll2": "local-device/phone-ui-20261122T000926Z/console.bin",
+      "scroll3": "local-device/phone-ui-20261122T000935Z/console.bin",
+      "scroll4": "local-device/phone-ui-20261122T000945Z/console.bin",
+      "scroll5": "local-device/phone-ui-20261122T000954Z/console.bin",
+      "exit": "local-device/phone-ui-20261122T001004Z/console.bin",
+      "reentry": "local-device/phone-ui-20261122T001011Z/console.bin",
+      "scroll6": "local-device/phone-ui-20261122T001021Z/console.bin",
+      "exit2": "local-device/phone-ui-20261122T001031Z/console.bin",
+      "reentry2": "local-device/phone-ui-20261122T001038Z/console.bin"
+    },
+    "command_logs": {
+      "unlock": "out/community-pclm10/combined-native359/trial-unlock.log",
+      "entry": "out/community-pclm10/combined-native359/trial-entry.log",
+      "scroll1": "out/community-pclm10/combined-native359/trial-scroll1.log",
+      "scroll2": "out/community-pclm10/combined-native359/trial-scroll2.log",
+      "scroll3": "out/community-pclm10/combined-native359/trial-scroll3.log",
+      "scroll4": "out/community-pclm10/combined-native359/trial-scroll4.log",
+      "scroll5": "out/community-pclm10/combined-native359/trial-scroll5.log",
+      "exit": "out/community-pclm10/combined-native359/trial-exit.log",
+      "reentry": "out/community-pclm10/combined-native359/trial-reentry.log",
+      "scroll6": "out/community-pclm10/combined-native359/trial-scroll6.log",
+      "exit2": "out/community-pclm10/combined-native359/trial-exit2.log",
+      "reentry2": "out/community-pclm10/combined-native359/trial-reentry2.log"
+    },
+    "note_headless_ui_steps": "All 12 UI steps completed without --screenshot (all exit code 0; 0 kernel panics, 0 Debugger called, 0 TOUCH timeouts). Under bluetoothd359 + wireless-kernel359, bluetoothd[88] published Dynamic Store state On=1 (firstboot:L2129), achieved 0 crashes / 0 BT_EXIT195 / 0 BT_ASSERT* / 0 [BT335] / 0 'burning CPU!' across all 14 captures (continuous gen=1 rc=0), dropped completely out of all 4 CPU323 Top-3 rankings, cut CPU317 busy% down to [59.25, 52.11, 41.26, 32.24], and eliminated thermal throttling (CPU peak 70.9 C vs 81.0 C in 358, THERM=0, 19/19 5S ok=1 fs=0). Wi-Fi associated ('Xiaomi_B4F4'), got DHCP 192.168.31.109, synced wallclock, and COUNTRY_CODE(51) set '(country: CN): answered' at scroll5:L70. GPU ran at 675000 kHz (hfi_rc=0), GPU331 completed 3,400 submits across 19 windows (0 lost/missed), GPU258 mean dropped to 21020.6 us with longest_5s=46751 us, 0 GPU hang/DeviceLost/GPU301/backboardd crashes, and 1 transient MobileSafari[257] sig 6 at scroll6:L19-23.",
+    "gpu318_lines": [
+      "|backboardd| GPU318: fence=50 ibs=16 words=8835 parsed=8835 mapped=ffff full=ffff blits=13 row-u/b/up/down=1/0/0/0 draw=0 compute=0 indirect=183 state=29",
+      "|backboardd| GPU318: fence=53 ibs=8 words=9874 parsed=9874 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=55 ibs=8 words=9874 parsed=9874 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=57 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=59 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=61 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=62 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=64 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=66 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=68 ibs=7 words=9874 parsed=9874 mapped=7f full=7f blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=170 state=15",
+      "|backboardd| GPU318: fence=70 ibs=10 words=10428 parsed=10428 mapped=3ff full=3ff blits=194 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=19",
+      "|backboardd| GPU318: fence=72 ibs=9 words=10220 parsed=10220 mapped=1ff full=1ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=74 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=76 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=78 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=80 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=82 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=84 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=86 ibs=8 words=10220 parsed=10220 mapped=ff full=ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=18",
+      "|backboardd| GPU318: fence=89 ibs=13 words=10255 parsed=10255 mapped=1fff full=1fff blits=191 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=162 state=22",
+      "|backboardd| GPU318: fence=90 ibs=11 words=10674 parsed=10674 mapped=7ff full=7ff blits=193 row-u/b/up/down=2/0/186/0 draw=0 compute=0 indirect=174 state=21",
+      "|backboardd| GPU318: fence=156 ibs=9 words=9242 parsed=9242 mapped=1ff full=1ff blits=161 row-u/b/up/down=1/0/158/0 draw=0 compute=0 indirect=164 state=17",
+      "|backboardd| GPU318: fence=158 ibs=8 words=9080 parsed=9080 mapped=ff full=ff blits=161 row-u/b/up/down=1/0/158/0 draw=0 compute=0 indirect=164 state=16",
+      "|backboardd| GPU318: fence=160 ibs=8 words=9080 parsed=9080 mapped=ff full=ff blits=161 row-u/b/up/down=1/0/158/0 draw=0 compute=0 indirect=164 state=16"
+    ],
+    "gpu318w_lines": [
+      "|backboardd| GPU318W: fence=50 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=53 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=53 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=53 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=55 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=55 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=55 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=57 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=57 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=57 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=59 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=59 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=59 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=61 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=61 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=61 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=62 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=62 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=62 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=64 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=64 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=64 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=66 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=66 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=66 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=68 width=256 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=68 width=230 ib-mask=20 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=68 width=1 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=70 width=256 ib-mask=10 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=70 width=230 ib-mask=80 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=70 width=1 ib-mask=80 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=72 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=72 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=72 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=74 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=74 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=74 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=76 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=76 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=76 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=78 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=78 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=78 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=80 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=80 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=80 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=82 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=82 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=82 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=84 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=84 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=84 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=86 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=86 width=230 ib-mask=40 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=86 width=1 ib-mask=40 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=89 width=256 ib-mask=100 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=89 width=230 ib-mask=400 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=89 width=1 ib-mask=400 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=90 width=256 ib-mask=20 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=90 width=230 ib-mask=200 u/b/up/down=0/0/186/0",
+      "|backboardd| GPU318W: fence=90 width=1 ib-mask=200 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=156 width=406 ib-mask=88 u/b/up/down=0/0/158/0",
+      "|backboardd| GPU318W: fence=156 width=256 ib-mask=10 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=158 width=406 ib-mask=44 u/b/up/down=0/0/158/0",
+      "|backboardd| GPU318W: fence=158 width=256 ib-mask=8 u/b/up/down=1/0/0/0",
+      "|backboardd| GPU318W: fence=160 width=406 ib-mask=44 u/b/up/down=0/0/158/0",
+      "|backboardd| GPU318W: fence=160 width=256 ib-mask=8 u/b/up/down=1/0/0/0"
+    ],
+    "gpu353_lines": [
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=1345 ibs=4 words=6758 parsed=6758 mapped=f full=f blits=59 row-u/b/up/down=22/0/0/0 draw=0 compute=7 indirect=149 state=5",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=1371 ibs=4 words=8036 parsed=8036 mapped=f full=f blits=87 row-u/b/up/down=49/0/0/0 draw=0 compute=7 indirect=152 state=6",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=1379 ibs=4 words=5353 parsed=5353 mapped=f full=f blits=12 row-u/b/up/down=3/0/0/0 draw=0 compute=3 indirect=235 state=5",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=1381 ibs=4 words=7611 parsed=7611 mapped=f full=f blits=42 row-u/b/up/down=19/0/0/0 draw=0 compute=7 indirect=191 state=8",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=1388 ibs=4 words=5719 parsed=5719 mapped=f full=f blits=12 row-u/b/up/down=3/0/0/0 draw=0 compute=3 indirect=327 state=5",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=1390 ibs=4 words=6575 parsed=6575 mapped=f full=f blits=42 row-u/b/up/down=19/0/0/0 draw=0 compute=7 indirect=159 state=7",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=1394 ibs=2 words=6012 parsed=6012 mapped=3 full=3 blits=42 row-u/b/up/down=19/0/0/0 draw=0 compute=7 indirect=152 state=3",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=1400 ibs=2 words=6393 parsed=6393 mapped=3 full=3 blits=44 row-u/b/up/down=21/0/0/0 draw=0 compute=10 indirect=160 state=4",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=3363 ibs=4 words=6758 parsed=6758 mapped=f full=f blits=59 row-u/b/up/down=22/0/0/0 draw=0 compute=7 indirect=149 state=5",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=3377 ibs=4 words=7187 parsed=7187 mapped=f full=f blits=61 row-u/b/up/down=23/0/0/0 draw=0 compute=7 indirect=153 state=8",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=3382 ibs=4 words=5791 parsed=5791 mapped=f full=f blits=29 row-u/b/up/down=15/0/0/0 draw=0 compute=4 indirect=233 state=5",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=3408 ibs=4 words=8271 parsed=8271 mapped=f full=f blits=90 row-u/b/up/down=53/0/0/0 draw=0 compute=10 indirect=160 state=6",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=3411 ibs=4 words=7566 parsed=7566 mapped=f full=f blits=43 row-u/b/up/down=19/0/0/0 draw=0 compute=7 indirect=190 state=7",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=3415 ibs=2 words=6012 parsed=6012 mapped=3 full=3 blits=42 row-u/b/up/down=19/0/0/0 draw=0 compute=7 indirect=152 state=3",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=3419 ibs=4 words=5719 parsed=5719 mapped=f full=f blits=12 row-u/b/up/down=3/0/0/0 draw=0 compute=3 indirect=327 state=5",
+      "|com.apple.WebKit.GPU| GPU353: proc=wk fence=3420 ibs=4 words=6956 parsed=6956 mapped=f full=f blits=44 row-u/b/up/down=21/0/0/0 draw=0 compute=10 indirect=167 state=8"
+    ],
+    "gpu353w_lines": [
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1345 width=3043 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1345 width=16052 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1345 width=32 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1345 width=17 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1345 width=1688 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1345 width=5 ib-mask=4 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1345 width=1348 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1345 width=other u/b/up/down=11/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1371 width=2569 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1371 width=15944 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1371 width=32 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1371 width=17 ib-mask=1 u/b/up/down=19/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1371 width=37 ib-mask=1 u/b/up/down=8/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1371 width=16160 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1371 width=13 ib-mask=4 u/b/up/down=12/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1371 width=other u/b/up/down=5/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1379 width=13 ib-mask=4 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1381 width=16160 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1381 width=13 ib-mask=c u/b/up/down=12/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1381 width=2788 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1381 width=16384 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1381 width=3760 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1381 width=5252 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1388 width=13 ib-mask=4 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1390 width=16160 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1390 width=13 ib-mask=c u/b/up/down=12/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1390 width=2788 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1390 width=16384 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1390 width=3760 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1390 width=5252 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1394 width=16160 ib-mask=1 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1394 width=13 ib-mask=3 u/b/up/down=12/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1394 width=2788 ib-mask=1 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1394 width=16384 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1394 width=3760 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1394 width=5252 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1400 width=17 ib-mask=1 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1400 width=16160 ib-mask=1 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1400 width=13 ib-mask=3 u/b/up/down=12/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1400 width=2788 ib-mask=1 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1400 width=16384 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1400 width=3760 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=1400 width=5252 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3363 width=3043 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3363 width=16052 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3363 width=32 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3363 width=17 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3363 width=1688 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3363 width=5 ib-mask=4 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3363 width=1348 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3363 width=other u/b/up/down=11/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3377 width=3043 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3377 width=16052 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3377 width=32 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3377 width=17 ib-mask=1 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3377 width=1688 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3377 width=5 ib-mask=4 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3377 width=1348 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3377 width=other u/b/up/down=11/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3382 width=1688 ib-mask=2 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3382 width=5 ib-mask=2 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3382 width=1348 ib-mask=2 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3382 width=37 ib-mask=2 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3382 width=13 ib-mask=2 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3382 width=13344 ib-mask=2 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3382 width=3380 ib-mask=2 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3408 width=2569 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3408 width=15944 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3408 width=32 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3408 width=57 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3408 width=17 ib-mask=5 u/b/up/down=21/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3408 width=37 ib-mask=1 u/b/up/down=9/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3408 width=16160 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3408 width=other u/b/up/down=17/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3411 width=16160 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3411 width=13 ib-mask=c u/b/up/down=12/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3411 width=2788 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3411 width=16384 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3411 width=3760 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3411 width=5252 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3415 width=16160 ib-mask=1 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3415 width=13 ib-mask=3 u/b/up/down=12/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3415 width=2788 ib-mask=1 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3415 width=16384 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3415 width=3760 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3415 width=5252 ib-mask=1 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3419 width=13 ib-mask=4 u/b/up/down=3/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3420 width=17 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3420 width=16160 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3420 width=13 ib-mask=c u/b/up/down=12/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3420 width=2788 ib-mask=4 u/b/up/down=2/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3420 width=16384 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3420 width=3760 ib-mask=4 u/b/up/down=1/0/0/0",
+      "|com.apple.WebKit.GPU| GPU353W: proc=wk fence=3420 width=5252 ib-mask=4 u/b/up/down=1/0/0/0"
+    ],
+    "matched": {
+      "reported_submissions": 16,
+      "matched_full_top_level": [
+        {
+          "fence": 1472,
+          "kind": 2,
+          "ibs": 16,
+          "dwords": 15082,
+          "queue_us": 3610,
+          "gpu_us": 41672
+        },
+        {
+          "fence": 1500,
+          "kind": 2,
+          "ibs": 6,
+          "dwords": 15329,
+          "queue_us": 3,
+          "gpu_us": 46751
+        },
+        {
+          "fence": 1502,
+          "kind": 2,
+          "ibs": 4,
+          "dwords": 8325,
+          "queue_us": 3,
+          "gpu_us": 41494
+        },
+        {
+          "fence": 1504,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8010,
+          "queue_us": 2,
+          "gpu_us": 43616
+        },
+        {
+          "fence": 1507,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8010,
+          "queue_us": 2,
+          "gpu_us": 40510
+        },
+        {
+          "fence": 1510,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8010,
+          "queue_us": 9050,
+          "gpu_us": 40708
+        },
+        {
+          "fence": 1513,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 29183,
+          "gpu_us": 40081
+        },
+        {
+          "fence": 1516,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 2905,
+          "gpu_us": 41109
+        },
+        {
+          "fence": 1525,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 20219,
+          "gpu_us": 40611
+        },
+        {
+          "fence": 1528,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 10041,
+          "gpu_us": 41091
+        },
+        {
+          "fence": 1535,
+          "kind": 2,
+          "ibs": 6,
+          "dwords": 9987,
+          "queue_us": 2,
+          "gpu_us": 45566
+        },
+        {
+          "fence": 1539,
+          "kind": 2,
+          "ibs": 4,
+          "dwords": 8872,
+          "queue_us": 10150,
+          "gpu_us": 44000
+        },
+        {
+          "fence": 1540,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 44887,
+          "gpu_us": 41523
+        },
+        {
+          "fence": 1543,
+          "kind": 2,
+          "ibs": 4,
+          "dwords": 8010,
+          "queue_us": 3,
+          "gpu_us": 41614
+        },
+        {
+          "fence": 1544,
+          "kind": 2,
+          "ibs": 4,
+          "dwords": 8874,
+          "queue_us": 15028,
+          "gpu_us": 43565
+        }
+      ],
+      "full_top_level_without_unique_timing": [
+        {
+          "fence": 1545,
+          "kind": 2,
+          "ibs": 3,
+          "dwords": 8012,
+          "queue_us": 48971,
+          "gpu_us": 42219
+        }
+      ]
+    },
+    "gpu351_pchunk_lines": [
+      "|backboardd| GPU351 PCHUNK: total=27 spans=27 ov=0 at=0 orig=16 chosen=16 act=clean",
+      "|backboardd| GPU351 PCHUNK: total=34 spans=33 ov=0 at=16 orig=16 chosen=15 act=shrink",
+      "|com.apple.WebKit.GPU| GPU351 PCHUNK: total=5 spans=4 ov=0 at=0 orig=4 chosen=4 act=clean",
+      "|com.apple.WebKit.GPU| GPU351 PCHUNK: total=99 spans=81 ov=0 at=28 orig=4 chosen=3 act=shrink",
+      "|com.apple.WebKit.GPU| GPU351 PCHUNK: total=5 spans=4 ov=0 at=0 orig=4 chosen=4 act=clean",
+      "|com.apple.WebKit.GPU| GPU351 PCHUNK: total=96 spans=77 ov=0 at=8 orig=4 chosen=3 act=shrink"
+    ],
+    "gpu350h_lines": [],
+    "gpu350p_lines": [],
+    "gpu301_lines": [],
+    "gpu347_s2d_lines": [
+      "|com.apple.WebKit.GPU| GPU347 S2D: w=679 h=70 sp=2752 dp=2752 blk=4 bytes=190120 si=0 di=2",
+      "|com.apple.WebKit.GPU| GPU347 S2D: w=87 h=48 sp=384 dp=384 blk=4 bytes=16704 si=0 di=2"
+    ],
+    "gpu345_b16_lines": [
+      "|backboardd| GPU345 B16: size=4221332 bulk=4221312 tail=20 rect=1"
+    ],
+    "gpu345_u1d_lines": [
+      "|backboardd| GPU345 U1D: w=388 h=12 pitch=1552 rem=0 blk=4 pipe=105 vk=44"
+    ],
+    "gpu345h_lines": [
+      "SWEET GPU: PCLM10 GPU345H: fence=1472 kind=2 ibs=16 dwords=15082 queue-us=3610 gpu-us=41672",
+      "SWEET GPU: PCLM10 GPU345H: fence=1500 kind=2 ibs=6 dwords=15329 queue-us=3 gpu-us=46751",
+      "SWEET GPU: PCLM10 GPU345H: fence=1502 kind=2 ibs=4 dwords=8325 queue-us=3 gpu-us=41494",
+      "SWEET GPU: PCLM10 GPU345H: fence=1504 kind=2 ibs=3 dwords=8010 queue-us=2 gpu-us=43616",
+      "SWEET GPU: PCLM10 GPU345H: fence=1507 kind=2 ibs=3 dwords=8010 queue-us=2 gpu-us=40510",
+      "SWEET GPU: PCLM10 GPU345H: fence=1510 kind=2 ibs=3 dwords=8010 queue-us=9050 gpu-us=40708",
+      "SWEET GPU: PCLM10 GPU345H: fence=1513 kind=2 ibs=3 dwords=8012 queue-us=29183 gpu-us=40081",
+      "SWEET GPU: PCLM10 GPU345H: fence=1516 kind=2 ibs=3 dwords=8012 queue-us=2905 gpu-us=41109",
+      "SWEET GPU: PCLM10 GPU345H: fence=1525 kind=2 ibs=3 dwords=8012 queue-us=20219 gpu-us=40611",
+      "SWEET GPU: PCLM10 GPU345H: fence=1528 kind=2 ibs=3 dwords=8012 queue-us=10041 gpu-us=41091",
+      "SWEET GPU: PCLM10 GPU345H: fence=1535 kind=2 ibs=6 dwords=9987 queue-us=2 gpu-us=45566",
+      "SWEET GPU: PCLM10 GPU345H: fence=1539 kind=2 ibs=4 dwords=8872 queue-us=10150 gpu-us=44000",
+      "SWEET GPU: PCLM10 GPU345H: fence=1540 kind=2 ibs=3 dwords=8012 queue-us=44887 gpu-us=41523",
+      "SWEET GPU: PCLM10 GPU345H: fence=1543 kind=2 ibs=4 dwords=8010 queue-us=3 gpu-us=41614",
+      "SWEET GPU: PCLM10 GPU345H: fence=1544 kind=2 ibs=4 dwords=8874 queue-us=15028 gpu-us=43565",
+      "SWEET GPU: PCLM10 GPU345H: fence=1545 kind=2 ibs=3 dwords=8012 queue-us=48971 gpu-us=42219"
+    ],
+    "gpu344_lines": [
+      "|backboardd| GPU344 B2D: gpu=640 si=0 di=0 blk=16 size=4194304 rows=16"
+    ],
+    "gpu344_u2d_lines": [
+      "|backboardd| GPU344 U2D: w=1125 h=699 pitch=1152 rem=32 blk=1 x=32 ex=0 sbo=2"
+    ],
+    "gpu322_lines": [
+      "|backboardd| GPU322: recorded-buffer-rect width=16384 rows=4 bytes-per-element=16 pitch=262144"
+    ],
+    "gpu258_sample_count": 72,
+    "gpu258_p50_us": 28378,
+    "gpu258_p90_us": 41523,
+    "gpu258_mean_us": 21020.6,
+    "slow_sample_count": 41,
+    "slow_samples": [
+      {
+        "fence": 1500,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 46751,
+        "ibs": 6,
+        "words": 15329
+      },
+      {
+        "fence": 1535,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 45566,
+        "ibs": 6,
+        "words": 9987
+      },
+      {
+        "fence": 1539,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 10150,
+        "gpu_us": 44000,
+        "ibs": 4,
+        "words": 8872
+      },
+      {
+        "fence": 1504,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 43616,
+        "ibs": 3,
+        "words": 8010
+      },
+      {
+        "fence": 1544,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 15028,
+        "gpu_us": 43565,
+        "ibs": 4,
+        "words": 8874
+      }
+    ],
+    "kind1_sample_count": 24,
+    "kind1_samples_top5": [
+      {
+        "fence": 1537,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 22247,
+        "gpu_us": 1118,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 1346,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 23858,
+        "gpu_us": 985,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 1509,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 27251,
+        "gpu_us": 954,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 1547,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 79288,
+        "gpu_us": 952,
+        "ibs": 1,
+        "words": 173
+      },
+      {
+        "fence": 1512,
+        "epoch": 0,
+        "kind": 1,
+        "queued_us": 46762,
+        "gpu_us": 927,
+        "ibs": 1,
+        "words": 173
+      }
+    ],
+    "kind2_sample_count": 24,
+    "kind2_samples_top5": [
+      {
+        "fence": 1500,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 3,
+        "gpu_us": 46751,
+        "ibs": 6,
+        "words": 15329
+      },
+      {
+        "fence": 1535,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 45566,
+        "ibs": 6,
+        "words": 9987
+      },
+      {
+        "fence": 1539,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 10150,
+        "gpu_us": 44000,
+        "ibs": 4,
+        "words": 8872
+      },
+      {
+        "fence": 1504,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 2,
+        "gpu_us": 43616,
+        "ibs": 3,
+        "words": 8010
+      },
+      {
+        "fence": 1544,
+        "epoch": 0,
+        "kind": 2,
+        "queued_us": 15028,
+        "gpu_us": 43565,
+        "ibs": 4,
+        "words": 8874
+      }
+    ],
+    "kind3_sample_count": 24,
+    "kind3_samples_top5": [
+      {
+        "fence": 1471,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 3,
+        "gpu_us": 37841,
+        "ibs": 4,
+        "words": 9333
+      },
+      {
+        "fence": 3471,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 3,
+        "gpu_us": 37626,
+        "ibs": 4,
+        "words": 9370
+      },
+      {
+        "fence": 1602,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 2,
+        "gpu_us": 37610,
+        "ibs": 4,
+        "words": 9444
+      },
+      {
+        "fence": 1635,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 62217,
+        "gpu_us": 36897,
+        "ibs": 4,
+        "words": 9435
+      },
+      {
+        "fence": 1553,
+        "epoch": 0,
+        "kind": 3,
+        "queued_us": 40191,
+        "gpu_us": 36279,
+        "ibs": 4,
+        "words": 8167
+      }
+    ],
+    "longest_gpu258_us": 46751,
+    "longest_kind1_gpu258_us": 1118,
+    "longest_kind2_gpu258_us": 46751,
+    "longest_kind3_gpu258_us": 37841,
+    "longest_5s_us": 46751,
+    "hang_total": 0,
+    "hang_by_step": {
+      "firstboot": 0,
+      "unlock": 0,
+      "entry": 0,
+      "scroll1": 0,
+      "scroll2": 0,
+      "scroll3": 0,
+      "scroll4": 0,
+      "scroll5": 0,
+      "exit": 0,
+      "reentry": 0,
+      "scroll6": 0,
+      "exit2": 0,
+      "reentry2": 0,
+      "recovery": 0
+    },
+    "reset_lines": [],
+    "devicelost_total": 0,
+    "devicelost_by_step": {
+      "firstboot": 0,
+      "unlock": 0,
+      "entry": 0,
+      "scroll1": 0,
+      "scroll2": 0,
+      "scroll3": 0,
+      "scroll4": 0,
+      "scroll5": 0,
+      "exit": 0,
+      "reentry": 0,
+      "scroll6": 0,
+      "exit2": 0,
+      "reentry2": 0,
+      "recovery": 0
+    },
+    "gpu340_lines": [
+      "MTL2[282 com.apple.WebKit.GPU]: GPU340: unused rows=1905 bytes=4500 pitch=4544 result=active-raw-bgr",
+      "MTL2[318 com.apple.WebKit.GPU]: GPU340: unused rows=1905 bytes=4500 pitch=4544 result=active-raw-bgr"
+    ],
+    "gpu329_lines": [],
+    "gpu338_b1_lines": [
+      "|backboardd| GPU338 B1 1/3 regions=1 elem=1 large=0 short=1 rect=0",
+      "|backboardd| GPU338 B1 2/3 rej=1 full=1 max=24535 si=1 di=0 unk=0",
+      "|backboardd| GPU338 B1 3/3 h=0 ov=0 ua=0 diff=0 sp=0 ro=0 rng=0"
+    ],
+    "gpu338_u1_lines": [],
+    "gpu336_lines": [],
+    "crash_lines": [
+      "CRASH MobileSafari[257] sig 6 code 0x0 sub 0x0 slide 0x44a44000 mh 0x102ae0000",
+      "CRASH MobileSafari pc 0x20705b198 lr 0x2165ea5f8 sp 0x16d31f370 fp 0x16d31f390 far 0x2238b6e28",
+      "CRASH MobileSafari bt 0x1d26a04b8 0x216522f54 0x216513a4c 0x1c4b16afc 0x216522424 0x216524f90 0x1c4b130fc 0x1cb8a5de4 0x203979998 0x1cdb3834c",
+      "CRASH MobileSafari reason ns 2 code 0x6: (none)"
+    ],
+    "backboardd_by_step": {
+      "unlock": {
+        "window_backboardd_submits": 367,
+        "window_backboardd_gpu_ms": 1168,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 246 submits (0 missed), GPU busy 542 ms (6%), longest 7012 us, mean 2206 us; backboardd 171/476ms present 75/66ms",
+          "SWEET GPU: 5s: 49 submits (0 missed), GPU busy 31 ms (0%), longest 3040 us, mean 639 us; backboardd 27/12ms present 22/18ms",
+          "SWEET GPU: 5s: 250 submits (0 missed), GPU busy 755 ms (15%), longest 8621 us, mean 3020 us; backboardd 169/680ms present 81/74ms"
+        ]
+      },
+      "entry": {
+        "window_backboardd_submits": 92,
+        "window_backboardd_gpu_ms": 408,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 2,
+        "activity_lines": [
+          "SWEET GPU: 5s: 184 submits (0 missed), GPU busy 492 ms (9%), longest 6916 us, mean 2676 us; backboardd 92/408ms present 92/84ms"
+        ]
+      },
+      "scroll1": {
+        "window_backboardd_submits": 290,
+        "window_backboardd_gpu_ms": 929,
+        "window_webkit_submits": 79,
+        "window_webkit_gpu_ms": 693,
+        "gpu345h_kind2_count": 14,
+        "activity_lines": [
+          "SWEET GPU: 5s: 525 submits (0 missed), GPU busy 1766 ms (18%), longest 46751 us, mean 3365 us; backboardd 290/929ms present 155/144ms MobileSafari 1/0ms com.apple.WebKit 79/693ms"
+        ]
+      },
+      "scroll2": {
+        "window_backboardd_submits": 62,
+        "window_backboardd_gpu_ms": 2357,
+        "window_webkit_submits": 66,
+        "window_webkit_gpu_ms": 711,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 178 submits (0 missed), GPU busy 3114 ms (32%), longest 45566 us, mean 17495 us; backboardd 62/2357ms present 50/44ms com.apple.WebKit 66/711ms"
+        ]
+      },
+      "scroll3": {
+        "window_backboardd_submits": 56,
+        "window_backboardd_gpu_ms": 2207,
+        "window_webkit_submits": 62,
+        "window_webkit_gpu_ms": 561,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 164 submits (0 missed), GPU busy 2811 ms (29%), longest 44565 us, mean 17140 us; com.apple.WebKit 62/561ms backboardd 56/2207ms present 46/42ms"
+        ]
+      },
+      "scroll4": {
+        "window_backboardd_submits": 61,
+        "window_backboardd_gpu_ms": 2432,
+        "window_webkit_submits": 32,
+        "window_webkit_gpu_ms": 328,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 151 submits (0 missed), GPU busy 2813 ms (30%), longest 44058 us, mean 18631 us; com.apple.WebKit 32/328ms backboardd 61/2432ms present 58/52ms"
+        ]
+      },
+      "scroll5": {
+        "window_backboardd_submits": 60,
+        "window_backboardd_gpu_ms": 2479,
+        "window_webkit_submits": 51,
+        "window_webkit_gpu_ms": 445,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 159 submits (0 missed), GPU busy 2968 ms (31%), longest 46376 us, mean 18668 us; com.apple.WebKit 51/445ms backboardd 60/2479ms present 48/43ms"
+        ]
+      },
+      "exit": {
+        "window_backboardd_submits": 70,
+        "window_backboardd_gpu_ms": 2396,
+        "window_webkit_submits": 40,
+        "window_webkit_gpu_ms": 386,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 179 submits (0 missed), GPU busy 2844 ms (29%), longest 43664 us, mean 15891 us; backboardd 70/2396ms com.apple.WebKit 40/386ms present 69/61ms"
+        ]
+      },
+      "reentry": {
+        "window_backboardd_submits": 108,
+        "window_backboardd_gpu_ms": 500,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 172 submits (0 missed), GPU busy 560 ms (7%), longest 23723 us, mean 3257 us; backboardd 108/500ms present 64/59ms"
+        ]
+      },
+      "scroll6": {
+        "window_backboardd_submits": 195,
+        "window_backboardd_gpu_ms": 1309,
+        "window_webkit_submits": 23,
+        "window_webkit_gpu_ms": 362,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 320 submits (0 missed), GPU busy 1762 ms (18%), longest 35944 us, mean 5509 us; backboardd 195/1309ms present 102/91ms com.apple.WebKit 23/362ms"
+        ]
+      },
+      "exit2": {
+        "window_backboardd_submits": 80,
+        "window_backboardd_gpu_ms": 202,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 149 submits (0 missed), GPU busy 263 ms (2%), longest 19581 us, mean 1767 us; backboardd 80/202ms present 69/60ms"
+        ]
+      },
+      "reentry2": {
+        "window_backboardd_submits": 40,
+        "window_backboardd_gpu_ms": 273,
+        "window_webkit_submits": 0,
+        "window_webkit_gpu_ms": 0,
+        "gpu345h_kind2_count": 0,
+        "activity_lines": [
+          "SWEET GPU: 5s: 80 submits (0 missed), GPU busy 310 ms (4%), longest 6991 us, mean 3879 us; backboardd 40/273ms present 40/36ms"
+        ]
+      }
+    },
+    "activity": {
+      "firstboot": [
+        "SWEET GPU: 5s: 7 submits (0 missed), GPU busy 0 ms (0%), longest 29 us, mean 8 us; present 2/0ms backboardd 5/0ms",
+        "SWEET GPU: 5s: 9 submits (0 missed), GPU busy 10 ms (0%), longest 2505 us, mean 1205 us; backboardd 3/6ms present 4/3ms SpringBoard 2/0ms",
+        "SWEET GPU: 5s: 79 submits (0 missed), GPU busy 288 ms (4%), longest 8527 us, mean 3655 us; backboardd 43/253ms present 36/35ms",
+        "SWEET GPU: 5s: 30 submits (0 missed), GPU busy 21 ms (0%), longest 3037 us, mean 703 us; backboardd 15/7ms present 15/13ms"
+      ],
+      "unlock": [
+        "SWEET GPU: 5s: 246 submits (0 missed), GPU busy 542 ms (6%), longest 7012 us, mean 2206 us; backboardd 171/476ms present 75/66ms",
+        "SWEET GPU: 5s: 49 submits (0 missed), GPU busy 31 ms (0%), longest 3040 us, mean 639 us; backboardd 27/12ms present 22/18ms",
+        "SWEET GPU: 5s: 250 submits (0 missed), GPU busy 755 ms (15%), longest 8621 us, mean 3020 us; backboardd 169/680ms present 81/74ms"
+      ],
+      "entry": [
+        "SWEET GPU: 5s: 184 submits (0 missed), GPU busy 492 ms (9%), longest 6916 us, mean 2676 us; backboardd 92/408ms present 92/84ms"
+      ],
+      "scroll1": [
+        "SWEET GPU: 5s: 525 submits (0 missed), GPU busy 1766 ms (18%), longest 46751 us, mean 3365 us; backboardd 290/929ms present 155/144ms MobileSafari 1/0ms com.apple.WebKit 79/693ms"
+      ],
+      "scroll2": [
+        "SWEET GPU: 5s: 178 submits (0 missed), GPU busy 3114 ms (32%), longest 45566 us, mean 17495 us; backboardd 62/2357ms present 50/44ms com.apple.WebKit 66/711ms"
+      ],
+      "scroll3": [
+        "SWEET GPU: 5s: 164 submits (0 missed), GPU busy 2811 ms (29%), longest 44565 us, mean 17140 us; com.apple.WebKit 62/561ms backboardd 56/2207ms present 46/42ms"
+      ],
+      "scroll4": [
+        "SWEET GPU: 5s: 151 submits (0 missed), GPU busy 2813 ms (30%), longest 44058 us, mean 18631 us; com.apple.WebKit 32/328ms backboardd 61/2432ms present 58/52ms"
+      ],
+      "scroll5": [
+        "SWEET GPU: 5s: 159 submits (0 missed), GPU busy 2968 ms (31%), longest 46376 us, mean 18668 us; com.apple.WebKit 51/445ms backboardd 60/2479ms present 48/43ms"
+      ],
+      "exit": [
+        "SWEET GPU: 5s: 179 submits (0 missed), GPU busy 2844 ms (29%), longest 43664 us, mean 15891 us; backboardd 70/2396ms com.apple.WebKit 40/386ms present 69/61ms"
+      ],
+      "reentry": [
+        "SWEET GPU: 5s: 172 submits (0 missed), GPU busy 560 ms (7%), longest 23723 us, mean 3257 us; backboardd 108/500ms present 64/59ms"
+      ],
+      "scroll6": [
+        "SWEET GPU: 5s: 320 submits (0 missed), GPU busy 1762 ms (18%), longest 35944 us, mean 5509 us; backboardd 195/1309ms present 102/91ms com.apple.WebKit 23/362ms"
+      ],
+      "exit2": [
+        "SWEET GPU: 5s: 149 submits (0 missed), GPU busy 263 ms (2%), longest 19581 us, mean 1767 us; backboardd 80/202ms present 69/60ms"
+      ],
+      "reentry2": [
+        "SWEET GPU: 5s: 80 submits (0 missed), GPU busy 310 ms (4%), longest 6991 us, mean 3879 us; backboardd 40/273ms present 40/36ms"
+      ],
+      "recovery": [
+        "SWEET GPU: 5s: 469 submits (0 missed), GPU busy 1618 ms (8%), longest 44856 us, mean 3451 us; backboardd 258/847ms present 133/122ms MobileSafari 1/0ms com.apple.WebKit 77/649ms"
+      ]
+    },
+    "ladder_351_to_359_comparison": {
+      "stage351": {
+        "startup_elapsed_seconds": 61.0,
+        "gpu331_windows": 22,
+        "gpu331_completed": 3264,
+        "gpu331_peak_timed_service_pct": 64.607,
+        "longest_5s_us": 86622,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 3614,
+        "gpu258_mean_us": 13359.4,
+        "gpu258_p90_us": 38363,
+        "gpu258_max_us": 47939,
+        "slow_over_16667us": 24,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 966,
+            "mean_us": 981.3,
+            "max_us": 1067
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 3614,
+            "mean_us": 4020.1,
+            "max_us": 10274
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 33388,
+            "mean_us": 35076.7,
+            "max_us": 47939
+          }
+        },
+        "cpu317_busy_pcts": [
+          64.82,
+          46.9,
+          82.42
+        ],
+        "twrp_temp_c_pre_post": [
+          25.4,
+          27.9
+        ]
+      },
+      "stage352": {
+        "startup_elapsed_seconds": 61.1,
+        "gpu331_windows": 27,
+        "gpu331_completed": 5925,
+        "gpu331_peak_timed_service_pct": 73.596,
+        "longest_5s_us": 73323,
+        "gpu258_sample_count": 69,
+        "gpu258_p50_us": 2371,
+        "gpu258_mean_us": 11373.8,
+        "gpu258_p90_us": 33700,
+        "gpu258_max_us": 64870,
+        "slow_over_16667us": 22,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 972,
+            "mean_us": 969.8,
+            "max_us": 1038
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 2669,
+            "mean_us": 4704.1,
+            "max_us": 64870
+          },
+          "kind3": {
+            "count": 21,
+            "p50_us": 28517,
+            "mean_us": 30886.6,
+            "max_us": 42822
+          }
+        },
+        "cpu317_busy_pcts": [
+          67.23,
+          65.36,
+          47.78,
+          46.53
+        ],
+        "twrp_temp_c_pre_post": [
+          26.0,
+          28.9
+        ]
+      },
+      "stage354": {
+        "startup_elapsed_seconds": 60.8,
+        "gpu331_windows": 17,
+        "gpu331_completed": 3065,
+        "gpu331_peak_timed_service_pct": 32.028,
+        "longest_5s_us": 53291,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 27197,
+        "gpu258_mean_us": 24332.8,
+        "gpu258_p90_us": 45155,
+        "gpu258_max_us": 49127,
+        "slow_over_16667us": 46,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 957,
+            "mean_us": 955.0,
+            "max_us": 1016
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 44257,
+            "mean_us": 41577.8,
+            "max_us": 49127
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 27721,
+            "mean_us": 30465.6,
+            "max_us": 42738
+          }
+        },
+        "cpu317_busy_pcts": [
+          96.77,
+          66.29,
+          47.35,
+          45.84
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          28.5
+        ]
+      },
+      "stage355": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 16,
+        "gpu331_completed": 2468,
+        "gpu331_peak_timed_service_pct": 48.611,
+        "longest_5s_us": 51609,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 25315,
+        "gpu258_mean_us": 23047.2,
+        "gpu258_p90_us": 45555,
+        "gpu258_max_us": 50435,
+        "slow_over_16667us": 44,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 965,
+            "mean_us": 969.5,
+            "max_us": 1029
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 44556,
+            "mean_us": 38526.2,
+            "max_us": 50435
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 27638,
+            "mean_us": 29645.8,
+            "max_us": 42263
+          }
+        },
+        "cpu317_busy_pcts": [
+          99.53,
+          85.12,
+          45.64
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          29.0
+        ]
+      },
+      "stage356": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 16,
+        "gpu331_completed": 2991,
+        "gpu331_peak_timed_service_pct": 32.101,
+        "longest_5s_us": 71252,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 29171,
+        "gpu258_mean_us": 21224.1,
+        "gpu258_p90_us": 42268,
+        "gpu258_max_us": 46681,
+        "slow_over_16667us": 41,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 966,
+            "mean_us": 970.4,
+            "max_us": 1027
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 41411,
+            "mean_us": 30696.2,
+            "max_us": 46681
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 31178,
+            "mean_us": 32005.6,
+            "max_us": 38593
+          }
+        },
+        "cpu317_busy_pcts": [
+          88.72,
+          66.13,
+          68.16,
+          32.37
+        ],
+        "twrp_temp_c_pre_post": [
+          27.0,
+          29.7
+        ]
+      },
+      "stage357": {
+        "startup_elapsed_seconds": 61.3,
+        "gpu331_windows": 15,
+        "gpu331_completed": 2498,
+        "gpu331_peak_timed_service_pct": 31.406,
+        "longest_5s_us": 71245,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 29778,
+        "gpu258_mean_us": 23222.3,
+        "gpu258_p90_us": 42682,
+        "gpu258_max_us": 49652,
+        "slow_over_16667us": 45,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 952,
+            "mean_us": 958.2,
+            "max_us": 1036
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 41566,
+            "mean_us": 37510.9,
+            "max_us": 49652
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 30899,
+            "mean_us": 31197.9,
+            "max_us": 38139
+          }
+        },
+        "cpu317_busy_pcts": [
+          66.06,
+          60.47
+        ],
+        "twrp_temp_c_pre_post": [
+          26.5,
+          29.5
+        ]
+      },
+      "stage358": {
+        "startup_elapsed_seconds": 61.2,
+        "gpu331_windows": 17,
+        "gpu331_completed": 2719,
+        "gpu331_peak_timed_service_pct": 50.239,
+        "longest_5s_us": 73529,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 29465,
+        "gpu258_mean_us": 22269.2,
+        "gpu258_p90_us": 43007,
+        "gpu258_max_us": 47434,
+        "slow_over_16667us": 43,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 951,
+            "mean_us": 957.1,
+            "max_us": 1025
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 42134,
+            "mean_us": 34541.1,
+            "max_us": 47434
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 30906,
+            "mean_us": 31309.3,
+            "max_us": 39292
+          }
+        },
+        "cpu317_busy_pcts": [
+          99.57,
+          63.95,
+          45.96,
+          45.11
+        ],
+        "twrp_temp_c_pre_post": [
+          26.3,
+          29.7
+        ]
+      },
+      "stage359": {
+        "startup_elapsed_seconds": 61.3,
+        "gpu331_windows": 19,
+        "gpu331_completed": 3400,
+        "gpu331_peak_timed_service_pct": 32.919,
+        "longest_5s_us": 46751,
+        "gpu258_sample_count": 72,
+        "gpu258_p50_us": 28378,
+        "gpu258_mean_us": 21020.6,
+        "gpu258_p90_us": 41523,
+        "gpu258_max_us": 46751,
+        "slow_over_16667us": 41,
+        "gpu258_by_kind": {
+          "kind1": {
+            "count": 24,
+            "p50_us": 900,
+            "mean_us": 910.0,
+            "max_us": 1118
+          },
+          "kind2": {
+            "count": 24,
+            "p50_us": 40708,
+            "mean_us": 30289.1,
+            "max_us": 46751
+          },
+          "kind3": {
+            "count": 24,
+            "p50_us": 30749,
+            "mean_us": 31862.8,
+            "max_us": 37841
+          }
+        },
+        "cpu317_busy_pcts": [
+          59.25,
+          52.11,
+          41.26,
+          32.24
+        ],
+        "twrp_temp_c_pre_post": [
+          26.3,
+          28.4
+        ]
+      }
+    },
+    "limits": "Stage 359 eliminated the bluetoothd crash and CPU burn completely (gen=1 rc=0 through all 14 captures, 0 BT_EXIT195, 0 BT_ASSERT357, 0 [BT335], 0 burning-CPU warnings, peak CPU 70.9 C / 0 THERM throttling, GPU258 mean=21020.6 us). However, user-facing Bluetooth scan/pairing, sets 383 resolution, --screenshot panel FPS check, multi-minute soak, and rollback-358-from-359 runtime test were not run, and PCLM10 INSTALL lines fell in the L193->L194 early serial drop; therefore installer_commits_observed, bluetooth_operational_verified, native_autojoin_fixed, gpu_performance_improvement_verified, actual_panel_fps_verified, long_stability_verified, and rollback_runtime_verified remain conservatively false."
+  },
+  "utilization": {
+    "cpu": [
+      {
+        "host0": 828051674,
+        "host1": 848144364,
+        "cores": 8,
+        "busy_pct": 59.25,
+        "containing_gpu_window": null
+      },
+      {
+        "host0": 2069323295,
+        "host1": 2090452004,
+        "cores": 8,
+        "busy_pct": 52.11,
+        "containing_gpu_window": 6
+      },
+      {
+        "host0": 3243157255,
+        "host1": 3264281880,
+        "cores": 8,
+        "busy_pct": 41.26,
+        "containing_gpu_window": 13
+      },
+      {
+        "host0": 4416977882,
+        "host1": 4436202598,
+        "cores": 8,
+        "busy_pct": 32.24,
+        "containing_gpu_window": null
+      }
+    ],
+    "gpu": [
+      {
+        "host0": 855224854,
+        "host1": 963924912,
+        "window_ms": 5661.461354,
+        "completed": 7,
+        "missed": 0,
+        "untimed": 2,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.001
+      },
+      {
+        "host0": 963924912,
+        "host1": 1068723169,
+        "window_ms": 5458.242552,
+        "completed": 9,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.199
+      },
+      {
+        "host0": 1068723169,
+        "host1": 1181243336,
+        "window_ms": 5860.425364,
+        "completed": 79,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.928
+      },
+      {
+        "host0": 1181243336,
+        "host1": 1472478027,
+        "window_ms": 15168.473489,
+        "completed": 30,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.139
+      },
+      {
+        "host0": 1570892984,
+        "host1": 1742843508,
+        "window_ms": 8955.756458,
+        "completed": 246,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 6.061
+      },
+      {
+        "host0": 1742843508,
+        "host1": 2055809354,
+        "window_ms": 16300.304479,
+        "completed": 49,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 0.192
+      },
+      {
+        "host0": 2055809354,
+        "host1": 2151854802,
+        "window_ms": 5002.367083,
+        "completed": 250,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 15.093
+      },
+      {
+        "host0": 2151854802,
+        "host1": 2252522621,
+        "window_ms": 5243.115572,
+        "completed": 184,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 9.392
+      },
+      {
+        "host0": 2252522621,
+        "host1": 2435678773,
+        "window_ms": 9539.382916,
+        "completed": 525,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 18.523
+      },
+      {
+        "host0": 2435678773,
+        "host1": 2617312513,
+        "window_ms": 9460.090625,
+        "completed": 178,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 32.919
+      },
+      {
+        "host0": 2617312513,
+        "host1": 2799483244,
+        "window_ms": 9488.058906,
+        "completed": 164,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 29.627
+      },
+      {
+        "host0": 2799483244,
+        "host1": 2978603549,
+        "window_ms": 9329.182552,
+        "completed": 151,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 30.156
+      },
+      {
+        "host0": 2978603549,
+        "host1": 3162070175,
+        "window_ms": 9555.553437,
+        "completed": 159,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 31.063
+      },
+      {
+        "host0": 3162070175,
+        "host1": 3346867106,
+        "window_ms": 9624.840156,
+        "completed": 179,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 29.555
+      },
+      {
+        "host0": 3346867106,
+        "host1": 3490678490,
+        "window_ms": 7490.17625,
+        "completed": 172,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 7.481
+      },
+      {
+        "host0": 3490678490,
+        "host1": 3675470430,
+        "window_ms": 9624.580208,
+        "completed": 320,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 18.317
+      },
+      {
+        "host0": 3675470430,
+        "host1": 3860987064,
+        "window_ms": 9662.324687,
+        "completed": 149,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 2.725
+      },
+      {
+        "host0": 3860987064,
+        "host1": 4005893633,
+        "window_ms": 7547.217135,
+        "completed": 80,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 4.112
+      },
+      {
+        "host0": 4005893633,
+        "host1": 4360462420,
+        "window_ms": 18467.124322,
+        "completed": 469,
+        "missed": 0,
+        "untimed": 0,
+        "lost": 0,
+        "epoch0": 0,
+        "epoch1": 0,
+        "timed_service_pct": 8.766
+      }
+    ],
+    "process_rankings": [
+      "|autojoin-status56| CPU323 listed=76 first=75 paired=67 err=0 cores=backboardd/0.423,mediaserverd/0.362,SpringBoard/0.264",
+      "|autojoin-status56| CPU323 listed=217 first=216 paired=216 err=0 cores=aggregated/1.655,coreduetd/0.910,symptomsd/0.858",
+      "|autojoin-status56| CPU323 listed=233 first=232 paired=232 err=0 cores=vmd/1.064,aggregated/0.998,coreduetd/0.907",
+      "|autojoin-status56| CPU323 listed=242 first=241 paired=241 err=0 cores=vmd/1.192,coreduetd/0.946,launchd/0.178"
+    ],
+    "process_rankings_structured": [
+      {
+        "listed": 76,
+        "first": 75,
+        "paired": 67,
+        "error": 0,
+        "processes": [
+          {
+            "name": "backboardd",
+            "cores": 0.423
+          },
+          {
+            "name": "mediaserverd",
+            "cores": 0.362
+          },
+          {
+            "name": "SpringBoard",
+            "cores": 0.264
+          }
+        ]
+      },
+      {
+        "listed": 217,
+        "first": 216,
+        "paired": 216,
+        "error": 0,
+        "processes": [
+          {
+            "name": "aggregated",
+            "cores": 1.655
+          },
+          {
+            "name": "coreduetd",
+            "cores": 0.91
+          },
+          {
+            "name": "symptomsd",
+            "cores": 0.858
+          }
+        ]
+      },
+      {
+        "listed": 233,
+        "first": 232,
+        "paired": 232,
+        "error": 0,
+        "processes": [
+          {
+            "name": "vmd",
+            "cores": 1.064
+          },
+          {
+            "name": "aggregated",
+            "cores": 0.998
+          },
+          {
+            "name": "coreduetd",
+            "cores": 0.907
+          }
+        ]
+      },
+      {
+        "listed": 242,
+        "first": 241,
+        "paired": 241,
+        "error": 0,
+        "processes": [
+          {
+            "name": "vmd",
+            "cores": 1.192
+          },
+          {
+            "name": "coreduetd",
+            "cores": 0.946
+          },
+          {
+            "name": "launchd",
+            "cores": 0.178
+          }
+        ]
+      }
+    ],
+    "copy_sources": [],
+    "gpu340_active_raw_bgr_observed": true,
+    "interleave_record_observed": false,
+    "current_capture_files": [
+      "local-device/ios16-firstboot-20261122T000711Z/xnu-usb-console.bin",
+      "local-device/phone-ui-20261122T000900Z/console.bin",
+      "local-device/phone-ui-20261122T000907Z/console.bin",
+      "local-device/phone-ui-20261122T000916Z/console.bin",
+      "local-device/phone-ui-20261122T000926Z/console.bin",
+      "local-device/phone-ui-20261122T000935Z/console.bin",
+      "local-device/phone-ui-20261122T000945Z/console.bin",
+      "local-device/phone-ui-20261122T000954Z/console.bin",
+      "local-device/phone-ui-20261122T001004Z/console.bin",
+      "local-device/phone-ui-20261122T001011Z/console.bin",
+      "local-device/phone-ui-20261122T001021Z/console.bin",
+      "local-device/phone-ui-20261122T001031Z/console.bin",
+      "local-device/phone-ui-20261122T001038Z/console.bin",
+      "local-device/ios16-confirmed-recovery-20261122T001057Z/console.bin"
+    ]
+  },
+  "power_and_recovery": {
+    "pre_flash_twrp_log": "out/community-pclm10/combined-native359/pre359-twrp.txt",
+    "pre_flash_twrp": {
+      "capacity_percent": 91,
+      "status": "Charging",
+      "voltage_now_uv": 4224000,
+      "current_now_ma": -102,
+      "temp_tenths_c": 263,
+      "usb_current_max_ua": 500000,
+      "usb_input_current_settled_ua": 500000,
+      "charge_type": "USB"
+    },
+    "pre_flash_bootloader": {
+      "battery_voltage_mv": 4174,
+      "battery_soc_ok": "yes"
+    },
+    "post_trial_recovery_directory": "local-device/ios16-confirmed-recovery-20261122T001057Z",
+    "post_trial_recovery_record": "local-device/ios16-confirmed-recovery-20261122T001057Z/result.json",
+    "post_trial_recovery_log": "out/community-pclm10/combined-native359/post359-recovery.log",
+    "recovery_protocol": {
+      "command": "RECOVERY",
+      "hello_ack_line": "SXNU1R 5bc78f0b77827218 00000000 HELLO OK session=5bc78f0b77827218 last_seq=000000a9 control=1 620bfea0",
+      "status_ack_line": "SXNU1R 5bc78f0b77827218 000000aa STATUS OK usb=3 er=0 rx=49 rxo=0 tx=0 bp=0 bo=0 poll=45484 ev=1 gen=1 rej=0 904b8ac4",
+      "ack_line": "SXNU1R 5bc78f0b77827218 000000ab RECOVERY OK state=queued 682cdfbf",
+      "frames_crc32_verified": true,
+      "fresh_hello_verified": true,
+      "fresh_status_verified": true,
+      "recovery_sent": true,
+      "recovery_acknowledged": true,
+      "usb_disconnect_observed": true,
+      "exact_target_recovery_observed": true,
+      "target_serial": "5790640e",
+      "flash_performed": false,
+      "previous_console_sha256": "a0768c65920d4bd4398760d804f4568e5596b482cf235f613154340913e468d5"
+    },
+    "final_device_mode": "recovery",
+    "final_recovery_sysfs_log": "out/community-pclm10/combined-native359/post359-twrp.txt",
+    "final_recovery_sysfs": {
+      "capacity_percent": 91,
+      "status": "Charging",
+      "voltage_now_uv": 4199000,
+      "current_now_ma": -88,
+      "temp_tenths_c": 284,
+      "usb_current_max_ua": 500000,
+      "usb_input_current_settled_ua": 500000,
+      "charge_type": "USB"
+    }
+  }
+}

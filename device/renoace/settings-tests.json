@@ -1,0 +1,706 @@
+{
+  "release": "iOS 16.7.16 (20H392)",
+  "device": "PCLM10",
+  "execution": "Phone USB input, phone screenshots and actual kernel/process logs; command acknowledgments alone never pass a case.",
+  "static_inventory": "out/community-pclm10/settings-static-cases.json",
+  "static_inventory_limit": "663 extracted control rows are candidate cases, not 663 visible or tested phone options; dynamic rows require live enumeration.",
+  "default_status": "not-run",
+  "restore_policy": "Record original state, change one option at a time, verify its effect, reopen the page, restore and verify. Group reboot-persistence checks into announced phone reboots.",
+  "cases": [
+    {
+      "id": "desktop.swipe",
+      "priority": 0,
+      "option": "桌面左右滑动",
+      "test": "同一主页起点往返滑动6次，记录5秒送屏窗口、触摸时刻及崩溃日志",
+      "accept": "画面随手势移动、无冻结或重启；单独报告送屏调用速率，不把它等同于面板帧率"
+    },
+    {
+      "id": "display.bold",
+      "priority": 0,
+      "option": "粗体文本",
+      "test": "记录初始状态，分别打开和关闭；比较设置与桌面字体，退出后重新进入",
+      "accept": "字重实际变化、状态保持、Preferences和SpringBoard无崩溃；下次计划重启后再验证持久性"
+    },
+    {
+      "id": "display.font-size",
+      "priority": 0,
+      "option": "文字大小",
+      "test": "记录滑杆位置，测试小、中、大三档并查看列表换行，再恢复",
+      "accept": "系统正文随档位缩放、内容可滚动、不截断操作入口"
+    },
+    {
+      "id": "display.appearance",
+      "priority": 0,
+      "option": "浅色与深色",
+      "test": "分别选择浅色和深色，检查设置列表、弹窗、Safari工具栏并恢复",
+      "accept": "背景、文字与控件一起切换，文字可辨认、无黑屏或残影"
+    },
+    {
+      "id": "display.brightness",
+      "priority": 0,
+      "option": "亮度",
+      "test": "记录原值，测试25%、50%、75%，检查面板背光反馈后恢复",
+      "accept": "真实面板亮度响应；截图或滑杆位置改变不能单独通过此项"
+    },
+    {
+      "id": "display.auto-lock",
+      "priority": 1,
+      "option": "自动锁定",
+      "test": "记录原档，选择短时限，观察超时息屏和唤醒后界面，再恢复",
+      "accept": "手机按所选时限息屏，唤醒后触摸和显示正常；不操作电脑电源"
+    },
+    {
+      "id": "display.zoom",
+      "priority": 1,
+      "option": "显示缩放",
+      "test": "保存当前布局，切换支持的缩放档，检查边缘按钮与触摸映射并恢复",
+      "accept": "画面比例和触摸位置一致，无裁切或启动循环"
+    },
+    {
+      "id": "display.night-shift",
+      "priority": 2,
+      "option": "夜览",
+      "test": "如页面存在，切换手动模式和色温，再恢复",
+      "accept": "面板色温实际改变，非只改变开关；需要可靠色彩证据"
+    },
+    {
+      "id": "access.reduce-motion",
+      "priority": 0,
+      "option": "减弱动态效果",
+      "test": "关闭和打开后重复相同桌面、应用开关动画，再恢复",
+      "accept": "动画形式按设置变化，记录两组送屏统计，不把动画减少伪装成GPU修复"
+    },
+    {
+      "id": "access.reduce-transparency",
+      "priority": 0,
+      "option": "降低透明度",
+      "test": "对照开关前后的控制中心、Dock与设置浮层，再恢复",
+      "accept": "透明效果变化且文字仍可见，无合成异常或崩溃"
+    },
+    {
+      "id": "access.contrast",
+      "priority": 1,
+      "option": "增强对比度",
+      "test": "对照开关前后分隔线、按钮和文字，退出重进后恢复",
+      "accept": "对比度实际改变且可逆"
+    },
+    {
+      "id": "access.invert",
+      "priority": 1,
+      "option": "反转颜色",
+      "test": "分别测试可用反转模式，核对系统界面与图像的差异后恢复",
+      "accept": "符合所选模式，截图和显示路径无永久黑屏"
+    },
+    {
+      "id": "access.color-filters",
+      "priority": 1,
+      "option": "色彩滤镜",
+      "test": "以红绿蓝色块为参照逐个选择可用滤镜，恢复关闭状态",
+      "accept": "颜色按滤镜变化，文本、合成和返回操作正常"
+    },
+    {
+      "id": "access.touch",
+      "priority": 1,
+      "option": "触控辅助",
+      "test": "先验证关闭状态，逐项测试可逆的触摸时长和重复触摸选项后恢复",
+      "accept": "输入行为与选项一致，保留USB Home退出路径"
+    },
+    {
+      "id": "access.assistive-touch",
+      "priority": 1,
+      "option": "辅助触控",
+      "test": "打开后检查浮动按钮、移动和菜单，关闭并重进页面",
+      "accept": "按钮可显示和操作，关闭后消失，不阻塞正常触摸"
+    },
+    {
+      "id": "access.voiceover",
+      "priority": 2,
+      "option": "旁白",
+      "test": "音频通路可用后验证页面读取和对应导航手势，再恢复",
+      "accept": "实际播报与焦点一致；音频驱动不可用时标记阻塞"
+    },
+    {
+      "id": "wifi.toggle",
+      "priority": 0,
+      "option": "Wi-Fi开关",
+      "test": "先记录关联和地址，关闭后确认链路停止，再开启并等待重连",
+      "accept": "系统状态、真实链路及数据流同时变化"
+    },
+    {
+      "id": "wifi.autojoin",
+      "priority": 0,
+      "option": "已保存网络的自动加入",
+      "test": "记录已保存网络的自动加入与私有地址原值，关闭再打开Wi-Fi并等待原生连接；若不自动连接，用详情页的加入此网络作对照。禁止删除网络或改凭据。",
+      "accept": "自动加入开启时，原生策略实际发出关联请求并成功；继续核对租约、路由、DNS及HTTP/HTTPS。开关、勾选与Wi-Fi图标不能单独通过此项。"
+    },
+    {
+      "id": "wifi.dhcp",
+      "priority": 0,
+      "option": "自动获取IP",
+      "test": "重连当前已授权网络，核对租约、地址、掩码、路由与DNS",
+      "accept": "有效租约、默认路由和DNS存在；重连后不复用过期状态"
+    },
+    {
+      "id": "wifi.internet",
+      "priority": 0,
+      "option": "联网与状态栏图标",
+      "test": "分别测DNS、TCP、原生HTTPS，再在Safari打开实际外网页面",
+      "accept": "网页内容实际可见且图标状态与连接一致；HTTP200不替代网页验收"
+    },
+    {
+      "id": "wifi.static-address",
+      "priority": 2,
+      "option": "手动IP",
+      "test": "仅有已确认未占用的地址时测试保存和通信，再恢复DHCP",
+      "accept": "地址和路由实际生效，无地址冲突；缺少地址依据时不执行"
+    },
+    {
+      "id": "wifi.dns",
+      "priority": 1,
+      "option": "配置DNS",
+      "test": "记录原配置，切换已知可用DNS，验证解析后恢复自动",
+      "accept": "实际查询使用选定配置且恢复正确"
+    },
+    {
+      "id": "wifi.proxy",
+      "priority": 2,
+      "option": "HTTP代理",
+      "test": "先验证关闭状态及编辑取消；有明确本地测试代理时再验证手动配置",
+      "accept": "取消不污染现网；代理效果需真实请求证据"
+    },
+    {
+      "id": "wifi.private-address",
+      "priority": 2,
+      "option": "私有Wi-Fi地址",
+      "test": "若支持，记录原地址与连接状态，再验证切换、重连和恢复",
+      "accept": "显示值与实际关联地址一致，不覆盖设备校准身份"
+    },
+    {
+      "id": "bluetooth.toggle",
+      "priority": 1,
+      "option": "蓝牙开关",
+      "test": "在底层控制器可用后测试开关、HCI响应和扫描",
+      "accept": "有真实HCI响应与扫描结果；当前禁用的驱动不能因开关变色而通过"
+    },
+    {
+      "id": "bluetooth.pair",
+      "priority": 2,
+      "option": "蓝牙配对",
+      "test": "控制器稳定后，用可用的自有配件测试发现、配对、重连与解除",
+      "accept": "真实链路和配件功能可用，重启后配对状态正确"
+    },
+    {
+      "id": "general.about",
+      "priority": 1,
+      "option": "关于本机",
+      "test": "读取版本、型号、容量和设备名称；与构建及硬件记录核对",
+      "accept": "显示与实际系统一致，不以Apple原机型号伪装真实设备信息"
+    },
+    {
+      "id": "general.name",
+      "priority": 1,
+      "option": "设备名称",
+      "test": "记录原名，临时改名，退出重进并恢复",
+      "accept": "名称保存且恢复，相关页面无崩溃"
+    },
+    {
+      "id": "general.storage",
+      "priority": 1,
+      "option": "储存空间",
+      "test": "进入页面等待统计，核对根卷容量、可用空间和应用列表",
+      "accept": "统计有依据、页面不永久等待；不进行删除用户数据的演示"
+    },
+    {
+      "id": "general.language",
+      "priority": 1,
+      "option": "语言与地区",
+      "test": "记录当前配置，测试可逆的地区或日期格式；语言切换独立执行",
+      "accept": "选项保存、相关格式响应，重启SpringBoard后不循环"
+    },
+    {
+      "id": "general.date-time",
+      "priority": 1,
+      "option": "日期与时间",
+      "test": "核对当前UTC、本地时区和重启后的校时；验证自动设置显示",
+      "accept": "时间有可靠来源，HTTPS证书验证正常；不把假日期当修复"
+    },
+    {
+      "id": "general.keyboard",
+      "priority": 1,
+      "option": "键盘",
+      "test": "打开搜索输入，测试中英文、删除、标点、键盘切换及可逆选项",
+      "accept": "输入和显示一致，无丢键或卡死，原键盘列表保留"
+    },
+    {
+      "id": "general.background-refresh",
+      "priority": 2,
+      "option": "后台App刷新",
+      "test": "检查全局和单App选择、重进后的状态",
+      "accept": "设置保存；调度效果需实际后台任务证据，不能只凭开关通过"
+    },
+    {
+      "id": "battery.low-power",
+      "priority": 1,
+      "option": "低电量模式",
+      "test": "记录电源状态，切换模式，对照系统标志和性能策略后恢复",
+      "accept": "系统标志和真实策略一致，不能只显示黄色电池"
+    },
+    {
+      "id": "battery.status",
+      "priority": 1,
+      "option": "电量与充电",
+      "test": "核对系统读数、充电状态与驱动上报，观察合理变化",
+      "accept": "有真实电池数据，不用常量模拟通过",
+      "status": "blocked",
+      "last_observation": {
+        "date_china": "2026-11-14",
+        "installed_attempt": 53,
+        "boot_log": "local-device/ios16-firstboot-20261114T121803Z/xnu-usb-console.bin",
+        "driver_report": "SWEET BATTERY: unmeasured SOC, 100% 4200mV external=1 charging=0 power-valid=1 type=0x0",
+        "physical_observation": "User reports the phone still displays external power after unplugging USB.",
+        "limit": "Current battery display is not a measured charge, state of charge or USB-enumeration indicator; real battery and unplug transitions remain unverified.",
+        "user_confirmed_battery_depleted": true,
+        "hardware_sampling_opt_in_enabled": false,
+        "charging_control_verified": false,
+        "usb_after_charge_verified": true
+      },
+      "pending_fix": {
+        "attempt": 53,
+        "image": "out/community-pclm10/ios16-wifi-auto-53-linux-20261114/boot-sweet.img",
+        "sha256": "7968ee5cae8c6d251e974f1f244b5816066e2b4330e925e9b646d42c3e3c9b89",
+        "kernel_build_passed": true,
+        "native_mock_scenarios_passed": 87,
+        "package_validation": "out/community-pclm10/attempt53-package-validation.json",
+        "default_pmic_usb_state_polling": true,
+        "gauge_sampling_enabled": false,
+        "initial_soc_still_estimated": true,
+        "flashed": true,
+        "hardware_verified": false,
+        "remaining": "Observe physical plug/unplug and charger state; qualify shared gauge bus/VOOC permission, actual SOC, temperature/current, capacity and orderly shutdown.",
+        "previous_attempt": 51,
+        "usb_error_recovery_added": true,
+        "usb_error_recovery_hardware_verified": false,
+        "boot_observer_log_seen": true,
+        "runtime_record": "device/renoace/runtime53-20261114.json"
+      }
+    },
+    {
+      "id": "sound.volume",
+      "priority": 1,
+      "option": "音量",
+      "test": "有实际音频输出后比较音量档位、静音和恢复",
+      "accept": "扬声器输出随设置改变；无音频路径时标记阻塞"
+    },
+    {
+      "id": "sound.haptics",
+      "priority": 2,
+      "option": "触感反馈",
+      "test": "有振动驱动后切换反馈并触发对应事件",
+      "accept": "真实振动与设置一致，日志调用不算物理验收"
+    },
+    {
+      "id": "notifications.preview",
+      "priority": 2,
+      "option": "通知预览",
+      "test": "用本地测试通知验证预览选项、锁屏与解锁差异后恢复",
+      "accept": "实际展示符合选项，不发送外部消息"
+    },
+    {
+      "id": "privacy.permissions",
+      "priority": 1,
+      "option": "App权限",
+      "test": "按可用驱动分别触发定位、相机和麦克风权限，检查允许、拒绝和撤回",
+      "accept": "权限状态与实际访问一致；缺少硬件通路须单独标记"
+    },
+    {
+      "id": "wallpaper.select",
+      "priority": 1,
+      "option": "墙纸",
+      "test": "记录现有墙纸，测试本机已有静态资源、预览、取消与应用",
+      "accept": "桌面及锁屏真实更新、退出无黑屏；最终恢复原图"
+    },
+    {
+      "id": "home.layout",
+      "priority": 1,
+      "option": "主屏幕选项",
+      "test": "对照选项前后App资源库、通知标记等已有内容",
+      "accept": "已有可观察内容实际变化，缺少测试内容时不算通过"
+    },
+    {
+      "id": "safari.rendering",
+      "priority": 0,
+      "option": "Safari图形与实验选项",
+      "test": "保留原配置，跑Canvas2D、缩放复制、WebGL和外部网页并检查像素",
+      "accept": "像素读取、屏幕可见结果和外网页面分别通过；当前Canvas问题独立保留"
+    },
+    {
+      "id": "services.unavailable",
+      "priority": 2,
+      "option": "蜂窝、Face ID、Apple账户及其它服务",
+      "test": "逐页检查是否错误宣称可用、是否卡死，并记录缺失驱动或账户依赖",
+      "accept": "只验收真实具备的功能；不自动拨号、购买、改账户或执行抹除"
+    }
+  ],
+  "runs": [
+    {
+      "case": "desktop.swipe",
+      "attempt": 42,
+      "status": "partial",
+      "home_to_desktop_visually_verified": true,
+      "gestures": 12,
+      "all_gesture_commands_acknowledged": true,
+      "gesture_elapsed_seconds": 16.138,
+      "present_windows": [
+        {
+          "window_ms": 5000,
+          "swaps": 1,
+          "presents": 1,
+          "copy_average_us": 602,
+          "present_calls_per_second": 0.2
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 50,
+          "presents": 49,
+          "copy_average_us": 607,
+          "present_calls_per_second": 9.8
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 158,
+          "presents": 156,
+          "copy_average_us": 687,
+          "present_calls_per_second": 31.2
+        },
+        {
+          "window_ms": 4999,
+          "swaps": 165,
+          "presents": 162,
+          "copy_average_us": 687,
+          "present_calls_per_second": 32.41
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 172,
+          "presents": 173,
+          "copy_average_us": 632,
+          "present_calls_per_second": 34.6
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 36,
+          "presents": 35,
+          "copy_average_us": 582,
+          "present_calls_per_second": 7.0
+        }
+      ],
+      "stable_60fps_verified": false,
+      "crashes_observed": false,
+      "desktop_snapshot_visually_inspected": true,
+      "snapshot": "local-device/phone-ui-20261114T045145Z/phone-stride-decoded.png",
+      "snapshot_sha256": "9db3c0b8b9a7a7fcef6a3a185fed1aec348d94de36407c6cab5bdfa149638289",
+      "console": "local-device/phone-ui-20261114T045145Z/console.bin",
+      "limitations": [
+        "Present calls are not scanout acknowledgments.",
+        "No matching old-kernel gesture baseline.",
+        "Waiting widgets and gray Wi-Fi icon remain visible."
+      ]
+    },
+    {
+      "case": "display.bold",
+      "attempt": 42,
+      "status": "failed",
+      "failure": "The switch and font changed locally, but navigation back and reopening Display & Brightness reset the switch to off without an off command.",
+      "initial_enabled": false,
+      "enabled_effect_visually_verified": true,
+      "navigation_responsive": true,
+      "reopen_persistence_verified": false,
+      "baseline_restored": true,
+      "baseline_restored_by": "Observed automatic reset, not a passing restoration action.",
+      "reboot_persistence_verified": false,
+      "evidence": [
+        {
+          "role": "original-off",
+          "snapshot": "local-device/phone-ui-20261114T045434Z/phone-stride-decoded.png",
+          "sha256": "c4d8b4058a442abab8ee8547daddbd05a08c02bbf8d49b10d534a9ddb7c60a45",
+          "visually_inspected": true
+        },
+        {
+          "role": "enabled-bold-font-visible",
+          "snapshot": "local-device/phone-ui-20261114T045614Z/phone-stride-decoded.png",
+          "sha256": "be64924d3d6e3a72e875eebf0adb455a5c73d331819143cb797671ea39f9c02f",
+          "visually_inspected": true
+        },
+        {
+          "role": "returned-to-settings-root",
+          "snapshot": "local-device/phone-ui-20261114T050100Z/phone-stride-decoded.png",
+          "sha256": "9ee3875f5676c1588b9959b082cf42128ae40ee9aa289490ed00d33b701dea61",
+          "visually_inspected": true
+        },
+        {
+          "role": "reopened-display-switch-off",
+          "snapshot": "local-device/phone-ui-20261114T050227Z/phone-stride-decoded.png",
+          "sha256": "243c809e34c8e45311dae663a2f4bf98b6eebac7de531d561c00d20feee66ff6",
+          "visually_inspected": true
+        }
+      ],
+      "console_scope": "Only the captured windows; no identified crash marker in those windows."
+    },
+    {
+      "attempt": 43,
+      "case": "desktop.swipe",
+      "status": "partial",
+      "gestures": 12,
+      "gesture_elapsed_seconds": 14.74,
+      "present_windows": [
+        {
+          "window_ms": 5001,
+          "swaps": 144,
+          "presents": 136,
+          "copy_average_us": 678,
+          "present_calls_per_second": 27.19,
+          "fully_inside_gestures": false
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 182,
+          "presents": 177,
+          "copy_average_us": 682,
+          "present_calls_per_second": 35.4,
+          "fully_inside_gestures": true
+        },
+        {
+          "window_ms": 5000,
+          "swaps": 177,
+          "presents": 174,
+          "copy_average_us": 648,
+          "present_calls_per_second": 34.8,
+          "fully_inside_gestures": true
+        }
+      ],
+      "stable_60fps_verified": false,
+      "desktop_snapshot_visually_inspected": true,
+      "snapshot": "local-device/phone-ui-20261114T051402Z/phone.png",
+      "snapshot_sha256": "8a1c14acfd4cbf47f3e01180c7fe5a9433a33a5c8e222bc1e97793cc807d2924",
+      "snapshot_correct_stride_verified": true,
+      "snapshot_full_height": 2400,
+      "console": "local-device/phone-ui-20261114T051402Z/console.bin",
+      "console_sha256": "3f93ddefec6a43d2a961be235e60cadaaf55a3f68a9403405c9f961b758e92fb",
+      "crashes_observed": false,
+      "limitations": [
+        "Present calls are not scanout acknowledgments.",
+        "The user confirmed manually changing appearance; direction and timing are unknown. Appearance persistence and its performance effect were not controlled.",
+        "Five-second windows include gaps between gestures and do not measure active-animation FPS.",
+        "Waiting widgets and single-bar Wi-Fi remain visible."
+      ]
+    },
+    {
+      "case": "display.appearance",
+      "attempt": 43,
+      "enabled_on_attempt": 42,
+      "status": "inconclusive",
+      "initial_appearance": "light",
+      "dark_effect_visually_verified": true,
+      "reboot_persistence_verified": false,
+      "limitation": "The user confirmed manually changing appearance. The persistence experiment is invalidated by user intervention; no spontaneous reset is established, and the direction and timing of manual changes are unknown.",
+      "baseline_restored": false,
+      "baseline_restored_by": "Not established by a controlled restoration action.",
+      "reopen_without_reboot_tested": false,
+      "safari_and_popup_appearance_tested": false,
+      "evidence": [
+        {
+          "role": "original-light",
+          "snapshot": "local-device/phone-ui-20261114T045434Z/phone-stride-decoded.png",
+          "sha256": "c4d8b4058a442abab8ee8547daddbd05a08c02bbf8d49b10d534a9ddb7c60a45",
+          "visually_inspected": true
+        },
+        {
+          "role": "dark-selected-and-rendered",
+          "snapshot": "local-device/phone-ui-20261114T050452Z/phone-stride-decoded.png",
+          "sha256": "910dcfdbc30cc0b0907fd00e0067371baa8272b6cc4f95f4ffe6cad16c244785",
+          "visually_inspected": true
+        },
+        {
+          "role": "settings-root-light-after-reboot",
+          "snapshot": "local-device/phone-ui-20261114T051528Z/phone.png",
+          "sha256": "fea3057fe36eccce2e2a8aa49a6209ffb33a462d466418734e882fa3c545e8aa",
+          "visually_inspected": true
+        },
+        {
+          "role": "display-page-light-selected-after-reboot",
+          "snapshot": "local-device/phone-ui-20261114T051713Z/phone.png",
+          "sha256": "c54e1affc5c82ff73840bec548fe6e5cbf751be44472cc9737fcf0de2f23c094",
+          "visually_inspected": true
+        }
+      ],
+      "reboot_evidence": "local-device/ios16-confirmed-reboot-20261114T050744Z/result.json"
+    },
+    {
+      "case": "wifi.toggle",
+      "attempt": 48,
+      "status": "partial",
+      "initial_switch": "on",
+      "off_link_and_traffic_verified": true,
+      "off_hold_seconds": 90.154,
+      "reenable_scanning_verified": true,
+      "native_join_and_baseline_restored": true,
+      "evidence": "device/renoace/wifi-power-20261114.json",
+      "saved_password_reused_without_reentry": true,
+      "automatic_rejoin_after_on_verified": false,
+      "reboot_persistence_verified": false
+    },
+    {
+      "case": "desktop.swipe",
+      "attempt": 53,
+      "status": "partial",
+      "visual_desktop_verified": true,
+      "continuous_gesture_seconds": 30.021,
+      "present_calls_per_second": 27.841113644545782,
+      "not_panel_fps": true,
+      "speedup_demonstrated": false,
+      "evidence": "out/community-pclm10/desktop53-summary.json",
+      "stable_60fps_verified": false,
+      "appearance_setting_changed_by_test": false
+    },
+    {
+      "case": "wifi.toggle",
+      "attempt": 53,
+      "status": "partial",
+      "off_link_down_verified": true,
+      "on_scanning_verified": true,
+      "automatic_rejoin_after_on_verified": false,
+      "on_observation_seconds": 60,
+      "baseline_restored_verified": false,
+      "evidence": "device/renoace/wifi53-20261114.json"
+    },
+    {
+      "case": "wifi.toggle",
+      "attempt": 74,
+      "status": "partial",
+      "evidence": "device/renoace/wifi74-20261115.json",
+      "off_link_down_verified": true,
+      "on_scanning_verified": true,
+      "on_observation_seconds": 60,
+      "autojoin_ui_enabled_observed": true,
+      "automatic_rejoin_after_on_verified": false,
+      "native_manual_association_verified": true,
+      "saved_password_reused_without_reentry": true,
+      "dhcp_and_internet_verified_this_boot": false,
+      "reboot_persistence_verified": false
+    },
+    {
+      "case": "wifi.autojoin",
+      "attempt": 74,
+      "status": "failed",
+      "evidence": "device/renoace/wifi74-20261115.json",
+      "off_link_down_verified": true,
+      "on_scanning_verified": true,
+      "on_observation_seconds": 60,
+      "autojoin_ui_enabled_observed": true,
+      "automatic_rejoin_after_on_verified": false,
+      "native_manual_association_verified": true,
+      "saved_password_reused_without_reentry": true,
+      "dhcp_and_internet_verified_this_boot": false,
+      "reboot_persistence_verified": false
+    },
+    {
+      "case": "desktop.swipe",
+      "attempt": 117,
+      "status": "partial",
+      "continuous_input_seconds": 30,
+      "input_acknowledged": 1318,
+      "input_release_acknowledged": true,
+      "control_rejected_before_after": [
+        0,
+        0
+      ],
+      "visual_desktop_verified": true,
+      "actual_motion_verified": false,
+      "complete_display_windows": 0,
+      "present_calls_per_second": null,
+      "stable_60fps_verified": false,
+      "speedup_demonstrated": false,
+      "appearance_setting_changed_by_test": false,
+      "evidence": "device/renoace/runtime117-20261115.json"
+    },
+    {
+      "case": "wifi.power",
+      "attempt": 145,
+      "status": "partial",
+      "off_visual": true,
+      "on_visual": true,
+      "scan_results_after_on": true,
+      "automatic_rejoin": false,
+      "evidence": [
+        "local-device/phone-ui-20261117T152306Z",
+        "local-device/phone-ui-20261117T152416Z",
+        "local-device/phone-ui-20261117T152529Z"
+      ]
+    },
+    {
+      "case": "wifi.saved-network",
+      "attempt": 145,
+      "status": "partial",
+      "selected_saved_row_visual": true,
+      "connecting_spinner": true,
+      "set20_request_bytes": 592,
+      "set20_result": 0,
+      "driver_request_accepted": true,
+      "join_complete": false,
+      "dhcp_and_internet_verified_this_trial": false,
+      "evidence": "local-device/phone-ui-20261117T152741Z"
+    },
+    {
+      "case": "bluetooth.power",
+      "attempt": 145,
+      "status": "fail",
+      "settings_label": "unavailable",
+      "kernel_worker_start_result": 0,
+      "HCI_or_pairing_verified": false,
+      "evidence": "local-device/phone-ui-20261117T152144Z"
+    },
+    {
+      "case": "wifi.saved-network",
+      "attempt": 162,
+      "status": "partial",
+      "native_manual_reassociation_verified": true,
+      "automatic_rejoin": false,
+      "connection_checkmark_and_icon": true,
+      "join_done_result": 0,
+      "interface_address_configured": true,
+      "fresh_internet_transaction_verified": false,
+      "capture": "local-device/phone-ui-20261117T162053Z"
+    },
+    {
+      "case": "bluetooth.toggle",
+      "attempt": 191,
+      "status": "failed",
+      "failure": "Settings showed an activity indicator in place of the switch after the first native peer disconnected and its replacement received cached ECONNRESET.",
+      "firmware_and_controller_init_verified": true,
+      "initial_native_peer_connected": true,
+      "pairing_verified": false,
+      "evidence": "local-device/phone-ui-20261118T121422Z/phone.png"
+    },
+    {
+      "case": "display.bold",
+      "attempt": 191,
+      "status": "partial",
+      "initial_enabled": false,
+      "enabled_effect_visually_verified": true,
+      "navigation_responsive": true,
+      "reopen_persistence_verified": true,
+      "baseline_restored": true,
+      "reboot_persistence_verified": false,
+      "evidence": "device/renoace/runtime191-20261118.json"
+    }
+  ],
+  "connection_prerequisite": {
+    "recorded_utc": "2026-11-18T12:19:59+00:00",
+    "current_attempt": 191,
+    "last_successful_capture": "local-device/phone-ui-20261118T121959Z",
+    "xnu_cdc_handshake_verified": true,
+    "phone_hid_and_screenshot_verified": true,
+    "runtime_record": "device/renoace/runtime191-20261118.json",
+    "status": "191 desktop and Settings open. Bold Text worked and persisted when reopening the page. Fresh Wi-Fi requests succeeded after boot. Bluetooth Settings showed an activity indicator."
+  }
+}

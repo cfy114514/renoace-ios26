@@ -1,0 +1,32 @@
+{
+  "attempt": 309,
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "gpu_build_record": "out/community-pclm10/gpu-lost308/build.json",
+  "kernel_sha256": "e7db1dc2a88235712951dc37f42ddca3242cdfbfccb2134a16e2a46ad757d812",
+  "metal_sha256": "4d0a17cf875bd8d29164a1a5431a4c7e797d7ac8a50902413ed5b583fa83b3f2",
+  "turnip_sha256": "aa3b91a24d53c49e6db61dd73202708c8e0147fe711abc3be5940f97ed40e9df",
+  "physical_fps_measured": false,
+  "flashed": true,
+  "restore_from_stage": 311,
+  "source_boot_sha256": "cee350bf3974471255ccf3e66d8e335c4fb23f57da46613c1bff56f1e9a711e3",
+  "boot_image": "out/community-pclm10/gpu-primary311/rollback-309/boot-sweet.img",
+  "boot_sha256": "00591e60d961d2e4484f6efe00ed5bec8611d90db2ed9e03d4452f21c401fe5d",
+  "previous_runtime": "device/renoace/runtime311-20261121.json",
+  "effective_309_runtime": "device/renoace/runtime309-20261121.json",
+  "runtime_record": "device/renoace/runtime309-restored-20261121.json",
+  "flash_record": "local-device/ios16-rollback-309-from-311-20261120T172840Z/result.json",
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "installer_files": 28,
+  "rollback_image": "out/community-pclm10/gpu-combined309/rollback-305/boot-sweet.img",
+  "rollback_sha256": "41eddf63b8a8029c89d432caaf4f448ebf3d179a2cd81be948248ad9b42c24ce",
+  "restoration_note": "Active image carries the 311-to-309 root predecessors. The installed payload hashes match 309. The 309-to-305 rollback accepts those roots.",
+  "observer": "local-device/ios16-firstboot-20261120T172842Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false
+}

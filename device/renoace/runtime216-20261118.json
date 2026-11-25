@@ -1,0 +1,43 @@
+{
+  "attempt": 216,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native216-from211-linux-20261118/boot-sweet.img",
+  "boot_sha256": "bcf57c8ca5155b44cc5524d7512044519ca34974f471e3f618c8858cc42128cc",
+  "kernel_sha256": "911ec2cc90e3f7420f7d8675c98c374330fbbdf6d9bc1b68965f42b4ae0cfbb4",
+  "previous_runtime": "device/renoace/runtime211-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback211-from-native216-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "a320c08473473c299746c3bd0b707729abd65bea169450f66ba11458d849e625",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-216-20261118T135401Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T135404Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "gpu": {
+    "metal_sha256": "e0e2085d1a0b3f061714905d5b34059febcb1faee2b2ba4a408033b6849590a3",
+    "build": "out/community-pclm10/gpu-reclaim210/build.json",
+    "reclaims_fully_idle_device_blocks_on_oom": true,
+    "warm_capture": "local-device/phone-ui-20261118T135625Z/console.bin",
+    "webkit_gpu_opened_adreno640": true,
+    "webkit_out_of_device_memory_observed": true,
+    "backboardd_global_pool_allocation_refusals": 3,
+    "backboardd_refused_request_bytes": 14680064,
+    "global_pool_usage_mib_at_refusal": [503, 502, 502],
+    "runtime_reclaim_success_observed": false,
+    "performance_improvement_verified": false
+  },
+  "wifi": {
+    "fresh_bing_http_status": 200,
+    "safari_request_accepted": true,
+    "native_autojoin_verified": false,
+    "last_autojoin_capture": "device/renoace/runtime211-20261118.json"
+  },
+  "bluetooth": {
+    "initializer_result": 108,
+    "native_assertion": "HCI initialization failed",
+    "native_initializer_completion_state": 3,
+    "original_nonzero_completion_result_identified": false,
+    "scan_and_pairing_verified": false
+  },
+  "physical_charging_soc_temperature_verified": false
+}

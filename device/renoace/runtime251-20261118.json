@@ -1,0 +1,31 @@
+{
+  "attempt": 251,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-display251-from247-linux-20261118/boot-sweet.img",
+  "boot_sha256": "1e7a0c7d54ae8656075dc57bad4a24e7cf238da6550c32d58648f7dc14573413",
+  "kernel_sha256": "98c944219bbb123be05417dd12d8783c60686b66670bcb750b58c2752bb89fe4",
+  "previous_runtime": "device/renoace/runtime247-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-native247-from242-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "72a6606f479b5f74a73084e2356d3276d172ff3d99ced223a84d9342210b7746",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-251-20261118T154438Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T154441Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "display": {
+    "build": "out/community-pclm10/display-scene251/build251.json",
+    "reported_window_vsync_ticks": 60,
+    "boot_observed_present_call_max_us": 47680,
+    "boot_observed_tick_gap_max_us": 47698,
+    "native247_physical_input_timeline": "local-device/ios16-scene-capture-20261118T153818Z/timeline.csv",
+    "native247_min_paced_active_window": {"swaps": 91, "presents": 89, "ms": 5000, "copy_mean_us": 1013},
+    "scene_capture": "local-device/ios16-scene-capture-20261118T154608Z",
+    "scene_physical_touch_events_captured": false,
+    "webkit_cap_refusal": {"request_mib": 10, "client_held_mib": 317, "global_free_mib": 237},
+    "webkit_render_errors_after_cap_refusal": ["endEncoding", "texture over IOSurface plane", "drawIndexedPrimitives"],
+    "safari_device_open_ms": [1921, 1265],
+    "webkit_gpu_device_open_ms": 654,
+    "physical_panel_fps_verified": false
+  }
+}

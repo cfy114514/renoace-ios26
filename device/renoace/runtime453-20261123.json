@@ -1,0 +1,83 @@
+{
+  "attempt": 453,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime450-20261123.json",
+  "runtime_record": "device/renoace/runtime453-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native453/runtime453-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native453/candidate-453-from-450/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native453/rollback-450-from-453/boot-sweet.img",
+  "boot_sha256": "6456709c38b94d33a0fdb9de67d6720cc8f948be8e4f96dd0e85732ace1d6e8b",
+  "source_boot_sha256": "a972c57bcb94ebb4154b7d4fb02ef34ca2ef680f258cc73139eb653459cc2527",
+  "kernel_sha256": "d2b5670c4d31a6d977ca44652fbe7a3cb25e316cfb84a87b824cd820e03b06ae",
+  "rollback_kernel_sha256": "120a45d4ba5950f093d99ad46b59cfdec9ec3ae7bdc29cf1763c9ec44b14f162",
+  "rollback_sha256": "a972c57bcb94ebb4154b7d4fb02ef34ca2ef680f258cc73139eb653459cc2527",
+  "flash_record": "local-device/ios16-native-453-20261123T084622Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "package_validation": "out/community-pclm10/combined-native453/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "live-ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261123T084625Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "metal_sha256": "409e30ad85ebd6f47579b7b8578a19194aa51b55237789f89b6ab71f12da10b0",
+  "turnip_sha256": "185454bde1264655afc6ecd9cedce8fcdf9278ad523c6061a444a7f0908ca0bf",
+  "metal_seal_sha256": "5d23c5e12eb473ca7def3928d72a194ebd2fc869a51496ee9af9f7224e43d4ec",
+  "btctl_sha256": "714d321c90120b1998ea56e593680efab846c7e8cc1aa946759393c078780d21",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "c12dcc35eca4b25b270577b287f0c8c1494f8129d81862adbb40212209cf5f18",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "pre_flash_recovery_record": null,
+  "pre_flash_twrp_log": null,
+  "recovery_record": null,
+  "post_trial_live_ios_log": null,
+  "post_trial_live_ios_record": null,
+  "kernel_build": "out/community-pclm10/combined-kernel453/build.json",
+  "trial453": {
+    "startup_console": "local-device/ios16-firstboot-20261123T084625Z/xnu-usb-console.bin",
+    "gpu_boot_ready": true,
+    "boot_selection_observed": true,
+    "gpu_and_display": [
+      {
+        "line": 914,
+        "record": "SWEET GPU: [GPU227] failure=0 phys=0xc7004000 end=0x23fe04000 pool=0x240000000 gpu_ready=1"
+      },
+      {
+        "line": 977,
+        "record": "SWEET GPU: PCLM10 OOB441: first_release epoch=0 tail=3"
+      },
+      {
+        "line": 1024,
+        "record": "SWEET GPU: PCLM10 OOB441: first_reacquire epoch=0 tail=3"
+      },
+      {
+        "line": 1507,
+        "record": "PCLM10 DISPLAY: window=1022 ms swaps=2 presents=2 copy-avg=27292 us"
+      },
+      {
+        "line": 1526,
+        "record": "PCLM10 DISPLAY: window=999 ms swaps=2 presents=2 copy-avg=6324 us"
+      },
+      {
+        "line": 1579,
+        "record": "PCLM10 DISPLAY: window=999 ms swaps=1 presents=1 copy-avg=3779 us"
+      },
+      {
+        "line": 1881,
+        "record": "PCLM10 DISPLAY: window=1000 ms swaps=2 presents=2 copy-avg=7743 us"
+      },
+      {
+        "line": 1970,
+        "record": "PCLM10 DISPLAY: window=999 ms swaps=19 presents=17 copy-avg=1168 us"
+      }
+    ],
+    "cp_restore_list_active": false,
+    "ifpc_enabled": false
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "kernel_sha256": "96fe5299f9b46b09e470a0dc681745d07caf64e61f1d5d9e44b6e606e29ce281",
+  "adt_bytes": 15495848,
+  "attempt": 69,
+  "boot_image": "out/community-pclm10/ios16-gpu-deferpass69-from66-linux-20261115/boot-sweet.img",
+  "boot_sha256": "47f10d39738cf6d287e1b291dd4c8161817173a136e68664a855047996d2dd21",
+  "metal_sha256": "6670702f6ce006d618a2abb72214ba2227f41c7a9c5023a0deca1690227d9eaf",
+  "turnip_sha256": "db09edb4c6929bbeec1d6b70a1a4fcb7bd3ddd1c3040fbb7240a1b0d8d4422b4",
+  "flashed": true,
+  "flash_record": "local-device/ios16-gpu-deferpass69-20261114T165319Z/result.json",
+  "full_observation_complete": true,
+  "observation_in_progress": false,
+  "observation_seconds": 300.0,
+  "observer": "local-device/ios16-firstboot-20261114T165322Z/xnu-usb-console.bin",
+  "console_sha256": "3c6089d1504f678bdc63031b04902051a37e2cc8daace84ea41c0de2291a4f4b",
+  "bootfile_entries_committed": 10,
+  "root_installer_messages_captured": true,
+  "deferred_queue_enabled_observed": true,
+  "deferred_render_pass_creation_observed": true,
+  "writer_sync_included": true,
+  "writer_sync_stress_verified": false,
+  "initial_canvas_readback_verified": true,
+  "initial_webgl_verified": true,
+  "visual_desktop_verified": true,
+  "phone_screenshot": "local-device/phone-ui-20261114T170122Z/phone.png",
+  "physical_display_output_verified": false,
+  "performance_improvement_verified": false,
+  "desktop_present_calls_per_second": 37.68150726029042,
+  "desktop_test": {
+    "attempt": 69,
+    "capture": "local-device/phone-ui-20261114T170122Z",
+    "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T170122Z-metrics.json",
+    "full_display_windows": 5,
+    "present_calls_per_second": 37.68150726029042,
+    "windows": [
+      {
+        "window_ms": 4999,
+        "presents": 189,
+        "present_calls_per_second": 37.80756151230246
+      },
+      {
+        "window_ms": 5000,
+        "presents": 188,
+        "present_calls_per_second": 37.6
+      },
+      {
+        "window_ms": 5000,
+        "presents": 188,
+        "present_calls_per_second": 37.6
+      },
+      {
+        "window_ms": 5000,
+        "presents": 189,
+        "present_calls_per_second": 37.8
+      },
+      {
+        "window_ms": 5000,
+        "presents": 188,
+        "present_calls_per_second": 37.6
+      }
+    ],
+    "input_move_requests_per_second": 42.70156657813722,
+    "complete_mtl_intervals": 2,
+    "commits": 754,
+    "wall_ms_per_commit": {
+      "draw": 0.614286472148541,
+      "enc-new": 0.462026525198939,
+      "enc-end": 0.1279283819628647,
+      "cb-new": 0.042152519893899204,
+      "finish": 1.3604787798408489,
+      "handlers": 0.012757294429708223,
+      "tail": 1.4515888594164454
+    },
+    "present_calls_are_panel_fps": false,
+    "performance_improvement_verified": false
+  },
+  "settings_options_verified_this_boot": false,
+  "bluetooth_autostart": false,
+  "wifi_operational_verified_this_boot": false,
+  "usb_status_invalidation_fix_installed": false,
+  "root_reflashed": false,
+  "gpt_changed": false,
+  "calibration_changed": false,
+  "panic_marker_observed": false,
+  "non_compositor_crashes": {
+    "assetsd": 0
+  },
+  "rollback_image": "out/community-pclm10/ios16-rollback-66-from-deferpass69-linux-20261115/boot-sweet.img",
+  "rollback_sha256": "8defb4372e314ce769221ac82d0b8d551558a29a493fb9358f4f9a05f72d084a",
+  "rollback_runtime_verified": false,
+  "runtime_record": "device/renoace/runtime69-20261115.json",
+  "device_connection": "XNU CDC; fresh HELLO/STATUS and desktop drag/screenshot verified",
+  "observer_errors": [
+    "could not open port 'COM9': FileNotFoundError(2, '系统找不到指定的文件。', None, 2)",
+    "Write timeout"
+  ],
+  "limits": [
+    "37.68 vs66 37.53 is not accepted as a performance gain.",
+    "Caller render creation time moved to worker/commit drain; total frame cost not removed.",
+    "Synchronous host TOUCH RTT mean23.294ms limits input to42.70 requests/s; current benchmark may not expose GPU ceiling.",
+    "Physical panel FPS, measured temperature/frequency, long stability and writer stress remain unverified."
+  ]
+}

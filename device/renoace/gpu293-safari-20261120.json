@@ -1,0 +1,99 @@
+{
+  "installed": 293,
+  "fresh_flash": false,
+  "physical_fps_measured": false,
+  "foreground_verified_by_image": false,
+  "actions": {
+    "navigation": {
+      "capture": "local-device/phone-ui-20261120T155718Z",
+      "action": "home",
+      "input_acks": 4,
+      "first_input_offset": 231979,
+      "capture_error": "SHOTNEXT timed out; no automatic retry",
+      "timing_scope": "Host-received after first input request; console buffering and 1s display windows may cross action boundaries.",
+      "display_windows": [
+        {
+          "window_ms": 1000,
+          "presents": 36
+        },
+        {
+          "window_ms": 1000,
+          "presents": 25
+        },
+        {
+          "window_ms": 1034,
+          "presents": 2
+        }
+      ],
+      "backboard_commandbuffer_device_lost": 0,
+      "observed_soft_reset": 1,
+      "stall": [
+        "SWEET GPU: present: GPU hang or fault (fence 596, done 587, smmu fsr 0 far 278a4e6b311f fsynr0 70459): reset",
+        "SWEET GPU: PCLM10 GPU263: epoch=0 oldest=588 tracked=1 kind=3 ibs=4 dwords=64981",
+        "SWEET GPU: PCLM10 GPU264: epoch=0 oldest=588 stable=1 matches=1 ib=1 words=63265 left=62369 cp-fault=0 cp-int=0 cp-protect=0 cp-status=8185c30e",
+        "SWEET GPU: PCLM10 GPU268: epoch=0 oldest=588 attempts=8 samples=8 moves=0 stop=0 first-ib=1 first-left=62369 first-ms=103 high-ib=1 low-left=62369 last-ms=458 move-ms=0",
+        "SWEET GPU: recover: soft reset + CP init -> 0"
+      ]
+    },
+    "safari_dock_tap": {
+      "capture": "local-device/phone-ui-20261120T155831Z",
+      "action": "tap",
+      "input_acks": 2,
+      "first_input_offset": 8031,
+      "capture_error": null,
+      "timing_scope": "Host-received after first input request; console buffering and 1s display windows may cross action boundaries.",
+      "display_windows": [
+        {
+          "window_ms": 1001,
+          "presents": 1
+        },
+        {
+          "window_ms": 1000,
+          "presents": 20
+        },
+        {
+          "window_ms": 999,
+          "presents": 16
+        },
+        {
+          "window_ms": 1000,
+          "presents": 12
+        },
+        {
+          "window_ms": 1000,
+          "presents": 10
+        },
+        {
+          "window_ms": 1000,
+          "presents": 10
+        }
+      ],
+      "backboard_commandbuffer_device_lost": 4114,
+      "observed_soft_reset": 0
+    },
+    "exit_swipe": {
+      "capture": "local-device/phone-ui-20261120T155838Z",
+      "action": "swipe",
+      "input_acks": 18,
+      "first_input_offset": 133498,
+      "capture_error": null,
+      "timing_scope": "Host-received after first input request; console buffering and 1s display windows may cross action boundaries.",
+      "display_windows": [
+        {
+          "window_ms": 1001,
+          "presents": 25
+        },
+        {
+          "window_ms": 1000,
+          "presents": 48
+        },
+        {
+          "window_ms": 1000,
+          "presents": 19
+        }
+      ],
+      "backboard_commandbuffer_device_lost": 4795,
+      "observed_soft_reset": 0
+    }
+  }
+}

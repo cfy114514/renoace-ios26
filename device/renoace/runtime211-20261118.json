@@ -1,0 +1,41 @@
+{
+  "attempt": 211,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native211-from207-linux-20261118/boot-sweet.img",
+  "boot_sha256": "d53c3551fc2e1274b57f1f2c2be99bb375480774200252f61aa888ba8110d829",
+  "kernel_sha256": "20ead0d17d0ab86955dce055aa50d3c9c04600380fcaa0947c19cf835ee10b97",
+  "previous_runtime": "device/renoace/runtime207-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback207-from-native211-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "9bca1f525df3f6642f7f242ef44117816115fb627d121aa1c00d1f6841c90530",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-211-20261118T134442Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T134445Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.0,
+  "panic_marker_observed": false,
+  "settings_snapshot": "local-device/phone-ui-20261118T134737Z/phone.png",
+  "wifi": {
+    "policy_sha256": "4297227d6116c5c8a154dffca8167e018b2313dedd6066ba06cdde8b492b4148",
+    "candidate_reason_install_status": 0,
+    "off_capture": "local-device/phone-ui-20261118T134826Z",
+    "on_capture": "local-device/phone-ui-20261118T134830Z",
+    "confirmed_power_off_then_on": true,
+    "rssi_below_minimum_by_trigger": {"8": 10, "44": 6},
+    "full_ie_results_by_interval": [26, 33, 37, 39, 43, 44, 46],
+    "candidate_rssi_and_native_threshold_measured": false,
+    "native_set20_seen_after_on": false,
+    "native_autojoin_verified": false
+  },
+  "bluetooth": {
+    "first_daemon_exit_status": 1,
+    "assertion_id": 1,
+    "native_assertion": "HCI initialization failed",
+    "last_controller_reply_opcode": "0x0c31",
+    "last_controller_reply_status": 0,
+    "initializer_result_identified": false,
+    "scan_and_pairing_verified": false
+  },
+  "gpu_userland_identical_to207": true,
+  "gpu_performance_improvement_verified": false,
+  "physical_charging_soc_temperature_verified": false
+}

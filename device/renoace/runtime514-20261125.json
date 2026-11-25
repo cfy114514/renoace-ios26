@@ -1,0 +1,1677 @@
+{
+  "boot_sha256": "c69a6b709cb576095b1b59debea28d1de64659cee34eac85e0d0e0f35df4b195",
+  "source_boot_sha256": "b570bf104fd70ec47a8075fcff2f27f2968b51e3958f3a927449fd35e3d98f7e",
+  "kernel_sha256": "add4a500088e4edc330b6b8b1901136867423343d8d2449d27ec5709d9ea5bb1",
+  "rollback_kernel_sha256": "add4a500088e4edc330b6b8b1901136867423343d8d2449d27ec5709d9ea5bb1",
+  "rollback_sha256": "a013d9cd9f10e2d78c14bf558d5c37b72c1a905844b857ade954f7b73b801bd9",
+  "metal_sha256": "89208039e7d5a4874f5cdabb29b292f999635e69ad1b70c433ae1715e8b7c43d",
+  "turnip_sha256": "e8ab5fc958faaff6639500de30a1a3318fcd3502b99ef8004a20795837aab461",
+  "metal_seal_sha256": "e4156b3ac1216a27337ecb33192e4b62d9045ba0bcc22aa5d0f5c166d5bc3b74",
+  "btctl_sha256": "2aaeacb29ae77cb8af28b58fd20d7ff94808613d168dd2fca65811cc7e5963f3",
+  "wland_sha256": "0881146d0737588f9aacf6e8b5068b9bc3d5b2c4f8e270fb924c0e6fdd5de894",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "sweet_touch_o_sha256": "1babf4a0e82a3e749fb4a79f0a06c7d91a93d9e5bb2580db3afcfbbf20182e62",
+  "sweet_a6xx_o_sha256": "94750a916441977bd353a9a9829841df4c7a9b41d824a253d1f7ce8636baec98",
+  "sweet_gpu_o_sha256": "b5f179edc6b933b3a137ac379c4cd7384a4b096696418f36be843c9d3ee5dac4",
+  "framebuffer_cpo_sha256": "5239855ae9de9aed07eb47fb819e6e7eed4059a5b31005181d385300b4acfab7",
+  "redwood_apple80211_o_sha256": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+  "uipc_socket_o_sha256": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048",
+  "exception_o_sha256": "4da1bdc8ed1a3eb9954ff43c48de8b9f2ced953da05145c5db0ed337fac2e69e",
+  "sweet_cpufreq_o_sha256": "314e643c858b5f6b91800ac7ff9005449291d9a8012a318481926b15959a1688",
+  "sweet_amfi_o_sha256": "fae0220a8f336e272ade44ad45d78ef9b122c1050517d94924b6e15fad020a41",
+  "kern_exec_o_sha256": "891bd45fd7f56664988f794106bd49f651589210f0723e5edb6a86b85501d092",
+  "SweetBattery_cpo_sha256": "c9ed3186388ff87a32c7c826430b2e7b9cb43c98aa2231ddc1709ef34127e94e",
+  "perf_90fps505_build": "out/community-pclm10/perf-90fps505/build.json",
+  "touch_fast504_build": "out/community-pclm10/touch-fast504/build.json",
+  "gpu_hfi503_build": "out/community-pclm10/gpu-hfi503/build.json",
+  "display_cadisplay502_build": "out/community-pclm10/display-cadisplay502/build.json",
+  "display_90hz501_build": "out/community-pclm10/display-90hz501/build.json",
+  "display_dbuf500_build": "out/community-pclm10/display-dbuf500/build.json",
+  "sandbox_build": "out/community-pclm10/apps-sandbox499/build.json",
+  "wifi_build": "out/community-pclm10/wifi-ps496/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "gnss_wland506_build": "out/community-pclm10/gnss-wland506/build.json",
+  "gnss_btctl506_build": "out/community-pclm10/gnss-btctl506/build.json",
+  "perf_dcache507_build": "out/community-pclm10/perf-dcache507/build.json",
+  "bt_owner_kernel508_build": "out/community-pclm10/bt-owner-kernel508/build.json",
+  "probe_sha256": "4bdfa482a1be8de7ec742c6755be3a7d679406092a4fdf0435d57b47c1459e5b",
+  "btctl_build": "out/community-pclm10/fw-runner514/build.json",
+  "probe_build": "out/community-pclm10/bt-probe506/build.json",
+  "gnss_sha256": "256bbc46b1bcd937a2eb574cac3e502c434a8f02a45e968bea821ee5b7046803",
+  "gnss_bridge_build": "out/community-pclm10/gnss-locationd508/build.json",
+  "kernel_build": "out/community-pclm10/combined-kernel513-se4-audio/build.json",
+  "rollback_kernel_build": "out/community-pclm10/combined-kernel513-se4-audio/build.json",
+  "rollback_btctl_sha256": "2489e9280a5f15068587d36d9e0e61c7dbc2989168fb28948626dea0304e1a9e",
+  "slpi_probe509_sha256": "374dbe74fc9ebb597fbde3295de5a703858d06fbe07d130c3bd44300af462427",
+  "changed_bootfiles": [
+    "bootfile,btctl",
+    "bootfile,slpi-probe509"
+  ],
+  "attempt": 514,
+  "flashed": true,
+  "device_tested": true,
+  "trial_passed": false,
+  "previous_runtime": "device/renoace/runtime513-20261125.json",
+  "runtime_record": "device/renoace/runtime514-20261125.json",
+  "receipt_mirror": "out/community-pclm10/combined-native514/runtime514-20261125.json",
+  "boot_image": "out/community-pclm10/combined-native514/candidate-514-from-513/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native514/rollback-513-from-514/boot-sweet.img",
+  "flash_record": "local-device/ios16-native-514-20261124T224636Z/result.json",
+  "installer_files": 29,
+  "kernel_changed": false,
+  "changed_kernel_objects": 0,
+  "package_validation": "out/community-pclm10/combined-native514/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": true,
+  "final_device_mode": "recovery",
+  "recovery_mode_verified": true,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261124T224639Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "recovery_reboot_record": "local-device/ios16-confirmed-recovery-20261124T225813Z/result.json",
+  "twrp_power_at_park": {
+    "capacity": 84,
+    "status": "Charging",
+    "voltage_now": 4159000,
+    "current_now": -12,
+    "temp": 290,
+    "usb_input_current_now": 500
+  },
+  "parked_in_recovery": true,
+  "adsp_probe509_sha256": "34bc81245778f699dda1b47017cf79700089282e8febd7735fc9cfcef47817d2",
+  "rollback_slpi_probe509_sha256": "9a51bba415504325f1f4e217e347775608c657fd7946c3732fcbde535fbcd0af",
+  "stage514_flashed": true,
+  "trial514": {
+    "raw_evidence": [
+      {
+        "path": "local-device/ios16-preflash-recovery-20261124T224338Z/twrp-power.txt",
+        "bytes": 99,
+        "sha256": "cfabbc132d73a14d0e0eae3d8c6776d40f4b0823d11d22c04c963a95ae08eb4f"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T224223Z/console.bin",
+        "bytes": 496707,
+        "sha256": "e649648ef23c3c645915499b06920dcfe07afb1ce0ab2d2b3174a45baa993e44"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T224223Z/result.json",
+        "bytes": 359,
+        "sha256": "81afeaecb9256997ab4244f9534c9a66279b1e9772a6efdaa0533173623b62e8"
+      },
+      {
+        "path": "local-device/ios16-native-514-20261124T224636Z/fastboot-flash.txt",
+        "bytes": 163,
+        "sha256": "1e1dd46dee0850eee836f3a214777b42d35d27ede63aa0896f862aa68f784071"
+      },
+      {
+        "path": "local-device/ios16-native-514-20261124T224636Z/result.json",
+        "bytes": 678,
+        "sha256": "7b439c05583bbbcb04ee4769b0fd4bcb7e4902ce40710d9c0128af68736ecdbb"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T224639Z/result.json",
+        "bytes": 775,
+        "sha256": "9e275f51852b8a4003b71bc4d5d35fce194800e4d3551d89c5c20a4ec151fb7d"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T224639Z/xnu-usb-console.bin",
+        "bytes": 127442,
+        "sha256": "5732ff0e68cd2996fb7d507e381644261f5ddecd9c9a0ef8a8272434d65d887b"
+      },
+      {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/flash-native188-console.log",
+        "bytes": 10319,
+        "sha256": "3e957d97dca4cda6b1d8044ff6815a2ff8cf8391c503d868e78c4db271560b2f"
+      },
+      {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/result.json",
+        "bytes": 2106,
+        "sha256": "97b9562d1e6b47e2308610aba9ff2feccd3ab7522ee11917a2b9c065900e4196"
+      },
+      {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/stage514-adsp-lines.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/stage514-slpi-lines.txt",
+        "bytes": 1673,
+        "sha256": "681fb87842b8ce853068838fa119114056a99a5c9375bc1edf537b57ad3f08a6"
+      },
+      {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console-segment-1.bin",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console-segment-2.bin",
+        "bytes": 56199,
+        "sha256": "ea44f7913c41b8ff47e623a0a64e557fc090cdd2416a77600292ad3475b8aa20"
+      },
+      {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console-segment-3.bin",
+        "bytes": 83547,
+        "sha256": "98de15851b1694467043e4feb3e9d819086312e8842ac9e8831c38354354fd97"
+      },
+      {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console-segment-4.bin",
+        "bytes": 17905,
+        "sha256": "9456e645ba2d2ce1381747e128e0ef456a7a9ffea5b82a7d730ed8edf97f6720"
+      },
+      {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+        "bytes": 285093,
+        "sha256": "0fe7dcc0e49afd28686ad1e24139e2263100efd2391ebeebbebb276e2a5d6dea"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225153Z/console.bin",
+        "bytes": 24211,
+        "sha256": "7886700a9fedbe42ad474c8331a25f972cd21a72af53ddb6675b3acba3d4d399"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225153Z/result.json",
+        "bytes": 359,
+        "sha256": "a132eccc8347e0f11ea6af7173493b8b4199a1722acde07158da8d9fc6e46824"
+      },
+      {
+        "path": "local-device/ios16-stage514-recheck-20261124T225334Z/result.json",
+        "bytes": 1013,
+        "sha256": "d5c55c6a3281263c94f1f8bb28bb40a67a222f3f99363a42e56251ebf1f78cdc"
+      },
+      {
+        "path": "local-device/ios16-stage514-recheck-20261124T225334Z/stage514-adsp-lines.txt",
+        "bytes": 733,
+        "sha256": "0ccb0ef2d2ec5df425e7c54700030291364304f959970b090b634b47c2d111db"
+      },
+      {
+        "path": "local-device/ios16-stage514-recheck-20261124T225334Z/stage514-slpi-lines.txt",
+        "bytes": 1598,
+        "sha256": "6e5bfc0d7f758d918d5ee45df95b2b98444f0e30c06bdff3636c991b287beae8"
+      },
+      {
+        "path": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console-segment-1.bin",
+        "bytes": 132523,
+        "sha256": "95b179af30c68e578138f7ef1fbef6b340c9aebc8455511f0fedbf1a71ebe6d6"
+      },
+      {
+        "path": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console-segment-2.bin",
+        "bytes": 72947,
+        "sha256": "54751bfe0bca21fb22e81e647f390643ce1b553fcebf667e975355fad9970810"
+      },
+      {
+        "path": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console-segment-3.bin",
+        "bytes": 69143,
+        "sha256": "7b52ae075e63c7591273acaedd4658e4154e23c3fc80e1686daf4f7fc35029b8"
+      },
+      {
+        "path": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "bytes": 274613,
+        "sha256": "1e7504e2bc47198e40cded1182cd20d0512b39adf5d338136719191aa05c115b"
+      },
+      {
+        "path": "local-device/ios16-fw-server514-20261124T224358Z/host-fw-server-adsp.log",
+        "bytes": 3645,
+        "sha256": "9a8195bfddf186e5378baf1001c5e90a2af67bb24c09aaf6c3bc761bd4bc2666"
+      },
+      {
+        "path": "local-device/ios16-fw-server514-20261124T225254Z/host-fw-server-adsp.log",
+        "bytes": 40,
+        "sha256": "25b18c4bc674748f84aa08c32620d884bd90a796fe69f523c086c50e6d44c8b1"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225813Z/console.bin",
+        "bytes": 19936,
+        "sha256": "770526d3cc8397ff92110b26b87472eb0af5efe1de1bd334920633da2a6ee388"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225813Z/result.json",
+        "bytes": 359,
+        "sha256": "e7cd578a0ddcdd4c6e2f858da72e7cdf6b38a115e6479cd3774e8c5d496228cf"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225813Z/twrp-boot-readback.txt",
+        "bytes": 114,
+        "sha256": "889520b84f0e8b2eee7381fd7f1d1214c998e5500587f118118b2bcc4382f9f4"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225813Z/twrp-power.txt",
+        "bytes": 99,
+        "sha256": "8a7932ddd520ccc75118fe0d158d01fb8c78517078094b7cc13c283fe4b43c20"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T225751Z/observer.log",
+        "bytes": 717,
+        "sha256": "91dbb5515ab110ee57a504c7d0b6d6e0412837afbc0da4ccd6b8b86ba2a9636d"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T225751Z/result.json",
+        "bytes": 722,
+        "sha256": "ba49c6e26c9c58cfe1a5e7c30b3f49503baa5f05071a686c060c6839e9dc3df4"
+      },
+      {
+        "path": "local-device/ios16-firstboot-20261124T225751Z/xnu-usb-console.bin",
+        "bytes": 11616,
+        "sha256": "79f34e2d2d5a1e12d980e3fb9fc42478622b59ab065ca783b9f1bb4fd1bd3234"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225713Z/console.bin",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225713Z/result.json",
+        "bytes": 188,
+        "sha256": "a64c4018582f63a058ae3aef0bc115f8b0a599dc996e3f2f1e8ba852f0c53bb2"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225714Z/console.bin",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225714Z/result.json",
+        "bytes": 188,
+        "sha256": "a64c4018582f63a058ae3aef0bc115f8b0a599dc996e3f2f1e8ba852f0c53bb2"
+      }
+    ],
+    "package_evidence": {
+      "package_validation": {
+        "path": "out/community-pclm10/combined-native514/package-validation.json",
+        "bytes": 4135,
+        "sha256": "b81a8b4cc45aec4f3eceaef81c78dbc1ee2b7b6a0abaedfd9aea2c8e2273e23a"
+      },
+      "kernel_build": {
+        "path": "out/community-pclm10/combined-kernel513-se4-audio/build.json",
+        "bytes": 425807,
+        "sha256": "779025e34944e14ce2d9dae0c3ded1993e9ed1a89af7c39534b5cd126f830b0d"
+      },
+      "firmware_manifest": {
+        "path": "out/community-pclm10/fw-staging-prep510/manifest.json",
+        "bytes": 27524,
+        "sha256": "a7460161f2ddfea15b52e6a2494e10caf3275130edb3547d99f091ce61bd7565"
+      },
+      "firmware_runner": {
+        "path": "out/community-pclm10/fw-runner514/build.json",
+        "bytes": 25270,
+        "sha256": "458c72e22c7e8d46a698caef3b486068034944385b2d140c23490fab63dceb12"
+      },
+      "firmware_staging_source": {
+        "path": "out/community-pclm10/fw-runner514/fw_stage512.c",
+        "bytes": 16166,
+        "sha256": "7019eca9b9b45c819024b80554bb355a4d220a50e6ff668894326d440ff31f75"
+      },
+      "host_firmware_server": {
+        "path": "out/community-pclm10/fw-runner514/host_fw_server514.py",
+        "bytes": 5955,
+        "sha256": "76cafd3273f86ad82f9ce88150bd3c427bf82d92915276e1c08ee203fb0924a6"
+      },
+      "slpi_probe_source": {
+        "path": "out/community-pclm10/slpi-imu512/slpi_probe509.c",
+        "bytes": 76968,
+        "sha256": "3fa1888a0aee6a2f48eaf187811e9e6122f89c01d8699e01801298633f8c7143"
+      },
+      "adsp_probe_source": {
+        "path": "out/community-pclm10/audio-adsp509/adsp_probe509.c",
+        "bytes": 61692,
+        "sha256": "12fb9ab134b84a80bbe45bd4717b9d6506884bab2db1554cfd59a4423479a313"
+      }
+    },
+    "preflash_gate": {
+      "power": {
+        "capacity": 84,
+        "status": "Charging",
+        "voltage_now": 4166000,
+        "current_now": -88,
+        "temp": 276,
+        "usb_input_current_now": 475
+      },
+      "power_record": {
+        "path": "local-device/ios16-preflash-recovery-20261124T224338Z/twrp-power.txt",
+        "bytes": 99,
+        "sha256": "cfabbc132d73a14d0e0eae3d8c6776d40f4b0823d11d22c04c963a95ae08eb4f"
+      },
+      "min_voltage_uv": 3750000,
+      "max_temp_deci_c_exclusive": 420,
+      "validator_exit": 0,
+      "validator_marker": "NATIVE514_AND_MATCHED_RECOVERY_VALIDATED",
+      "fastboot_exact_target_verified": true,
+      "fastboot_battery_soc_ok": true,
+      "candidate_bytes": 80257024,
+      "candidate_sha256": "c69a6b709cb576095b1b59debea28d1de64659cee34eac85e0d0e0f35df4b195",
+      "matched_recovery_bytes": 80257024,
+      "matched_recovery_sha256": "a013d9cd9f10e2d78c14bf558d5c37b72c1a905844b857ade954f7b73b801bd9"
+    },
+    "first_boot": {
+      "directory": "local-device/ios16-firstboot-20261124T224639Z",
+      "port": "COM9",
+      "startup_elapsed_seconds": 61.3,
+      "fresh_status_responses": 1,
+      "status_samples": [
+        {
+          "elapsed": 61.3,
+          "status": {
+            "usb": "3",
+            "er": "0",
+            "rx": "48",
+            "rxo": "0",
+            "tx": "0",
+            "bp": "0",
+            "bo": "0",
+            "poll": "11812",
+            "ev": "1",
+            "gen": "1",
+            "rej": "0"
+          }
+        }
+      ],
+      "installer_files": 29,
+      "slpi_probe_installed_bytes": 108368,
+      "installer_errors": 0,
+      "capture": {
+        "flash_exit": 0,
+        "firstboot_console": "local-device/ios16-firstboot-20261124T224639Z/xnu-usb-console.bin",
+        "segments": [
+          {
+            "segment": 1,
+            "elapsed_seconds": 0.0,
+            "total_elapsed_seconds": 71.97,
+            "path": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console-segment-1.bin",
+            "bytes": 0,
+            "markers": {
+              "[APPS370] DONE": 0,
+              "[GNSS506]": 0,
+              "[BT509]": 0,
+              "[GNSS510]": 0,
+              "[FW512] slpi": 0,
+              "[SLPI512] done": 0,
+              "[AUDIO513]": 0,
+              "[FW512] adsp": 0,
+              "[ADSP513] done": 0,
+              "panic(cpu": 0
+            }
+          },
+          {
+            "segment": 2,
+            "elapsed_seconds": 58.13,
+            "total_elapsed_seconds": 130.1,
+            "path": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console-segment-2.bin",
+            "bytes": 56199,
+            "markers": {
+              "[APPS370] DONE": 1,
+              "[GNSS506]": 39,
+              "[BT509]": 10,
+              "[GNSS510]": 0,
+              "[FW512] slpi": 0,
+              "[SLPI512] done": 0,
+              "[AUDIO513]": 0,
+              "[FW512] adsp": 0,
+              "[ADSP513] done": 0,
+              "panic(cpu": 0
+            }
+          },
+          {
+            "segment": 3,
+            "elapsed_seconds": 54.96,
+            "total_elapsed_seconds": 185.06,
+            "path": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console-segment-3.bin",
+            "bytes": 83547,
+            "markers": {
+              "[APPS370] DONE": 1,
+              "[GNSS506]": 39,
+              "[BT509]": 72,
+              "[GNSS510]": 9,
+              "[FW512] slpi": 1,
+              "[SLPI512] done": 1,
+              "[AUDIO513]": 1,
+              "[FW512] adsp": 0,
+              "[ADSP513] done": 0,
+              "panic(cpu": 0
+            }
+          },
+          {
+            "segment": 4,
+            "elapsed_seconds": 35.11,
+            "requested_seconds": 35,
+            "path": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console-segment-4.bin",
+            "bytes": 17905,
+            "resumed_after_host_completed_17_files": true
+          }
+        ],
+        "adsp_final": false,
+        "combined_console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+        "combined_bytes": 285093,
+        "screenshots": []
+      },
+      "installer_and_kernel_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 245,
+          "text": "PCLM10 INSTALL: /private/var/local/bin/btctl bytes=267824 result=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 246,
+          "text": "PCLM10 INSTALL: /private/var/local/bin/slpi_probe509 bytes=108368 result=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 248,
+          "text": "PCLM10 INSTALL: COMMITTED 29 files; calibration/GPT untouched"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 249,
+          "text": "PCLM10 SE4_509_REPLAY: init=0 mode=fifo geni_sampled=1 if64=0x0 fw68=0x303 rst148=0 rst37=0 max39=-6/00 max3a=-6/00 pm08=-6/000000000000 pm04=0/00000001512c recover=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 250,
+          "text": "PCLM10 BOOT513: pmem_ready=1 pmem_major=20 audio_init_rc=0"
+        }
+      ]
+    },
+    "continuous_recheck": {
+      "directory": "local-device/ios16-stage514-recheck-20261124T225334Z",
+      "capture": {
+        "port": "COM9",
+        "boot_source": "TWRP adb reboot, existing Stage 514 boot partition",
+        "serial_reopen_during_capture": false,
+        "retries": [],
+        "segments": [
+          {
+            "segment": 1,
+            "elapsed_seconds": 65.02,
+            "through_seconds": 65.02,
+            "path": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console-segment-1.bin",
+            "bytes": 132523
+          },
+          {
+            "segment": 2,
+            "elapsed_seconds": 65.08,
+            "through_seconds": 130.1,
+            "path": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console-segment-2.bin",
+            "bytes": 72947
+          },
+          {
+            "segment": 3,
+            "elapsed_seconds": 33.08,
+            "through_seconds": 163.18,
+            "path": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console-segment-3.bin",
+            "bytes": 69143
+          }
+        ],
+        "adsp_final": true,
+        "panic": false,
+        "combined_console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "combined_bytes": 274613,
+        "screenshots": []
+      },
+      "reflashed": false,
+      "reason": "Capture the ADSP phase missed during the first observation handoff."
+    },
+    "first_boot_run_order": [
+      {
+        "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+        "line": 2022,
+        "text": "|btctl| [APPS370] DONE moved=0 ls_rc=-1 hal_ok=1 hal_idem=1 hal_rb=0 probe_rc=-4 b7_ok=0 b7_alive=0 osl_rc=0 ips_rc=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+        "line": 2515,
+        "text": "|btctl| [GNSS506] done pos_ind=15 sv_ind=14 rc=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+        "line": 2731,
+        "text": "|btctl| [BT509] done rc=0 exit=0 sig=0 timed_out=0 lines=71 dropped=0 truncated=20 err=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+        "line": 3250,
+        "text": "|btctl| [GNSS510] done rc=0 exit=0 sig=0 timed_out=0 lines=7 dropped=0 truncated=0 err=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+        "line": 3269,
+        "text": "|btctl| [FW512] slpi ready=1 cached=1 files=24"
+      },
+      {
+        "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+        "line": 3340,
+        "text": "|btctl| [SLPI512] done rc=1 exit=1 sig=0 timed_out=0 lines=6 dropped=0 truncated=0 err=0 unreaped=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+        "line": 3341,
+        "text": "|btctl| [AUDIO513] dev_status skipped reason=close_resets_backend"
+      }
+    ],
+    "recheck_run_order": [
+      {
+        "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "line": 2281,
+        "text": "|btctl| [APPS370] DONE moved=0 ls_rc=-1 hal_ok=1 hal_idem=1 hal_rb=0 probe_rc=-4 b7_ok=0 b7_alive=0 osl_rc=0 ips_rc=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "line": 2779,
+        "text": "|btctl| [GNSS506] done pos_ind=15 sv_ind=14 rc=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "line": 2977,
+        "text": "|btctl| [BT509] done rc=0 exit=0 sig=0 timed_out=0 lines=71 dropped=0 truncated=15 err=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "line": 3492,
+        "text": "|btctl| [GNSS510] done rc=0 exit=0 sig=0 timed_out=0 lines=7 dropped=0 truncated=0 err=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "line": 3495,
+        "text": "|btctl| [FW512] slpi ready=1 cached=1 files=24"
+      },
+      {
+        "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "line": 3566,
+        "text": "|btctl| [SLPI512] done rc=1 exit=1 sig=0 timed_out=0 lines=6 dropped=0 truncated=0 err=0 unreaped=0"
+      },
+      {
+        "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "line": 3567,
+        "text": "|btctl| [AUDIO513] dev_status skipped reason=close_resets_backend"
+      },
+      {
+        "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "line": 3569,
+        "text": "|btctl| [FW512] adsp ready=1 cached=1 files=17"
+      },
+      {
+        "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+        "line": 3581,
+        "text": "|btctl| [ADSP513] done rc=1 exit=1 sig=0 timed_out=0 lines=5 dropped=0 truncated=0 err=0 unreaped=0"
+      }
+    ],
+    "slpi": {
+      "first_firmware": [
+        {
+          "ready": 1,
+          "cached": 1,
+          "files": 24
+        }
+      ],
+      "repeat_firmware": [
+        {
+          "ready": 1,
+          "cached": 1,
+          "files": 24
+        }
+      ],
+      "first_boot": {
+        "selftest": {
+          "rc": 0,
+          "exit": 0,
+          "sig": 0,
+          "timed_out": 0,
+          "lines": 1,
+          "dropped": 0,
+          "truncated": 0,
+          "err": 0,
+          "unreaped": 0
+        },
+        "info": {
+          "rc": 0,
+          "exit": 0,
+          "sig": 0,
+          "timed_out": 0,
+          "lines": 3,
+          "dropped": 0,
+          "truncated": 0,
+          "err": 0,
+          "unreaped": 0
+        },
+        "done": {
+          "rc": 1,
+          "exit": 1,
+          "sig": 0,
+          "timed_out": 0,
+          "lines": 6,
+          "dropped": 0,
+          "truncated": 0,
+          "err": 0,
+          "unreaped": 0
+        }
+      },
+      "repeat_boot": {
+        "selftest": {
+          "rc": 0,
+          "exit": 0,
+          "sig": 0,
+          "timed_out": 0,
+          "lines": 1,
+          "dropped": 0,
+          "truncated": 0,
+          "err": 0,
+          "unreaped": 0
+        },
+        "info": {
+          "rc": 0,
+          "exit": 0,
+          "sig": 0,
+          "timed_out": 0,
+          "lines": 3,
+          "dropped": 0,
+          "truncated": 0,
+          "err": 0,
+          "unreaped": 0
+        },
+        "done": {
+          "rc": 1,
+          "exit": 1,
+          "sig": 0,
+          "timed_out": 0,
+          "lines": 6,
+          "dropped": 0,
+          "truncated": 0,
+          "err": 0,
+          "unreaped": 0
+        }
+      },
+      "first_raw_extract": {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/stage514-slpi-lines.txt",
+        "bytes": 1673,
+        "sha256": "681fb87842b8ce853068838fa119114056a99a5c9375bc1edf537b57ad3f08a6"
+      },
+      "repeat_raw_extract": {
+        "path": "local-device/ios16-stage514-recheck-20261124T225334Z/stage514-slpi-lines.txt",
+        "bytes": 1598,
+        "sha256": "6e5bfc0d7f758d918d5ee45df95b2b98444f0e30c06bdff3636c991b287beae8"
+      },
+      "first_key_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3269,
+          "text": "|btctl| [FW512] slpi ready=1 cached=1 files=24"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3271,
+          "text": "|btctl| [SLPI512] slpi_probe509 --self-test: PASS (qmi_req=56 pb=44 smem_isolation=ok)"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3274,
+          "text": "|btctl| [SLPI512] smem: toc_entries=17 allowed_parts=2 blocked_skipped=13 global_idx=1 toc_self_skipped=1 0:3@0x17f000+0x30000 fffe:fffe@0x1000+0xb2000"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3337,
+          "text": "|btctl| [SLPI512] SLPI session: duration_s=5 rate_hz=50 rc=-5 stop_rc=0 shutdown_rc=0 signal=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3338,
+          "text": "|btctl| [SLPI512] gyro: suid_found=0 attr_received=0 name_present=0 vendor_present=0 type_present=0 availability_known=0 available=0 subscribed=0 samples=0 stop_ack=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3339,
+          "text": "|btctl| [SLPI512] accel: suid_found=0 attr_received=0 name_present=0 vendor_present=0 type_present=0 availability_known=0 available=0 subscribed=0 samples=0 stop_ack=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3340,
+          "text": "|btctl| [SLPI512] done rc=1 exit=1 sig=0 timed_out=0 lines=6 dropped=0 truncated=0 err=0 unreaped=0"
+        }
+      ],
+      "repeat_key_lines": [
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3495,
+          "text": "|btctl| [FW512] slpi ready=1 cached=1 files=24"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3496,
+          "text": "exec slpi_probe509"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3497,
+          "text": "|btctl| [SLPI512] slpi_probe509 --self-test: PASS (qmi_req=56 pb=44 smem_isolation=ok)"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3545,
+          "text": "|btctl| [SLPI512] selftest rc=0 exit=0 sig=0 timed_out=0 lines=1 dropped=0 truncated=0 err=0 unreaped=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3546,
+          "text": "exec slpi_probe509"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3547,
+          "text": "|btctl| [SLPI512] smem: toc_entries=17 allowed_parts=2 blocked_skipped=13 global_idx=1 toc_self_skipped=1 0:3@0x17f000+0x30000 fffe:fffe@0x1000+0xb2000"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3548,
+          "text": "|btctl| [SLPI512] sensor_fb (item 608): absent"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3549,
+          "text": "|btctl| [SLPI512] info rc=0 exit=0 sig=0 timed_out=0 lines=3 dropped=0 truncated=0 err=0 unreaped=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3550,
+          "text": "exec slpi_probe509"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3551,
+          "text": "SWEET PMEM: rpmh ldoc7 3 cmds (0=2856 ...) -> 0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3552,
+          "text": "SWEET PMEM: rpmh ldoc8 1 cmds (0x4=1 ...) -> 0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3553,
+          "text": "SWEET PMEM: rpmh cx.lvl 1 cmds (0=7 ...) -> 0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3554,
+          "text": "SWEET PMEM: rpmh mx.lvl 1 cmds (0=7 ...) -> 0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3556,
+          "text": "SWEET PMEM: alloc 16384 bytes at 0xd4668000 (pid 345)"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3557,
+          "text": "SWEET PMEM: smc 42000201 resumed 72 times -> 0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3559,
+          "text": "SWEET PMEM: rpmh mx.lvl 1 cmds (0=0 ...) -> 0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3560,
+          "text": "SWEET PMEM: rpmh cx.lvl 1 cmds (0=0 ...) -> 0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3561,
+          "text": "SWEET PMEM: rpmh ldoc8 1 cmds (0x4=0 ...) -> 0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3562,
+          "text": "SWEET PMEM: rpmh ldoc7 1 cmds (0x4=0 ...) -> 0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3563,
+          "text": "|btctl| [SLPI512] SLPI session: duration_s=5 rate_hz=50 rc=-5 stop_rc=0 shutdown_rc=0 signal=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3564,
+          "text": "|btctl| [SLPI512] gyro: suid_found=0 attr_received=0 name_present=0 vendor_present=0 type_present=0 availability_known=0 available=0 subscribed=0 samples=0 stop_ack=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3565,
+          "text": "|btctl| [SLPI512] accel: suid_found=0 attr_received=0 name_present=0 vendor_present=0 type_present=0 availability_known=0 available=0 subscribed=0 samples=0 stop_ack=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3566,
+          "text": "|btctl| [SLPI512] done rc=1 exit=1 sig=0 timed_out=0 lines=6 dropped=0 truncated=0 err=0 unreaped=0"
+        }
+      ],
+      "requested_duration_seconds": 5,
+      "requested_rate_hz": 50,
+      "gyro_valid_samples": 0,
+      "accelerometer_valid_samples": 0,
+      "see_disable_ack_verified": false,
+      "pas_auth_and_reset_verified": false,
+      "pmem_free_explicitly_logged": false
+    },
+    "firmware_adsp": {
+      "host_log": {
+        "path": "local-device/ios16-fw-server514-20261124T224358Z/host-fw-server-adsp.log",
+        "bytes": 3645,
+        "sha256": "9a8195bfddf186e5378baf1001c5e90a2af67bb24c09aaf6c3bc761bd4bc2666"
+      },
+      "recheck_host_log": {
+        "path": "local-device/ios16-fw-server514-20261124T225254Z/host-fw-server-adsp.log",
+        "bytes": 40,
+        "sha256": "25b18c4bc674748f84aa08c32620d884bd90a796fe69f523c086c50e6d44c8b1"
+      },
+      "service_stops_observed": true,
+      "port_18512_released": true,
+      "host_completed_file_count": 17,
+      "host_total_bytes": 12420942,
+      "host_transfer_window_seconds": 28.0,
+      "host_timestamps_timezone": "Asia/Shanghai",
+      "host_timestamp_resolution_seconds": 1,
+      "host_transfers": [
+        {
+          "file": "ADSP.B00",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:26 192.168.31.109 \"GET /adsp/ADSP.B00 HTTP/1.0\" 200 -",
+          "bytes": 532,
+          "sha256": "26979d0d833776c75ea38269b523b6cd0912bf4489884506335fee5b33a1f5ce",
+          "sent_line": "25/Nov/2026 06:49:26 192.168.31.109 sent /adsp/ADSP.B00 bytes=532 sha256=26979d0d833776c75ea38269b523b6cd0912bf4489884506335fee5b33a1f5ce",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSP.B01",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:26 192.168.31.109 \"GET /adsp/ADSP.B01 HTTP/1.0\" 200 -",
+          "bytes": 7288,
+          "sha256": "5b551aaa3f18dd27abc8b1a023c9a758df41d7e0fd65d8e7aecd4b1c331c30b8",
+          "sent_line": "25/Nov/2026 06:49:26 192.168.31.109 sent /adsp/ADSP.B01 bytes=7288 sha256=5b551aaa3f18dd27abc8b1a023c9a758df41d7e0fd65d8e7aecd4b1c331c30b8",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSP.B02",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:26 192.168.31.109 \"GET /adsp/ADSP.B02 HTTP/1.0\" 200 -",
+          "bytes": 8732,
+          "sha256": "a355b1119264d782ec19a5b2c36fec09299ad5f44d9e863088ea248af2808745",
+          "sent_line": "25/Nov/2026 06:49:26 192.168.31.109 sent /adsp/ADSP.B02 bytes=8732 sha256=a355b1119264d782ec19a5b2c36fec09299ad5f44d9e863088ea248af2808745",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSP.B03",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:26 192.168.31.109 \"GET /adsp/ADSP.B03 HTTP/1.0\" 200 -",
+          "bytes": 208872,
+          "sha256": "02e3a35ff764eabb39e69ca6ede8fa775d0419af8139f4df54ca6899ebd2a962",
+          "sent_line": "25/Nov/2026 06:49:26 192.168.31.109 sent /adsp/ADSP.B03 bytes=208872 sha256=02e3a35ff764eabb39e69ca6ede8fa775d0419af8139f4df54ca6899ebd2a962",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSP.B04",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:27 192.168.31.109 \"GET /adsp/ADSP.B04 HTTP/1.0\" 200 -",
+          "bytes": 1807976,
+          "sha256": "cff6e0e6a8fd593c53088f3ad7e4292d63919a4ac2de0ddddbfa3c2c6c5e9216",
+          "sent_line": "25/Nov/2026 06:49:29 192.168.31.109 sent /adsp/ADSP.B04 bytes=1807976 sha256=cff6e0e6a8fd593c53088f3ad7e4292d63919a4ac2de0ddddbfa3c2c6c5e9216",
+          "elapsed_seconds": 2.0
+        },
+        {
+          "file": "ADSP.B05",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:30 192.168.31.109 \"GET /adsp/ADSP.B05 HTTP/1.0\" 200 -",
+          "bytes": 895716,
+          "sha256": "1f5f89ce49ade4a341da1aea45881ff398e48b42ff874e7bd313f3b217a4d24f",
+          "sent_line": "25/Nov/2026 06:49:32 192.168.31.109 sent /adsp/ADSP.B05 bytes=895716 sha256=1f5f89ce49ade4a341da1aea45881ff398e48b42ff874e7bd313f3b217a4d24f",
+          "elapsed_seconds": 2.0
+        },
+        {
+          "file": "ADSP.B06",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:32 192.168.31.109 \"GET /adsp/ADSP.B06 HTTP/1.0\" 200 -",
+          "bytes": 2944,
+          "sha256": "e456eaa6d66601cea788493dd487d52a5ab8b9268717b514a6f9082f38aa7a4e",
+          "sent_line": "25/Nov/2026 06:49:32 192.168.31.109 sent /adsp/ADSP.B06 bytes=2944 sha256=e456eaa6d66601cea788493dd487d52a5ab8b9268717b514a6f9082f38aa7a4e",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSP.B07",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:32 192.168.31.109 \"GET /adsp/ADSP.B07 HTTP/1.0\" 200 -",
+          "bytes": 46200,
+          "sha256": "70c55d9ef59a4579f59a91136aa47a413e2fac794daf6a33aa746e40f5207358",
+          "sent_line": "25/Nov/2026 06:49:32 192.168.31.109 sent /adsp/ADSP.B07 bytes=46200 sha256=70c55d9ef59a4579f59a91136aa47a413e2fac794daf6a33aa746e40f5207358",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSP.B08",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:32 192.168.31.109 \"GET /adsp/ADSP.B08 HTTP/1.0\" 200 -",
+          "bytes": 392600,
+          "sha256": "b0cb89bc3d4c449740575fcbb0aed31983f60fb7e09ee96d05ba40b164ef0500",
+          "sent_line": "25/Nov/2026 06:49:33 192.168.31.109 sent /adsp/ADSP.B08 bytes=392600 sha256=b0cb89bc3d4c449740575fcbb0aed31983f60fb7e09ee96d05ba40b164ef0500",
+          "elapsed_seconds": 1.0
+        },
+        {
+          "file": "ADSP.B09",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:33 192.168.31.109 \"GET /adsp/ADSP.B09 HTTP/1.0\" 200 -",
+          "bytes": 68,
+          "sha256": "af0a2b9529cf34022f723cc6331e37892afbc82cfa4140389b596186148febf7",
+          "sent_line": "25/Nov/2026 06:49:33 192.168.31.109 sent /adsp/ADSP.B09 bytes=68 sha256=af0a2b9529cf34022f723cc6331e37892afbc82cfa4140389b596186148febf7",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSP.B10",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:33 192.168.31.109 \"GET /adsp/ADSP.B10 HTTP/1.0\" 200 -",
+          "bytes": 8173032,
+          "sha256": "c27f9f3dbecdf9fe5b93e41dbc04e8e0a0f5afe6324e8901d7f45fd03a2c7742",
+          "sent_line": "25/Nov/2026 06:49:50 192.168.31.109 sent /adsp/ADSP.B10 bytes=8173032 sha256=c27f9f3dbecdf9fe5b93e41dbc04e8e0a0f5afe6324e8901d7f45fd03a2c7742",
+          "elapsed_seconds": 17.0
+        },
+        {
+          "file": "ADSP.B11",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:51 192.168.31.109 \"GET /adsp/ADSP.B11 HTTP/1.0\" 200 -",
+          "bytes": 392840,
+          "sha256": "c4d1b4aa7073c777c782d148d45ac4349329c5c414c1b8d2cb79f03431335cc7",
+          "sent_line": "25/Nov/2026 06:49:51 192.168.31.109 sent /adsp/ADSP.B11 bytes=392840 sha256=c4d1b4aa7073c777c782d148d45ac4349329c5c414c1b8d2cb79f03431335cc7",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSP.B12",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:52 192.168.31.109 \"GET /adsp/ADSP.B12 HTTP/1.0\" 200 -",
+          "bytes": 2848,
+          "sha256": "2a9cfa542788c85b1c8184bbdb52828c1af7638a0e747dd73478a5c5f155dc19",
+          "sent_line": "25/Nov/2026 06:49:52 192.168.31.109 sent /adsp/ADSP.B12 bytes=2848 sha256=2a9cfa542788c85b1c8184bbdb52828c1af7638a0e747dd73478a5c5f155dc19",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSP.B13",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:52 192.168.31.109 \"GET /adsp/ADSP.B13 HTTP/1.0\" 200 -",
+          "bytes": 472516,
+          "sha256": "f8b43daa7b8a0e7ef009dc167d172c4a73cdf155942df65800bb2a76a572bc78",
+          "sent_line": "25/Nov/2026 06:49:53 192.168.31.109 sent /adsp/ADSP.B13 bytes=472516 sha256=f8b43daa7b8a0e7ef009dc167d172c4a73cdf155942df65800bb2a76a572bc78",
+          "elapsed_seconds": 1.0
+        },
+        {
+          "file": "ADSP.MDT",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:53 192.168.31.109 \"GET /adsp/ADSP.MDT HTTP/1.0\" 200 -",
+          "bytes": 7820,
+          "sha256": "31ca4d37e8a99fe69a856cd1521cd71314cc243e2d406a2033c8e89a17c12b5c",
+          "sent_line": "25/Nov/2026 06:49:53 192.168.31.109 sent /adsp/ADSP.MDT bytes=7820 sha256=31ca4d37e8a99fe69a856cd1521cd71314cc243e2d406a2033c8e89a17c12b5c",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSPR.JSN",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:53 192.168.31.109 \"GET /adsp/ADSPR.JSN HTTP/1.0\" 200 -",
+          "bytes": 403,
+          "sha256": "4781dc9312fa017b0e611c752dae2183c0f205af8300b28417a496dae511b0a5",
+          "sent_line": "25/Nov/2026 06:49:53 192.168.31.109 sent /adsp/ADSPR.JSN bytes=403 sha256=4781dc9312fa017b0e611c752dae2183c0f205af8300b28417a496dae511b0a5",
+          "elapsed_seconds": 0.0
+        },
+        {
+          "file": "ADSPUA.JSN",
+          "http_status": 200,
+          "http_line": "25/Nov/2026 06:49:54 192.168.31.109 \"GET /adsp/ADSPUA.JSN HTTP/1.0\" 200 -",
+          "bytes": 555,
+          "sha256": "d6c6376f53e5449eb4f7b9e5a30679ebc2a9afaad28c13ff171f979e7b1af1f6",
+          "sent_line": "25/Nov/2026 06:49:54 192.168.31.109 sent /adsp/ADSPUA.JSN bytes=555 sha256=d6c6376f53e5449eb4f7b9e5a30679ebc2a9afaad28c13ff171f979e7b1af1f6",
+          "elapsed_seconds": 0.0
+        }
+      ],
+      "recheck_host_completed_file_count": 0,
+      "manifest_matches": true,
+      "first_handset_status": [],
+      "first_cached_zero_marker_observed": false,
+      "recheck_handset_status": [
+        {
+          "ready": 1,
+          "cached": 1,
+          "files": 17
+        }
+      ],
+      "persistent_on_device_readback_verified": true
+    },
+    "audio_adsp": {
+      "first_firmware": [],
+      "repeat_firmware": [
+        {
+          "ready": 1,
+          "cached": 1,
+          "files": 17
+        }
+      ],
+      "first_boot": {},
+      "repeat_boot": {
+        "selftest": {
+          "rc": 0,
+          "exit": 0,
+          "sig": 0,
+          "timed_out": 0,
+          "lines": 1,
+          "dropped": 0,
+          "truncated": 0,
+          "err": 0,
+          "unreaped": 0
+        },
+        "info": {
+          "rc": 0,
+          "exit": 0,
+          "sig": 0,
+          "timed_out": 0,
+          "lines": 4,
+          "dropped": 0,
+          "truncated": 0,
+          "err": 0,
+          "unreaped": 0
+        },
+        "done": {
+          "rc": 1,
+          "exit": 1,
+          "sig": 0,
+          "timed_out": 0,
+          "lines": 5,
+          "dropped": 0,
+          "truncated": 0,
+          "err": 0,
+          "unreaped": 0
+        }
+      },
+      "first_raw_extract": {
+        "path": "local-device/ios16-stage514-observe-20261124T224606Z/stage514-adsp-lines.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "repeat_raw_extract": {
+        "path": "local-device/ios16-stage514-recheck-20261124T225334Z/stage514-adsp-lines.txt",
+        "bytes": 733,
+        "sha256": "0ccb0ef2d2ec5df425e7c54700030291364304f959970b090b634b47c2d111db"
+      },
+      "first_key_lines": [],
+      "repeat_key_lines": [
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3569,
+          "text": "|btctl| [FW512] adsp ready=1 cached=1 files=17"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3570,
+          "text": "exec adsp_probe509"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3571,
+          "text": "|btctl| [ADSP513] ADSP509 self-test PASS (no device access)"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3572,
+          "text": "|btctl| [ADSP513] selftest rc=0 exit=0 sig=0 timed_out=0 lines=1 dropped=0 truncated=0 err=0 unreaped=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3573,
+          "text": "exec adsp_probe509"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3574,
+          "text": "|btctl| [ADSP513] pmem allocations=3 SMEM allowed=2 skipped=13 PAS=1 region=0x9b200000 size=31457280"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3575,
+          "text": "|btctl| [ADSP513] SMEM 0/2 pa=0x861cf000 size=196608"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3576,
+          "text": "|btctl| [ADSP513] SMEM 65534/65534 pa=0x86001000 size=729088"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3578,
+          "text": "|btctl| [ADSP513] info rc=0 exit=0 sig=0 timed_out=0 lines=4 dropped=0 truncated=0 err=0 unreaped=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3579,
+          "text": "exec adsp_probe509"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3580,
+          "text": "|btctl| [ADSP513] ADSP509: Result too large (-34)"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 3581,
+          "text": "|btctl| [ADSP513] done rc=1 exit=1 sig=0 timed_out=0 lines=5 dropped=0 truncated=0 err=0 unreaped=0"
+        }
+      ],
+      "device_node_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3341,
+          "text": "|btctl| [AUDIO513] dev_status skipped reason=close_resets_backend"
+        }
+      ],
+      "requested_silent_probe_seconds": 5,
+      "muted_handshake_verified": false,
+      "pas_auth_and_reset_verified": false,
+      "apr_or_afe_ack_verified": false,
+      "cleanup_steps_explicitly_logged": false
+    },
+    "wifi": {
+      "join278_count": 0,
+      "key_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2845,
+          "text": "|wland| PCLM10 NET: existing services=2 en0=present"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2850,
+          "text": "|wland| PCLM10 NET: en0 DHCP preferences committed, applied and read back"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3069,
+          "text": "|wland| PCLM10 WIFI STATE: first association net-status spawn error=0; DHCP may still be pending"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3135,
+          "text": "SWEET NET: configd en0 add address 192.168.31.109"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3154,
+          "text": "SWEET NET: configd en0 add address 192.168.31.109"
+        }
+      ],
+      "lease_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3135,
+          "text": "SWEET NET: configd en0 add address 192.168.31.109"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3154,
+          "text": "SWEET NET: configd en0 add address 192.168.31.109"
+        }
+      ],
+      "firmware_http_peer": "192.168.31.109"
+    },
+    "battery": {
+      "se1_valid": true,
+      "key_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 91,
+          "text": "PCLM10 SE1_184 valid=1 reason=0x90 gcc_reads=5 se_reads=0 vote=0x04024bc0 s1=0x00004220 m_ahb=0000000000 s_ahb=0x80000002 rcgr=0000000000"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 92,
+          "text": "PCLM10 SE1_184 missing_votes=0 branches_off=0x4 s1_fsm=0 m_fsm=0 s_fsm=0 s_hwcg=1 root_off=0 updating=0"
+        }
+      ]
+    },
+    "bluetooth_baseline": {
+      "runtime_count": 14,
+      "runtime_all_rc_zero": true,
+      "owner_attach": {
+        "event": 1,
+        "boundary": 0,
+        "rc": 0,
+        "gen": 1,
+        "attached": 1,
+        "tx_pending": 0,
+        "rx_pending": 0,
+        "h4_tx": 240341,
+        "serial_rx": 319,
+        "h4_queued": 0,
+        "h4_delivered": 0
+      },
+      "bt361_last": {
+        "tx": 59,
+        "scfg": 10,
+        "son": 10,
+        "soff": 9,
+        "inq": 3,
+        "adv": 228,
+        "inqr": 6,
+        "err": 0,
+        "last": "2042/0"
+      },
+      "bt361_errors_max": 0,
+      "key_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 252,
+          "text": "[BT_RUNTIME167] phase=1 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1012,
+          "text": "[BT_RUNTIME167] phase=2 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1013,
+          "text": "[BT_RUNTIME167] phase=3 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1014,
+          "text": "[BT_RUNTIME167] phase=4 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1041,
+          "text": "[BT_RUNTIME167] phase=5 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1085,
+          "text": "[BT_RUNTIME167] phase=6 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1086,
+          "text": "[BT_RUNTIME167] phase=7 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1093,
+          "text": "[BT_RUNTIME167] phase=11 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1694,
+          "text": "[BT_RUNTIME167] phase=12 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1699,
+          "text": "[BT_RUNTIME167] phase=8 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1700,
+          "text": "[BT_RUNTIME167] phase=9 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1701,
+          "text": "[BT_RUNTIME167] phase=10 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1702,
+          "text": "[BT_RUNTIME167] phase=14 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1704,
+          "text": "[BT_RUNTIME167] phase=15 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1712,
+          "text": "[BT_OWNER192] event=1 boundary=0 rc=0 gen=1 attached=1 tx_pending=0 rx_pending=0 h4_tx=240341 serial_rx=319 h4_queued=0 h4_delivered=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1884,
+          "text": "[BT361] stat tx=36 scfg=4 son=4 soff=3 inq=0 adv=47 inqr=0 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1935,
+          "text": "[BT361] stat tx=37 scfg=4 son=4 soff=4 inq=0 adv=52 inqr=0 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3452,
+          "text": "[BT361] stat tx=59 scfg=10 son=10 soff=9 inq=3 adv=200 inqr=6 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3478,
+          "text": "[BT361] stat tx=59 scfg=10 son=10 soff=9 inq=3 adv=227 inqr=6 err=0 last=2042/0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3555,
+          "text": "[BT361] stat tx=59 scfg=10 son=10 soff=9 inq=3 adv=228 inqr=6 err=0 last=2042/0"
+        }
+      ]
+    },
+    "bluetooth_probe": {
+      "first_runner": {
+        "rc": 0,
+        "exit": 0,
+        "sig": 0,
+        "timed_out": 0,
+        "lines": 71,
+        "dropped": 0,
+        "truncated": 20,
+        "err": 0
+      },
+      "recheck_runner": {
+        "rc": 0,
+        "exit": 0,
+        "sig": 0,
+        "timed_out": 0,
+        "lines": 71,
+        "dropped": 0,
+        "truncated": 15,
+        "err": 0
+      },
+      "key_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2517,
+          "text": "|btctl| [BT509] [BT506] start timeout_s=15 scan_s=8 adv=0 classic=1 oslog=1"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2519,
+          "text": "|btctl| [BT509] [BT506] classic tag=init avail=0 pwr=0 en=0 pair=0 scan=0 inprog=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2522,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothStateChangedNotification avail=1 pwr=1 en=1 pair=0 scan=0 inprog=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2524,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothAvailabilityChangedNotification avail=1 pwr=1 en=1 pair=0 scan=0 inprog=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2668,
+          "text": "|btctl| [BT509] [BT506] classic tag=BluetoothDiscoveryStateChangedNotification avail=1 pwr=1 en=1 pair=0 scan=1 inprog=1"
+        }
+      ]
+    },
+    "gnss": {
+      "first_runner": {
+        "pos_ind": 15,
+        "sv_ind": 14,
+        "rc": 0
+      },
+      "recheck_runner": {
+        "pos_ind": 15,
+        "sv_ind": 14,
+        "rc": 0
+      },
+      "key_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2350,
+          "text": "|btctl| [GNSS506] start sess=1 rc=0 result=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2352,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2357,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2362,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2484,
+          "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+        }
+      ]
+    },
+    "gnss_locationd_bridge": {
+      "first_runner": {
+        "rc": 0,
+        "exit": 0,
+        "sig": 0,
+        "timed_out": 0,
+        "lines": 7,
+        "dropped": 0,
+        "truncated": 0,
+        "err": 0
+      },
+      "recheck_runner": {
+        "rc": 0,
+        "exit": 0,
+        "sig": 0,
+        "timed_out": 0,
+        "lines": 7,
+        "dropped": 0,
+        "truncated": 0,
+        "err": 0
+      },
+      "key_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2733,
+          "text": "|btctl| [GNSS510] [GNSS508] SELF_TEST_PASS lat=31.230416 lon=121.470000"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2736,
+          "text": "|btctl| [GNSS510] selftest rc=0 exit=0 sig=0 timed_out=0 lines=1 dropped=0 truncated=0 err=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2738,
+          "text": "|btctl| [GNSS510] [GNSS508] cl_sim ready deliv=1 rep=1 clr=1 app=1 fls=1 start=1 stop=1"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2739,
+          "text": "|btctl| [GNSS510] [GNSS508] bridge_start sock=/var/run/qrtr.sock timeout=12s push_ms=500"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2741,
+          "text": "|btctl| [GNSS510] [GNSS508] service 0x10 at 0:4c"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 2746,
+          "text": "|btctl| [GNSS510] [GNSS508] qmi_started sess=1 interval=1000ms"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3248,
+          "text": "|btctl| [GNSS510] [GNSS508] stop_req sess=1 rc=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3249,
+          "text": "|btctl| [GNSS510] [GNSS508] bridge_exit connects=1 pushed=0 dropped=12 rate_lim=0 stops=1/1"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3250,
+          "text": "|btctl| [GNSS510] done rc=0 exit=0 sig=0 timed_out=0 lines=7 dropped=0 truncated=0 err=0"
+        }
+      ]
+    },
+    "gpu": {
+      "display_mode_hz": 90,
+      "display_samples": 187,
+      "display_resets_max": 0,
+      "drop_gpu_max": 0,
+      "display_last": {
+        "active": 1,
+        "flips": 92,
+        "retires": 92,
+        "busy_drop": 8,
+        "coalesced": 0,
+        "resets": 0,
+        "front": 0,
+        "te_ok": 1,
+        "te_samples": 22496,
+        "line": 238,
+        "phase_us": 1101,
+        "hz": 90,
+        "te_us": 11198,
+        "te_hz": 89,
+        "d_frm": 0,
+        "d_inthi": 0,
+        "drop_gpu": 0,
+        "drop_retire": 8,
+        "retry_rec": 23,
+        "preclean_kb": 0,
+        "preclean_saved_kb": 0
+      },
+      "key_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 247,
+          "text": "PCLM10 DBUF502: stat active=1 flips=0 retires=0 busy_drop=0 coalesced=0 resets=0 front=0 te_ok=1 te_samples=2786 line=154 phase_us=712 hz=90 te_us=11198 te_hz=89 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=0 retry_rec=0 preclean_kb=0 preclean_saved_kb=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 669,
+          "text": "PCLM10 DBUF502: stat active=1 flips=0 retires=0 busy_drop=0 coalesced=0 resets=0 front=0 te_ok=1 te_samples=2876 line=3 phase_us=13 hz=90 te_us=11198 te_hz=89 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=0 retry_rec=0 preclean_kb=0 preclean_saved_kb=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3570,
+          "text": "PCLM10 DBUF502: stat active=1 flips=92 retires=92 busy_drop=8 coalesced=0 resets=0 front=0 te_ok=1 te_samples=22316 line=108 phase_us=499 hz=90 te_us=11198 te_hz=89 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=8 retry_rec=23 preclean_kb=0 preclean_saved_kb=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3571,
+          "text": "PCLM10 DBUF502: stat active=1 flips=92 retires=92 busy_drop=8 coalesced=0 resets=0 front=0 te_ok=1 te_samples=22406 line=177 phase_us=819 hz=90 te_us=11198 te_hz=89 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=8 retry_rec=23 preclean_kb=0 preclean_saved_kb=0"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 3572,
+          "text": "PCLM10 DBUF502: stat active=1 flips=92 retires=92 busy_drop=8 coalesced=0 resets=0 front=0 te_ok=1 te_samples=22496 line=238 phase_us=1101 hz=90 te_us=11198 te_hz=89 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=8 retry_rec=23 preclean_kb=0 preclean_saved_kb=0"
+        }
+      ]
+    },
+    "incident_counts": {
+      "panic": 0,
+      "fatal": 0,
+      "watchdog": 0,
+      "serror": 0,
+      "kernel_abort": 0,
+      "gpu_device_lost": 0,
+      "gpu_hfi_no_ack": 0,
+      "installer_error": 0
+    },
+    "userland_crashes": {
+      "first_boot_count": 17,
+      "recheck_count": 19,
+      "calendar_widget_extension_timeouts": 4,
+      "first_calendar_widget_lines": [
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1523,
+          "text": "CRASH CalendarWidgetEx reason ns 7 code 0x3: extension check-in timeout"
+        },
+        {
+          "console": "local-device/ios16-stage514-observe-20261124T224606Z/xnu-usb-console.bin",
+          "line": 1679,
+          "text": "CRASH CalendarWidgetEx reason ns 7 code 0x3: extension check-in timeout"
+        }
+      ],
+      "recheck_calendar_widget_lines": [
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 1694,
+          "text": "CRASH CalendarWidgetEx reason ns 7 code 0x3: extension check-in timeout"
+        },
+        {
+          "console": "local-device/ios16-stage514-recheck-20261124T225334Z/xnu-usb-console.bin",
+          "line": 2006,
+          "text": "CRASH CalendarWidgetEx reason ns 7 code 0x3: extension check-in timeout"
+        }
+      ]
+    },
+    "privacy": {
+      "forwarder_line_count": 26,
+      "forwarder_unredacted_uuid_count": 0,
+      "forwarder_crashReporterKey_count": 0,
+      "raw_console_unredacted_uuid_count": 22,
+      "raw_console_crashReporterKey_count": 0,
+      "btctl_line_count": 348,
+      "btctl_unredacted_uuid_count": 0,
+      "btctl_crashReporterKey_count": 0
+    },
+    "post_trial_recovery": {
+      "verified": true,
+      "receipt": {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225813Z/result.json",
+        "bytes": 359,
+        "sha256": "e7cd578a0ddcdd4c6e2f858da72e7cdf6b38a115e6479cd3774e8c5d496228cf"
+      },
+      "power": {
+        "capacity": 84,
+        "status": "Charging",
+        "voltage_now": 4159000,
+        "current_now": -12,
+        "temp": 290,
+        "usb_input_current_now": 500
+      },
+      "power_record": {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225813Z/twrp-power.txt",
+        "bytes": 99,
+        "sha256": "8a7932ddd520ccc75118fe0d158d01fb8c78517078094b7cc13c283fe4b43c20"
+      },
+      "boot_partition": "/dev/block/sde11",
+      "boot_readback": {
+        "path": "local-device/ios16-confirmed-recovery-20261124T225813Z/twrp-boot-readback.txt",
+        "bytes": 114,
+        "sha256": "889520b84f0e8b2eee7381fd7f1d1214c998e5500587f118118b2bcc4382f9f4"
+      },
+      "boot_readback_bytes": 80257024,
+      "boot_prefix_sha256": "c69a6b709cb576095b1b59debea28d1de64659cee34eac85e0d0e0f35df4b195",
+      "boot_sha256_matches": true
+    },
+    "qualification": {
+      "trial_passed": false,
+      "core_baseline_regression_observed": false,
+      "stage514_retained": true,
+      "screenshot_used": false,
+      "png": 0,
+      "hygiene": {
+        "pyc": 0,
+        "__pycache__": 0,
+        "png": 0,
+        "text_crlf": 0
+      },
+      "outstanding": [
+        "SLPI done runner rc=1, exit=1. See the verbatim probe and cleanup evidence.",
+        "ADSP done runner rc=1, exit=1. See the verbatim probe and cleanup evidence.",
+        "The first-boot serial handoff missed the ADSP staging marker. The first host served all 17 manifest-matched files, and the uninterrupted second boot verified the persistent on-device directory.",
+        "CalendarWidgetEx emitted 4 extension check-in timeout records in the captured boots.",
+        "The passive recheck had no SXNU STATUS frame. The first two final Recovery control invocations stopped before sending a command, then a fresh read-only STATUS capture enabled the verified Recovery transition."
+      ]
+    }
+  }
+}

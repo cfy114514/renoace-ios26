@@ -1,0 +1,41 @@
+{
+  "attempt": 296,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime294-20261121.json",
+  "runtime_record": "device/renoace/runtime296-20261121.json",
+  "boot_image": "out/community-pclm10/gpu-stall296/candidate-296-from-294/boot-sweet.img",
+  "boot_sha256": "a626425f4be216f08e8e4c349336ddeac1c0f5d7e256c639f8e3c184529b0cb3",
+  "kernel_sha256": "208acd6b7a377dc8328002c16c6796fe4c8f4e34c9ed1274d5bf02a50f601d32",
+  "source_boot_sha256": "890becc3c8cef86f268e29ce5ddc34247d14272ac8df28a4d131f38c38fd906e",
+  "rollback_image": "out/community-pclm10/gpu-stall296/rollback-294/boot-sweet.img",
+  "rollback_sha256": "890becc3c8cef86f268e29ce5ddc34247d14272ac8df28a4d131f38c38fd906e",
+  "flash_record": "local-device/ios16-native-296-20261120T161213Z/result.json",
+  "changed_bootfiles": [],
+  "installer_files": 28,
+  "observer": "local-device/ios16-firstboot-20261120T161216Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "gpu_diagnostic_only": true,
+  "physical_fps_measured": false,
+  "webkit_trial": {
+    "capture": "local-device/phone-ui-20261120T161351Z",
+    "after_host_input_offset": 2470,
+    "raw_fault_lines": [
+      "SWEET GPU: v2 fence wait: GPU hang or fault (fence 581, done 574, smmu fsr 0 far 578a4e2b313e fsynr0 70459): reset",
+      "SWEET GPU: PCLM10 GPU263: epoch=0 oldest=575 tracked=1 kind=3 ibs=2 dwords=27025",
+      "SWEET GPU: PCLM10 GPU264: epoch=0 oldest=575 stable=1 matches=1 ib=1 words=26872 left=25560 cp-fault=0 cp-int=0 cp-protect=0 cp-status=8105c30e",
+      "SWEET GPU: PCLM10 GPU275: epoch=0 oldest=575 stable=1 ib1=0000001201960000 words=26872 left=25560 roq1=00e9003b ib2=0000001005a78000 words2=49 left2=0 roq2=00000000 prefix=unavailable",
+      "SWEET GPU: PCLM10 GPU268: epoch=0 oldest=575 attempts=18 samples=18 moves=0 stop=0 first-ib=1 first-left=25560 first-ms=101 high-ib=1 low-left=25560 last-ms=961 move-ms=0",
+      "SWEET GPU: recover: soft reset + CP init -> 0"
+    ],
+    "acknowledged_touches": 2,
+    "resets_after_input": 1,
+    "backboard_lost_rows_after_input": 1919,
+    "fetch_dword": 1312,
+    "approximate_consumption_dword": 1080,
+    "packet_identified": false,
+    "visually_verified": false
+  }
+}

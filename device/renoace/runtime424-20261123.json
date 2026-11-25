@@ -1,0 +1,103 @@
+{
+  "attempt": 424,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime420-20261123.json",
+  "runtime_record": "device/renoace/runtime424-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native424/runtime424-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native424/candidate-424-from-420/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native424/rollback-420-from-424/boot-sweet.img",
+  "boot_sha256": "27ea654aaaf04350364684eda6923fe1f5fd57481f1f25f7e8d643211f532c9b",
+  "source_boot_sha256": "c07c8dfba4801a9a79cf1db1f60cb17d4a5070ab4091fa4d842aa50c67b761b1",
+  "kernel_sha256": "56634c5c018360d00e3d44f857e3b873b5f1a46ac5a99881a548fae7056a18e7",
+  "rollback_kernel_sha256": "33741b58a4b90d259277ec0b3e28e2583a5ddfa33f54938dd9625a81aa6a27c6",
+  "rollback_sha256": "c07c8dfba4801a9a79cf1db1f60cb17d4a5070ab4091fa4d842aa50c67b761b1",
+  "flash_record": "local-device/ios16-native-424-20261123T070326Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "package_validation": "out/community-pclm10/combined-native424/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": true,
+  "final_device_mode": "recovery",
+  "recovery_mode_verified": true,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261123T070329Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "metal_sha256": "409e30ad85ebd6f47579b7b8578a19194aa51b55237789f89b6ab71f12da10b0",
+  "turnip_sha256": "185454bde1264655afc6ecd9cedce8fcdf9278ad523c6061a444a7f0908ca0bf",
+  "metal_seal_sha256": "5d23c5e12eb473ca7def3928d72a194ebd2fc869a51496ee9af9f7224e43d4ec",
+  "btctl_sha256": "c595ca3490c74e110b4e9a427b350cf6e0a5d7732e0269a397769a643b8cd204",
+  "wland_sha256": "9cf4eb586d7b3326d3b1ad46add6ec7b406f9acbb33372e73c1675fe5cc76e89",
+  "launchd_cache_sha256": "e8272c66953838ef4c82cbb8effb7523d2ebbd49e918c5a92cfbd37f91a83a83",
+  "autojoin_status56_sha256": "c12dcc35eca4b25b270577b287f0c8c1494f8129d81862adbb40212209cf5f18",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "pre_flash_recovery_record": null,
+  "pre_flash_twrp_log": null,
+  "recovery_record": "local-device/ios16-confirmed-recovery-20261123T070741Z/result.json",
+  "post_trial_live_ios_log": null,
+  "post_trial_live_ios_record": null,
+  "kernel_build": "out/community-pclm10/combined-kernel424/build.json",
+  "early_lock424": {
+    "capture": "local-device/ios16-lock424-20261123T070451Z",
+    "boot_off_policy_enter": [
+      117
+    ],
+    "boot_off_policy_exit": [
+      3954
+    ],
+    "standby_enter": [
+      507
+    ],
+    "standby_exit": [],
+    "service_check_writes": [
+      359,
+      392,
+      397,
+      402,
+      466,
+      474,
+      479,
+      484
+    ],
+    "wlanmdsp_read": [],
+    "firmware_complete": [],
+    "radio_state0": [
+      2099,
+      3621,
+      3906,
+      3955
+    ],
+    "associated": [],
+    "err_fatal": [],
+    "current_windows": [
+      "METER376 polls=12 elapsed_ms=56083 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=1/1/10 raw_ma_sum/min/max/avg=-1667/-318/85/-138 soc=100@12 temp_cc=3020@12",
+      "METER376 polls=12 elapsed_ms=55745 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=11/0/1 raw_ma_sum/min/max/avg=842/-58/96/70 soc=100@12 temp_cc=3030@12"
+    ]
+  },
+  "recovery_power_record": "local-device/recovery-power-20261123T070822Z.jsonl",
+  "post_recovery_usb": {
+    "record": "local-device/recovery-power-20261123T070822Z.jsonl",
+    "readings": [
+      {
+        "at": "2026-11-23T07:08:25.992280+00:00",
+        "usb.online": "1",
+        "battery.current_now": "-9",
+        "battery.batt_rm": "3040",
+        "battery.batt_fcc": "3040",
+        "battery.status": "Charging",
+        "battery.temp": "302"
+      },
+      {
+        "at": "2026-11-23T07:08:44.453837+00:00",
+        "usb.online": "1",
+        "battery.current_now": "-64",
+        "battery.batt_rm": "3040",
+        "battery.batt_fcc": "3040",
+        "battery.status": "Charging",
+        "battery.temp": "302"
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "attempt": 318,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime317-20261121.json",
+  "runtime_record": "device/renoace/runtime318-20261121.json",
+  "boot_image": "out/community-pclm10/gpu-compositor318/candidate-318-from-317/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/gpu-compositor318/rollback-317/boot-sweet.img",
+  "rollback_sha256": "643ccd4494f0e5bdadfa729b56e70a0e3dc050261bcc12a65b06924f8b94f886",
+  "source_boot_sha256": "ecbbc751c87b4596e45e81556937fbff6a56fb8a03aa5479472481e92606fda7",
+  "kernel_sha256": "e7db1dc2a88235712951dc37f42ddca3242cdfbfccb2134a16e2a46ad757d812",
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "metal_sha256": "d178ba8454774497f7418fba7327ffe788269776845cafee6edd629be5b2bcf9",
+  "turnip_sha256": "6cf0cb9d10463b571538f7961f7d5137052896a98bc11ac2c2796a4fe2437bdd",
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "installer_files": 28,
+  "gpu_build_record": "out/community-pclm10/gpu-compositor318/build.json",
+  "flash_record": "local-device/ios16-native-318-20261120T182313Z/result.json",
+  "boot_sha256": "fdef5f4a74e54079a01c2af18e38d6030bc9767f219f4d569327ffb04d8059ae",
+  "observer": "local-device/ios16-firstboot-20261120T182315Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "passive_utilization_after_normal_boot": {
+    "capture": "local-device/ios16-scene-capture-20261120T184231Z",
+    "host_observation_seconds": 85,
+    "input_sent_by_capture": false,
+    "cpu_samples": [
+      {
+        "received_s": 4.007,
+        "window_ms": 1021.5,
+        "cores": 8,
+        "busy_pct": 37.3
+      },
+      {
+        "received_s": 69.511,
+        "window_ms": 1090.8,
+        "cores": 8,
+        "busy_pct": 60.16
+      }
+    ],
+    "last_gpu_report": {
+      "received_s": 60.993,
+      "completed_submits": 52,
+      "missed": 0,
+      "busy_ms": 46,
+      "busy_pct_truncated": 0,
+      "longest_us": 9297
+    },
+    "limits": "Independent observation windows. The CPU sample is system-wide. Foreground scene and per-process CPU usage were not identified."
+  },
+  "scene_trial": {
+    "captures": {
+      "entry": "local-device/phone-ui-20261120T182503Z",
+      "exit": "local-device/phone-ui-20261120T182512Z",
+      "reentry": "local-device/phone-ui-20261120T182519Z"
+    },
+    "commands": [
+      "GPU318: fence=794 ibs=16 words=191115 parsed=191115 mapped=ffff full=ffff blits=10428 row-u/b/up/down=74/2775/7576/0 draw=0 compute=16 indirect=792 state=16",
+      "GPU318: fence=798 ibs=8 words=183517 parsed=183517 mapped=ff full=ff blits=10277 row-u/b/up/down=25/2525/7715/0 draw=0 compute=14 indirect=106 state=10",
+      "GPU318: fence=802 ibs=16 words=133985 parsed=133985 mapped=ffff full=ffff blits=7200 row-u/b/up/down=8/2043/5146/0 draw=0 compute=8 indirect=193 state=21",
+      "GPU318: fence=810 ibs=10 words=162298 parsed=162298 mapped=3ff full=3ff blits=9068 row-u/b/up/down=23/2366/6665/0 draw=0 compute=11 indirect=99 state=8",
+      "GPU318: fence=878 ibs=16 words=187182 parsed=187182 mapped=ffff full=ffff blits=10267 row-u/b/up/down=16/2525/7716/0 draw=0 compute=14 indirect=194 state=27",
+      "GPU318: fence=885 ibs=16 words=179924 parsed=179924 mapped=ffff full=ffff blits=10020 row-u/b/up/down=16/2524/7476/0 draw=0 compute=14 indirect=117 state=20",
+      "GPU318: fence=895 ibs=16 words=180032 parsed=180032 mapped=ffff full=ffff blits=10024 row-u/b/up/down=16/2524/7476/0 draw=0 compute=14 indirect=117 state=20",
+      "GPU318: fence=933 ibs=16 words=184431 parsed=184431 mapped=ffff full=ffff blits=9978 row-u/b/up/down=16/2525/7435/0 draw=0 compute=14 indirect=506 state=29"
+    ],
+    "completed": [
+      "GPU258: fence=419 kind=2 ahead=4 ibs=2 dwords=2608 queue-valid=1 queue-us=19697 gpu-us=2491 host=2105869473 epoch=0 enq=1326738723 start=1327116908 done=1327164751",
+      "GPU258: fence=794 kind=2 ahead=0 ibs=16 dwords=191115 queue-valid=1 queue-us=3 gpu-us=142536 host=2266134196 epoch=0 enq=1484322826 start=1484322897 done=1487059603",
+      "GPU258: fence=795 kind=2 ahead=1 ibs=16 dwords=10227 queue-valid=1 queue-us=142294 gpu-us=2365 host=2266134957 epoch=0 enq=1484327562 start=1487059623 done=1487105031",
+      "GPU258: fence=796 kind=2 ahead=2 ibs=8 dwords=5045 queue-valid=1 queue-us=144643 gpu-us=3121 host=2266135381 epoch=0 enq=1484327902 start=1487105055 done=1487164991",
+      "GPU258: fence=798 kind=2 ahead=0 ibs=8 dwords=183517 queue-valid=1 queue-us=5 gpu-us=137317 host=2270765250 epoch=0 enq=1487722871 start=1487722980 done=1490359482",
+      "GPU258: fence=802 kind=2 ahead=0 ibs=16 dwords=133985 queue-valid=1 queue-us=4 gpu-us=97372 host=2274291130 epoch=0 enq=1492752655 start=1492752750 done=1494622302",
+      "GPU258: fence=803 kind=2 ahead=1 ibs=16 dwords=62301 queue-valid=1 queue-us=96981 gpu-us=43934 host=2274292113 epoch=0 enq=1492760338 start=1494622383 done=1495465916",
+      "GPU258: fence=804 kind=2 ahead=2 ibs=16 dwords=9240 queue-valid=1 queue-us=140859 gpu-us=4558 host=2274292545 epoch=0 enq=1492761445 start=1495465944 done=1495553473",
+      "GPU258: fence=805 kind=2 ahead=3 ibs=1 dwords=153 queue-valid=1 queue-us=145384 gpu-us=3 host=2274292956 epoch=0 enq=1492762106 start=1495553497 done=1495553571",
+      "GPU258: fence=810 kind=2 ahead=0 ibs=10 dwords=162298 queue-valid=1 queue-us=3 gpu-us=121653 host=2277857881 epoch=0 enq=1496674241 start=1496674307 done=1499010061",
+      "GPU258: fence=811 kind=2 ahead=1 ibs=16 dwords=35530 queue-valid=1 queue-us=120967 gpu-us=7050 host=2277858359 epoch=0 enq=1496687505 start=1499010081 done=1499145452",
+      "GPU258: fence=812 kind=2 ahead=2 ibs=16 dwords=6226 queue-valid=1 queue-us=127994 gpu-us=4097 host=2277858578 epoch=0 enq=1496687984 start=1499145476 done=1499224156",
+      "GPU258: fence=813 kind=2 ahead=3 ibs=5 dwords=6830 queue-valid=1 queue-us=132078 gpu-us=2807 host=2277858789 epoch=0 enq=1496688265 start=1499224181 done=1499278090",
+      "GPU258: fence=878 kind=2 ahead=0 ibs=16 dwords=187182 queue-valid=1 queue-us=5 gpu-us=138585 host=2292979245 epoch=0 enq=1511867181 start=1511867280 done=1514528126",
+      "GPU258: fence=879 kind=2 ahead=1 ibs=4 dwords=22575 queue-valid=1 queue-us=116990 gpu-us=3473 host=2293361687 epoch=0 enq=1512281929 start=1514528147 done=1514594844",
+      "GPU258: fence=881 kind=2 ahead=3 ibs=13 dwords=37120 queue-valid=1 queue-us=41892 gpu-us=7188 host=2293363017 epoch=0 enq=1513808644 start=1514612975 done=1514750990",
+      "GPU258: fence=885 kind=2 ahead=0 ibs=16 dwords=179924 queue-valid=1 queue-us=5 gpu-us=133681 host=2296887724 epoch=0 enq=1515829449 start=1515829551 done=1518396244",
+      "GPU258: fence=886 kind=2 ahead=1 ibs=5 dwords=7177 queue-valid=1 queue-us=133243 gpu-us=1932 host=2296889539 epoch=0 enq=1515837989 start=1518396269 done=1518433364",
+      "GPU258: fence=887 kind=2 ahead=2 ibs=3 dwords=2713 queue-valid=1 queue-us=121761 gpu-us=483 host=2296890325 epoch=0 enq=1516095563 start=1518433384 done=1518442674",
+      "GPU258: fence=889 kind=2 ahead=4 ibs=3 dwords=2713 queue-valid=1 queue-us=98813 gpu-us=477 host=2296891854 epoch=0 enq=1516563403 start=1518460625 done=1518469796",
+      "GPU258: fence=890 kind=2 ahead=5 ibs=3 dwords=2715 queue-valid=1 queue-us=83294 gpu-us=473 host=2297026951 epoch=0 enq=1516870566 start=1518469816 done=1518478911",
+      "GPU258: fence=895 kind=2 ahead=0 ibs=16 dwords=180032 queue-valid=1 queue-us=5 gpu-us=133181 host=2394244393 epoch=0 enq=1523851150 start=1523851251 done=1526408339",
+      "GPU258: fence=896 kind=2 ahead=1 ibs=5 dwords=7177 queue-valid=1 queue-us=132747 gpu-us=1935 host=2394245255 epoch=0 enq=1523859616 start=1526408363 done=1526445525",
+      "GPU258: fence=916 kind=2 ahead=2 ibs=16 dwords=34896 queue-valid=1 queue-us=17374 gpu-us=7464 host=2403959525 epoch=0 enq=1624772594 start=1625106185 done=1625249511"
+    ],
+    "representative_widths": [
+      "GPU318W: fence=895 width=1125 ib-mask=1f0 u/b/up/down=0/0/4053/0",
+      "GPU318W: fence=895 width=74 ib-mask=4 u/b/up/down=0/0/41/0",
+      "GPU318W: fence=895 width=16384 ib-mask=1f8 u/b/up/down=1/2502/0/0",
+      "GPU318W: fence=895 width=7892 ib-mask=70 u/b/up/down=0/3/0/0",
+      "GPU318W: fence=895 width=8677 ib-mask=50 u/b/up/down=0/3/0/0",
+      "GPU318W: fence=895 width=13 ib-mask=1d0 u/b/up/down=14/0/0/0",
+      "GPU318W: fence=895 width=6036 ib-mask=40 u/b/up/down=0/1/0/0",
+      "GPU318W: fence=895 width=14437 ib-mask=40 u/b/up/down=0/1/0/0",
+      "GPU318W: fence=895 width=other u/b/up/down=1/14/3382/0"
+    ],
+    "reset": [
+      "GPU263: epoch=0 oldest=931 tracked=1 kind=3 ibs=1 dwords=65534",
+      "GPU264: epoch=0 oldest=931 stable=1 matches=1 ib=1 words=65534 left=64606 cp-fault=0 cp-int=0 cp-protect=0 cp-status=8105c30e",
+      "GPU268: epoch=0 oldest=931 attempts=18 samples=18 moves=0 stop=0 first-ib=1 first-left=64606 first-ms=103 high-ib=1 low-left=64606 last-ms=970 move-ms=0"
+    ],
+    "region_attribution_at_reset": "unknown; no GPU316 rows in reentry capture",
+    "interpretation": "Completed compositor fence 895 had 7476 one-row buffer-to-image operations across its top-level command buffers, including 4053 of width 1125. GPU time 133181 us. Indirect IB bodies are outside this summary.",
+    "matched_compositor_submissions": {
+      "reported_submissions": 8,
+      "matched_full_top_level": [
+        {
+          "fence": 794,
+          "epoch": 0,
+          "summary_capture": "phone-ui-20261120T182512Z",
+          "completion_capture": "phone-ui-20261120T182512Z",
+          "gpu_us": 142536,
+          "queue_us": 3,
+          "width_table_complete": true,
+          "upload_rows_1125": 4053,
+          "buffer_rows_16384": 2743
+        },
+        {
+          "fence": 798,
+          "epoch": 0,
+          "summary_capture": "phone-ui-20261120T182512Z",
+          "completion_capture": "phone-ui-20261120T182512Z",
+          "gpu_us": 137317,
+          "queue_us": 5,
+          "width_table_complete": true,
+          "upload_rows_1125": 4053,
+          "buffer_rows_16384": 2503
+        },
+        {
+          "fence": 802,
+          "epoch": 0,
+          "summary_capture": "phone-ui-20261120T182512Z",
+          "completion_capture": "phone-ui-20261120T182512Z",
+          "gpu_us": 97372,
+          "queue_us": 4,
+          "width_table_complete": true,
+          "upload_rows_1125": 3425,
+          "buffer_rows_16384": 2027
+        },
+        {
+          "fence": 810,
+          "epoch": 0,
+          "summary_capture": "phone-ui-20261120T182512Z",
+          "completion_capture": "phone-ui-20261120T182512Z",
+          "gpu_us": 121653,
+          "queue_us": 3,
+          "width_table_complete": true,
+          "upload_rows_1125": 3425,
+          "buffer_rows_16384": 2343
+        },
+        {
+          "fence": 878,
+          "epoch": 0,
+          "summary_capture": "phone-ui-20261120T182512Z",
+          "completion_capture": "phone-ui-20261120T182512Z",
+          "gpu_us": 138585,
+          "queue_us": 5,
+          "width_table_complete": true,
+          "upload_rows_1125": 4054,
+          "buffer_rows_16384": 2503
+        },
+        {
+          "fence": 885,
+          "epoch": 0,
+          "summary_capture": "phone-ui-20261120T182512Z",
+          "completion_capture": "phone-ui-20261120T182512Z",
+          "gpu_us": 133681,
+          "queue_us": 5,
+          "width_table_complete": true,
+          "upload_rows_1125": 4053,
+          "buffer_rows_16384": 2502
+        },
+        {
+          "fence": 895,
+          "epoch": 0,
+          "summary_capture": "phone-ui-20261120T182512Z",
+          "completion_capture": "phone-ui-20261120T182519Z",
+          "gpu_us": 133181,
+          "queue_us": 5,
+          "width_table_complete": true,
+          "upload_rows_1125": 4053,
+          "buffer_rows_16384": 2502
+        }
+      ]
+    },
+    "capture_limits": "One boot. Report receipt and GPU execution have different timestamps. The bounded copy logger selected large submissions. UI effect was unverified and command counts do not partition execution time."
+  }
+}

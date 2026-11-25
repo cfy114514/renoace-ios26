@@ -1,0 +1,73 @@
+{
+  "attempt": 293,
+  "previous_runtime": "device/renoace/runtime282-20261119.json",
+  "runtime_record": "device/renoace/runtime293-20261120.json",
+  "boot_image": "out/community-pclm10/usb-budget293/candidate-293-from-282/boot-sweet.img",
+  "boot_sha256": "3d67639d8ee8fe308596fdd4780b6dd3d27a487aa083b74b78ef2e8465189dec",
+  "kernel_sha256": "6b931d46e82896b4e8c0bda35c3976252bdb28ca14fbb6f81bf90262e62b3903",
+  "source_boot_sha256": "57ee9e502e521dc20ab5060fd85dd8abeafcf7b348d6b58d0a6c303b01854a06",
+  "rollback_image": "out/community-pclm10/usb-budget293/rollback-282/boot-sweet.img",
+  "rollback_sha256": "57ee9e502e521dc20ab5060fd85dd8abeafcf7b348d6b58d0a6c303b01854a06",
+  "flash_record": "local-device/ios16-native-293-20261120T154350Z/result.json",
+  "changed_bootfiles": [],
+  "installer_files": 28,
+  "observer": "local-device/ios16-firstboot-20261120T154353Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "flashed": true,
+  "battery": {
+    "host_budget_before": {
+      "vid_pid": "1209:316d",
+      "port": 2,
+      "configured": true,
+      "bMaxPower": 50,
+      "usb2_budget_ma": 100
+    },
+    "host_budget_after": {
+      "vid_pid": "1209:316d",
+      "port": 2,
+      "configured": true,
+      "bMaxPower": 250,
+      "usb2_budget_ma": 500
+    },
+    "pre_flash_fastboot_mv": 3658,
+    "xnu_external_detected": true,
+    "xnu_pack_current_available": false,
+    "positive_net_charge_on_pc_verified": false,
+    "evidence_dir": "local-device/charging-291",
+    "post_run_fastboot_mv": 3650,
+    "fastboot_sample_interval_seconds": 274.48,
+    "first_window_includes_boot_transitions": true,
+    "recovery_before_next_ios_run": {
+      "remaining_mah": 210,
+      "full_mah": 3074,
+      "reported_soc_percent": 7,
+      "source": "local-device/charging-291/after293-recovery.jsonl"
+    },
+    "recovery_wall_pd_disabled_evidence": {
+      "baseline": "local-device/charging-291/wall-now.json",
+      "workaround": "local-device/charging-291/wall-nopd-now.json",
+      "observed_continuous_wall_seconds": 32.41,
+      "observed_dcp_input_ma_range": [
+        1868,
+        1881
+      ],
+      "manual_each_recovery_boot": true
+    },
+    "pc_usb_capacity_trial": {
+      "first": "local-device/charging-291/after293-recovery.jsonl",
+      "last": "local-device/charging-291/paired293-end.json",
+      "host_samples": "local-device/charging-291/ios293-pc-window.jsonl",
+      "elapsed_s": 352.6,
+      "first_rm_mah": 210,
+      "last_rm_mah": 192,
+      "net_change_mah": -18,
+      "gauge_full_mah": 3074,
+      "configured_host_samples_at_500ma": 8,
+      "includes_reboots": true,
+      "steady_state_pack_current_measured": false
+    }
+  }
+}

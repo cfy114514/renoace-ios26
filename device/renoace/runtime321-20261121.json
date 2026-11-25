@@ -1,0 +1,105 @@
+{
+  "attempt": 321,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime318-20261121.json",
+  "runtime_record": "device/renoace/runtime321-20261121.json",
+  "boot_image": "out/community-pclm10/gpu-pitched321/candidate-321-from-318/boot-sweet.img",
+  "boot_sha256": "3df54ddb32391f44bbad5956a97f045b50059d9f73bad83f638660292d846e89",
+  "source_boot_sha256": "fdef5f4a74e54079a01c2af18e38d6030bc9767f219f4d569327ffb04d8059ae",
+  "rollback_image": "out/community-pclm10/gpu-pitched321/rollback-318-from-321/boot-sweet.img",
+  "rollback_sha256": "c38fcaab85b989493b84ca346902c1d242d3c2475f6628af7ba4958481f62e6e",
+  "kernel_sha256": "e7db1dc2a88235712951dc37f42ddca3242cdfbfccb2134a16e2a46ad757d812",
+  "metal_sha256": "d5f87788b490a7cdbc22d4329a1d821478015f9db979a16fdc8c14f6ca652eff",
+  "turnip_sha256": "6cf0cb9d10463b571538f7961f7d5137052896a98bc11ac2c2796a4fe2437bdd",
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "changed_bootfiles": [
+    "bootfile,metal"
+  ],
+  "gpu_build_record": "out/community-pclm10/gpu-pitched321/build.json",
+  "installer_files": 28,
+  "flash_record": "local-device/ios16-native-321-20261120T185358Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261120T185400Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "scene_trial": {
+    "captures": {
+      "unlock": "local-device/phone-ui-20261120T185540Z",
+      "entry": "local-device/phone-ui-20261120T185544Z",
+      "exit": "local-device/phone-ui-20261120T185554Z",
+      "reentry": "local-device/phone-ui-20261120T185600Z"
+    },
+    "matched": {
+      "reported_submissions": 0,
+      "matched_full_top_level": []
+    },
+    "slow_samples": [],
+    "reset_lines": [
+      "GPU268: epoch=0 oldest=477 attempts=18 samples=18 moves=0 stop=0 first-ib=1 first-left=47157 first-ms=101 high-ib=1 low-left=47157 last-ms=961 move-ms=0",
+      "recover: soft reset + CP init -> 0"
+    ],
+    "activity": {
+      "unlock": [
+        "5s: 19 submits (0 missed), GPU busy 62 ms (0%), longest 7668 us, mean 3313 us; backboardd 12/56ms present 7/6ms",
+        "5s: 38 submits (0 missed), GPU busy 31 ms (0%), longest 9142 us, mean 821 us; backboardd 20/15ms present 18/15ms",
+        "5s: 2 submits (0 missed), GPU busy 5 ms (0%), longest 4197 us, mean 2579 us; backboardd 1/4ms present 1/0ms"
+      ],
+      "entry": [
+        "5s: 166 submits (0 missed), GPU busy 471 ms (9%), longest 10491 us, mean 2843 us; backboardd 95/406ms present 71/65ms",
+        "CPU317 valid=1 host0=2132639354 host1=2152400508 ms=1029.2 cpus=8 idle=100 user=475 sys=242 nice=0 busy_pct=87.76"
+      ],
+      "exit": [
+        "5s: 246 submits (0 missed), GPU busy 406 ms (4%), longest 16916 us, mean 1650 us;  137/268ms present 95/94ms  1/0ms  8/42ms backboardd 5/0ms"
+      ],
+      "reentry": [
+        "5s: 245 submits (0 missed), GPU busy 164 ms (3%), longest 3555 us, mean 670 us; backboardd 123/54ms present 120/109ms SpringBoard 2/0ms",
+        "5s: 257 submits (0 missed), GPU busy 170 ms (3%), longest 3467 us, mean 662 us; present 128/119ms backboardd 129/50ms"
+      ]
+    },
+    "limits": "Host input ACKs. Timing logs can arrive in a later capture. GPU258 slow-sample coverage and GPU318 bounded top-level parsing do not cover all submissions. Physical FPS and wall time per copy are unmeasured.",
+    "webkit_entry": {
+      "fence": 477,
+      "epoch": 0,
+      "submit": 4,
+      "ib": 1,
+      "call": 4,
+      "bytes_per_region": 4500,
+      "src_pitch": 4500,
+      "dst_pitch": 4544,
+      "regions": 1905,
+      "fetch_dword": 1344,
+      "fetch_region_zero_based": 389,
+      "roq_estimate_dword": 1089,
+      "roq_estimate_region_zero_based": 381,
+      "causal_instruction_identified": false,
+      "trace": [
+        "SWEET GPU: PCLM10 GPU303: epoch=0 fence=477 estimate=1089 fetch=1344 pair=1536 prior-blit=1086 prior-pair=1536 scan=0",
+        "|com.apple.WebKit.GPU| GPU301: submit=4 fence=477 at=3 count=2 total=5 primary=continuation cmd=2 entry=1 known-mask=3 start-mask=2",
+        "|com.apple.WebKit.GPU| GPU316: submit=4 fence=477 ib=1 words=48501 call=4 region=344 rows=1561 total=1905 dw=15 per=29 bytes=4500 sp=4500 dp=4544 omitted=0"
+      ]
+    },
+    "process_crashes_detected": [
+      "assetsd",
+      "backboardd"
+    ],
+    "post_trial_screenshot": "local-device/phone-ui-20261120T185723Z/phone.png",
+    "post_trial_screen": "lock screen",
+    "long_compositor_task_improvement_verified": false
+  },
+  "bluetooth_daemon_exit": [
+    {
+      "source": "local-device/phone-ui-20261120T185540Z/console.bin",
+      "rows": [
+        "[BT_ASSERT208] id=0",
+        "[BT_EXIT195] n=1 wait=256 signal=0 exit=1 has_reason=0 ns=0 code=0 flags=0"
+      ]
+    }
+  ],
+  "next_flash_attempt": {
+    "stage": 324,
+    "written": false,
+    "receipt": "local-device/ios16-native-324-20261120T185907Z/result.json",
+    "battery_readback": "local-device/ios16-native-324-20261120T185907Z/battery-after-check.json"
+  }
+}

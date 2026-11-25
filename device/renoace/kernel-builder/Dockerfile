@@ -13,7 +13,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends ruby
 ENV UNIXNU_TOOLCHAIN=/opt/unixnu-linux
 ENV XNU_TOOLCHAIN_BIN="/opt/unixnu-linux/CommandLineTools/usr/bin /opt/unixnu-linux/XcodeDefault.xctoolchain/usr/bin"
 ENV CROSS_CLANG=/opt/unixnu-linux/llvm/bin/clang
-ENV DARWIN_TRIPLE=arm64-apple-ios16.0
+ENV DARWIN_TRIPLE=arm64-apple-macos13.5
 ENV CROSS_EXTRA_FLAGS=-D__ARM_ARCH_8_2__=1
 ENV PATH="/opt/unixnu-linux/CommandLineTools/usr/bin:/opt/unixnu-linux/XcodeDefault.xctoolchain/usr/bin:/opt/unixnu-linux/bin:${PATH}"
 WORKDIR /workspace

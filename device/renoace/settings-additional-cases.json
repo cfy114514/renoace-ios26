@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "release": "iOS 16.7.16 (20H392)",
+  "device": "PCLM10",
+  "purpose": "独立的功能用例及动态页面发现计划；不是实测 runs，也不是自动点击脚本。",
+  "primary_plan": "device/renoace/settings-tests.json",
+  "execution": {
+    "mode": "supervised-manual",
+    "current_task": "offline-only",
+    "owner": "主代理安排下一轮实机；本任务不接触手机、USB、fastboot、PC界面或重启。",
+    "entry": "从当轮新鲜截图确认中文或英文标签，沿 page.path 进入；不得猜坐标或把资源 key 当成屏幕文本。",
+    "before_each": "记录构建、时间、页面路径、原值、所有相关父开关和依赖；未满足前置条件就记录阻塞原因。",
+    "after_each": "记录实际效果、返回再进入后的状态、恢复后的效果，以及 Preferences/SpringBoard/kernel 异常；截图、ACK或偏好读回单独均不能证明物理效果。",
+    "reboot_persistence": "本补充计划不发起重启；需要跨重启验证的结论保持待验证。",
+    "visibility": "静态候选和控制器引用不证明可见；完整滚动仍未出现时记录状态相关 not-visible，不计 pass；未访问为 unknown。",
+    "stop": "触摸失控、恢复失败或异常时停止本用例并交由主代理处理；不反复开关、不清除设置、不以重启掩盖状态丢失。",
+    "results": "另存本地证据；本文件所有 runtime_status 保持 not-run，主代理独占主计划 runs。"
+  },
+  "baseline": {
+    "source": "device/renoace/wifi-network-20261114.json#/current_attempt",
+    "observed_attempt": "ui-control-20261114-42",
+    "bluetooth": "记录为 autostart=false，根页 Unavailable；不启用服务进行本计划测试。",
+    "wifi": "记录有 radio_up 和原生 HTTPS 成功；不据此声称飞行模式或系统 Wi-Fi 开关已控制射频。",
+    "audio_haptics_sensors": "本轮未取得可用驱动及物理效果证据，相关用例单列 driver 依赖；不把未知写成已确认缺失。",
+    "localization": "本次提取中 Preferences.app、NotificationsSettings、FocusSettings、ScreenTimeSettings 没有 .strings；辅助功能仅两份 NonLocalized.strings。下列中文路径为操作目标，需在实机匹配。"
+  },
+  "known_regressions": [
+    {
+      "case": "display.bold",
+      "source": "主代理在本任务中的消息，实测 runs 由主代理记录",
+      "classification": "reported-navigation-state-loss",
+      "sequence": [
+        "045614Z：开关绿色且字重变粗",
+        "050100Z：仅导航返回根页，字体恢复常规",
+        "050227Z：仅导航重进显示与亮度，开关自行关闭"
+      ],
+      "constraints": "两次导航 tap；没有重启或 toggle-off；console 未识别崩溃。此观察不证明通过或冻结已修复。",
+      "static_audit": {
+        "parsed_plist_and_strings": 1042,
+        "iphone_definition_found": false,
+        "iphone_getter": null,
+        "iphone_setter": null,
+        "iphone_defaults_domain": null,
+        "iphone_defaults_key": null,
+        "iphone_persistence_path": null,
+        "mutable_preferences_in_extract": false,
+        "only_matching_definition": "System/Library/NanoPreferenceBundles/General/AccessibilitySettings.bundle/AccessibilitySettings.plist#/items/9",
+        "watch_id": "BoldTextEnabled",
+        "watch_getter": "boldTextEnabled:",
+        "watch_setter": "setBoldTextEnabled:specifier:",
+        "limit": "唯一命中是 Apple Watch 配套设置，不可借用为 iPhone 的 getter/setter 或持久化依据；扫描词为 bold text/boldtext/bold_text/bold、enhancelegibility、legibilityweight。",
+        "next_evidence": "先定位本版本动态 iPhone 控制器及其真实偏好域/键、用户/host/container，再只读对照切换前、切换后、返回后、重进后的服务读回和持久化文件；不得先猜 com.apple.Accessibility 下的键或写 plist。"
+      }
+    }
+  ],
+  "excluded_actions": [
+    "账户登录、退出、iCloud同步或备份变更",
+    "Apple Pay、支付卡、购买、订阅",
+    "紧急呼叫、SOS、医疗急救触发",
+    "抹除、还原、重置、删除既有用户数据",
+    "设置或修改用户密码、屏幕使用时间密码、引导式访问密码",
+    "软件更新安装、描述文件安装、驱动启用或下载语音模型"
+  ],
+  "dependencies": {
+    "local-notifications": "已安装的本地测试 App，能定时发出带编号且无敏感信息的通知；无 fixture 即 blocked-fixture，不发外部消息。",
+    "local-test-app": "已安装且仅含测试数据的 App；不在本任务安装、卸载或下载 App。",
+    "audio": "先证明扬声器或自有耳机有真实输出及可控安全音量。",
+    "haptics": "先证明对应触觉驱动和真实振动。",
+    "microphone": "先证明本机麦克风输入和权限链路，模型/语言必须已在本地。",
+    "sensors": "先证明相应环境光、运动或接近传感器输出；屏幕动画或按钮可见不算。",
+    "external-input": "实际配对/连接且可工作的自有键盘、鼠标或开关；不能用 USB Home ACK 代替。",
+    "bluetooth": "当前记录为不可用，蓝牙配件相关用例保持 blocked-driver；不在本计划启动蓝牙。",
+    "safe-exit": "主代理事先确认与被测功能独立的可用退出/恢复路径；Home并不必然绕过旁白、缩放或引导式访问。"
+  },
+  "pages": [
+    {"id":"root","path":["设置"],"resource":"Applications/Preferences.app/Info.plist","discovery":"滚动到顶部及底部，按所在组和出现序号去重；用户确认的根项需逐项登记，入口未知时不猜深链。"},
+    {"id":"airplane","path":["设置","飞行模式"],"discovery":"根开关，无静态 specifier；记录相关 Wi-Fi/蓝牙状态，不将蓝牙 Unavailable 解释为飞行模式关断成功。"},
+    {"id":"notifications","path":["设置","通知"],"resource":"System/Library/PreferenceBundles/NotificationsSettings.bundle/Info.plist","discovery":"BulletinBoardController 动态页面；枚举顶部展示选项、定时摘要及逐 App 页面，记录未安装通知 fixture 的情况。"},
+    {"id":"sound","path":["设置","声音与触感"],"discovery":"记录实际标题（也可能仅声音）、响铃和提醒、按键调整、键盘反馈、系统触感；分别登记物理依赖。"},
+    {"id":"focus","path":["设置","专注模式"],"resource":"System/Library/PreferenceBundles/FocusSettings.bundle/Info.plist","discovery":"FCUISettingsListController 动态生成；枚举已有模式及允许通知、定时、共享开关，不读取私人联系人内容。"},
+    {"id":"screen-time","path":["设置","屏幕使用时间"],"resource":"System/Library/PreferenceBundles/ScreenTimeSettings.bundle/Info.plist","discovery":"STRootViewController 动态生成；分别记录启用前/启用后、是否受管理/家庭/密码约束，不将不可访问项计成功。"},
+    {"id":"general","path":["设置","通用"],"discovery":"枚举关于本机、储存空间、键盘、语言地区、日期时间、后台刷新及其它当前实际入口；更新、还原、抹除只登记标签。"},
+    {"id":"control-center","path":["设置","控制中心"],"resource":"System/Library/PreferenceBundles/ControlCenterSettings.bundle/Info.plist","static_plists":["ControlCenterSettings.bundle/ControlCenterSettings.plist"],"discovery":"静态仅应用内访问和家庭控制两个开关；包含/更多控制及顺序为动态列表，必须实际展开登记。"},
+    {"id":"display","path":["设置","显示与亮度"],"discovery":"主代理独占本轮粗体、文字大小、外观、亮度等复测；记录存在/缺失/灰显，尤其粗体导航后回退。"},
+    {"id":"home","path":["设置","主屏幕"],"discovery":"枚举新下载 App、资源库通知标记及搜索入口；各项目受系统/设备特性影响，缺失单列。"},
+    {"id":"access","path":["设置","辅助功能"],"resource":"System/Library/PreferenceBundles/AccessibilitySettings.bundle/Info.plist","discovery":"AccessibilitySettingsController 动态根页；按视觉、动作交互、听觉、通用分组完整滚动，记录每个入口及状态。"},
+    {"id":"access-display","path":["设置","辅助功能","显示与文字大小"],"discovery":"按钮形状、开关标签、不用颜色区分、降低白点、自动亮度；粗体及反转/对比度/滤镜关联主计划，不重复本轮实测。"},
+    {"id":"access-motion","path":["设置","辅助功能","动态效果"],"discovery":"减弱动态、自动播放视频预览/信息效果等按实际可见项登记；效果需独立样本。"},
+    {"id":"access-zoom","path":["设置","辅助功能","缩放"],"static_plists":["AccessibilitySettings.bundle/ZoomSettings.plist","AccessibilitySettings.bundle/ZoomSlugSettings.plist"],"discovery":"展开区域、滤镜、控制器、跟随焦点；父开关关闭时隐藏不等于不存在。"},
+    {"id":"access-voiceover","path":["设置","辅助功能","旁白"],"static_plists":["AccessibilitySettings.bundle/VoiceOverSettings.plist"],"discovery":"语音、速率、详细程度、转子、键入、盲文、识别；识别存在 requiredCapabilities，不以资源存在声称支持。"},
+    {"id":"access-spoken","path":["设置","辅助功能","朗读内容"],"static_plists":["AccessibilitySettings.bundle/SpeechSettings.plist","AccessibilitySettings.bundle/HighlightContentSettings.plist","AccessibilitySettings.bundle/TypingFeedbackSettings.plist"],"discovery":"朗读所选项/屏幕、控制器、突出显示、键入反馈、声音、语速；requiresSpeakScreen 等原始条件保留。"},
+    {"id":"access-touch","path":["设置","辅助功能","触控"],"discovery":"辅助触控、便捷访问、触感触控、触控调节、轻点背面等按实际出现登记；不可见不推断可启用。"},
+    {"id":"access-assistive","path":["设置","辅助功能","触控","辅助触控"],"static_plists":["AccessibilitySettings.bundle/HandSettings.plist","AccessibilitySettings.bundle/AssistiveTouchIdleOpacitySettings.plist"],"discovery":"顶部菜单、自定操作、闲置透明度、指针设备及停留控制分开登记。"},
+    {"id":"access-keyboard","path":["设置","辅助功能","键盘"],"static_plists":["AccessibilitySettings.bundle/KeyboardsSettings.plist","AccessibilitySettings.bundle/FullKeyboardAccessSettings.plist"],"discovery":"区分软件键盘小写显示与实体键盘全键盘控制/重复/慢速/粘滞键。"},
+    {"id":"access-hearing","path":["设置","辅助功能","助听设备"],"resource":"System/Library/PreferenceBundles/HearingSettings.bundle/Info.plist","discovery":"需要实际兼容助听设备及工作蓝牙；当前不可用与找不到设备分开记录。"},
+    {"id":"access-audio","path":["设置","辅助功能","音频/视觉"],"discovery":"单声道、平衡、背景音、LED闪烁等动态项；输出、麦克风、闪光灯分开判定。"},
+    {"id":"access-captions","path":["设置","辅助功能","字幕与隐藏式字幕"],"static_plists":["AccessibilitySettings.bundle/CaptioningStyle.plist"],"discovery":"样式详情是静态候选，实际媒体字幕还受媒体自带样式覆盖影响。"},
+    {"id":"access-recognition","path":["设置","辅助功能","声音识别"],"static_plists":["AccessibilitySettings.bundle/DetectorSettings.plist"],"discovery":"DetectorSettings 列出声音类别，不等于识别模型、麦克风或功能已可用。"},
+    {"id":"access-voice-control","path":["设置","辅助功能","语音控制"],"static_plists":["AccessibilitySettings.bundle/CommandAndControlSettings.plist"],"discovery":"语种/命令/词汇/覆盖层分开登记，删除词汇/导入导出不会自动执行。"},
+    {"id":"access-switch","path":["设置","辅助功能","切换控制"],"discovery":"动态页；须有实际开关和独立退出路径，不自动启用扫描。"},
+    {"id":"access-guided","path":["设置","辅助功能","引导式访问"],"static_plists":["AccessibilitySettings.bundle/GuidedAccessSettings.plist","AccessibilitySettings.bundle/GuidedAccessSecuritySettings.plist"],"discovery":"本计划只核对可见设置；不创建密码、不启动会锁定 App 的会话。"},
+    {"id":"access-shortcut","path":["设置","辅助功能","辅助功能快捷键"],"static_plists":["AccessibilitySettings.bundle/TripleClickSettings.plist"],"discovery":"静态27个选择项包含开发项/设备条件项；不可当成27个实机选项，不全选。"},
+    {"id":"access-per-app","path":["设置","辅助功能","App专属设置"],"discovery":"动态 App 列表；只使用本地测试 App，区分默认值与明确开/关。"},
+    {"id":"access-button","path":["设置","辅助功能","主屏幕按钮或侧边按钮"],"static_plists":["AccessibilitySettings.bundle/HomeClickSettings.plist"],"discovery":"以实机实际按钮入口为准；Home事件可用不证明物理三击或长按支持；Apple Pay确认项排除。"},
+    {"id":"access-siri","path":["设置","辅助功能","Siri"],"static_plists":["AccessibilitySettings.bundle/SiriSettings.plist"],"discovery":"键入Siri与在线服务可用性分开，通知播报依赖音频，不能仅凭开关确认服务。"}
+  ],
+  "cases": [
+    {
+      "id":"additional.discovery.root","page":"root","dependency_class":"none","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["主代理提供当前构建及已解锁设置根页截图；本轮仅登记，不切换任何设置。"],
+      "steps":["逐屏滚动，按分组、标签、出现序号记录全部根行及开关/链接/灰显状态。","对飞行模式、通知、声音、专注、屏幕使用时间、通用、控制中心、显示与亮度、主屏幕、辅助功能逐项对应本计划 page ID；缺失项必须到达底部后再登记。","安全入口由主代理按需展开；账户、支付、SOS、还原抹除保持未进入，并记录原因。"],
+      "assertions":["每个观察行有页面路径、状态、截图引用；静态不存在的动态行仍进入观察记录。","只证明发现和导航；不得将所有已发现行计为功能已通过。"],
+      "restore":["回到原滚动位置和原页面；无偏好修改。"]
+    },
+    {
+      "id":"additional.airplane.radio-policy","page":"airplane","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["单独安排网络可中断窗口；记录飞行模式、Wi-Fi原状态与当前真实链路。","主代理已验证可恢复原连接；未知蜂窝能力和当前蓝牙Unavailable分别标注，不启用蓝牙驱动。"],
+      "steps":["仅打开飞行模式，记录Wi-Fi是否按该机既有策略保留，核对实际关联/请求结果与图标。","若Wi-Fi仍开，单独关闭Wi-Fi并确认链路停止；再显式打开Wi-Fi，观察飞行模式能否保持开启并重新连接。","关闭飞行模式后返回根页再进入，核对策略及链路。"],
+      "assertions":["开关、系统射频策略和实际可用无线链路一致；飞行模式下显式打开Wi-Fi不能导致飞行模式自行关闭。","无蜂窝/蓝牙证据时只报告Wi-Fi子结果，不宣称所有射频已关断；一次性wland up成功不证明Settings接管。"],
+      "restore":["恢复飞行模式与Wi-Fi最初组合及原已授权网络，核对原链路；恢复失败即停止后续网络用例。"]
+    },
+    {
+      "id":"additional.notifications.app-delivery","page":"notifications","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["满足local-notifications；记录测试App通知权限、横幅、锁屏、通知中心及声音状态，专注/摘要不干预。"],
+      "steps":["在测试App通知页关闭允许通知，调度编号N1本地通知并将App退至后台。","打开允许通知，只启用横幅，后台调度N2；再仅启用通知中心，调度N3并查看中心。","返回通知根页再进入测试App，核对各开关未回退。"],
+      "assertions":["N1没有系统展示；N2有横幅；N3进入通知中心且无横幅，分别保存对应时间窗口。","App内自绘提示不算系统通知；fixture未成功调度时不能用未出现的通知证明禁用有效。"],
+      "restore":["恢复该测试App的全部原通知设置，撤销未触发的N1-N3并只清除这些测试通知。"]
+    },
+    {
+      "id":"additional.notifications.preview-lock","page":"notifications","extends_primary":["notifications.preview"],"dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["满足local-notifications；已知正常锁定/解锁方式，不修改密码；记录全局与测试App预览覆盖值。"],
+      "steps":["分别设置始终、解锁时、从不，使用新的同结构测试通知比较锁屏及解锁后的正文。","若App有独立预览值，设置与全局不同的值，核对生效层级，然后返回再进入。"],
+      "assertions":["始终可显示测试正文，从不隐藏正文；解锁时随真实锁定状态改变，标题/通知存在与正文可见分开记录。","有效值符合App覆盖或全局继承，不能以开关勾选代替正文观察。"],
+      "restore":["先恢复App覆盖值，再恢复全局值；移除测试通知并恢复最初锁定状态。"]
+    },
+    {
+      "id":"additional.notifications.count-stack-list","page":"notifications","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["计数/叠放/列表确实可见；测试fixture可生成至少三条不同编号通知；记录原展示方式。"],
+      "steps":["依次选择当前可用的计数、叠放、列表，在同一锁屏区域查看三条测试通知。","展开计数或叠放，核对编号和数量，再返回通知设置。"],
+      "assertions":["展示形态随选择变化，展开后通知内容与数量不丢失；没有该选项则单列not-visible。"],
+      "restore":["恢复原展示方式并只清理本轮测试通知。"]
+    },
+    {
+      "id":"additional.sound.ringer-buttons","page":"sound","extends_primary":["sound.volume"],"dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["满足audio；确认音量物理键可用；记录铃声提醒音量、媒体音量、按键调整开关。"],
+      "steps":["以安全低音量播放本地铃声预览，改变提醒音量并听取响度。","无媒体播放时关闭按键调整，按一次音量键，核对提醒滑杆；开启按键调整后重复。","返回根页再进入声音页，核对提醒音量保持。"],
+      "assertions":["真实预览响度随提醒滑杆变化；开关关闭时物理键不改变提醒档位，开启时可改变。","扬声器不可用记blocked-driver，不能用滑杆或HUD代替听音。"],
+      "restore":["恢复提醒音量、媒体音量及按键调整开关，停止所有预览音。"]
+    },
+    {
+      "id":"additional.sound.keyboard-feedback","page":"sound","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["键盘反馈子页可见；audio和haptics分别有证据，缺失的通路单列阻塞；记录静音及反馈原值。"],
+      "steps":["在空白本地测试文本中，声音开/触感关输入abc；再声音关/触感开重复。","两项都关再重复，逐段记录可听按键声和物理触感。"],
+      "assertions":["两种反馈独立受控，均关时不应保留任一反馈；静音策略导致的声效抑制须记录。"],
+      "restore":["恢复两个反馈值和静音状态，清除本轮临时文字。"]
+    },
+    {
+      "id":"additional.focus.allow-local-app","page":"focus","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["满足local-notifications；仅有本机、未同步的临时专注模式可用；不修改原联系人/家庭/跨设备共享。"],
+      "steps":["创建名为Reno Settings Test的本地临时模式，关闭自动启用，只允许测试App A。","启用该模式，分别由已获通知权限的测试App A/B发出编号通知；B若使用允许列表则保持未允许。","停用模式后由B重发新编号通知；返回设置核对启用状态。"],
+      "assertions":["A按允许策略展示，B在专注开启时无即时提示、停用后新通知恢复；后台未调度不能误判为拦截。","模式状态与控制中心/状态栏一致，不影响账户或其它设备。"],
+      "restore":["停用并删除仅本轮创建的临时模式，清理测试通知，恢复原正在使用的专注状态。"]
+    },
+    {
+      "id":"additional.focus.local-schedule","page":"focus","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["已有本轮专用、未同步临时模式；设备时间可靠；原模式无当前生效干扰。"],
+      "steps":["为临时模式设置从当前时间后2分钟开始、持续2分钟的当天时段；不改系统时钟。","观察开始、结束前后模式状态，返回定时页确认保存；若系统最小时间粒度更大，记录实际时段后按该时段观察。"],
+      "assertions":["到起始时间自动启用，到结束时间自动退出，时间与日历/时区一致；只有定时摘要变更不能通过。"],
+      "restore":["删除本轮时段和临时模式并恢复先前专注状态；不删除已有计划。"]
+    },
+    {
+      "id":"additional.screen-time.activity","page":"screen-time","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["屏幕使用时间已启用且不受家庭/MDM/密码限制；不为测试启用或关闭整套服务，以免改变历史记录。","满足local-test-app；记录该App当天原活动时长。"],
+      "steps":["在本地测试App前台连续停留3分钟，再返回屏幕使用时间等待最多2分钟刷新。","展开当天和App明细，记录该App使用时段与全局统计。"],
+      "assertions":["该App新增约3分钟活动（按页面显示粒度判定）且归属正确，不能仅以统计页面打开通过。","服务未启用时记blocked-fixture，不清空或重建历史。"],
+      "restore":["退出测试App，保留正常生成的活动历史；注明该3分钟无法无损单独撤销。"]
+    },
+    {
+      "id":"additional.screen-time.app-limit","page":"screen-time","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["服务已启用且无密码/家庭管理限制；专用测试App当天用量已知，未被既有规则覆盖；现有规则完整记录。"],
+      "steps":["仅为测试App添加1分钟限额；若页面提供达到限额阻止开关，记录实际值并只在无需新密码时测试。","前台使用至阈值后观察限制页面；返回设置核对目标、天数和额度。","删除仅本轮创建的规则后重新打开App。"],
+      "assertions":["阈值后出现限额提示或该模式明确提供的阻止行为；不设置密码时不要声称不可绕过。","删除测试规则后访问恢复，已有App限额未改变。"],
+      "restore":["确保测试规则已移除，原所有规则和阻止策略保持；测试用量记录留存并注明。"]
+    },
+    {
+      "id":"additional.screen-time.downtime","page":"screen-time","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["仅限无原停用时间计划、无家庭/密码策略的测试环境；设置与退出通路不会被限制；使用专用App。"],
+      "steps":["记录始终允许列表，选择短期手动停用时间并观察不在允许列表的测试App。","通过设置结束本轮停用时间，重新打开测试App。"],
+      "assertions":["停用时间内出现对应限制，结束后解除；允许列表不被自动清空，不能误改真实规则。"],
+      "restore":["结束本轮停用时间，确认没有新增计划、密码或允许列表变更；有既有策略时整项阻塞。"]
+    },
+    {
+      "id":"additional.general.keyboard-punctuation","page":"general","extends_primary":["general.keyboard"],"dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"KeyboardSettings.bundle/Preferences_base.plist","match":{"id":"KeyboardAutocapitalization"}},{"plist":"KeyboardSettings.bundle/Preferences_base.plist","match":{"id":"KeyboardPeriodShortcut"}}],
+      "preconditions":["已有英文软件键盘和本地可编辑纯文本fixture；记录自动大写与句号快捷键原值，使用普通正文输入框。"],
+      "steps":["自动大写关/开各输入新句hello，观察首字母。","句号快捷键关/开分别输入word后连续两个空格；保持相同语言/键盘和输入间隔。","退出键盘页再进入核对状态。"],
+      "assertions":["自动大写开启时新句首字母大写；双空格转换是否发生与句号开关一致；URL或密码输入框不作为正文样本。"],
+      "restore":["恢复两个原值及原输入语言，清除测试文字。"]
+    },
+    {
+      "id":"additional.general.text-replacement","page":"general","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["文本替换入口可见且有本地文本fixture；原列表已记录；本地专用词条不与既有快捷码冲突。"],
+      "steps":["新增短语Reno test phrase、快捷码zzreno731，保存并返回列表。","在普通正文输入zzreno731和空格，观察替换；返回词条确认短语。"],
+      "assertions":["正文中展开为准确短语，列表只增加一个测试条目，空格/标点行为可记录且不丢字。"],
+      "restore":["只删除zzreno731对应的本轮词条，验证快捷码不再展开，保留原词条。"]
+    },
+    {
+      "id":"additional.general.calendar-week-start","page":"general","extends_primary":["general.language"],"dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"InternationalSettings.bundle/InternationalSettings.plist","match":{"id":"FIRST_WEEKDAY"}}],
+      "preconditions":["语言与地区中的一周起始日实际可见；已有使用系统日历首日的本地日历视图；记录原值。"],
+      "steps":["只在周日/周一之间切换起始日，重进日历月视图核对列标题顺序。","回到语言与地区确认选中值，不修改语言、区域、实际日期时间。"],
+      "assertions":["星期列排序按首日改变，日期本身及已有事件不变；fixture覆盖系统首日时须阻塞效果验收。"],
+      "restore":["恢复原首日并核对日历列顺序恢复。"]
+    },
+    {
+      "id":"additional.general.24hour","page":"general","extends_primary":["general.date-time"],"dependency_class":"none","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["日期与时间中24小时制可见；记录原值与可靠UTC/时区，只改显示格式。"],
+      "steps":["关闭/开启24小时制，分别查看锁屏或时钟App时间格式；返回日期与时间页核对保持。"],
+      "assertions":["时制格式响应，绝对时间与时区未发生跳变；若当前小时无法区分则改看有下午时刻的本地时钟显示fixture。"],
+      "restore":["恢复原时制；核对绝对时间没有被更改。"]
+    },
+    {
+      "id":"additional.general.background-task","page":"general","extends_primary":["general.background-refresh"],"dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["已安装可记录实际后台任务执行时间的本地fixture；记录全局/单App刷新、低电量模式和前台生命周期。"],
+      "steps":["全局允许且测试App允许时，按fixture设计请求后台任务并记录调度和实际执行。","仅关闭该App后台刷新，在相同条件重复请求，再返回设置核对状态。"],
+      "assertions":["开启组必须有真实后台执行证据；系统调度无保证时记inconclusive，不能以短时间未执行证明关闭生效。","偏好保存与任务效果分项报告；无合适fixture只验收导航不算功能通过。"],
+      "restore":["恢复全局与单App值，取消本轮未执行任务，恢复低电量模式原值。"]
+    },
+    {
+      "id":"additional.control-center.in-app","page":"control-center","dependency_class":"none","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"ControlCenterSettings.bundle/ControlCenterSettings.plist","match":{"id":"ALLOWED_WITHIN_APPS"}}],
+      "preconditions":["确认本机实际控制中心手势；记录应用内访问原值，使用无敏感信息的普通App。"],
+      "steps":["关闭应用内访问，在同一App内尝试实际控制中心手势，再回主屏幕重复。","开启应用内访问，在同一App内用相同手势重试；返回设置页。"],
+      "assertions":["关闭时App内不出现控制中心，主屏幕仍可访问；开启后App内出现并可关闭。"],
+      "restore":["恢复应用内访问原值并关闭控制中心，回到起始App。"]
+    },
+    {
+      "id":"additional.control-center.modules","page":"control-center","dependency_class":"none","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["动态包含/更多控制列表可见；记录全部现有控制与顺序；选择已可用的计算器等无外设控制，不选录音、闪光灯或账户功能。"],
+      "steps":["添加一个原未包含的安全控制，拖到不同位置，打开控制中心检查位置及功能入口。","移除该测试控制后重新展开控制中心，返回设置核对顺序。"],
+      "assertions":["控制真实增删且排序对应；点击计算器入口能进入已存在的计算器，不能只验证设置列表移动。"],
+      "restore":["恢复完整原顺序及包含列表，不改已有家庭自动化。"]
+    },
+    {
+      "id":"additional.display.bold-navigation-persistence","page":"display","extends_primary":["display.bold"],"execution_owner":"primary-agent","dependency_class":"diagnostic","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["主代理安排独占复测，本任务不执行；保留已报告失败，不清偏好、不重启、不套用Watch定义。","在本版本真实动态控制器中定位getter/setter及偏好域/键/用户/host/container后，才允许安排相应只读持久化采样；未定位则标记unknown。"],
+      "steps":["记录切换前开关和同一段文字字重；打开一次粗体并留存即时截图及可用的真实偏好读回。","只导航返回设置根页，比较相同根行字重，再只导航进入显示与亮度；全程不执行toggle-off。","分开记录即时效果、返回后效果、重进后的开关与已定位持久化状态；将console无已识别崩溃作为单独观察。"],
+      "assertions":["只有三阶段开关及字体均保持、真实偏好读回一致，才能满足本用例的导航持久性条件。","出现绿色后自行关闭或根页字重恢复即失败；不能因无崩溃、短暂变粗、ACK成功宣称pass或冻结已修复。","偏好服务读回/文件与UI差异用于区分setter未持久化、getter回退、缓存/用户域不一致或其它覆盖；未定位实现前不认定根因。"],
+      "restore":["由主代理在取证完成后恢复记录的原粗体状态并核对两页；若无法稳定恢复则保留失败证据并停止，不用重启清理。"]
+    },
+    {
+      "id":"additional.display.appearance-schedule","page":"display","extends_primary":["display.appearance"],"execution_owner":"primary-agent","dependency_class":"none","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["由主代理排期，避开当前显示复测；自动外观与自定时间实际可见；记录原外观、自动状态和时段。"],
+      "steps":["将自定深色开始时间设为当前时间后2分钟，浅色开始设为再后2分钟；不修改系统时间。","等待两个边界，检查设置和普通系统App背景文字；返回外观页核对状态。"],
+      "assertions":["到相应时间实际切换外观且文字可辨认，计划仍保存；页面无此功能则not-visible。"],
+      "restore":["恢复原时段、自动开关及实际外观；核对恢复没有遗留即将触发的测试时段。"]
+    },
+    {
+      "id":"additional.home.library-badges","page":"home","extends_primary":["home.layout"],"dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["本地测试App已有可控badge，App通知标记权限允许；记录主屏幕页的资源库标记原值与badge。"],
+      "steps":["使测试App显示badge=3，分别关闭/开启资源库通知标记，观察资源库中该App的实际图标。","查看同一App主屏幕图标区分作用范围，返回设置页核对。"],
+      "assertions":["资源库图标标记随开关变化，不将主屏幕图标当成资源库证据；App没有badge时记blocked-fixture。"],
+      "restore":["恢复标记选项与测试App原badge数，清理本轮通知。"]
+    },
+    {
+      "id":"additional.home.search-button","page":"home","dependency_class":"none","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["主屏幕设置内搜索显示开关实际可见；记录原值与原主页。"],
+      "steps":["关闭该开关返回主页观察底部搜索入口；开启后点击入口，输入不含隐私的测试词再取消。"],
+      "assertions":["入口隐藏/出现与开关一致，开启时能展开搜索并取消；未提供此项则not-visible，不能假设所有机型具有。"],
+      "restore":["恢复原显示值、清空测试搜索并回原主页。"]
+    },
+    {
+      "id":"additional.home.new-app-placement","page":"home","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["已有由主代理另行安排的本地测试App安装流程及可撤销空白测试图标；本任务不安装或卸载任何App。","记录新下载App目标和主页布局；没有两个独立新App样本就blocked-fixture。"],
+      "steps":["分别选择添加到主屏幕和仅App资源库，各配合一次另行授权的本地测试安装。","安装完成后搜索测试App并观察主页与资源库位置，禁止将既有App移动当成新安装行为。"],
+      "assertions":["两次全新安装各落在相应位置，资源库均可找到；只切选项或移动旧图标不能通过。"],
+      "restore":["恢复原目标和主页布局；测试App清理由负责安装的主代理按其授权处理，不动用户App。"]
+    },
+    {
+      "id":"additional.access.discovery","page":"access","dependency_class":"none","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["主代理提供当前辅助功能根页及实际语言；本轮仅登记。"],
+      "steps":["完整滚动视觉、动作交互、听觉、通用区域，记录所有实际标签与开关摘要。","对应本计划辅助功能子页，登记控制类型、灰显/可见状态及父开关；对不存在静态plist的显示文字大小、动态效果、触控、音频视觉、App专属设置保留动态来源。","记录旁白、缩放、切换控制及引导式访问入口，未满足safe-exit前不启用。"],
+      "assertions":["记录没有混入Nano/Watch、iPad专用或开发项；无法解释的requiredCapabilities保留原值，不能猜成已满足。"],
+      "restore":["回到原辅助功能根页位置；不更改任何辅助开关。"]
+    },
+    {
+      "id":"additional.access.button-shapes-labels","page":"access-display","dependency_class":"none","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["按钮形状、开关标签实际可见；记录原值，选定同一返回按钮和普通设置开关作样本。"],
+      "steps":["只切按钮形状，查看同一可点击文本的下划线或按钮形状；恢复后再切开关标签。","观察开关是否出现对应的I/O标识，返回再进入核对两个选项。"],
+      "assertions":["按钮可辨识特征实际改变；开关标签视觉改变但开关自身值不被反转；不能将字重变化当成按钮形状通过。"],
+      "restore":["恢复两项原值并核对样本按钮及开关。"]
+    },
+    {
+      "id":"additional.access.reduce-whitepoint","page":"access-display","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["降低白点可见；由主代理避开亮度测试；固定背光、自动亮度及外观，记录原白点百分比；有真实面板亮度比较方法。"],
+      "steps":["在相同白/灰色本地样本上关闭再开启白点降低，比较页面允许的25%及75%两档。","返回根页重进，核对百分比及白色样本。"],
+      "assertions":["实际面板白色强度随白点降低量变化，灰阶可分辨；截图像素或滑杆变化不能单独通过面板效果。"],
+      "restore":["恢复原白点开关/百分比及固定前的背光相关值。"]
+    },
+    {
+      "id":"additional.access.auto-brightness","page":"access-display","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["自动亮度入口实际可见；环境光传感器与背光反馈有真实证据；固定同一屏幕内容及可记录的两种环境照度。"],
+      "steps":["自动亮度关闭时改变环境照度观察面板；开启后在相同两档照度观察，记录稳定所需时间与传感器值。"],
+      "assertions":["开启后面板亮度按环境变化且关闭时保持手动值；无传感器/背光证据则blocked-driver。"],
+      "restore":["恢复原自动亮度和手动亮度，撤去测试光照。"]
+    },
+    {
+      "id":"additional.access.motion-video-preview","page":"access-motion","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["自动播放视频预览选项实际可见；已有明确遵循该系统偏好的本地短视频预览fixture；减弱动态保持原值。"],
+      "steps":["关/开视频预览自动播放，各重新进入同一fixture页面，记录是否无点击开始播放。","停留相同时长，手动点播放核对视频解码本身可用。"],
+      "assertions":["自动开始行为受开关影响，手动播放仍可用；仅有静态缩略图或不遵循该偏好的网页不能用来判失败/成功。"],
+      "restore":["恢复自动播放原值，停止视频并返回起始页。"]
+    },
+    {
+      "id":"additional.access.zoom-region-focus","page":"access-zoom","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/ZoomSettings.plist","match":{"id":"ZoomTouchEnabled"}},{"plist":"AccessibilitySettings.bundle/ZoomSettings.plist","match":{"id":"ZoomShouldFollowFocus"}},{"plist":"AccessibilitySettings.bundle/ZoomSettings.plist","match":{"id":"ZoomLensMode"}}],
+      "preconditions":["满足safe-exit；操作者能执行该页显示的缩放退出手势；准备可编辑长文本；记录区域、倍率、跟随焦点和开关。"],
+      "steps":["以低倍率开启缩放，在可用的全屏/窗口区域间切换并观察放大范围。","关/开跟随焦点，将文本光标移至可见边缘以外，观察放大区域是否跟随；再回设置。"],
+      "assertions":["放大范围符合区域，焦点追踪随开关变化，触控目标与视觉位置一致；失去退出能力立即停止。"],
+      "restore":["按事先验证路径恢复倍率、区域、跟随焦点及缩放总开关，确认界面和触控回到原态。"]
+    },
+    {
+      "id":"additional.access.voiceover-focus-speech","page":"access-voiceover","extends_primary":["access.voiceover"],"dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/VoiceOverSettings.plist","match":{"id":"VoiceOverTouchEnabled"}},{"plist":"AccessibilitySettings.bundle/VoiceOverSettings.plist","match":{"id":"SpeakingRateSlider"}},{"plist":"AccessibilitySettings.bundle/VoiceOverSettings.plist","match":{"id":"CaptionPanel"}}],
+      "preconditions":["满足audio及safe-exit；操作者熟悉旁白选中/双击激活手势；声音已下载；记录原速率和字幕面板。"],
+      "steps":["开启旁白，在三个已知安全按钮间移动焦点，听取名称并用双击激活一个返回按钮。","比较两个安全语速档位的相同短句；如字幕面板可见，核对其文本与播报焦点。"],
+      "assertions":["实际播报与焦点标签一致，单次轻点选择、双击激活的行为正确；只有焦点框/字幕不算音频通过。"],
+      "restore":["恢复语速和字幕面板，通过已验证退出路径恢复旁白原状态，确认普通触控恢复。"]
+    },
+    {
+      "id":"additional.access.spoken-highlight-rate","page":"access-spoken","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/SpeechSettings.plist","match":{"key":"QuickSpeakEnabled"}},{"plist":"AccessibilitySettings.bundle/SpeechSettings.plist","match":{"id":"QuickSpeakRate"}},{"plist":"AccessibilitySettings.bundle/HighlightContentSettings.plist","match":{"id":"HighlightContent"}},{"plist":"AccessibilitySettings.bundle/HighlightContentSettings.plist","match":{"id":"HighlightSentenceOption"}}],
+      "preconditions":["满足audio；有本地已安装声音及两句可选择测试文字，记录朗读、突出显示和语速原值。"],
+      "steps":["开启朗读所选项，选中两句测试文字并触发朗读。","突出显示选择词语和句子，观察高亮推进；以同一段落比较两个语速档。"],
+      "assertions":["实际语音内容正确，词/句高亮随朗读推进；速率改变影响实测时长而不丢句；隐藏子项需先满足父开关。"],
+      "restore":["停止朗读并恢复原速率、突出显示模式和朗读所选项状态。"]
+    },
+    {
+      "id":"additional.access.typing-feedback","page":"access-spoken","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/TypingFeedbackSettings.plist","match":{"label":"LETTER"}},{"plist":"AccessibilitySettings.bundle/TypingFeedbackSettings.plist","match":{"label":"WORD_FEEDBACK"}}],
+      "preconditions":["满足audio；普通英文文本fixture；记录字符/词语反馈原值，旁白关闭以免混淆来源。"],
+      "steps":["仅开启字符反馈，缓慢输入cat；仅开启词语反馈，输入cat加空格；两者关闭后重复。"],
+      "assertions":["字符组按字符播报，词语组在词完成时播报，关闭组无该反馈；按键点击音不算语音反馈。"],
+      "restore":["恢复字符/词语反馈与旁白原状态，删除测试文字。"]
+    },
+    {
+      "id":"additional.access.assistive-opacity","page":"access-assistive","extends_primary":["access.assistive-touch"],"dependency_class":"none","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/HandSettings.plist","match":{"id":"IdleOpacity"}},{"plist":"AccessibilitySettings.bundle/AssistiveTouchIdleOpacitySettings.plist","match":{"id":"IdleSlugOpacity"}}],
+      "preconditions":["辅助触控可用且退出路径确认；记录总开关、按钮位置和闲置透明度。"],
+      "steps":["开启辅助触控，设置闲置透明度15%，等按钮进入闲置态后截图；触摸激活检查可见性。","改为100%，在同一背景/位置比较闲置按钮；返回设置确认保持。"],
+      "assertions":["闲置按钮透明度确有差异，激活后可操作；15%不应用到整个屏幕，也不造成触控死区。"],
+      "restore":["恢复原透明度、按钮位置和总开关，确认浮层回到初始状态。"]
+    },
+    {
+      "id":"additional.access.touch-hold","page":"access-touch","extends_primary":["access.touch"],"dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["触控调节/按住持续时间实际可见；满足safe-exit；本地点击计数fixture能记录按下/松开时刻；不与主代理并行输入。"],
+      "steps":["记录阈值及所有触控调节原值，将按住持续时间设为页面允许的约0.30秒。","在计数fixture分别进行约0.10秒和0.50秒按压，各三次并记录时间；关闭该项以同样短按作对照。"],
+      "assertions":["开启时短于阈值不触发、长于阈值一次触发；关闭时短按恢复响应；命令ACK不是触摸效果。"],
+      "restore":["先恢复按住时长及其它触控调节项，再恢复总开关，验证普通短按与返回正常。"]
+    },
+    {
+      "id":"additional.access.touch-ignore-repeat","page":"access-touch","extends_primary":["access.touch"],"dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["忽略重复实际可见；满足safe-exit及点击计数fixture；按住时长/轻点辅助等不干预，记录原值。"],
+      "steps":["选择约0.30秒忽略重复阈值，分别做间隔约0.10秒和0.60秒的两次轻点。","关闭忽略重复，在同一fixture重复短间隔双点，核对实际点击数。"],
+      "assertions":["开启时短间隔合并、长间隔保留两次，关闭时两次短间隔点击可分别记录；手势识别双击与原始点击应区分。"],
+      "restore":["恢复阈值、忽略重复及所有临时父开关，检查普通输入未受抑制。"]
+    },
+    {
+      "id":"additional.access.haptic-touch-duration","page":"access-touch","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["触感触控快/慢选项及页面测试图片实际可见；记录原档，不假设本机有3D Touch压力传感器。"],
+      "steps":["选择快和慢，各在页面测试图片按住相同位置三次并记录预览出现延迟；返回再进入核对值。"],
+      "assertions":["慢档预览出现耗时大于快档且可取消；振动有无单列haptics，不以预览动画证明振动。"],
+      "restore":["恢复原档并关闭预览。"]
+    },
+    {
+      "id":"additional.access.reachability-backtap","page":"access-touch","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["分别确认便捷访问/轻点背面实际可见；轻点背面需运动传感器可用和实际物理轻点，不能用触屏tap模拟；记录原动作。"],
+      "steps":["便捷访问关/开各执行该机实际支持的触发手势，观察内容区域位置及恢复。","仅在传感器已验收时，将双击背面临时设为无副作用的控制中心，三击保持原样，物理轻点后检查结果。"],
+      "assertions":["便捷访问移动内容并正确恢复触摸坐标；背面动作有真实物理触发证据，无传感器则该子项blocked-driver。"],
+      "restore":["恢复便捷访问及双击背面原动作，关闭控制中心并恢复全屏内容。"]
+    },
+    {
+      "id":"additional.access.software-keyboard-case","page":"access-keyboard","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/KeyboardsSettings.plist","match":{"id":"LOWERCASE_KEYBOARD"}}],
+      "preconditions":["已有英文软件键盘及普通输入框；记录显示小写键盘原值，自动大写策略固定。"],
+      "steps":["关/开显示小写键盘，在Shift关闭和开启两种状态分别查看键帽并输入a/A。"],
+      "assertions":["键帽显示形式随该开关变化；实际输入大小写仍由Shift控制，不应因键帽全大写就输出全大写。"],
+      "restore":["恢复该开关、Shift及输入语言，删除测试文字。"]
+    },
+    {
+      "id":"additional.access.hardware-keyboard","page":"access-keyboard","dependency_class":"external-device","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/FullKeyboardAccessSettings.plist","match":{"id":"FKAEnabledSwitch"}},{"plist":"AccessibilitySettings.bundle/KeyboardsSettings.plist","match":{"label":"KEY_REPEAT"}},{"plist":"AccessibilitySettings.bundle/KeyboardsSettings.plist","match":{"label":"SLOW_KEYS"}}],
+      "preconditions":["满足external-input与safe-exit；记录外接键盘型号、连接证据及重复/慢速/全键盘控制原值；蓝牙路径当前不可用则阻塞。"],
+      "steps":["开启全键盘控制，用页面实际说明的键移动焦点并激活安全按钮。","在纯文本fixture长按a对照重复开/关；慢速键阈值两侧各短按/长按一次。"],
+      "assertions":["真实键盘焦点和输入符合配置，慢速键按阈值过滤；软件键盘或USB Home不替代外设证据。"],
+      "restore":["恢复全部键盘辅助值，清除测试文字，保持外设原连接状态。"]
+    },
+    {
+      "id":"additional.access.audio-mono-balance","page":"access-audio","dependency_class":"external-device","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["audio可用且有真实立体声耳机/输出；本地左右声道分别报L/R的fixture；记录单声道、平衡和音量。"],
+      "steps":["单声道关闭，平衡左/中/右各播放同一L/R样本；在中央位置开启单声道再播放。"],
+      "assertions":["平衡端点分别抑制另一声道；单声道时两边包含合并的L/R内容；单扬声器或日志路由不能证明立体声效果。"],
+      "restore":["先恢复平衡、单声道及安全音量，停止样本，恢复原输出路由。"]
+    },
+    {
+      "id":"additional.access.hearing-braille-pointer","page":"access-hearing","dependency_class":"external-device","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["当前蓝牙Unavailable，此用例现为blocked-driver；未来需分别提供自有兼容助听设备、盲文显示器或指针设备，不将它们视为同一能力。"],
+      "steps":["只对已具备的设备登记准确设置入口、发现/连接状态和设备标识。","助听设备验证实际音频；盲文从旁白>盲文检查与已知文字一致的点字及翻页；指针设备从辅助触控>设备验证指针和按钮。"],
+      "assertions":["每类设备有独立的真实链路和输出/输入证据；资源中的Braille/Mouse控制器不证明连接支持。"],
+      "restore":["恢复该设备原路由、配置和连接状态；只移除本轮新建测试配对，保留既有配对。"]
+    },
+    {
+      "id":"additional.access.captions-style","page":"access-captions","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/CaptioningStyle.plist","match":{"label":"TEXT_SIZE"}},{"plist":"AccessibilitySettings.bundle/CaptioningStyle.plist","match":{"colorType":"textColor"}}],
+      "preconditions":["本地带独立字幕轨的测试视频，播放器遵循系统字幕样式；记录原选中样式，使用本轮新建的临时样式。"],
+      "steps":["临时样式分别选大字号及明显不同的文字色，检查预览再实际播放字幕。","若视频覆盖选项存在，分别记录允许覆盖/禁用覆盖下的实际样式，不修改媒体文件。"],
+      "assertions":["字幕文字大小/颜色在实际播放中变化；只有预览改变属于部分结果，烧录字幕不适合此用例。"],
+      "restore":["恢复原选中样式，仅删除本轮临时样式，停止视频并恢复原字幕开关。"]
+    },
+    {
+      "id":"additional.access.sound-recognition","page":"access-recognition","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/DetectorSettings.plist","match":{"label":"DOOR_BELL"}}],
+      "preconditions":["满足microphone；声音识别及已安装本地模型可用；选择普通门铃测试样本，不用真实火警/急救事件。"],
+      "steps":["只启用门铃识别，以固定距离和音量播放测试样本三次，记录识别提示和延迟；关闭后重复相同样本。"],
+      "assertions":["开启组有与门铃匹配的实际识别提示，关闭组无新识别；模型未安装或麦克风无输入则blocked-driver/fixture。"],
+      "restore":["恢复声音识别总开关及类别原值，停止样本并只清除本轮识别通知。"]
+    },
+    {
+      "id":"additional.access.voice-control-overlay","page":"access-voice-control","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/CommandAndControlSettings.plist","match":{"id":"COMMAND_AND_CONTROL_FEATURE_SWITCH"}},{"plist":"AccessibilitySettings.bundle/CommandAndControlSettings.plist","match":{"label":"ALWAYS_SHOW_OVERLAY"}}],
+      "preconditions":["microphone、既有本地语音模型及safe-exit均满足；不新增词汇、导入导出或下载；原语言和覆盖层已记录。"],
+      "steps":["启用语音控制，在无敏感内容的测试页使用该语言帮助页所列的显示编号命令。","说出一个已确认安全返回按钮的编号，观察激活；随后停用语音控制。"],
+      "assertions":["真实麦克风语音导致编号覆盖层和正确按钮动作；只显示覆盖层不能证明语音识别。"],
+      "restore":["恢复总开关、语言及覆盖层原值，确认普通操作正常。"]
+    },
+    {
+      "id":"additional.access.switch-control","page":"access-switch","dependency_class":"external-device","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["实际开关已连接、输入映射已验证；满足独立safe-exit；不改既有开关映射，不使用会锁住唯一输入的自动方案。"],
+      "steps":["在监督下开启切换控制，观察焦点扫描一个已知安全页面，用实际开关选择返回。","记录一次完整扫描周期，与所选扫描时长比较。"],
+      "assertions":["焦点按设定扫描且真实开关可选中目标；退出后普通触控可用，缺外设不得以屏幕高亮通过。"],
+      "restore":["按预先验证路径关闭本轮扫描，恢复原扫描时长和总开关。"]
+    },
+    {
+      "id":"additional.access.guided-discovery-only","page":"access-guided","dependency_class":"restricted","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["只发现当前可见设置，不启用引导式访问、不设置密码、不启动会话。"],
+      "steps":["记录总开关、密码设置、时间限制、自动锁定入口的可见/隐藏状态；不进入密码设置。","记录哪些子项随当前总开关状态不可见，不为发现而改变总开关。"],
+      "assertions":["输出仅为导航/发现结果；引导式访问锁定、超时和退出功能仍未测试。"],
+      "restore":["返回辅助功能根页，无任何偏好修改。"]
+    },
+    {
+      "id":"additional.access.shortcut-single-feature","page":"access-shortcut","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/TripleClickSettings.plist","match":{"tripleClickOption":"reducetransparency"}}],
+      "preconditions":["实际三击物理按钮链路可用且safe-exit已验证；记录原快捷项全列表和降低透明度原值；不选择旁白/引导式访问/支付。"],
+      "steps":["临时仅选择降低透明度，实际三击对应物理按钮；检查控制中心/Dock透明度。","再次三击，核对恢复；返回快捷键页确认选择。"],
+      "assertions":["三击确实切换指定功能且可逆；普通Home ACK不证明三击时序，静态27行不代表实机27项可选。"],
+      "restore":["恢复原快捷项全列表及降低透明度原值，关闭控制中心。"]
+    },
+    {
+      "id":"additional.access.per-app-override","page":"access-per-app","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "preconditions":["App专属设置可见；本地测试App及对照App都遵循系统辅助偏好；记录原App配置、全局降低透明度，避开粗体回归。"],
+      "steps":["仅为测试App设置降低透明度的明确覆盖值；比较该App和对照App相同类型的透明背景。","把该项改为默认，核对继承全局；返回设置确认原覆盖没有被误传播。"],
+      "assertions":["明确覆盖仅影响目标App；默认重新继承全局，不把App本身不支持模糊当作设置无效。"],
+      "restore":["恢复已有App配置，若本轮新建则仅删除测试App的专属设置条目；全局值恢复。"]
+    },
+    {
+      "id":"additional.access.button-speed","page":"access-button","dependency_class":"driver","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/HomeClickSettings.plist","match":{"type":"HOME_CLICK_SPEED"}}],
+      "preconditions":["本机实际可用的Home/侧边按钮及系统多击动作已验证；支付/SOS/语音助手触发风险排除后由主代理独占操作。"],
+      "steps":["记录原速度，选默认/慢速，以同一已记录间隔做物理双击，比较是否识别为系统多击动作。","保持其它按钮操作设置不变，重进页核对选择。"],
+      "assertions":["慢速档允许的多击间隔确有变化；无物理多击链路记blocked-driver，不声称虚拟Home等于实体按钮。"],
+      "restore":["恢复原点击速度并退出多任务等临时页面。"]
+    },
+    {
+      "id":"additional.access.siri-type-discovery","page":"access-siri","dependency_class":"fixture","runtime_status":"not-run","runtime_visible":null,
+      "static_selectors":[{"plist":"AccessibilitySettings.bundle/SiriSettings.plist","match":{"id":"SIRI_SETTINGS_TYPE_TO_SIRI"}}],
+      "preconditions":["Siri入口可见且已有可用本地激活方式；只验证输入界面，不登录账户、不发送语音/文本查询；记录原键入Siri值。"],
+      "steps":["打开键入Siri，用已验证方式唤起Siri，观察是否直接出现文本输入框，输入空白后取消。","关闭该选项再唤起，观察输入界面差异，返回设置。"],
+      "assertions":["唤起界面符合键入选项；在线回答、麦克风识别和播报均不包含在通过范围。"],
+      "restore":["恢复原键入Siri值并完全关闭临时输入界面。"]
+    }
+  ]
+}

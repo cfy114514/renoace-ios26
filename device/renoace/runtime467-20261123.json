@@ -1,0 +1,80 @@
+{
+  "boot_sha256": "7151c75812ef677e55fec0ad0387c9605fc7f405f24c5c2c851468cea7b9dd3f",
+  "source_boot_sha256": "4595fc8dd27e643e2fbcaa0ed1cd6f5be0b89d71232d69c5ed4b2f1ca9c96741",
+  "kernel_sha256": "a0f307f64a388e040f62eeb8ff31beb593d05756381977a21f4e9dee978f662b",
+  "rollback_kernel_sha256": "b5acfae71fe43462ea11e7bdff6bf864d015107cf989cd9df8515ef5d25347f7",
+  "rollback_sha256": "4595fc8dd27e643e2fbcaa0ed1cd6f5be0b89d71232d69c5ed4b2f1ca9c96741",
+  "metal_sha256": "409e30ad85ebd6f47579b7b8578a19194aa51b55237789f89b6ab71f12da10b0",
+  "turnip_sha256": "185454bde1264655afc6ecd9cedce8fcdf9278ad523c6061a444a7f0908ca0bf",
+  "metal_seal_sha256": "5d23c5e12eb473ca7def3928d72a194ebd2fc869a51496ee9af9f7224e43d4ec",
+  "btctl_sha256": "714d321c90120b1998ea56e593680efab846c7e8cc1aa946759393c078780d21",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "attempt": 467,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime465-20261123.json",
+  "runtime_record": "device/renoace/runtime467-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native467/runtime467-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native467/candidate-467-from-465/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native467/rollback-465-from-467/boot-sweet.img",
+  "flash_record": "local-device/ios16-native-467-20261123T102952Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "package_validation": "out/community-pclm10/combined-native467/package-validation.json",
+  "kernel_build": "out/community-pclm10/combined-kernel467/build.json",
+  "parked_in_live_ios": true,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261123T102955Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "trial467": {
+    "capture": "local-device/ios16-firstboot-20261123T102955Z/xnu-usb-console.bin",
+    "gpu_ready": true,
+    "filtered_gpu_submit_observed": true,
+    "swap": 1,
+    "mask": "0x80000007",
+    "layer": 0,
+    "surface_id": 2,
+    "first_active_window_465": {
+      "presents": 1,
+      "copy_max_us": 61743,
+      "tick_max_us": 61816
+    },
+    "first_active_window_467": {
+      "presents": 3,
+      "copy_max_us": 20292,
+      "tick_max_us": 20516
+    },
+    "physical_fps_verified": false,
+    "gpu_blit_is_asynchronous": true,
+    "lock_screen_screenshot": "local-device/phone-ui-20261123T103304Z/phone.png"
+  },
+  "baseline_photos": {
+    "attempt": 465,
+    "capture": "local-device/phone-ui-20261123T102807Z/console.bin",
+    "foreground_aborted": true,
+    "pids": {
+      "MobileSlideShow": 559,
+      "PhotosFileProvider": 560,
+      "fileproviderd": 221
+    },
+    "first_throw_known": false,
+    "fix_applied": false,
+    "analysis": "out/community-pclm10/native-apps466/PHOTOS-465-FOLLOWUP.md"
+  },
+  "clock_visible_world_clock": {
+    "capture": "local-device/phone-ui-20261123T103811Z/phone.png",
+    "opened_from_home": true,
+    "stock_app_first_page_visible": true,
+    "beijing_time_matches_status_bar": true,
+    "timer_verified": false,
+    "alarm_verified": false
+  }
+}

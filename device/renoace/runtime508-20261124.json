@@ -1,0 +1,2188 @@
+{
+ "boot_sha256": "ec0aae7614dba4f1f557a7d68fbd0031109f199d6363550a34d1158a297427f0",
+ "source_boot_sha256": "0835e64f62da10ada9dd11b3158245e424c96523ed6af6f56191221dd7b3a0aa",
+ "kernel_sha256": "7facbde79f4d74d3714d92978caa7a42855c436e9f66bdd9470b53653c3dbb3b",
+ "rollback_kernel_sha256": "3cd7d8f27a313798c5a0e026af91a8f237a221b964691810ffa23e025fb19e56",
+ "rollback_sha256": "0835e64f62da10ada9dd11b3158245e424c96523ed6af6f56191221dd7b3a0aa",
+ "metal_sha256": "89208039e7d5a4874f5cdabb29b292f999635e69ad1b70c433ae1715e8b7c43d",
+ "turnip_sha256": "e8ab5fc958faaff6639500de30a1a3318fcd3502b99ef8004a20795837aab461",
+ "metal_seal_sha256": "e4156b3ac1216a27337ecb33192e4b62d9045ba0bcc22aa5d0f5c166d5bc3b74",
+ "btctl_sha256": "1eb3293f03e235bf257fdf7bf6b352accb8bbfd4cba2b78db668852d420934df",
+ "wland_sha256": "0881146d0737588f9aacf6e8b5068b9bc3d5b2c4f8e270fb924c0e6fdd5de894",
+ "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+ "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+ "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+ "sweet_touch_o_sha256": "1babf4a0e82a3e749fb4a79f0a06c7d91a93d9e5bb2580db3afcfbbf20182e62",
+ "sweet_a6xx_o_sha256": "94750a916441977bd353a9a9829841df4c7a9b41d824a253d1f7ce8636baec98",
+ "sweet_gpu_o_sha256": "b5f179edc6b933b3a137ac379c4cd7384a4b096696418f36be843c9d3ee5dac4",
+ "framebuffer_cpo_sha256": "5239855ae9de9aed07eb47fb819e6e7eed4059a5b31005181d385300b4acfab7",
+ "redwood_apple80211_o_sha256": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+ "uipc_socket_o_sha256": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048",
+ "exception_o_sha256": "4da1bdc8ed1a3eb9954ff43c48de8b9f2ced953da05145c5db0ed337fac2e69e",
+ "sweet_cpufreq_o_sha256": "314e643c858b5f6b91800ac7ff9005449291d9a8012a318481926b15959a1688",
+ "sweet_amfi_o_sha256": "fae0220a8f336e272ade44ad45d78ef9b122c1050517d94924b6e15fad020a41",
+ "kern_exec_o_sha256": "891bd45fd7f56664988f794106bd49f651589210f0723e5edb6a86b85501d092",
+ "SweetBattery_cpo_sha256": "c9ed3186388ff87a32c7c826430b2e7b9cb43c98aa2231ddc1709ef34127e94e",
+ "attempt": 508,
+ "flashed": true,
+ "device_tested": true,
+ "trial_passed": true,
+ "previous_runtime": "device/renoace/runtime507-20261124.json",
+ "runtime_record": "device/renoace/runtime508-20261124.json",
+ "receipt_mirror": "out/community-pclm10/combined-native508/runtime508-20261124.json",
+ "boot_image": "out/community-pclm10/combined-native508/candidate-508-from-507/boot-sweet.img",
+ "rollback_image": "out/community-pclm10/combined-native508/rollback-507-from-508/boot-sweet.img",
+ "flash_record": "local-device/ios16-native-508-20261124T152902Z/result.json",
+ "installer_files": 28,
+ "changed_bootfiles": [],
+ "kernel_changed": true,
+ "changed_kernel_objects": [
+  {
+   "object": "out/community-pclm10/bt-owner-kernel508/reno_bt_owner508.o",
+   "sha256": "dd5a2c2afd02445e879b243f8cf422d18d29b0f4e55c279b3e00fe7abab8fc6c"
+  }
+ ],
+ "package_validation": "out/community-pclm10/combined-native508/package-validation.json",
+ "kernel_build": "out/community-pclm10/combined-kernel508/build.json",
+ "perf_90fps505_build": "out/community-pclm10/perf-90fps505/build.json",
+ "touch_fast504_build": "out/community-pclm10/touch-fast504/build.json",
+ "gpu_hfi503_build": "out/community-pclm10/gpu-hfi503/build.json",
+ "display_cadisplay502_build": "out/community-pclm10/display-cadisplay502/build.json",
+ "display_90hz501_build": "out/community-pclm10/display-90hz501/build.json",
+ "display_dbuf500_build": "out/community-pclm10/display-dbuf500/build.json",
+ "sandbox_build": "out/community-pclm10/apps-sandbox499/build.json",
+ "wifi_build": "out/community-pclm10/wifi-ps496/build.json",
+ "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+ "parked_in_live_ios": false,
+ "recovery_reboot_performed": true,
+ "final_device_mode": "recovery",
+ "recovery_mode_verified": true,
+ "rollback_runtime_verified": false,
+ "observer": "local-device/ios16-firstboot-20261124T152905Z",
+ "observation_complete": true,
+ "observation_elapsed_seconds": 20.1,
+ "installer_commits_observed": true,
+ "panic_marker_observed": false,
+ "gnss_wland506_build": "out/community-pclm10/gnss-wland506/build.json",
+ "gnss_btctl506_build": "out/community-pclm10/gnss-btctl506/build.json",
+ "recovery_reboot_record": "local-device/ios16-confirmed-recovery-20261124T153307Z/result.json",
+ "perf_dcache507_build": "out/community-pclm10/perf-dcache507/build.json",
+ "twrp_power_at_park": {
+  "capacity": 33,
+  "status": "Charging",
+  "voltage_now": 3842000,
+  "current_now": -41,
+  "temp": 271,
+  "usb/input_current_now": 475
+ },
+ "bt_owner_kernel508_build": "out/community-pclm10/bt-owner-kernel508/build.json",
+ "stage508_flashed": true,
+ "parked_in_recovery": true,
+ "trial508": {
+  "raw_evidence": [
+   {
+    "path": "local-device/ios16-confirmed-recovery-20261124T153307Z/console.bin",
+    "bytes": 19182,
+    "sha256": "2997694f1727af623581a104ecb38b4e889bc6f5f092293b83f6f273a20b66c2"
+   },
+   {
+    "path": "local-device/ios16-confirmed-recovery-20261124T153307Z/result.json",
+    "bytes": 359,
+    "sha256": "83bfa91ebc8ea07b1bfde1352bc041cd0ae79e8b2a046f35055f3b7ed1423171"
+   },
+   {
+    "path": "local-device/ios16-confirmed-recovery-20261124T153307Z/twrp-power.txt",
+    "bytes": 148,
+    "sha256": "8b411cacebac07521b41290e37eedc913e1d225f71db165b0b8550dd104ccdb5"
+   },
+   {
+    "path": "local-device/ios16-firstboot-20261124T152905Z/result.json",
+    "bytes": 775,
+    "sha256": "e3767e3b02f040a427136be7b8f4bd98708162db8171dcdd50fb85d145f636aa"
+   },
+   {
+    "path": "local-device/ios16-firstboot-20261124T152905Z/xnu-usb-console.bin",
+    "bytes": 127374,
+    "sha256": "66b3c3d33b4c4f21c0b270491423eecd3bc8f20ccc33a589a5cbc111ee37128f"
+   },
+   {
+    "path": "local-device/ios16-firstboot-20261124T153028Z/result.json",
+    "bytes": 1289,
+    "sha256": "51dc736ec46ad3f5418fd895b566a5fef0421d1fc5c28b3ad31aa431ea31186b"
+   },
+   {
+    "path": "local-device/ios16-firstboot-20261124T153028Z/xnu-usb-console.bin",
+    "bytes": 111901,
+    "sha256": "20e0167c625e1a85fcc2ba4807677bcf940d9132a86e90171a59ddfa6f45dac1"
+   },
+   {
+    "path": "local-device/ios16-native-508-20261124T152902Z/fastboot-flash.txt",
+    "bytes": 163,
+    "sha256": "d0fa13536e16fad00b06ff2d481d929c493a83e2eb9fde9aa5bfbbeaa3e1fc38"
+   },
+   {
+    "path": "local-device/ios16-native-508-20261124T152902Z/result.json",
+    "bytes": 678,
+    "sha256": "0eb02290f41ee5b78eda12e678eb26f14bea9560605cb33ccee479b36bab0e3b"
+   },
+   {
+    "path": "local-device/phone-ui-20261124T153154Z/console.bin",
+    "bytes": 15538,
+    "sha256": "0df197d882542ef85296841944dd812932b29007a33f03c996d755a82e807352"
+   },
+   {
+    "path": "local-device/phone-ui-20261124T153154Z/result.json",
+    "bytes": 2815,
+    "sha256": "e454ab1315b24d8c94a892f53decffb444a768e85bad66cc40444f1faf1af802"
+   },
+   {
+    "path": "local-device/phone-ui-20261124T153206Z/console.bin",
+    "bytes": 56204,
+    "sha256": "3c00acdcbbe8f1f5bef935c1a184c6ad8959e080ea94a0baec433b207bb83259"
+   },
+   {
+    "path": "local-device/phone-ui-20261124T153206Z/result.json",
+    "bytes": 99526,
+    "sha256": "a9b785a10e2b0601d2596511a6456a5f14b29cfac65c16d55de0eb4f016a1362"
+   },
+   {
+    "path": "local-device/phone-ui-20261124T153255Z/console.bin",
+    "bytes": 9247,
+    "sha256": "10ac83c423a1cf7aaa32fe06e8796eea7dbb33656da1441ce75cf53042969f91"
+   },
+   {
+    "path": "local-device/phone-ui-20261124T153255Z/result.json",
+    "bytes": 2827,
+    "sha256": "42cdc79bd37c776c0047abcca242a9fcbc6f027db29155d5a92776e9ae24e89a"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/adb-before-reboot.txt",
+    "bytes": 133,
+    "sha256": "e1070554403adac3599d0e42237ff75896857b8a00fc1165eb01071807d1649f"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/adb-preflight.txt",
+    "bytes": 137,
+    "sha256": "55f7b029d0e052c0382577b97d8fe661842dce7133ac2fdef249262eb1a756a2"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/fastboot-devices.txt",
+    "bytes": 19,
+    "sha256": "10e3f727da124e02d3c6e13c1f38ace70c941b7b3350e3e72a68955fcdc1f2bc"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/native-508-command.txt",
+    "bytes": 6723,
+    "sha256": "29f116469af8ac13e72d3bea44a3d5fef8e2f4eca7d3c1aa0eceeefcd4ac801e"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/recovery-command.txt",
+    "bytes": 413,
+    "sha256": "3fc38376e7a1dfd1b632ab2387fd5be08b4841e5ab6d36cfee67416c11104755"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/steady-65s-command.txt",
+    "bytes": 46738,
+    "sha256": "45a247d7a1c795e612178cc58045f22cbe04b590bd5db9b62df9d07e4f14d765"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/touch-1-home-command.txt",
+    "bytes": 177,
+    "sha256": "f75cf9d27f53768fdc9854bc730ab564b6b279f28bb9038ef9835f216f6e307e"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/touch-1-home-power.json",
+    "bytes": 651,
+    "sha256": "ec56cf82434635aab40879188ac9c23975aadb1324a08b80e222d23527ae7f25"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/touch-2-desktop-command.txt",
+    "bytes": 177,
+    "sha256": "583b3552c0bf47ed270b30e4822d7431aac64de0ff54cd3ac5e0fad09bcf9570"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/touch-2-desktop-power.json",
+    "bytes": 635,
+    "sha256": "5a6761d372d8b1afb64776bc16623516a1e0c0d954e34b391486a44cdb69fb76"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/touch-3-home-command.txt",
+    "bytes": 177,
+    "sha256": "1409a51d3c70cd239c04df44324d6d95d4503f1d071f95178ba062e555b4014f"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/touch-3-home-power.json",
+    "bytes": 618,
+    "sha256": "4a010688f600396d5fc6b2744674c7df7c1c49143079db25c6a7c0286c3d24ce"
+   },
+   {
+    "path": "local-device/stage508-recovery-preflight-20261124T152637Z/validate-only.txt",
+    "bytes": 448,
+    "sha256": "0c48ebaed837c35f62064ea482ab25032b59fa20cff1f75b41011c97d4d75d61"
+   }
+  ],
+  "package_evidence": [
+   {
+    "path": "out/community-pclm10/combined-native508/package-validation.json",
+    "bytes": 2156,
+    "sha256": "1711e6f491a4dd888b3ee76b619df9740b5207bbbfbc40c8022f154a7c3a6011"
+   },
+   {
+    "path": "out/community-pclm10/combined-native508/package508.py",
+    "bytes": 8449,
+    "sha256": "761c1c2fa44ba1153b145106c239b2407e27d493f006046f0ad8460ac9c31670"
+   },
+   {
+    "path": "out/community-pclm10/combined-kernel508/build.json",
+    "bytes": 10041,
+    "sha256": "4899884491ae13abc401aa34d5b4ae0206188689a1e5a166e68c7e3caa5df46c"
+   },
+   {
+    "path": "out/community-pclm10/combined-native508/candidate-508-from-507/boot-sweet.img",
+    "bytes": 80257024,
+    "sha256": "ec0aae7614dba4f1f557a7d68fbd0031109f199d6363550a34d1158a297427f0"
+   },
+   {
+    "path": "out/community-pclm10/combined-native508/rollback-507-from-508/boot-sweet.img",
+    "bytes": 80257024,
+    "sha256": "0835e64f62da10ada9dd11b3158245e424c96523ed6af6f56191221dd7b3a0aa"
+   },
+   {
+    "path": "out/community-pclm10/bt-owner-kernel508/reno_bt_owner508.o",
+    "bytes": 63592,
+    "sha256": "dd5a2c2afd02445e879b243f8cf422d18d29b0f4e55c279b3e00fe7abab8fc6c"
+   },
+   {
+    "path": "device/renoace/runtime507-20261124.json",
+    "bytes": 64170,
+    "sha256": "fedfe862aba12bcc68ad872e77f447c962da710804b0def76c458b47b2ee38f5"
+   },
+   {
+    "path": "out/community-pclm10/bt-owner-kernel508/build.json",
+    "bytes": 9551,
+    "sha256": "928000d736f9600193a5e99df0551bedaff9e9d2e0bd3206976461c9a40527dc"
+   }
+  ],
+  "preflash_gate": {
+   "first_read": {
+    "capacity": 33,
+    "status": "Charging",
+    "voltage_now": 3857000,
+    "current_now": -118,
+    "temp": 255,
+    "usb/input_current_now": 481
+   },
+   "immediately_before_reboot": {
+    "capacity": 34,
+    "status": "Charging",
+    "voltage_now": 3858000,
+    "current_now": -118,
+    "temp": 255,
+    "usb/input_current_now": 475
+   },
+   "min_cell_uv": 3750000,
+   "max_temp_deci_c_exclusive": 420,
+   "passed": true
+  },
+  "flash": {
+   "operation": "native-508",
+   "flash_complete": true,
+   "root_reflashed": false,
+   "gpt_changed": false,
+   "calibration_changed": false,
+   "boot_sha256": "ec0aae7614dba4f1f557a7d68fbd0031109f199d6363550a34d1158a297427f0",
+   "expected_installer_files": 28,
+   "bootloader_battery_soc_ok": true,
+   "reboot_complete": true,
+   "observer": "local-device/ios16-firstboot-20261124T152905Z",
+   "observation_complete": true,
+   "observation_elapsed_seconds": 20.1,
+   "fresh_status_responses": 1,
+   "installer_commits_observed": true,
+   "panic_marker_observed": false,
+   "policy125_output_observed": false,
+   "bluetooth_rom185_output_observed": true,
+   "se1_184_output_observed": true
+  },
+  "first_boot": {
+   "console": {
+    "path": "local-device/ios16-firstboot-20261124T152905Z/xnu-usb-console.bin",
+    "bytes": 127374,
+    "sha256": "66b3c3d33b4c4f21c0b270491423eecd3bc8f20ccc33a589a5cbc111ee37128f"
+   },
+   "receipt": {
+    "path": "local-device/ios16-firstboot-20261124T152905Z/result.json",
+    "bytes": 775,
+    "sha256": "e3767e3b02f040a427136be7b8f4bd98708162db8171dcdd50fb85d145f636aa"
+   },
+   "error_counts": {
+    "panic_cpu": 0,
+    "hfi_no_ack": 0,
+    "device_lost": 0,
+    "rpmh_poison": 0,
+    "s3706_fallback": 0,
+    "live_sig6_crash": 0,
+    "join278": 0,
+    "crash": 6,
+    "bt_owner_hold": 0,
+    "bt_off": 0,
+    "dbuf_reset": 0
+   },
+   "crash_headers": [
+    {
+     "line": 1481,
+     "text": "CRASH WeatherWidget[200] sig 9 code 0x0 sub 0x0 slide 0x37cb0000 mh 0x1024bc000"
+    },
+    {
+     "line": 1536,
+     "text": "CRASH com.apple.mobile[215] sig 9 code 0x0 sub 0x0 slide 0x37cb0000 mh 0x100044000"
+    },
+    {
+     "line": 1552,
+     "text": "CRASH NewsToday2[219] sig 9 code 0x0 sub 0x0 slide 0x37cb0000 mh 0x104f1c000"
+    },
+    {
+     "line": 1614,
+     "text": "CRASH TipsWidget[224] sig 9 code 0x0 sub 0x0 slide 0x37cb0000 mh 0x100294000"
+    },
+    {
+     "line": 1618,
+     "text": "CRASH StocksWidget[225] sig 9 code 0x0 sub 0x0 slide 0x37cb0000 mh 0x100b1c000"
+    },
+    {
+     "line": 1829,
+     "text": "CRASH WeatherWidget[238] sig 9 code 0x0 sub 0x0 slide 0x37cb0000 mh 0x1000d0000"
+    }
+   ],
+   "dbuf502": {
+    "samples": 40,
+    "rows": [
+     {
+      "line": 236,
+      "text": "PCLM10 DBUF502: stat active=1 flips=0 retires=0 busy_drop=0 coalesced=0 resets=0 front=0 te_ok=1 te_samples=2786 line=160 phase_us=740 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=0 retry_rec=0 preclean_kb=0 preclean_saved_kb=0"
+     },
+     {
+      "line": 1865,
+      "text": "PCLM10 DBUF502: stat active=1 flips=35 retires=35 busy_drop=0 coalesced=0 resets=0 front=1 te_ok=1 te_samples=6296 line=137 phase_us=634 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=0 retry_rec=6 preclean_kb=0 preclean_saved_kb=0"
+     }
+    ],
+    "counter_deltas": {
+     "flips": 35,
+     "retires": 35,
+     "busy_drop": 0,
+     "coalesced": 0,
+     "resets": 0,
+     "drop_gpu": 0,
+     "drop_retire": 0,
+     "retry_rec": 6
+    },
+    "reported_hz": [
+     90
+    ],
+    "interval_total_kb": {
+     "preclean_kb": 394596,
+     "preclean_saved_kb": 0
+    },
+    "range": {
+     "flips": [
+      0,
+      35
+     ],
+     "retires": [
+      0,
+      35
+     ],
+     "busy_drop": [
+      0,
+      0
+     ],
+     "coalesced": [
+      0,
+      0
+     ],
+     "resets": [
+      0,
+      0
+     ],
+     "drop_gpu": [
+      0,
+      0
+     ],
+     "drop_retire": [
+      0,
+      0
+     ],
+     "retry_rec": [
+      0,
+      6
+     ],
+     "preclean_kb": [
+      0,
+      339791
+     ],
+     "preclean_saved_kb": [
+      0,
+      0
+     ]
+    }
+   },
+   "dcache507": {
+    "samples": 0,
+    "rows": [],
+    "ranges": {}
+   },
+   "dvfs505": [
+    {
+     "line": 966,
+     "text": "SWEET DVFS505: floor_pwr=300 gpu_min_pct=35 gpu_bst_pct=45 sdp_cap=1400 sdp_tb=1 bat_1t=1804 ddr_low_ms=300 prime_floor=1497 gpu_tick_ms=50"
+    }
+   ],
+   "dvfs371": {
+    "samples": 5,
+    "rows": [
+     {
+      "line": 1249,
+      "text": "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=675 ddr=0 tr=3/1 gpct=0 gmax_us=0 over=0"
+     },
+     {
+      "line": 1863,
+      "text": "SWEET DVFS371: off=0 bst=0 u=100/100/100 pwr=1382 perf=1286 prime=1286 gpu=675 ddr=0 tr=9/20 gpct=0 gmax_us=0 over=0"
+     }
+    ],
+    "ranges": {
+     "pwr": [
+      1382,
+      1382
+     ],
+     "perf": [
+      1286,
+      1286
+     ],
+     "prime": [
+      1286,
+      1286
+     ],
+     "gpu": [
+      499,
+      675
+     ],
+     "ddr": [
+      0,
+      1
+     ],
+     "gpct": [
+      0,
+      0
+     ],
+     "gmax_us": [
+      0,
+      0
+     ],
+     "over": [
+      0,
+      0
+     ]
+    },
+    "over_windows": 0
+   },
+   "power": {
+    "mp2650_346": {
+     "samples": 8,
+     "rows": [
+      {
+       "line": 235,
+       "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7662 vbus=4550 ibus=468 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+      },
+      {
+       "line": 1835,
+       "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7650 vsys=7687 vbus=4525 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+      }
+     ],
+     "ranges": {
+      "vbat": [
+       7637,
+       7662
+      ],
+      "vsys": [
+       7662,
+       7700
+      ],
+      "vbus": [
+       4500,
+       4550
+      ],
+      "ibus": [
+       450,
+       500
+      ],
+      "ichg": [
+       0,
+       0
+      ],
+      "chg": [
+       0,
+       1
+      ],
+      "wdt": [
+       0,
+       1
+      ],
+      "fv": [
+       0,
+       4370
+      ],
+      "blk": [
+       0,
+       0
+      ]
+     }
+    },
+    "meter376": [
+     {
+      "line": 1571,
+      "text": "PCLM10 METER376 polls=12 elapsed_ms=56617 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=6/0/6 raw_ma_sum/min/max/avg=-251/-235/100/-20 soc=34@12 temp_cc=2570@12"
+     }
+    ],
+    "cap395": [
+     {
+      "line": 1572,
+      "text": "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=34 status=4/4 word=503/1518 raw_mAh=1006/3036 std_mAh=1006/3036 est=0/0"
+     }
+    ]
+   },
+   "bluetooth": {
+    "runtime167": [
+     {
+      "line": 239,
+      "text": "[BT_RUNTIME167] phase=1 rc=0"
+     },
+     {
+      "line": 981,
+      "text": "[BT_RUNTIME167] phase=2 rc=0"
+     },
+     {
+      "line": 982,
+      "text": "[BT_RUNTIME167] phase=3 rc=0"
+     },
+     {
+      "line": 983,
+      "text": "[BT_RUNTIME167] phase=4 rc=0"
+     },
+     {
+      "line": 1010,
+      "text": "[BT_RUNTIME167] phase=5 rc=0"
+     },
+     {
+      "line": 1112,
+      "text": "[BT_RUNTIME167] phase=6 rc=0"
+     },
+     {
+      "line": 1113,
+      "text": "[BT_RUNTIME167] phase=7 rc=0"
+     },
+     {
+      "line": 1121,
+      "text": "[BT_RUNTIME167] phase=11 rc=0"
+     },
+     {
+      "line": 1629,
+      "text": "[BT_RUNTIME167] phase=12 rc=0"
+     },
+     {
+      "line": 1646,
+      "text": "[BT_RUNTIME167] phase=8 rc=0"
+     },
+     {
+      "line": 1647,
+      "text": "[BT_RUNTIME167] phase=9 rc=0"
+     },
+     {
+      "line": 1648,
+      "text": "[BT_RUNTIME167] phase=10 rc=0"
+     },
+     {
+      "line": 1649,
+      "text": "[BT_RUNTIME167] phase=14 rc=0"
+     },
+     {
+      "line": 1651,
+      "text": "[BT_RUNTIME167] phase=15 rc=0"
+     }
+    ],
+    "owner192": [
+     {
+      "line": 1663,
+      "text": "[BT_OWNER192] event=1 boundary=0 rc=0 gen=1 attached=1 tx_pending=0 rx_pending=0 h4_tx=240341 serial_rx=319 h4_queued=0 h4_delivered=0"
+     }
+    ],
+    "rom185": [
+     {
+      "line": 1115,
+      "text": "[BT_ROM185] product=0000000a patch=6699 rom=1001 soc=40010224"
+     }
+    ],
+    "daemon_on": [
+     {
+      "line": 1700,
+      "text": "|bluetoothd| Update Dynamic Store with state On\t value 1"
+     }
+    ],
+    "bt361_stats": {
+     "samples": 0,
+     "rows": []
+    },
+    "bt361_other": {
+     "samples": 24,
+     "rows": [
+      {
+       "line": 1701,
+       "text": "[BT361] evt op=2041 st=0 p0=1 tx=25 adv=0 inqr=0 err=0"
+      },
+      {
+       "line": 1818,
+       "text": "[BT361] evt op=2042 st=0 p0=1 tx=48 adv=17 inqr=0 err=0"
+      }
+     ]
+    }
+   },
+   "installer_commit": {
+    "line": 237,
+    "text": "PCLM10 INSTALL: COMMITTED 28 files; calibration/GPT untouched"
+   }
+  },
+  "steady": {
+   "console": {
+    "path": "local-device/ios16-firstboot-20261124T153028Z/xnu-usb-console.bin",
+    "bytes": 111901,
+    "sha256": "20e0167c625e1a85fcc2ba4807677bcf940d9132a86e90171a59ddfa6f45dac1"
+   },
+   "receipt": {
+    "path": "local-device/ios16-firstboot-20261124T153028Z/result.json",
+    "bytes": 1289,
+    "sha256": "51dc736ec46ad3f5418fd895b566a5fef0421d1fc5c28b3ad31aa431ea31186b"
+   },
+   "error_counts": {
+    "panic_cpu": 0,
+    "hfi_no_ack": 0,
+    "device_lost": 0,
+    "rpmh_poison": 0,
+    "s3706_fallback": 0,
+    "live_sig6_crash": 0,
+    "join278": 0,
+    "crash": 1,
+    "bt_owner_hold": 0,
+    "bt_off": 0,
+    "dbuf_reset": 0
+   },
+   "crash_headers": [
+    {
+     "line": 228,
+     "text": "CRASH CacheDeleteExten[289] sig 9 code 0x0 sub 0x0 slide 0x37cb0000 mh 0x104080000"
+    }
+   ],
+   "dbuf502": {
+    "samples": 86,
+    "rows": [
+     {
+      "line": 1,
+      "text": "PCLM10 DBUF502: stat active=1 flips=35 retires=35 busy_drop=0 coalesced=0 resets=0 front=1 te_ok=1 te_samples=6566 line=288 phase_us=1333 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=0 retry_rec=6 preclean_kb=0 preclean_saved_kb=0"
+     },
+     {
+      "line": 1359,
+      "text": "PCLM10 DBUF502: stat active=1 flips=120 retires=120 busy_drop=6 coalesced=0 resets=0 front=0 te_ok=1 te_samples=14216 line=234 phase_us=1083 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=6 retry_rec=18 preclean_kb=0 preclean_saved_kb=0"
+     }
+    ],
+    "counter_deltas": {
+     "flips": 85,
+     "retires": 85,
+     "busy_drop": 6,
+     "coalesced": 0,
+     "resets": 0,
+     "drop_gpu": 0,
+     "drop_retire": 6,
+     "retry_rec": 12
+    },
+    "reported_hz": [
+     90
+    ],
+    "interval_total_kb": {
+     "preclean_kb": 964568,
+     "preclean_saved_kb": 0
+    },
+    "range": {
+     "flips": [
+      35,
+      120
+     ],
+     "retires": [
+      35,
+      120
+     ],
+     "busy_drop": [
+      0,
+      6
+     ],
+     "coalesced": [
+      0,
+      0
+     ],
+     "resets": [
+      0,
+      0
+     ],
+     "drop_gpu": [
+      0,
+      0
+     ],
+     "drop_retire": [
+      0,
+      6
+     ],
+     "retry_rec": [
+      6,
+      18
+     ],
+     "preclean_kb": [
+      0,
+      372674
+     ],
+     "preclean_saved_kb": [
+      0,
+      0
+     ]
+    }
+   },
+   "dcache507": {
+    "samples": 0,
+    "rows": [],
+    "ranges": {}
+   },
+   "dvfs505": [],
+   "dvfs371": {
+    "samples": 11,
+    "rows": [
+     {
+      "line": 80,
+      "text": "SWEET DVFS371: off=0 bst=0 u=100/99/99 pwr=1382 perf=1286 prime=1286 gpu=675 ddr=1 tr=15/23 gpct=0 gmax_us=0 over=0"
+     },
+     {
+      "line": 1347,
+      "text": "SWEET DVFS371: off=0 bst=0 u=100/99/99 pwr=1382 perf=1286 prime=1286 gpu=257 ddr=0 tr=365/50 gpct=0 gmax_us=0 over=0"
+     }
+    ],
+    "ranges": {
+     "pwr": [
+      300,
+      1382
+     ],
+     "perf": [
+      710,
+      1286
+     ],
+     "prime": [
+      825,
+      1286
+     ],
+     "gpu": [
+      257,
+      675
+     ],
+     "ddr": [
+      0,
+      1
+     ],
+     "gpct": [
+      0,
+      0
+     ],
+     "gmax_us": [
+      0,
+      0
+     ],
+     "over": [
+      0,
+      0
+     ]
+    },
+    "over_windows": 0
+   },
+   "power": {
+    "mp2650_346": {
+     "samples": 15,
+     "rows": [
+      {
+       "line": 140,
+       "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7650 vbus=4550 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+      },
+      {
+       "line": 1327,
+       "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7575 vsys=7612 vbus=4475 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+      }
+     ],
+     "ranges": {
+      "vbat": [
+       7575,
+       7700
+      ],
+      "vsys": [
+       7612,
+       7737
+      ],
+      "vbus": [
+       4475,
+       4550
+      ],
+      "ibus": [
+       437,
+       500
+      ],
+      "ichg": [
+       0,
+       0
+      ],
+      "chg": [
+       1,
+       1
+      ],
+      "wdt": [
+       1,
+       1
+      ],
+      "fv": [
+       4370,
+       4370
+      ],
+      "blk": [
+       0,
+       0
+      ]
+     }
+    },
+    "meter376": [
+     {
+      "line": 555,
+      "text": "PCLM10 METER376 polls=12 elapsed_ms=56309 power=external ext/off/unk=12/0/0 valid=11 pos/zero/neg=0/0/11 raw_ma_sum/min/max/avg=-787/-281/-10/-71 soc=34@12 temp_cc=2600@12"
+     }
+    ],
+    "cap395": [
+     {
+      "line": 556,
+      "text": "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=34 status=4/4 word=501/1518 raw_mAh=1002/3036 std_mAh=1002/3036 est=0/0"
+     }
+    ]
+   },
+   "bluetooth": {
+    "runtime167": [],
+    "owner192": [],
+    "rom185": [],
+    "daemon_on": [],
+    "bt361_stats": {
+     "samples": 6,
+     "rows": [
+      {
+       "line": 127,
+       "text": "[BT361] stat tx=51 scfg=9 son=9 soff=8 inq=0 adv=41 inqr=0 err=0 last=2042/0",
+       "values": {
+        "tx": 51,
+        "scfg": 9,
+        "son": 9,
+        "soff": 8,
+        "inq": 0,
+        "adv": 41,
+        "inqr": 0,
+        "err": 0
+       }
+      },
+      {
+       "line": 188,
+       "text": "[BT361] stat tx=52 scfg=9 son=9 soff=9 inq=0 adv=42 inqr=0 err=0 last=2042/0",
+       "values": {
+        "tx": 52,
+        "scfg": 9,
+        "son": 9,
+        "soff": 9,
+        "inq": 0,
+        "adv": 42,
+        "inqr": 0,
+        "err": 0
+       }
+      },
+      {
+       "line": 287,
+       "text": "[BT361] stat tx=54 scfg=10 son=10 soff=9 inq=0 adv=59 inqr=0 err=0 last=2042/0",
+       "values": {
+        "tx": 54,
+        "scfg": 10,
+        "son": 10,
+        "soff": 9,
+        "inq": 0,
+        "adv": 59,
+        "inqr": 0,
+        "err": 0
+       }
+      },
+      {
+       "line": 339,
+       "text": "[BT361] stat tx=60 scfg=12 son=12 soff=11 inq=0 adv=80 inqr=0 err=0 last=2042/0",
+       "values": {
+        "tx": 60,
+        "scfg": 12,
+        "son": 12,
+        "soff": 11,
+        "inq": 0,
+        "adv": 80,
+        "inqr": 0,
+        "err": 0
+       }
+      },
+      {
+       "line": 651,
+       "text": "[BT361] stat tx=60 scfg=12 son=12 soff=11 inq=0 adv=93 inqr=0 err=0 last=2042/0",
+       "values": {
+        "tx": 60,
+        "scfg": 12,
+        "son": 12,
+        "soff": 11,
+        "inq": 0,
+        "adv": 93,
+        "inqr": 0,
+        "err": 0
+       }
+      },
+      {
+       "line": 779,
+       "text": "[BT361] stat tx=60 scfg=12 son=12 soff=11 inq=0 adv=95 inqr=0 err=0 last=2042/0",
+       "values": {
+        "tx": 60,
+        "scfg": 12,
+        "son": 12,
+        "soff": 11,
+        "inq": 0,
+        "adv": 95,
+        "inqr": 0,
+        "err": 0
+       }
+      }
+     ]
+    },
+    "bt361_other": {
+     "samples": 0,
+     "rows": []
+    }
+   },
+   "wifi": [
+    {
+     "line": 1149,
+     "text": "|wland| [ 32594] bridge: link up 'Xiaomi_B4F4'"
+    },
+    {
+     "line": 1247,
+     "text": "SWEET NET: configd en0 add address 192.168.31.109"
+    },
+    {
+     "line": 1267,
+     "text": "SWEET NET: configd en0 add address 192.168.31.109"
+    }
+   ],
+   "gnss": [
+    {
+     "line": 344,
+     "text": "|wland| qrtr-mux: listening on /var/run/qrtr.sock (QMI_LOC 0x10 readonly mux)"
+    },
+    {
+     "line": 386,
+     "text": "|btctl| [GNSS506] sock_ready waited_ms=19327"
+    },
+    {
+     "line": 535,
+     "text": "|btctl| [GNSS506] qrtr service=0x10 at 0:4c"
+    },
+    {
+     "line": 545,
+     "text": "|btctl| [GNSS506] rev msg=0x0032 rc=0 result=0 err=0 rev=0"
+    },
+    {
+     "line": 549,
+     "text": "|btctl| [GNSS506] reg rc=0 result=0 err=0"
+    },
+    {
+     "line": 550,
+     "text": "|btctl| [GNSS506] start sess=1 rc=0 result=0 err=0"
+    },
+    {
+     "line": 551,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 558,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 559,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 562,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 563,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 611,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 612,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 615,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 616,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 619,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 620,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 626,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 627,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 634,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 635,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 644,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 645,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 703,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 704,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 709,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 710,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 716,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 717,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 720,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 721,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 729,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 730,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 733,
+     "text": "|btctl| [GNSS506] sv total=0 gps=0 glo=0 bds=0 gal=0 oth=0 snr_max=0.0 snr_avg=0.0"
+    },
+    {
+     "line": 734,
+     "text": "|btctl| [GNSS506] pos status=IN_PROG(1) sess=1 lat=0.000000 lon=0.000000 alt=0.0 h_unc=0.0 utc=0"
+    },
+    {
+     "line": 736,
+     "text": "|btctl| [GNSS506] stop sess=1 rc=0 result=0 err=0"
+    },
+    {
+     "line": 737,
+     "text": "|btctl| [GNSS506] done pos_ind=15 sv_ind=14 rc=0"
+    }
+   ],
+   "observation_elapsed_seconds": 65.0
+  },
+  "touch_trial": {
+   "steps": [
+    {
+     "step": 1,
+     "command": [
+      "home"
+     ],
+     "elapsed_seconds": 11.531142799998634,
+     "navigation_acks": 4,
+     "desktop_input_acks": 0,
+     "ui_effect_verified": false,
+     "rebooted": false,
+     "power_gate": {
+      "vbat": {
+       "path": "local-device/ios16-firstboot-20261124T153028Z/xnu-usb-console.bin",
+       "line": 1327,
+       "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7575 vsys=7612 vbus=4475 ibus=450 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+       "value": 7575
+      },
+      "temp_cc": {
+       "path": "local-device/ios16-firstboot-20261124T153028Z/xnu-usb-console.bin",
+       "line": 555,
+       "text": "PCLM10 METER376 polls=12 elapsed_ms=56309 power=external ext/off/unk=12/0/0 valid=11 pos/zero/neg=0/0/11 raw_ma_sum/min/max/avg=-787/-281/-10/-71 soc=34@12 temp_cc=2600@12",
+       "value": 2600
+      }
+     },
+     "console": {
+      "path": "local-device/phone-ui-20261124T153154Z/console.bin",
+      "bytes": 15538,
+      "sha256": "0df197d882542ef85296841944dd812932b29007a33f03c996d755a82e807352"
+     },
+     "receipt": {
+      "path": "local-device/phone-ui-20261124T153154Z/result.json",
+      "bytes": 2815,
+      "sha256": "e454ab1315b24d8c94a892f53decffb444a768e85bad66cc40444f1faf1af802"
+     },
+     "error_counts": {
+      "panic_cpu": 0,
+      "hfi_no_ack": 0,
+      "device_lost": 0,
+      "rpmh_poison": 0,
+      "s3706_fallback": 0,
+      "live_sig6_crash": 0,
+      "join278": 0,
+      "crash": 0,
+      "bt_owner_hold": 0,
+      "bt_off": 0,
+      "dbuf_reset": 0
+     },
+     "crash_headers": [],
+     "dbuf502": {
+      "samples": 11,
+      "rows": [
+       {
+        "line": 28,
+        "text": "PCLM10 DBUF502: stat active=1 flips=120 retires=120 busy_drop=6 coalesced=0 resets=0 front=0 te_ok=1 te_samples=14396 line=256 phase_us=1185 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=0 drop_retire=6 retry_rec=18 preclean_kb=0 preclean_saved_kb=0"
+       },
+       {
+        "line": 152,
+        "text": "PCLM10 DBUF502: stat active=1 flips=288 retires=288 busy_drop=10 coalesced=0 resets=0 front=0 te_ok=1 te_samples=15296 line=175 phase_us=810 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=1 drop_retire=9 retry_rec=30 preclean_kb=120571 preclean_saved_kb=0"
+       }
+      ],
+      "counter_deltas": {
+       "flips": 168,
+       "retires": 168,
+       "busy_drop": 4,
+       "coalesced": 0,
+       "resets": 0,
+       "drop_gpu": 1,
+       "drop_retire": 3,
+       "retry_rec": 12
+      },
+      "reported_hz": [
+       90
+      ],
+      "interval_total_kb": {
+       "preclean_kb": 1841448,
+       "preclean_saved_kb": 0
+      },
+      "range": {
+       "flips": [
+        120,
+        288
+       ],
+       "retires": [
+        120,
+        288
+       ],
+       "busy_drop": [
+        6,
+        10
+       ],
+       "coalesced": [
+        0,
+        0
+       ],
+       "resets": [
+        0,
+        0
+       ],
+       "drop_gpu": [
+        0,
+        1
+       ],
+       "drop_retire": [
+        6,
+        9
+       ],
+       "retry_rec": [
+        18,
+        30
+       ],
+       "preclean_kb": [
+        0,
+        449401
+       ],
+       "preclean_saved_kb": [
+        0,
+        0
+       ]
+      }
+     },
+     "dcache507": {
+      "samples": 0,
+      "rows": [],
+      "ranges": {}
+     },
+     "dvfs505": [],
+     "dvfs371": {
+      "samples": 3,
+      "rows": [
+       {
+        "line": 42,
+        "text": "SWEET DVFS371: off=0 bst=0 u=91/62/11 pwr=1382 perf=1056 prime=825 gpu=499 ddr=0 tr=386/52 gpct=0 gmax_us=0 over=0"
+       },
+       {
+        "line": 158,
+        "text": "SWEET DVFS371: off=0 bst=0 u=19/83/0 pwr=300 perf=1286 prime=825 gpu=427 ddr=1 tr=468/92 gpct=4 gmax_us=1476 over=0"
+       }
+      ],
+      "ranges": {
+       "pwr": [
+        300,
+        1382
+       ],
+       "perf": [
+        1056,
+        1286
+       ],
+       "prime": [
+        825,
+        825
+       ],
+       "gpu": [
+        427,
+        499
+       ],
+       "ddr": [
+        0,
+        1
+       ],
+       "gpct": [
+        0,
+        4
+       ],
+       "gmax_us": [
+        0,
+        1476
+       ],
+       "over": [
+        0,
+        0
+       ]
+      },
+      "over_windows": 0
+     },
+     "power": {
+      "mp2650_346": {
+       "samples": 2,
+       "rows": [
+        {
+         "line": 121,
+         "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7612 vsys=7650 vbus=4525 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+        },
+        {
+         "line": 149,
+         "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7675 vbus=4525 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+        }
+       ],
+       "ranges": {
+        "vbat": [
+         7612,
+         7637
+        ],
+        "vsys": [
+         7650,
+         7675
+        ],
+        "vbus": [
+         4525,
+         4525
+        ],
+        "ibus": [
+         481,
+         481
+        ],
+        "ichg": [
+         0,
+         0
+        ],
+        "chg": [
+         1,
+         1
+        ],
+        "wdt": [
+         1,
+         1
+        ],
+        "fv": [
+         4370,
+         4370
+        ],
+        "blk": [
+         0,
+         0
+        ]
+       }
+      },
+      "meter376": [],
+      "cap395": []
+     },
+     "bluetooth": {
+      "runtime167": [],
+      "owner192": [],
+      "rom185": [],
+      "daemon_on": [],
+      "bt361_stats": {
+       "samples": 2,
+       "rows": [
+        {
+         "line": 27,
+         "text": "[BT361] stat tx=61 scfg=12 son=12 soff=12 inq=0 adv=99 inqr=0 err=0 last=2042/0",
+         "values": {
+          "tx": 61,
+          "scfg": 12,
+          "son": 12,
+          "soff": 12,
+          "inq": 0,
+          "adv": 99,
+          "inqr": 0,
+          "err": 0
+         }
+        },
+        {
+         "line": 159,
+         "text": "[BT361] stat tx=66 scfg=14 son=14 soff=13 inq=0 adv=122 inqr=0 err=0 last=2042/0",
+         "values": {
+          "tx": 66,
+          "scfg": 14,
+          "son": 14,
+          "soff": 13,
+          "inq": 0,
+          "adv": 122,
+          "inqr": 0,
+          "err": 0
+         }
+        }
+       ]
+      },
+      "bt361_other": {
+       "samples": 0,
+       "rows": []
+      }
+     }
+    },
+    {
+     "step": 2,
+     "command": [
+      "desktop"
+     ],
+     "elapsed_seconds": 47.207650600001216,
+     "navigation_acks": 4,
+     "desktop_input_acks": 216,
+     "ui_effect_verified": false,
+     "rebooted": false,
+     "power_gate": {
+      "vbat": {
+       "path": "local-device/phone-ui-20261124T153154Z/console.bin",
+       "line": 149,
+       "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7675 vbus=4525 ibus=481 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+       "value": 7637
+      },
+      "temp_cc": {
+       "path": "local-device/ios16-firstboot-20261124T153028Z/xnu-usb-console.bin",
+       "line": 555,
+       "text": "PCLM10 METER376 polls=12 elapsed_ms=56309 power=external ext/off/unk=12/0/0 valid=11 pos/zero/neg=0/0/11 raw_ma_sum/min/max/avg=-787/-281/-10/-71 soc=34@12 temp_cc=2600@12",
+       "value": 2600
+      }
+     },
+     "console": {
+      "path": "local-device/phone-ui-20261124T153206Z/console.bin",
+      "bytes": 56204,
+      "sha256": "3c00acdcbbe8f1f5bef935c1a184c6ad8959e080ea94a0baec433b207bb83259"
+     },
+     "receipt": {
+      "path": "local-device/phone-ui-20261124T153206Z/result.json",
+      "bytes": 99526,
+      "sha256": "a9b785a10e2b0601d2596511a6456a5f14b29cfac65c16d55de0eb4f016a1362"
+     },
+     "error_counts": {
+      "panic_cpu": 0,
+      "hfi_no_ack": 0,
+      "device_lost": 0,
+      "rpmh_poison": 0,
+      "s3706_fallback": 0,
+      "live_sig6_crash": 0,
+      "join278": 0,
+      "crash": 0,
+      "bt_owner_hold": 0,
+      "bt_off": 0,
+      "dbuf_reset": 0
+     },
+     "crash_headers": [],
+     "dbuf502": {
+      "samples": 47,
+      "rows": [
+       {
+        "line": 3,
+        "text": "PCLM10 DBUF502: stat active=1 flips=311 retires=311 busy_drop=10 coalesced=0 resets=0 front=1 te_ok=1 te_samples=15476 line=164 phase_us=759 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=1 drop_retire=9 retry_rec=32 preclean_kb=120571 preclean_saved_kb=0"
+       },
+       {
+        "line": 792,
+        "text": "PCLM10 DBUF502: stat active=1 flips=1429 retires=1429 busy_drop=152 coalesced=0 resets=0 front=1 te_ok=1 te_samples=19616 line=64 phase_us=296 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=54 drop_retire=98 retry_rec=124 preclean_kb=120571 preclean_saved_kb=0"
+       }
+      ],
+      "counter_deltas": {
+       "flips": 1118,
+       "retires": 1118,
+       "busy_drop": 142,
+       "coalesced": 0,
+       "resets": 0,
+       "drop_gpu": 53,
+       "drop_retire": 89,
+       "retry_rec": 92
+      },
+      "reported_hz": [
+       90
+      ],
+      "interval_total_kb": {
+       "preclean_kb": 13306654,
+       "preclean_saved_kb": 0
+      },
+      "range": {
+       "flips": [
+        311,
+        1429
+       ],
+       "retires": [
+        311,
+        1429
+       ],
+       "busy_drop": [
+        10,
+        152
+       ],
+       "coalesced": [
+        0,
+        0
+       ],
+       "resets": [
+        0,
+        0
+       ],
+       "drop_gpu": [
+        1,
+        54
+       ],
+       "drop_retire": [
+        9,
+        98
+       ],
+       "retry_rec": [
+        32,
+        124
+       ],
+       "preclean_kb": [
+        120571,
+        723426
+       ],
+       "preclean_saved_kb": [
+        0,
+        0
+       ]
+      }
+     },
+     "dcache507": {
+      "samples": 3,
+      "rows": [
+       {
+        "line": 159,
+        "text": "SWEET GPU: PCLM10 DCACHE507: frames=600 vsync_clean_us=146 preclean_hits=292 seed_skips=0 wc_skips=0 precheck_eagains=0 cleaned_kb=328858 saved_kb=20",
+        "values": {
+         "frames": 600,
+         "vsync_clean_us": 146,
+         "preclean_hits": 292,
+         "seed_skips": 0,
+         "wc_skips": 0,
+         "precheck_eagains": 0,
+         "cleaned_kb": 328858,
+         "saved_kb": 20
+        }
+       },
+       {
+        "line": 451,
+        "text": "SWEET GPU: PCLM10 DCACHE507: frames=900 vsync_clean_us=35 preclean_hits=300 seed_skips=0 wc_skips=0 precheck_eagains=0 cleaned_kb=164429 saved_kb=19",
+        "values": {
+         "frames": 900,
+         "vsync_clean_us": 35,
+         "preclean_hits": 300,
+         "seed_skips": 0,
+         "wc_skips": 0,
+         "precheck_eagains": 0,
+         "cleaned_kb": 164429,
+         "saved_kb": 19
+        }
+       },
+       {
+        "line": 688,
+        "text": "SWEET GPU: PCLM10 DCACHE507: frames=1200 vsync_clean_us=42 preclean_hits=300 seed_skips=0 wc_skips=0 precheck_eagains=0 cleaned_kb=153467 saved_kb=19",
+        "values": {
+         "frames": 1200,
+         "vsync_clean_us": 42,
+         "preclean_hits": 300,
+         "seed_skips": 0,
+         "wc_skips": 0,
+         "precheck_eagains": 0,
+         "cleaned_kb": 153467,
+         "saved_kb": 19
+        }
+       }
+      ],
+      "ranges": {
+       "frames": [
+        600,
+        1200
+       ],
+       "vsync_clean_us": [
+        35,
+        146
+       ],
+       "preclean_hits": [
+        292,
+        300
+       ],
+       "seed_skips": [
+        0,
+        0
+       ],
+       "wc_skips": [
+        0,
+        0
+       ],
+       "precheck_eagains": [
+        0,
+        0
+       ],
+       "cleaned_kb": [
+        153467,
+        328858
+       ],
+       "saved_kb": [
+        19,
+        20
+       ]
+      }
+     },
+     "dvfs505": [],
+     "dvfs371": {
+      "samples": 9,
+      "rows": [
+       {
+        "line": 23,
+        "text": "SWEET DVFS371: off=0 bst=0 u=14/76/0 pwr=300 perf=940 prime=825 gpu=345 ddr=0 tr=493/119 gpct=0 gmax_us=0 over=0"
+       },
+       {
+        "line": 783,
+        "text": "SWEET DVFS371: off=0 bst=0 u=7/100/16 pwr=300 perf=1286 prime=825 gpu=345 ddr=0 tr=764/228 gpct=13 gmax_us=3487 over=0"
+       }
+      ],
+      "ranges": {
+       "pwr": [
+        300,
+        300
+       ],
+       "perf": [
+        940,
+        2419
+       ],
+       "prime": [
+        825,
+        2323
+       ],
+       "gpu": [
+        345,
+        675
+       ],
+       "ddr": [
+        0,
+        1
+       ],
+       "gpct": [
+        0,
+        79
+       ],
+       "gmax_us": [
+        0,
+        15076
+       ],
+       "over": [
+        0,
+        1
+       ]
+      },
+      "over_windows": 3
+     },
+     "power": {
+      "mp2650_346": {
+       "samples": 9,
+       "rows": [
+        {
+         "line": 13,
+         "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x3b r14=0 vbat=7662 vsys=7687 vbus=4525 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+        },
+        {
+         "line": 775,
+         "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7625 vsys=7662 vbus=4525 ibus=500 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+        }
+       ],
+       "ranges": {
+        "vbat": [
+         7450,
+         7662
+        ],
+        "vsys": [
+         7425,
+         7687
+        ],
+        "vbus": [
+         4475,
+         4550
+        ],
+        "ibus": [
+         437,
+         500
+        ],
+        "ichg": [
+         0,
+         0
+        ],
+        "chg": [
+         1,
+         1
+        ],
+        "wdt": [
+         1,
+         1
+        ],
+        "fv": [
+         4370,
+         4370
+        ],
+        "blk": [
+         0,
+         0
+        ]
+       }
+      },
+      "meter376": [
+       {
+        "line": 41,
+        "text": "PCLM10 METER376 polls=12 elapsed_ms=56077 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=2/0/10 raw_ma_sum/min/max/avg=-825/-235/63/-68 soc=33@12 temp_cc=2640@12"
+       }
+      ],
+      "cap395": [
+       {
+        "line": 42,
+        "text": "PCLM10 CAP395 poll=12 gate=1 gauge=1 err=0 soc=33 status=4/4 word=500/1518 raw_mAh=1000/3036 std_mAh=1000/3036 est=0/0"
+       }
+      ]
+     },
+     "bluetooth": {
+      "runtime167": [],
+      "owner192": [],
+      "rom185": [],
+      "daemon_on": [],
+      "bt361_stats": {
+       "samples": 2,
+       "rows": [
+        {
+         "line": 57,
+         "text": "[BT361] stat tx=66 scfg=14 son=14 soff=13 inq=0 adv=123 inqr=0 err=0 last=2042/0",
+         "values": {
+          "tx": 66,
+          "scfg": 14,
+          "son": 14,
+          "soff": 13,
+          "inq": 0,
+          "adv": 123,
+          "inqr": 0,
+          "err": 0
+         }
+        },
+        {
+         "line": 144,
+         "text": "[BT361] stat tx=66 scfg=14 son=14 soff=13 inq=0 adv=126 inqr=0 err=0 last=2042/0",
+         "values": {
+          "tx": 66,
+          "scfg": 14,
+          "son": 14,
+          "soff": 13,
+          "inq": 0,
+          "adv": 126,
+          "inqr": 0,
+          "err": 0
+         }
+        }
+       ]
+      },
+      "bt361_other": {
+       "samples": 0,
+       "rows": []
+      }
+     },
+     "gesture": {
+      "byte_offsets": [
+       19274,
+       51163
+      ],
+      "line_bounds": [
+       160,
+       752
+      ],
+      "dcache507_during_gesture": [
+       {
+        "line": 451,
+        "text": "SWEET GPU: PCLM10 DCACHE507: frames=900 vsync_clean_us=35 preclean_hits=300 seed_skips=0 wc_skips=0 precheck_eagains=0 cleaned_kb=164429 saved_kb=19",
+        "values": {
+         "frames": 900,
+         "vsync_clean_us": 35,
+         "preclean_hits": 300,
+         "seed_skips": 0,
+         "wc_skips": 0,
+         "precheck_eagains": 0,
+         "cleaned_kb": 164429,
+         "saved_kb": 19
+        }
+       },
+       {
+        "line": 688,
+        "text": "SWEET GPU: PCLM10 DCACHE507: frames=1200 vsync_clean_us=42 preclean_hits=300 seed_skips=0 wc_skips=0 precheck_eagains=0 cleaned_kb=153467 saved_kb=19",
+        "values": {
+         "frames": 1200,
+         "vsync_clean_us": 42,
+         "preclean_hits": 300,
+         "seed_skips": 0,
+         "wc_skips": 0,
+         "precheck_eagains": 0,
+         "cleaned_kb": 153467,
+         "saved_kb": 19
+        }
+       }
+      ],
+      "bt361_stats_during_gesture": []
+     }
+    },
+    {
+     "step": 3,
+     "command": [
+      "home"
+     ],
+     "elapsed_seconds": 11.485831199999666,
+     "navigation_acks": 4,
+     "desktop_input_acks": 0,
+     "ui_effect_verified": false,
+     "rebooted": false,
+     "power_gate": {
+      "vbat": {
+       "path": "local-device/phone-ui-20261124T153206Z/console.bin",
+       "line": 775,
+       "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7625 vsys=7662 vbus=4525 ibus=500 ichg=0 chg=1 wdt=1 fv=4370 blk=0",
+       "value": 7625
+      },
+      "temp_cc": {
+       "path": "local-device/phone-ui-20261124T153206Z/console.bin",
+       "line": 41,
+       "text": "PCLM10 METER376 polls=12 elapsed_ms=56077 power=external ext/off/unk=12/0/0 valid=12 pos/zero/neg=2/0/10 raw_ma_sum/min/max/avg=-825/-235/63/-68 soc=33@12 temp_cc=2640@12",
+       "value": 2640
+      }
+     },
+     "console": {
+      "path": "local-device/phone-ui-20261124T153255Z/console.bin",
+      "bytes": 9247,
+      "sha256": "10ac83c423a1cf7aaa32fe06e8796eea7dbb33656da1441ce75cf53042969f91"
+     },
+     "receipt": {
+      "path": "local-device/phone-ui-20261124T153255Z/result.json",
+      "bytes": 2827,
+      "sha256": "42cdc79bd37c776c0047abcca242a9fcbc6f027db29155d5a92776e9ae24e89a"
+     },
+     "error_counts": {
+      "panic_cpu": 0,
+      "hfi_no_ack": 0,
+      "device_lost": 0,
+      "rpmh_poison": 0,
+      "s3706_fallback": 0,
+      "live_sig6_crash": 0,
+      "join278": 0,
+      "crash": 0,
+      "bt_owner_hold": 0,
+      "bt_off": 0,
+      "dbuf_reset": 0
+     },
+     "crash_headers": [],
+     "dbuf502": {
+      "samples": 12,
+      "rows": [
+       {
+        "line": 3,
+        "text": "PCLM10 DBUF502: stat active=1 flips=1451 retires=1451 busy_drop=152 coalesced=0 resets=0 front=1 te_ok=1 te_samples=19796 line=2400 phase_us=11111 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=54 drop_retire=98 retry_rec=125 preclean_kb=120571 preclean_saved_kb=0"
+       },
+       {
+        "line": 89,
+        "text": "PCLM10 DBUF502: stat active=1 flips=1623 retires=1623 busy_drop=157 coalesced=0 resets=0 front=1 te_ok=1 te_samples=20786 line=201 phase_us=930 hz=90 te_us=11028 te_hz=91 d_frm=0 d_inthi=0 drop_gpu=55 drop_retire=102 retry_rec=141 preclean_kb=120571 preclean_saved_kb=0"
+       }
+      ],
+      "counter_deltas": {
+       "flips": 172,
+       "retires": 172,
+       "busy_drop": 5,
+       "coalesced": 0,
+       "resets": 0,
+       "drop_gpu": 1,
+       "drop_retire": 4,
+       "retry_rec": 16
+      },
+      "reported_hz": [
+       90
+      ],
+      "interval_total_kb": {
+       "preclean_kb": 1972980,
+       "preclean_saved_kb": 0
+      },
+      "range": {
+       "flips": [
+        1451,
+        1623
+       ],
+       "retires": [
+        1451,
+        1623
+       ],
+       "busy_drop": [
+        152,
+        157
+       ],
+       "coalesced": [
+        0,
+        0
+       ],
+       "resets": [
+        0,
+        0
+       ],
+       "drop_gpu": [
+        54,
+        55
+       ],
+       "drop_retire": [
+        98,
+        102
+       ],
+       "retry_rec": [
+        125,
+        141
+       ],
+       "preclean_kb": [
+        98649,
+        394596
+       ],
+       "preclean_saved_kb": [
+        0,
+        0
+       ]
+      }
+     },
+     "dcache507": {
+      "samples": 1,
+      "rows": [
+       {
+        "line": 46,
+        "text": "SWEET GPU: PCLM10 DCACHE507: frames=1500 vsync_clean_us=177 preclean_hits=270 seed_skips=0 wc_skips=0 precheck_eagains=0 cleaned_kb=482325 saved_kb=19",
+        "values": {
+         "frames": 1500,
+         "vsync_clean_us": 177,
+         "preclean_hits": 270,
+         "seed_skips": 0,
+         "wc_skips": 0,
+         "precheck_eagains": 0,
+         "cleaned_kb": 482325,
+         "saved_kb": 19
+        }
+       }
+      ],
+      "ranges": {
+       "frames": [
+        1500,
+        1500
+       ],
+       "vsync_clean_us": [
+        177,
+        177
+       ],
+       "preclean_hits": [
+        270,
+        270
+       ],
+       "seed_skips": [
+        0,
+        0
+       ],
+       "wc_skips": [
+        0,
+        0
+       ],
+       "precheck_eagains": [
+        0,
+        0
+       ],
+       "cleaned_kb": [
+        482325,
+        482325
+       ],
+       "saved_kb": [
+        19,
+        19
+       ]
+      }
+     },
+     "dvfs505": [],
+     "dvfs371": {
+      "samples": 3,
+      "rows": [
+       {
+        "line": 9,
+        "text": "SWEET DVFS371: off=0 bst=0 u=3/81/0 pwr=300 perf=1286 prime=825 gpu=499 ddr=1 tr=789/255 gpct=4 gmax_us=1425 over=0"
+       },
+       {
+        "line": 85,
+        "text": "SWEET DVFS371: off=0 bst=0 u=41/60/1 pwr=300 perf=1056 prime=825 gpu=499 ddr=1 tr=859/302 gpct=0 gmax_us=0 over=0"
+       }
+      ],
+      "ranges": {
+       "pwr": [
+        300,
+        300
+       ],
+       "perf": [
+        1056,
+        1286
+       ],
+       "prime": [
+        825,
+        825
+       ],
+       "gpu": [
+        345,
+        499
+       ],
+       "ddr": [
+        0,
+        1
+       ],
+       "gpct": [
+        0,
+        4
+       ],
+       "gmax_us": [
+        0,
+        1425
+       ],
+       "over": [
+        0,
+        0
+       ]
+      },
+      "over_windows": 0
+     },
+     "power": {
+      "mp2650_346": {
+       "samples": 3,
+       "rows": [
+        {
+         "line": 4,
+         "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7637 vsys=7675 vbus=4550 ibus=456 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+        },
+        {
+         "line": 80,
+         "text": "PCLM10 MP2650_346: ok=1 wr=1 rev=0xb r00=0xa r04=0x68 r08=0x16 r09=0x5c r0a=0x36 r0f=0xa r13=0x1b r14=0 vbat=7650 vsys=7687 vbus=4525 ibus=475 ichg=0 chg=1 wdt=1 fv=4370 blk=0"
+        }
+       ],
+       "ranges": {
+        "vbat": [
+         7625,
+         7650
+        ],
+        "vsys": [
+         7662,
+         7687
+        ],
+        "vbus": [
+         4525,
+         4550
+        ],
+        "ibus": [
+         443,
+         475
+        ],
+        "ichg": [
+         0,
+         0
+        ],
+        "chg": [
+         1,
+         1
+        ],
+        "wdt": [
+         1,
+         1
+        ],
+        "fv": [
+         4370,
+         4370
+        ],
+        "blk": [
+         0,
+         0
+        ]
+       }
+      },
+      "meter376": [],
+      "cap395": []
+     },
+     "bluetooth": {
+      "runtime167": [],
+      "owner192": [],
+      "rom185": [],
+      "daemon_on": [],
+      "bt361_stats": {
+       "samples": 1,
+       "rows": [
+        {
+         "line": 76,
+         "text": "[BT361] stat tx=66 scfg=14 son=14 soff=13 inq=0 adv=128 inqr=0 err=0 last=2042/0",
+         "values": {
+          "tx": 66,
+          "scfg": 14,
+          "son": 14,
+          "soff": 13,
+          "inq": 0,
+          "adv": 128,
+          "inqr": 0,
+          "err": 0
+         }
+        }
+       ]
+      },
+      "bt361_other": {
+       "samples": 0,
+       "rows": []
+      }
+     }
+    }
+   ],
+   "min_allowed_vbat_mv": 7250,
+   "max_temp_cc_exclusive": 4200,
+   "screenshot_or_snapshot_used": false,
+   "settings_coordinates_used": false,
+   "temperature_policy": "Latest METER376 at each step, with source path and line."
+  },
+  "post_trial_recovery": {
+   "receipt": {
+    "path": "local-device/ios16-confirmed-recovery-20261124T153307Z/result.json",
+    "bytes": 359,
+    "sha256": "83bfa91ebc8ea07b1bfde1352bc041cd0ae79e8b2a046f35055f3b7ed1423171"
+   },
+   "console": {
+    "path": "local-device/ios16-confirmed-recovery-20261124T153307Z/console.bin",
+    "bytes": 19182,
+    "sha256": "2997694f1727af623581a104ecb38b4e889bc6f5f092293b83f6f273a20b66c2"
+   },
+   "power_file": {
+    "path": "local-device/ios16-confirmed-recovery-20261124T153307Z/twrp-power.txt",
+    "bytes": 148,
+    "sha256": "8b411cacebac07521b41290e37eedc913e1d225f71db165b0b8550dd104ccdb5"
+   },
+   "power": {
+    "capacity": 33,
+    "status": "Charging",
+    "voltage_now": 3842000,
+    "current_now": -41,
+    "temp": 271,
+    "usb/input_current_now": 475
+   }
+  },
+  "qualification": {
+   "pass_stage508": true,
+   "bluetooth_runtime167_phases": 14,
+   "bt_owner_attach_count": 1,
+   "bt_owner_error_hold_count": 0,
+   "bt361_samples": 11,
+   "bt361_first": {
+    "tx": 51,
+    "scfg": 9,
+    "son": 9,
+    "soff": 8,
+    "inq": 0,
+    "adv": 41,
+    "inqr": 0,
+    "err": 0
+   },
+   "bt361_last": {
+    "tx": 66,
+    "scfg": 14,
+    "son": 14,
+    "soff": 13,
+    "inq": 0,
+    "adv": 128,
+    "inqr": 0,
+    "err": 0
+   },
+   "bt361_gesture_scope": "Statistics increased before and after the exact desktop gesture interval. No periodic BT361 stat was emitted inside that interval.",
+   "boot_or_steady_sig9_headers": 7,
+   "live_pluginkit_sig6": 0,
+   "touch_crash_headers": 0,
+   "gnss_outdoor_fix_observed": false,
+   "bluetooth_settings_off_on_5_cycles": "待物理手动切换或后续 bt_user_probe506 验证",
+   "visual_ui_effect_verified": false
+  }
+ }
+}

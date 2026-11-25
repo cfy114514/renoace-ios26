@@ -1,0 +1,235 @@
+{
+  "observer": "local-device/ios16-firstboot-20261114T121803Z",
+  "flash_record": "local-device/ios16-wifi-network-20261114T121801Z/result.json",
+  "boot_sha256": "7968ee5cae8c6d251e974f1f244b5816066e2b4330e925e9b646d42c3e3c9b89",
+  "kernel_sha256": "8c6d848977799ee8df1fc3aca54350d4c0ebc0d9dd83f70d6e1daf0f0cceefb8",
+  "flash_complete": true,
+  "reboot_complete": true,
+  "observation_seconds": 300.0,
+  "console_sha256": "5536686757f76e8fe59c03a26712123a57875abd75c9c5c5f9866d4e74ac2b88",
+  "installer_committed10": true,
+  "scheduler_edge": true,
+  "cpus_8_initialized": true,
+  "gpu_present_observed": true,
+  "native_https": [
+    [
+      "200",
+      "68",
+      "365"
+    ]
+  ],
+  "crashes": [],
+  "panic_cpu_observed": false,
+  "usb_status_samples": [
+    {
+      "elapsed": 40.5,
+      "status": {
+        "usb": "3",
+        "er": "0",
+        "rx": "48",
+        "rxo": "0",
+        "tx": "72",
+        "bp": "0",
+        "bo": "0",
+        "poll": "6441",
+        "ev": "1",
+        "gen": "1",
+        "rej": "0"
+      }
+    },
+    {
+      "elapsed": 70.6,
+      "status": {
+        "usb": "3",
+        "er": "0",
+        "rx": "48",
+        "rxo": "0",
+        "tx": "0",
+        "bp": "0",
+        "bo": "0",
+        "poll": "12049",
+        "ev": "1",
+        "gen": "1",
+        "rej": "0"
+      }
+    },
+    {
+      "elapsed": 100.6,
+      "status": {
+        "usb": "3",
+        "er": "0",
+        "rx": "48",
+        "rxo": "0",
+        "tx": "432",
+        "bp": "0",
+        "bo": "0",
+        "poll": "17616",
+        "ev": "1",
+        "gen": "1",
+        "rej": "0"
+      }
+    },
+    {
+      "elapsed": 130.6,
+      "status": {
+        "usb": "3",
+        "er": "0",
+        "rx": "48",
+        "rxo": "0",
+        "tx": "0",
+        "bp": "0",
+        "bo": "0",
+        "poll": "23282",
+        "ev": "1",
+        "gen": "1",
+        "rej": "0"
+      }
+    },
+    {
+      "elapsed": 160.7,
+      "status": {
+        "usb": "3",
+        "er": "0",
+        "rx": "48",
+        "rxo": "0",
+        "tx": "0",
+        "bp": "0",
+        "bo": "0",
+        "poll": "28836",
+        "ev": "1",
+        "gen": "1",
+        "rej": "0"
+      }
+    },
+    {
+      "elapsed": 190.7,
+      "status": {
+        "usb": "3",
+        "er": "0",
+        "rx": "48",
+        "rxo": "0",
+        "tx": "0",
+        "bp": "0",
+        "bo": "0",
+        "poll": "34364",
+        "ev": "1",
+        "gen": "1",
+        "rej": "0"
+      }
+    },
+    {
+      "elapsed": 220.8,
+      "status": {
+        "usb": "3",
+        "er": "0",
+        "rx": "48",
+        "rxo": "0",
+        "tx": "0",
+        "bp": "0",
+        "bo": "0",
+        "poll": "40015",
+        "ev": "1",
+        "gen": "1",
+        "rej": "0"
+      }
+    },
+    {
+      "elapsed": 250.8,
+      "status": {
+        "usb": "3",
+        "er": "0",
+        "rx": "48",
+        "rxo": "0",
+        "tx": "0",
+        "bp": "0",
+        "bo": "0",
+        "poll": "45574",
+        "ev": "1",
+        "gen": "1",
+        "rej": "0"
+      }
+    },
+    {
+      "elapsed": 280.8,
+      "status": {
+        "usb": "3",
+        "er": "0",
+        "rx": "48",
+        "rxo": "0",
+        "tx": "0",
+        "bp": "0",
+        "bo": "0",
+        "poll": "51310",
+        "ev": "1",
+        "gen": "1",
+        "rej": "0"
+      }
+    }
+  ],
+  "web_probe_details": [
+    "PCLM10 WEB PROBE: HTML served",
+    "PCLM10 WEB PROBE: js-start",
+    "PCLM10 WEB PROBE: canvas2d-start",
+    "PCLM10 WEB PROBE: canvas2d-ok",
+    "PCLM10 WEB PROBE: canvas2d-copy-start",
+    "PCLM10 WEB PROBE: WebGL detail copy2d pixel: 0,0,0,0 outside: 0,255,0,255",
+    "PCLM10 WEB PROBE: canvas2d-copy-bad",
+    "PCLM10 WEB PROBE: canvas2d-scaled-start",
+    "PCLM10 WEB PROBE: WebGL detail scaled2d pixel: 255,0,0,255 edge: 255,0,0,255",
+    "PCLM10 WEB PROBE: canvas2d-scaled-ok",
+    "PCLM10 WEB PROBE: canvas2d-promoted-start",
+    "PCLM10 WEB PROBE: canvas2d-promoted-ok",
+    "PCLM10 WEB PROBE: webgl-start",
+    "PCLM10 WEB PROBE: WebGL detail renderer: WebKit WebGL",
+    "PCLM10 WEB PROBE: WebGL detail contextLost: false error: 0 attributes: true",
+    "PCLM10 WEB PROBE: webgl-ok",
+    "PCLM10 WEB PROBE: webgl-texture-start",
+    "PCLM10 WEB PROBE: WebGL detail texel: 0,0,255,255 error: 0",
+    "PCLM10 WEB PROBE: webgl-texel-ok",
+    "PCLM10 WEB PROBE: WebGL detail canvas texture: 255,0,0,255 error: 0",
+    "PCLM10 WEB PROBE: webgl-canvas-ok",
+    "PCLM10 WEB PROBE: WebGL detail promoted texture: 0,255,255,255 error: 0",
+    "PCLM10 WEB PROBE: webgl-promoted-ok",
+    "PCLM10 WEB PROBE: canvas-png-loaded",
+    "PCLM10 WEB PROBE: 60 animation callbacks ms=1375",
+    "PCLM10 WEB PROBE: done",
+    "PCLM10 WEB PROBE: collection ended; inspect individual steps and pixels"
+  ],
+  "battery_observations": [
+    "SWEET BATTERY: SPMI arb=0x50000000 APIDs=512, observer reads only",
+    "SWEET BATTERY: unmeasured SOC, 100% 4200mV external=1 charging=0 power-valid=1 type=0x0"
+  ],
+  "physical_usb_error_recovery_verified": false,
+  "real_soc_verified": false,
+  "visual_desktop_verified": true,
+  "performance_improvement_verified": false,
+  "bluetooth_enabled": false,
+  "desktop_test": {
+    "case": "desktop-continuous-drag",
+    "attempt": 53,
+    "capture": "local-device/phone-ui-20261114T122321Z",
+    "metrics": "out/community-pclm10/agent-performance-analysis/continuous-20261114T122321Z-metrics.json",
+    "phone_screenshot": "local-device/phone-ui-20261114T122321Z/phone.png",
+    "visual_desktop_verified": true,
+    "appearance_changed": false,
+    "gesture_seconds": 30.02104560000589,
+    "full_display_windows": 5,
+    "present_calls_per_second": 27.841113644545782,
+    "present_calls_are_panel_fps": false,
+    "complete_mtl_intervals": 2,
+    "outer_draw_ms_per_commit": 11.681280918727914,
+    "input_requests_per_second": 42.09342868643266,
+    "comparison_to48": {
+      "baseline_present_calls_per_second": 32.32129285171407,
+      "change_percent": -13.861386138613863,
+      "baseline_outer_draw_ms_per_commit": 10.055862865947613,
+      "speedup_demonstrated": false,
+      "limits": "One gesture per image. Clock/thermal state and timing perturbation not independently measured; sample does not isolate E/P policy from GPU metadata, battery and USB changes."
+    },
+    "stable_60fps_verified": false
+  },
+  "observation_in_progress": false,
+  "external_safari_navigation_verified": true,
+  "wifi_runtime_record": "device/renoace/wifi53-20261114.json",
+  "appearance_note": "No appearance-setting action was sent. Settings screenshot125117Z has a light background; selected mode/persistence are unqualified."
+}

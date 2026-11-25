@@ -1,0 +1,47 @@
+{
+  "attempt": 221,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native221-from216-linux-20261118/boot-sweet.img",
+  "boot_sha256": "9d8835f0815d0f781fa3e2e39138d32ea4fcee0fd05f229b13f1e0baa82fb9e5",
+  "kernel_sha256": "911ec2cc90e3f7420f7d8675c98c374330fbbdf6d9bc1b68965f42b4ae0cfbb4",
+  "previous_runtime": "device/renoace/runtime216-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback216-from-native221-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "a5e554c5c1719a1e8fc153c7008e171e67cd12885e443975d71715b56232e223",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-221-20261118T140311Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T140314Z",
+  "installer_files": 28,
+  "observation_elapsed_seconds": 20.1,
+  "panic_marker_observed": false,
+  "gpu": {
+    "metal_sha256": "85ff983c69a1abb983343bbd749bc7b3621e3a0da52ea183ffd92997207a9541",
+    "build": "out/community-pclm10/cpu-placement218/build.json",
+    "runtime_retains_gpu210": true,
+    "performance_improvement_verified": false
+  },
+  "cpu": {
+    "capture": "local-device/phone-ui-20261118T140454Z/console.bin",
+    "cumulative_comparison_buckets": [9, 10],
+    "draw_entry_counts": {"efficiency": 2752, "performance": 0},
+    "deferred_job_entry_counts": {"efficiency": 304, "performance": 15280},
+    "invalid_core_samples": 0,
+    "core_residency_or_scheduler_cause_verified": false
+  },
+  "wifi": {
+    "policy_sha256": "3613170375f666c6e38112083f28cc669f568e9f0c67c206d4db8ceb27e5801b",
+    "rssi_probe_install_status": 0,
+    "off_capture": "local-device/phone-ui-20261118T140541Z",
+    "on_capture": "local-device/phone-ui-20261118T140545Z",
+    "confirmed_power_off_then_on": true,
+    "linked_candidate_pairs": 16,
+    "linked_reason_counts_by_trigger": {"8": 12, "44": 4},
+    "candidate_rssi_dbm_range": [-79, -49],
+    "native_minimum_rssi_dbm": 7,
+    "native_set20_seen_in_on_capture": false,
+    "native_autojoin_verified": false,
+    "manual_restoration_capture": "local-device/phone-ui-20261118T140922Z",
+    "manual_restoration_join_result": 0
+  },
+  "bluetooth_initializer_result_record": "device/renoace/runtime216-20261118.json",
+  "physical_charging_soc_temperature_verified": false
+}

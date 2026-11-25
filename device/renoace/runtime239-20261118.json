@@ -1,0 +1,33 @@
+{
+  "attempt": 239,
+  "flashed": true,
+  "boot_image": "out/community-pclm10/ios16-native239-from234-linux-20261118/boot-sweet.img",
+  "boot_sha256": "029613939761a6bd87e29ccc086dc963ad7ff43d442a4e89c3d4d1125a4b1dab",
+  "kernel_sha256": "13d12ea6392d73c0c3b1d33a1cecbf67ff8f4ce2443dc1e88cf0bf5878929a11",
+  "previous_runtime": "device/renoace/runtime234-20261118.json",
+  "rollback_image": "out/community-pclm10/ios16-rollback234-from-native239-linux-20261118/boot-sweet.img",
+  "rollback_sha256": "254d046ded54238e75d7273bdf32139866207e7657d14315122396a21651bc89",
+  "rollback_runtime_verified": false,
+  "flash_record": "local-device/ios16-native-239-20261118T150015Z/result.json",
+  "observer": "local-device/ios16-firstboot-20261118T150017Z",
+  "observation_elapsed_seconds": 20.1,
+  "fresh_status_observed": true,
+  "panic_marker_observed": false,
+  "installer_slots": 1,
+  "installer_commit_marker_captured": false,
+  "installer_success_inferred_from_owner_admission": true,
+  "bluetooth": {
+    "patched_daemon_sha256": "cfb81a131b531e07c2b4aaaafd8f07f36c653d1203c988163d972c8f4eb5c2a5",
+    "original_daemon_sha256": "8b7c0a0bea51544db82269d7f2775ab7996b8740927283428c4753e032df3a8f",
+    "last_init_opcode": "0x0c31",
+    "last_init_opcode_status": 0,
+    "former_assertion_exit_recaptured": false,
+    "later_voicetrigger_initialization_seen": true,
+    "settings_snapshot": "local-device/phone-ui-20261118T150322Z/phone.png",
+    "settings_toggle_state": "spinner",
+    "native_scan_and_pairing_verified": false
+  },
+  "gpu640_ready": true,
+  "autojoin_driver_and_policy_retained_from": "device/renoace/runtime230-20261118.json",
+  "physical_charging_soc_temperature_verified": false
+}

@@ -1,0 +1,82 @@
+{
+  "scope": "Read-only constructed iOS16 root cache reference; not a phone shared-cache readback",
+  "root_image_sha256": "a29b3b4ee7f367d414e8ae81bdf5dbaa0ff2ce2fbd2af4b06b67393bbe581e0f",
+  "os_build": "20H392",
+  "framework_version": "615.8.1.10.3",
+  "native_methods": [
+    {
+      "image": "MobileSafariUI",
+      "symbol": "-[BrowserController _updateWebKitExperimentalFeatures]",
+      "unslid_va": "0x1cb996244",
+      "behavior": "Read native Safari defaults; absent keys use feature defaults; apply each feature after initial WebKit preference creation"
+    },
+    {
+      "image": "SafariSharedUI",
+      "symbol": "+[NSUserDefaults(SafariSharedUIExtras) safari_keyForWebKitExperimentalFeature:]",
+      "unslid_va": "0x1a600c79c",
+      "format": "WebKitExperimental%@"
+    },
+    {
+      "image": "SafariCore",
+      "symbol": "+[NSUserDefaults(SafariCoreExtras) safari_browserDefaults]",
+      "unslid_va": "0x1acccfe48",
+      "behavior": "Select Safari container for an external unsandboxed caller"
+    }
+  ],
+  "changed_preferences": [
+    "WebKitExperimentalWebGLUsingMetal",
+    "WebKitExperimentalUseGPUProcessForWebGLEnabled"
+  ],
+  "native_patch_applied": false,
+  "binary_reports": {
+    "safari-feature-key-disassembly.txt": {
+      "path": "out/community-pclm10/webkit-ios16-reference/safari-feature-key-disassembly.txt",
+      "sha256": "0da9b47bf8727fdcd285e0f019bf2a206c0d42cbf2ae805540e4c517fff3dec7"
+    },
+    "safari-browserdefaults-disassembly.txt": {
+      "path": "out/community-pclm10/webkit-ios16-reference/safari-browserdefaults-disassembly.txt",
+      "sha256": "b59b8c4231c97ec1ebd2d636a4ab610b7e3a70c0e7b8822e7f6cdfb1603acc69"
+    },
+    "safari-browser-experimental-disassembly.txt": {
+      "path": "out/community-pclm10/webkit-ios16-reference/safari-browser-experimental-disassembly.txt",
+      "sha256": "5ecf07215feb6820be805432f4b7e8b4a11a19209e2ca55360b492ae904c8fb8"
+    },
+    "safari-updatepreferences-disassembly.txt": {
+      "path": "out/community-pclm10/webkit-ios16-reference/safari-updatepreferences-disassembly.txt",
+      "sha256": "100eb1dbe0f8f95ed894c298cc1f4042b36c3f111e84913b30a420caf42954a6"
+    },
+    "safarisharedui-strings.txt": {
+      "path": "out/community-pclm10/webkit-ios16-reference/safarisharedui-strings.txt",
+      "sha256": "3708f373c79194215a6857d24aae35675870de4299b61e71d4c96df8479ae269"
+    },
+    "angle-symbols.txt": {
+      "path": "out/community-pclm10/webkit-ios16-reference/angle-symbols.txt",
+      "sha256": "4b2d05b207dc77d739c74ae05f4fd5441d43efe7bc2263acdca129a92e08b57e"
+    },
+    "eglext_angle.h": {
+      "path": "out/community-pclm10/webkit-ios16-reference/eglext_angle.h",
+      "sha256": "414583835512188be117033c0e6da3b83550cad6fb4668b62ebcb7634efe8fc4"
+    },
+    "angle-metal-available-disassembly.txt": {
+      "path": "out/community-pclm10/webkit-ios16-reference/angle-metal-available-disassembly.txt",
+      "sha256": "2cdbed3db2b1d95925e651f1e7fe825c9ade4907f43101a9502851fc0327df15"
+    },
+    "angle-platform-backend-disassembly.txt": {
+      "path": "out/community-pclm10/webkit-ios16-reference/angle-platform-backend-disassembly.txt",
+      "sha256": "86369e896cb84e050cc4e4a2620a9765d29c474006fb1df4161e6a33614dbbfc"
+    },
+    "angle-native-display-full-disassembly.txt": {
+      "path": "out/community-pclm10/webkit-ios16-reference/angle-native-display-full-disassembly.txt",
+      "sha256": "83904187af5929fb93b4a908228b96f44bab5734587a989e39fb089405b2bfdd"
+    }
+  },
+  "angle_availability_gate": {
+    "symbol": "angle::IsMetalRendererAvailable()",
+    "unslid_va": "0x1ce2b85a4",
+    "behavior": "Caches a default Metal device and requires supportsFeatureSet(4) before allowing the Metal display backend",
+    "legacy_feature_set": "MTLFeatureSet_iOS_GPUFamily3_v1",
+    "equivalent_existing_modern_family": "MTLGPUFamilyApple3",
+    "bridge_family_waivers_remain": true,
+    "full_family_conformance_claimed": false
+  }
+}

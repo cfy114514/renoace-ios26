@@ -1,0 +1,94 @@
+{
+  "boot_sha256": "f08d20a5080104033a86f5c2bdac9cdf4e8a8d1b0c3fd6b89891b0615d6fa2c5",
+  "source_boot_sha256": "0146f49caab88eb1ecb0f2cae20f6e201b4e2bba2f80442c2146ddf4509b14f2",
+  "kernel_sha256": "508b27a39264dc8fd87d335ef814836a3aca8b91a66da42457d4ade492b5295f",
+  "rollback_kernel_sha256": "508b27a39264dc8fd87d335ef814836a3aca8b91a66da42457d4ade492b5295f",
+  "rollback_sha256": "b3574a05a098ed0f2ec33086459ad501a8f1913915896702c7a7c55271568b61",
+  "metal_sha256": "af3418f73a56624db8e2ec937ac7e1597c75f45e517718545c683a1da903dba8",
+  "turnip_sha256": "b22523484bbe4f02f5e85768c0c2172b3fac612894291fa8e0c8cb7c8ba345f6",
+  "metal_seal_sha256": "d496c5b43cba0a43c37dd9da6c64f8d7eaab7e3099ac2b9a9b5bd9ec2ef38002",
+  "btctl_sha256": "56af3a76468e30c756d50843b86b41ba4819b6960dbd58b8217e8de3252d4d44",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "attempt": 487,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime486-20261123.json",
+  "runtime_record": "device/renoace/runtime487-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native487/runtime487-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native487/candidate-487-from-486/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native487/rollback-486-from-487/boot-sweet.img",
+  "flash_record": "local-device/ios16-native-487-20261123T123405Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [
+    "bootfile,metal",
+    "bootfile,metal-seal",
+    "bootfile,turnip"
+  ],
+  "package_validation": "out/community-pclm10/combined-native487/package-validation.json",
+  "kernel_build": "out/community-pclm10/combined-kernel486/build.json",
+  "parked_in_live_ios": true,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261123T123408Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "gpu_build": "out/community-pclm10/maps-gpu484/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "trial487": {
+    "boot_capture": "local-device/ios16-firstboot-20261123T123408Z/xnu-usb-console.bin",
+    "user_report_on_486": {
+      "pinch_stutter": true,
+      "flicker": true,
+      "console": "local-device/ios16-scene-capture-20261123T122757Z/console.bin",
+      "allocation_refusal_mib_reported": 43,
+      "maps_held_mib_reported": 729,
+      "pool_free_mib_reported": 177,
+      "refusal_reason": "compositor reserve",
+      "encoder_error": "OutOfMemory(Device)",
+      "display_callback_max_us": 67870,
+      "callback_peak_cannot_be_assigned_to_a_single_touch": true
+    },
+    "maps_open": {
+      "capture": "local-device/phone-ui-20261123T123544Z/console.bin",
+      "phase_analysis": "out/community-pclm10/combined-native487/maps-launch-phases.json",
+      "gpu_timestamp_matched_phase_rows": 23,
+      "matched_long_submissions": [
+        {
+          "fence": 440,
+          "queue_us": 9832,
+          "total_gpu_us": 68886,
+          "gmem_ms": 53.124
+        },
+        {
+          "fence": 450,
+          "queue_us": 2,
+          "total_gpu_us": 69276,
+          "gmem_ms": 53.413
+        },
+        {
+          "fence": 454,
+          "queue_us": 2,
+          "total_gpu_us": 69887,
+          "gmem_ms": 53.971
+        }
+      ],
+      "gmem_is_entire_render_pass_not_isolated_shader_time": true
+    },
+    "maps_pinch": {
+      "capture": "local-device/ios16-scene-capture-20261123T123634Z/console.bin",
+      "physical_second_finger_down_markers": 4,
+      "display_callback_max_us": 52324,
+      "gpu_capture_exhausted_startup_phase_quota": true,
+      "maps_lazy_allocation_markers": 0,
+      "resource_owner_still_unresolved": true,
+      "physical_flicker_resolution_verified": false
+    },
+    "scope": "GPU stage diagnostic only, with Maps replacing the wifid console capture name; no rendering optimization in this build"
+  }
+}

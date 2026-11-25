@@ -1,0 +1,400 @@
+--- a/pexpert/qcom_usb_debug/usb/Dwc3.c
++++ b/pexpert/qcom_usb_debug/usb/Dwc3.c
+@@ -141,7 +141,9 @@
+ {
+     unsigned i;
+     for (i = 0; i < COMMAND_POLLS; i++) {
+-        if ((rd(d, reg) & mask) == want) return 0;
++        uint32_t value = rd(d, reg);
++        if (value == UINT32_MAX) return -3;
++        if ((value & mask) == want) return 0;
+         d->io.delay_us(d->io.cookie, 1);
+     }
+     trace(d, DWC3_TRACE_TIMEOUT, reg, rd(d, reg));
+@@ -469,14 +471,77 @@
+ }
+ 
+ size_t dwc3_context_bytes(void) { return sizeof(struct dwc3); }
++static int configure_core(struct dwc3 *d)
++{
++    unsigned ep, interrupts, total_eps, in_eps;
++    uint32_t id, params;
++    id = rd(d, DWC3_GSNPSID); trace(d, DWC3_TRACE_ID, id, 0);
++    if ((id & 0xffff0000u) != 0x55330000u && (id & 0xffff0000u) != 0x33310000u)
++        return -2;
++    d->usb31 = (id & 0xffff0000u) == 0x33310000u;
++    params = rd(d, DWC3_GHWPARAMS3);
++    total_eps = (params >> 12) & 63u;
++    in_eps = (params >> 18) & 31u;
++    if (total_eps < EP_COUNT || in_eps < 3 || in_eps > total_eps || total_eps - in_eps < 3)
++        return -2;
++    interrupts = (rd(d, DWC3_GHWPARAMS1) >> 15) & 63u;
++    if (!interrupts || interrupts > 32) return -2;
++    wr(d, DWC3_DCTL, rd(d, DWC3_DCTL) & ~DWC3_DCTL_RUN_STOP);
++    if (wait_mask(d, DWC3_DSTS, DWC3_DSTS_DEVCTRLHLT, DWC3_DSTS_DEVCTRLHLT)) return -3;
++    {
++        uint32_t saved_phy2 = rd(d, DWC3_GUSB2PHYCFG(0));
++        uint32_t saved_phy3 = rd(d, DWC3_GUSB3PIPECTL(0));
++        wr(d, DWC3_DCTL, rd(d, DWC3_DCTL) | DWC3_DCTL_CSFTRST);
++        if (wait_mask(d, DWC3_DCTL, DWC3_DCTL_CSFTRST, 0)) return -3;
++        /* SM8150 PHY settle + preserve ABL PHYIF/USBTRDTIM with suspend cleared. */
++        for (ep = 0; ep < 5u; ep++) d->io.delay_us(d->io.cookie, 10000u);
++        wr(d, DWC3_GUSB3PIPECTL(0), saved_phy3 & ~(DWC3_GUSB3PIPECTL_SUSPHY | (1u << 27) | (1u << 31)));
++        wr(d, DWC3_GUSB2PHYCFG(0), saved_phy2 & ~(DWC3_GUSB2PHYCFG_SUSPHY | (1u << 8) | (1u << 31)));
++        d->io.delay_us(d->io.cookie, 1000u);
++    }
++    wr(d, DWC3_DEVTEN, 0); wr(d, DWC3_DALEPENA, 0);
++    /* A previous USB owner may have left other interrupters and unacknowledged
++     * event counts. Halt precedes replacing any event-DMA mapping. */
++    for (ep = 0; ep < interrupts; ep++) {
++        wr(d, DWC3_GEVNTSIZ(ep), 1u << 31);
++        params = rd(d, DWC3_GEVNTCOUNT(ep)) & DWC3_GEVNTCOUNT_MASK;
++        wr(d, DWC3_GEVNTCOUNT(ep), params);
++        wr(d, DWC3_GEVNTADRLO(ep), 0); wr(d, DWC3_GEVNTADRHI(ep), 0);
++    }
++    zero(d->dma_cpu, DWC3_DMA_BYTES);
++    sync(d, d->dma_cpu, DWC3_DMA_BYTES, DWC3_TO_DEVICE);
++    wr(d, DWC3_GCTL, (rd(d, DWC3_GCTL) & ~(DWC3_GCTL_PRTCAPDIR(3) |
++         DWC3_GCTL_GBLHIBERNATIONEN)) | DWC3_GCTL_PRTCAPDIR(DWC3_GCTL_PRTCAP_DEVICE) |
++         DWC3_GCTL_DSBLCLKGTNG);
++    wr(d, DWC3_DCFG, (rd(d, DWC3_DCFG) & ~(DWC3_DCFG_SPEED_MASK | DWC3_DCFG_DEVADDR_MASK |
++         DWC3_DCFG_LPM_CAP)) | DWC3_DCFG_HIGHSPEED);
++    wr(d, DWC3_GEVNTADRLO(0), (uint32_t)d->dma_device);
++    wr(d, DWC3_GEVNTADRHI(0), (uint32_t)(d->dma_device >> 32));
++    /* Mask the event IRQ; status still accumulates for polling. */
++    wr(d, DWC3_GEVNTSIZ(0), EVENT_BYTES | (1u << 31));
++    wr(d, DWC3_GEVNTCOUNT(0), 0);
++    wr(d, DWC3_DEVTEN, DWC3_DEVTEN_DISCONNEVTEN | DWC3_DEVTEN_USBRSTEN |
++         DWC3_DEVTEN_CONNECTDONEEN | DWC3_DEVTEN_EVNTOVERFLOWEN | DWC3_DEVTEN_ERRTICERREN);
++    if (ep_command(d, 0, DWC3_DEPCMD_DEPSTARTCFG, 0, 0, 0)) goto fail;
++    for (ep = 0; ep < EP_COUNT; ep++) {
++        if (ep == 2) continue;
++        unsigned type = ep < 2 ? DWC3_DEPCMD_TYPE_CONTROL :
++                        ep == EP_NOTIFY ? DWC3_DEPCMD_TYPE_INTR : DWC3_DEPCMD_TYPE_BULK;
++        unsigned mps = ep < 2 ? 64 : ep == EP_NOTIFY ? 16 : 512;
++        if (configure_ep(d, ep, type, mps, 0)) goto fail;
++    }
++    wr(d, DWC3_DALEPENA, 3);
++    d->initialized = 1;
++    return 0;
++fail:
++    wr(d, DWC3_DEVTEN, 0); wr(d, DWC3_DALEPENA, 0); return -4;
++}
+ int dwc3_init(void *context, size_t context_bytes,
+                   const struct dwc3_platform *platform,
+                   const struct dwc3_identity *identity,
+                   void *dma_cpu, uint64_t dma_device, size_t dma_bytes)
+ {
+     struct dwc3 *d = context;
+-    unsigned ep, interrupts, total_eps, in_eps;
+-    uint32_t id, params;
+     size_t manufacturer_chars, product_chars, serial_chars;
+     if (!context || ((uintptr_t)context & 7u) || context_bytes < sizeof(*d) ||
+         !platform || !platform->read32 || !platform->write32 || !platform->delay_us ||
+@@ -502,71 +567,18 @@
+     d->packet_size = 512;
+     d->line_coding[0] = 0; d->line_coding[1] = 0xc2;
+     d->line_coding[2] = 1; d->line_coding[6] = 8;
+-    id = rd(d, DWC3_GSNPSID); trace(d, DWC3_TRACE_ID, id, 0);
+-    if ((id & 0xffff0000u) != 0x55330000u && (id & 0xffff0000u) != 0x33310000u)
+-        return -2;
+-    d->usb31 = (id & 0xffff0000u) == 0x33310000u;
+-    params = rd(d, DWC3_GHWPARAMS3);
+-    total_eps = (params >> 12) & 63u;
+-    in_eps = (params >> 18) & 31u;
+-    if (total_eps < EP_COUNT || in_eps < 3 || in_eps > total_eps || total_eps - in_eps < 3)
+-        return -2;
+-    interrupts = (rd(d, DWC3_GHWPARAMS1) >> 15) & 63u;
+-    if (!interrupts || interrupts > 32) return -2;
+-    wr(d, DWC3_DCTL, rd(d, DWC3_DCTL) & ~DWC3_DCTL_RUN_STOP);
+-    if (wait_mask(d, DWC3_DSTS, DWC3_DSTS_DEVCTRLHLT, DWC3_DSTS_DEVCTRLHLT)) return -3;
+-    {
+-        uint32_t saved_phy2 = rd(d, DWC3_GUSB2PHYCFG(0));
+-        uint32_t saved_phy3 = rd(d, DWC3_GUSB3PIPECTL(0));
+-        wr(d, DWC3_DCTL, rd(d, DWC3_DCTL) | DWC3_DCTL_CSFTRST);
+-        if (wait_mask(d, DWC3_DCTL, DWC3_DCTL_CSFTRST, 0)) return -3;
+-        /* SM8150 PHY settle + preserve ABL PHYIF/USBTRDTIM with suspend cleared. */
+-        for (ep = 0; ep < 5u; ep++) d->io.delay_us(d->io.cookie, 10000u);
+-        wr(d, DWC3_GUSB3PIPECTL(0), saved_phy3 & ~(DWC3_GUSB3PIPECTL_SUSPHY | (1u << 27) | (1u << 31)));
+-        wr(d, DWC3_GUSB2PHYCFG(0), saved_phy2 & ~(DWC3_GUSB2PHYCFG_SUSPHY | (1u << 8) | (1u << 31)));
+-        d->io.delay_us(d->io.cookie, 1000u);
+-    }
+-    wr(d, DWC3_DEVTEN, 0); wr(d, DWC3_DALEPENA, 0);
+-    /* A previous USB owner may have left other interrupters and unacknowledged
+-     * event counts. Halt precedes replacing any event-DMA mapping. */
+-    for (ep = 0; ep < interrupts; ep++) {
+-        wr(d, DWC3_GEVNTSIZ(ep), 1u << 31);
+-        params = rd(d, DWC3_GEVNTCOUNT(ep)) & DWC3_GEVNTCOUNT_MASK;
+-        wr(d, DWC3_GEVNTCOUNT(ep), params);
+-        wr(d, DWC3_GEVNTADRLO(ep), 0); wr(d, DWC3_GEVNTADRHI(ep), 0);
+-    }
+-    zero(dma_cpu, DWC3_DMA_BYTES);
+-    sync(d, dma_cpu, DWC3_DMA_BYTES, DWC3_TO_DEVICE);
+-    wr(d, DWC3_GCTL, (rd(d, DWC3_GCTL) & ~(DWC3_GCTL_PRTCAPDIR(3) |
+-         DWC3_GCTL_GBLHIBERNATIONEN)) | DWC3_GCTL_PRTCAPDIR(DWC3_GCTL_PRTCAP_DEVICE) |
+-         DWC3_GCTL_DSBLCLKGTNG);
+-    wr(d, DWC3_DCFG, (rd(d, DWC3_DCFG) & ~(DWC3_DCFG_SPEED_MASK | DWC3_DCFG_DEVADDR_MASK |
+-         DWC3_DCFG_LPM_CAP)) | DWC3_DCFG_HIGHSPEED);
+-    wr(d, DWC3_GEVNTADRLO(0), (uint32_t)dma_device);
+-    wr(d, DWC3_GEVNTADRHI(0), (uint32_t)(dma_device >> 32));
+-    /* Mask the event IRQ; status still accumulates for polling. */
+-    wr(d, DWC3_GEVNTSIZ(0), EVENT_BYTES | (1u << 31));
+-    wr(d, DWC3_GEVNTCOUNT(0), 0);
+-    wr(d, DWC3_DEVTEN, DWC3_DEVTEN_DISCONNEVTEN | DWC3_DEVTEN_USBRSTEN |
+-         DWC3_DEVTEN_CONNECTDONEEN | DWC3_DEVTEN_EVNTOVERFLOWEN | DWC3_DEVTEN_ERRTICERREN);
+-    if (ep_command(d, 0, DWC3_DEPCMD_DEPSTARTCFG, 0, 0, 0)) goto fail;
+-    for (ep = 0; ep < EP_COUNT; ep++) {
+-        if (ep == 2) continue;
+-        unsigned type = ep < 2 ? DWC3_DEPCMD_TYPE_CONTROL :
+-                        ep == EP_NOTIFY ? DWC3_DEPCMD_TYPE_INTR : DWC3_DEPCMD_TYPE_BULK;
+-        unsigned mps = ep < 2 ? 64 : ep == EP_NOTIFY ? 16 : 512;
+-        if (configure_ep(d, ep, type, mps, 0)) goto fail;
+-    }
+-    wr(d, DWC3_DALEPENA, 3);
+-    d->initialized = 1;
+-    return 0;
+-fail:
+-    wr(d, DWC3_DEVTEN, 0); wr(d, DWC3_DALEPENA, 0); return -4;
+-}
++    return configure_core(d);
++}
++
+ int dwc3_start(struct dwc3 *d)
+ {
+     if (!d || !d->initialized || d->failed) return -1;
++    d->running = 0;
+     wr(d, DWC3_DCTL, rd(d, DWC3_DCTL) | DWC3_DCTL_RUN_STOP);
++    if (wait_mask(d, DWC3_DSTS, DWC3_DSTS_DEVCTRLHLT, 0)) {
++        d->failed = -3;
++        return -3;
++    }
+     d->running = 1; return 0;
+ }
+ int dwc3_poll(struct dwc3 *d, unsigned budget)
+@@ -594,45 +606,36 @@
+     if (ret) { d->failed = ret; return ret; }
+     return (int)done;
+ }
+-/* One DWC3 error used to end the console for the rest of the boot. dwc3_poll() latches
+- * d->failed on an event-ring overflow or on any handle_event/pump error and nothing in this
+- * file clears it, so every later poll returns -1 at its first line; the debug layer turns that
+- * into IO_FAILED, its worker thread exits on the next status read, nothing drains the event
+- * ring or answers IN tokens, and the host resets the port. Observed 2026-10-28 as the CDC
+- * device leaving the USB bus at t=5 s, 35 s and 110 s in different boots, while the system
+- * kept running. Bring the controller back instead of giving up: acknowledge whatever is
+- * outstanding in the event ring so the device re-arms, restart the ring pointer, and clear
+- * the latch. dwc3_init() is not needed: the configuration, the endpoints and the DMA buffers
+- * are all still valid, only the event bookkeeping and the latch are not. */
++/* Error recovery is a device-initiated disconnect. Halt proves DMA stopped;
++ * core reset then invalidates old endpoint resources and the hardware event cursor. */
+ int dwc3_recover(struct dwc3 *d)
+ {
+     unsigned ep;
+-    uint32_t pending;
++    int ret;
+     if (!d || !d->initialized) return -1;
++    ret = dwc3_stop(d);
++    if (ret) goto fail;
++    d->dropped += d->tx_used;
++    d->tx_head = d->tx_tail = d->tx_used = d->in_length = 0;
++    d->zlp_pending = 0;
++    d->event_offset = 0;
++    d->control_length = d->control_three_stage = 0;
++    d->control_state = CTRL_SETUP;
++    d->full_speed = 0;
++    d->packet_size = 512;
++    for (ep = 0; ep < EP_COUNT; ep++) {
++        d->active[ep] = 0;
++        d->resource[ep] = 0;
++    }
++    /* Reuse initial bring-up, including checked reset/configuration and PHY preservation. */
++    ret = configure_core(d);
++    if (ret) goto fail;
+     d->failed = 0;
+-    pending = rd(d, DWC3_GEVNTCOUNT(0)) & DWC3_GEVNTCOUNT_MASK;
+-    if (pending) wr(d, DWC3_GEVNTCOUNT(0), pending);
+-    d->event_offset = 0;
+-    /* Re-run the endpoint configuration exactly as dwc3_init does. Clearing the latch alone
+-     * leaves the controller on the bus with stalled endpoints: a DEPCFG or DEPSTARTCFG that
+-     * never completed, or a transfer nothing ever ended. That state recovers on paper and
+-     * carries no data, which is worse than the failure it hides. */
+-    (void)ep_command(d, 0, DWC3_DEPCMD_DEPSTARTCFG, 0, 0, 0);
+-    for (ep = 0; ep < EP_COUNT; ep++) {
+-        unsigned type, mps;
+-        if (ep == 2) continue;
+-        type = ep < 2 ? DWC3_DEPCMD_TYPE_CONTROL :
+-               ep == EP_NOTIFY ? DWC3_DEPCMD_TYPE_INTR : DWC3_DEPCMD_TYPE_BULK;
+-        mps = ep < 2 ? 64 : ep == EP_NOTIFY ? 16 : 512;
+-        (void)configure_ep(d, ep, type, mps, 0);
+-    }
+-    wr(d, DWC3_DALEPENA, 3);
+-    if (!d->running) {
+-        wr(d, DWC3_DCTL, rd(d, DWC3_DCTL) | DWC3_DCTL_RUN_STOP);
+-        d->running = 1;
+-    }
+-    d->failed = 0;
+-    return 0;
++    ret = dwc3_start(d);
++    if (!ret) return 0;
++fail:
++    d->failed = ret;
++    return ret;
+ }
+ size_t dwc3_queue(struct dwc3 *d, const void *bytes, size_t count)
+ {
+@@ -681,7 +684,7 @@
+ }
+ int dwc3_stop(struct dwc3 *d)
+ {
+-    unsigned ep;
++    unsigned ep, i;
+     if (!d || !d->initialized) return -1;
+     d->dtr = d->configured = 0;
+     rx_reset(d);
+@@ -692,6 +695,22 @@
+     }
+     wr(d, DWC3_DEVTEN, 0); wr(d, DWC3_DALEPENA, 0);
+     wr(d, DWC3_DCTL, rd(d, DWC3_DCTL) & ~DWC3_DCTL_RUN_STOP);
+-    if (wait_mask(d, DWC3_DSTS, DWC3_DSTS_DEVCTRLHLT, DWC3_DSTS_DEVCTRLHLT)) return -3;
+-    d->running = 0; return 0;
+-}
++    /* Pending events can prevent halt. Discard them without arming transfers;
++     * keep the DMA storage and mapping until the controller confirms halt. */
++    for (i = 0; i < COMMAND_POLLS; i++) {
++        uint32_t pending = rd(d, DWC3_GEVNTCOUNT(0));
++        uint32_t status;
++        if (pending == UINT32_MAX) return -3;
++        pending &= DWC3_GEVNTCOUNT_MASK;
++        if (pending) wr(d, DWC3_GEVNTCOUNT(0), pending);
++        status = rd(d, DWC3_DSTS);
++        if (status == UINT32_MAX) return -3;
++        if (status & DWC3_DSTS_DEVCTRLHLT) {
++            d->running = 0;
++            return 0;
++        }
++        d->io.delay_us(d->io.cookie, 1);
++    }
++    trace(d, DWC3_TRACE_TIMEOUT, DWC3_DSTS, rd(d, DWC3_DSTS));
++    return -3;
++}
+--- a/pexpert/qcom_usb_debug/usb/Dwc3.h
++++ b/pexpert/qcom_usb_debug/usb/Dwc3.h
+@@ -85,6 +85,8 @@
+ void dwc3_snapshot(struct dwc3 *dev, struct dwc3_snapshot *snapshot);
+ /* Stops DMA. Do not release mapping until this succeeds. */
+ int dwc3_stop(struct dwc3 *dev);
++/* Soft-disconnect, halt/reset and rebuild; wait for fresh host enumeration/DTR.
++ * Advances RX generation and drops old TX. A failed halt never reuses DMA. */
+ int dwc3_recover(struct dwc3 *dev);
+ 
+ /* Descriptor view for host conformance tests and the firmware USB backend.
+--- a/pexpert/qcom_usb_debug/kernel/QcomXnuUsbDebug.c
++++ b/pexpert/qcom_usb_debug/kernel/QcomXnuUsbDebug.c
+@@ -65,6 +65,8 @@
+ static volatile uint32_t control_rejected, control_reply_count, control_failures;
+ static volatile uint32_t control_reboot_seq, control_reboot_generation;
+ static volatile uint64_t control_reboot_session;
++static struct sxnu_input_state control_input;
++static int control_input_enabled;
+ 
+ static void platform_smc_reset(void) __attribute__((noreturn));
+ static int qcom_usb_control_halt_restart(unsigned int type);
+@@ -978,7 +980,9 @@
+     if (native.status.phase != QCOM_USB_DEBUG_ACTIVE) return 0;
+     backlog_drain_owned();
+     loss_notice_owned();
+-    ret = dwc3_poll(native.core, 1);
++    /* A callback failure must survive write retries until a full recovery succeeds. */
++    ret = native.status.core_result < 0 ? native.status.core_result :
++                                        dwc3_poll(native.core, 1);
+     native.status.poll_calls++;
+     native.status.last_poll_events = ret < 0 ? 0u : (uint32_t)ret;
+     buffer_status_owned();
+@@ -991,14 +995,19 @@
+          * t=5 s, 35 s and 110 s in different boots while the system kept running). Bringing the
+          * controller back here keeps the phase ACTIVE, so the worker never sees the failure.
+          * The budget stops a genuinely dead controller from spinning forever. */
+-        if (usb_recoveries < 64u && dwc3_recover(native.core) == 0) {
+-            usb_recoveries++;
++        if (usb_recoveries < 64u) {
++            int recovery;
+             native.status.io_failed = 0;
+-            native.status.core_result = 0;
+-            native.status.error = 0;
+-            return 1;
+-        }
+-        native.status.core_result = ret;
++            recovery = dwc3_recover(native.core);
++            if (!recovery && !native.status.io_failed) {
++                usb_recoveries++;
++                native.status.core_result = 0;
++                native.status.error = 0;
++                return 1;
++            }
++            ret = recovery ? recovery : -1;
++        }
++        native.status.core_result = ret < 0 ? ret : -1;
+         native.status.error = native.deadline_active && native.deadline_expired ? QCOM_USB_DEBUG_DEADLINE_EXPIRED :
+                                                       QCOM_USB_DEBUG_CORE_POLL_FAILED;
+         native.status.phase = QCOM_USB_DEBUG_IO_FAILED;
+@@ -1017,6 +1026,7 @@
+ }
+ static void control_rotate_session_owned(void)
+ {
++    sxnu_input_release(&control_input);
+     qcom_usb_shot_cancel();
+     uint64_t next = 0;
+     unsigned int attempt;
+@@ -1137,6 +1147,7 @@
+     size_t reply_bytes = 0;
+     int queued = 0;
+     int reboot_accepted = 0;
++    int input_accepted = 0;
+     size_t shot_bytes = 0;
+ 
+     if (accepted == SXNU_CONTROL_VERB_INVALID) {
+@@ -1207,6 +1218,13 @@
+         reply_bytes = sxnu_control_reply_finish(&writer);
+         break;
+     }
++    case SXNU_CONTROL_VERB_TOUCH:
++    case SXNU_CONTROL_VERB_HOME:
++        input_accepted = control_input_enabled && sweet_hid_ready() &&
++            !__atomic_load_n(&control_reboot_requested, __ATOMIC_ACQUIRE);
++        reply_bytes = control_reply_reboot(reply, sizeof(reply), frame,
++            input_accepted ? "OK" : "ERR", input_accepted ? "queued" : "unavailable");
++        break;
+     case SXNU_CONTROL_VERB_REBOOT:
+         if (!__atomic_load_n(&control_hook_owned, __ATOMIC_ACQUIRE))
+             reply_bytes = control_reply_reboot(reply, sizeof(reply), frame, "ERR", "nohook");
+@@ -1230,8 +1248,12 @@
+         (void)__atomic_add_fetch(&control_rejected, 1u, __ATOMIC_RELAXED);
+         return;
+     }
++    if (input_accepted)
++        sxnu_input_apply(&control_input, &frame->input, counter(),
++                         status->counter_frequency * 2u);
+     if (shot_bytes) (void)qcom_usb_shot_commit(shot_bytes);
+     if (accepted == SXNU_CONTROL_VERB_REBOOT && reboot_accepted) {
++        sxnu_input_release(&control_input);
+         qcom_usb_shot_cancel();
+         __atomic_store_n(&control_reboot_seq, frame->seq, __ATOMIC_RELAXED);
+         __atomic_store_n(&control_reboot_session, frame->session, __ATOMIC_RELAXED);
+@@ -1294,6 +1316,9 @@
+                 __atomic_compare_exchange_n(&PE_halt_restart, &halt_expected,
+                   qcom_usb_control_halt_restart, 0, __ATOMIC_ACQ_REL, __ATOMIC_ACQUIRE);
+     __atomic_store_n(&control_hook_owned, installed ? 1u : 0u, __ATOMIC_RELEASE);
++    (void)PE_parse_boot_argn("pclm10uitest", &control_input_enabled,
++                             sizeof(control_input_enabled));
++    control_input_enabled = control_input_enabled == 1;
+     __atomic_store_n(&control_enabled, 1u, __ATOMIC_RELEASE);
+     __atomic_store_n(&control_started, 2u, __ATOMIC_RELEASE);
+     return 1;
+@@ -1440,6 +1465,7 @@
+     uint32_t generation = 0;
+     size_t control_bytes_count = 0;
+     int observed = 0;
++    sxnu_input_expire(&control_input, counter());
+     if (native.status.phase != QCOM_USB_DEBUG_ACTIVE || !acquire(&flags)) return;
+     (void)poll_owned();
+     if (__atomic_load_n(&control_enabled, __ATOMIC_ACQUIRE) &&

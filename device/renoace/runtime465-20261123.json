@@ -1,0 +1,253 @@
+{
+  "attempt": 465,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime460-20261123.json",
+  "runtime_record": "device/renoace/runtime465-20261123.json",
+  "receipt_mirror": "out/community-pclm10/combined-native465/runtime465-20261123.json",
+  "boot_image": "out/community-pclm10/combined-native465/candidate-465-from-460/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native465/rollback-460-from-465/boot-sweet.img",
+  "boot_sha256": "4595fc8dd27e643e2fbcaa0ed1cd6f5be0b89d71232d69c5ed4b2f1ca9c96741",
+  "source_boot_sha256": "1d7c48ed3ea2d3e9622a4fdebe63b39892265be3c91f1149aa5e714b141db200",
+  "kernel_sha256": "b5acfae71fe43462ea11e7bdff6bf864d015107cf989cd9df8515ef5d25347f7",
+  "rollback_kernel_sha256": "b370327b65869d8c9b674ae54594da955c653ec5b33fcb9ffc7debc297ece06c",
+  "rollback_sha256": "1d7c48ed3ea2d3e9622a4fdebe63b39892265be3c91f1149aa5e714b141db200",
+  "flash_record": "local-device/ios16-native-465-20261123T091722Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "package_validation": "out/community-pclm10/combined-native465/package-validation.json",
+  "parked_in_live_ios": false,
+  "recovery_reboot_performed": true,
+  "final_device_mode": "recovery",
+  "recovery_mode_verified": true,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261123T091724Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "metal_sha256": "409e30ad85ebd6f47579b7b8578a19194aa51b55237789f89b6ab71f12da10b0",
+  "turnip_sha256": "185454bde1264655afc6ecd9cedce8fcdf9278ad523c6061a444a7f0908ca0bf",
+  "metal_seal_sha256": "5d23c5e12eb473ca7def3928d72a194ebd2fc869a51496ee9af9f7224e43d4ec",
+  "btctl_sha256": "714d321c90120b1998ea56e593680efab846c7e8cc1aa946759393c078780d21",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "pre_flash_recovery_record": null,
+  "pre_flash_twrp_log": null,
+  "recovery_record": "local-device/ios16-confirmed-recovery-20261123T093654Z/result.json",
+  "post_trial_live_ios_log": null,
+  "post_trial_live_ios_record": null,
+  "kernel_build": "out/community-pclm10/combined-kernel465/build.json",
+  "trial465": {
+    "capture": "local-device/ios16-firstboot-20261123T091724Z/xnu-usb-console.bin",
+    "gpu_ready": true,
+    "baseline_top_readback": 0,
+    "baseline_sp_clock_readback": 0,
+    "standalone_hwcg_enabled": false,
+    "ifpc_enabled": false,
+    "records": [
+      {
+        "line": 986,
+        "record": "SWEET GPU: [GPU227] failure=0 phys=0xc7004000 end=0x23fe04000 pool=0x240000000 gpu_ready=1"
+      },
+      {
+        "line": 1054,
+        "record": "SWEET GPU: PCLM10 OOB441: first_release epoch=0 tail=3"
+      },
+      {
+        "line": 1057,
+        "record": "SWEET GPU: PCLM10 OOB441: first_reacquire epoch=0 tail=3"
+      },
+      {
+        "line": 1426,
+        "record": "PCLM10 DISPLAY: window=1047 ms swaps=2 presents=1 copy-avg=61743 us"
+      },
+      {
+        "line": 1454,
+        "record": "PCLM10 DISPLAY: window=1001 ms swaps=1 presents=2 copy-avg=9400 us"
+      },
+      {
+        "line": 1474,
+        "record": "PCLM10 DISPLAY: window=1000 ms swaps=1 presents=1 copy-avg=8972 us"
+      },
+      {
+        "line": 1494,
+        "record": "PCLM10 DISPLAY: window=1000 ms swaps=1 presents=1 copy-avg=6525 us"
+      },
+      {
+        "line": 1496,
+        "record": "SWEET GPU: A640 HWCG465 RO: stage=5 sample=3 hfi=20000001 hfi_rc=0 boot_gx=f8222800 top=0 sp=0"
+      },
+      {
+        "line": 1952,
+        "record": "PCLM10 DISPLAY: window=999 ms swaps=22 presents=20 copy-avg=1751 us"
+      },
+      {
+        "line": 2005,
+        "record": "PCLM10 DISPLAY: window=999 ms swaps=2 presents=2 copy-avg=701 us"
+      },
+      {
+        "line": 2081,
+        "record": "PCLM10 DISPLAY: window=1000 ms swaps=22 presents=20 copy-avg=725 us"
+      }
+    ],
+    "pc_usb_capture": "local-device/ios16-scene-capture-20261123T092402Z/console.bin",
+    "gauge_windows": [
+      {
+        "line": 309,
+        "elapsed_ms": 59283,
+        "polls": 12,
+        "valid": 10,
+        "external_on_every_poll": true,
+        "awake_and_associated_in_capture": false,
+        "positive": 1,
+        "zero": 0,
+        "negative": 9,
+        "net_ma": -89.2,
+        "soc_percent": 98,
+        "remaining_mah": 2974,
+        "full_mah": 3040
+      },
+      {
+        "line": 1485,
+        "elapsed_ms": 55760,
+        "polls": 12,
+        "valid": 11,
+        "external_on_every_poll": true,
+        "awake_and_associated_in_capture": false,
+        "positive": 1,
+        "zero": 0,
+        "negative": 10,
+        "net_ma": -60.45,
+        "soc_percent": 98,
+        "remaining_mah": 2972,
+        "full_mah": 3040
+      },
+      {
+        "line": 1749,
+        "elapsed_ms": 55615,
+        "polls": 12,
+        "valid": 12,
+        "external_on_every_poll": true,
+        "awake_and_associated_in_capture": true,
+        "positive": 0,
+        "zero": 0,
+        "negative": 12,
+        "net_ma": -42.83,
+        "soc_percent": 98,
+        "remaining_mah": 2970,
+        "full_mah": 3040
+      },
+      {
+        "line": 1843,
+        "elapsed_ms": 55616,
+        "polls": 12,
+        "valid": 12,
+        "external_on_every_poll": true,
+        "awake_and_associated_in_capture": true,
+        "positive": 0,
+        "zero": 1,
+        "negative": 11,
+        "net_ma": -9.33,
+        "soc_percent": 98,
+        "remaining_mah": 2970,
+        "full_mah": 3040
+      },
+      {
+        "line": 1957,
+        "elapsed_ms": 55618,
+        "polls": 12,
+        "valid": 12,
+        "external_on_every_poll": true,
+        "awake_and_associated_in_capture": true,
+        "positive": 0,
+        "zero": 1,
+        "negative": 11,
+        "net_ma": -5.5,
+        "soc_percent": 98,
+        "remaining_mah": 2970,
+        "full_mah": 3040
+      },
+      {
+        "line": 2060,
+        "elapsed_ms": 55631,
+        "polls": 12,
+        "valid": 12,
+        "external_on_every_poll": true,
+        "awake_and_associated_in_capture": true,
+        "positive": 0,
+        "zero": 3,
+        "negative": 9,
+        "net_ma": -14.33,
+        "soc_percent": 98,
+        "remaining_mah": 2970,
+        "full_mah": 3040
+      },
+      {
+        "line": 2179,
+        "elapsed_ms": 55615,
+        "polls": 12,
+        "valid": 12,
+        "external_on_every_poll": true,
+        "awake_and_associated_in_capture": true,
+        "positive": 0,
+        "zero": 0,
+        "negative": 12,
+        "net_ma": -36.08,
+        "soc_percent": 98,
+        "remaining_mah": 2968,
+        "full_mah": 3040
+      }
+    ],
+    "steady_bright_associated_windows": 5,
+    "mean_bright_associated_ma": -21.61,
+    "net_charging_with_wifi_verified": false,
+    "context": "Complete gauge windows from one boot. Initial console backlog may predate opening the host capture."
+  },
+  "recovery_power_record": "local-device/recovery-power-20261123T093735Z.jsonl",
+  "post_recovery_usb": {
+    "record": "local-device/recovery-power-20261123T093735Z.jsonl",
+    "readings": [
+      {
+        "at": "2026-11-23T09:37:38.883732+00:00",
+        "usb.online": "1",
+        "battery.current_now": "12",
+        "battery.batt_rm": "2966",
+        "battery.batt_fcc": "3040",
+        "battery.status": "Charging",
+        "battery.temp": "322"
+      },
+      {
+        "at": "2026-11-23T09:37:57.330093+00:00",
+        "usb.online": "1",
+        "battery.current_now": "-58",
+        "battery.batt_rm": "2966",
+        "battery.batt_fcc": "3040",
+        "battery.status": "Charging",
+        "battery.temp": "321"
+      }
+    ]
+  },
+  "settled_recovery_usb": {
+    "record": "local-device/recovery-power-465-settled-20261123T093819Z.jsonl",
+    "readings": [
+      {
+        "usb.online": "1",
+        "battery.current_now": "-62",
+        "battery.batt_rm": "2968",
+        "battery.batt_fcc": "3040",
+        "battery.status": "Charging",
+        "battery.temp": "320"
+      },
+      {
+        "usb.online": "1",
+        "battery.current_now": "-73",
+        "battery.batt_rm": "2968",
+        "battery.batt_fcc": "3040",
+        "battery.status": "Charging",
+        "battery.temp": "319"
+      }
+    ]
+  }
+}

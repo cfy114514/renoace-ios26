@@ -1,0 +1,40 @@
+{
+  "attempt": 299,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime297-20261121.json",
+  "runtime_record": "device/renoace/runtime299-20261121.json",
+  "boot_image": "out/community-pclm10/native-wifi299/candidate-299-from-297/boot-sweet.img",
+  "boot_sha256": "52ee072f2962db51ead55c07d498b2fa81d961762dc5a06acd1dde1a22dde7e3",
+  "kernel_sha256": "35d9fdbf78d84f5bb1509e5effde2aa3d5fc317c9e021695f39fc97d5eacaddc",
+  "source_boot_sha256": "cc7e4262aa094ccfe114e421c116f5492f15af8a014c0566aeb961996e041f28",
+  "rollback_image": "out/community-pclm10/native-wifi299/rollback-297/boot-sweet.img",
+  "rollback_sha256": "b5a1e386c1057d8c3af15eb79df0becb96032fe9c709ffcdd4845cf17f3caf58",
+  "flash_record": "local-device/ios16-native-299-20261120T164133Z/result.json",
+  "changed_bootfiles": [
+    "bootfile,launchd-cache"
+  ],
+  "installer_files": 28,
+  "observer": "local-device/ios16-firstboot-20261120T164135Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "physical_fps_measured": false,
+  "wifi_startup": {
+    "capture": "local-device/phone-ui-20261120T164304Z",
+    "clock_child_spawned": true,
+    "diagnostic_child_spawned": false,
+    "http_browser_probe_recorded": false,
+    "url_dispatch_recorded": false,
+    "safari_pref_helper_ran": true,
+    "termination_result_1_logged": true,
+    "mobile_safari_exec_observed": true
+  },
+  "gpu": {
+    "before_manual_dock_tap_reset": true,
+    "first_ib_prefix_unavailable": true,
+    "fresh_boot_desktop_visual": false,
+    "screenshot_error": "SHOTNEXT timed out; no automatic retry",
+    "manual_tap_capture": "local-device/phone-ui-20261120T164417Z"
+  }
+}

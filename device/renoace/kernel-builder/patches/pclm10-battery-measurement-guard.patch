@@ -1,0 +1,12 @@
+--- a/iokit/Kernel/arm/SweetBattery.cpp
++++ b/iokit/Kernel/arm/SweetBattery.cpp
+@@ -396,7 +396,8 @@
+ 			IOLog("SWEET BATTERY: bq mv_ok=%d(%u) soc_ok=%d(%u) cur_ok=%d(%d) | smb_ok=%d usb=0x%x path=0x%x chg=0x%x\n",
+ 			    mv_ok, raw_mv, soc_ok, raw_soc, cur_ok, (int)(int16_t)raw_ma, smb_ok, usb2, path2, chg2);
+ 		}
+-		if (bq_ok || smb_ok) {
++		/* SMB telemetry alone cannot validate gauge SOC or voltage. */
++		if (bq_ok) {
+ 			unsigned soc = bq_ok ? raw_soc : 100u;
+ 			unsigned mv = bq_ok ? (raw_mv > 5500u ? (raw_mv / 2u) : raw_mv) : 4200u;
+ 			int ma = cur_ok ? (int)(int16_t)raw_ma : 0;

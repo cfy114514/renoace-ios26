@@ -1,0 +1,291 @@
+{
+  "boot_sha256": "a2d2500a65408a9a7ad50b3c39a30a21bd889238f731dd1b076dcf977d031acb",
+  "source_boot_sha256": "7eaa25e61a84fda636bc80fb77f2236b7e1b877e9079cc20eada729c0bfbf79c",
+  "kernel_sha256": "a896c182683b9afc1398a27f6c5b90fed4c27531be3ed08ad8021ac28254f6d3",
+  "rollback_kernel_sha256": "3dae757f0798f79d6b786fa22de9c1cbd427425ae795ae4606a0a6e72c296c47",
+  "rollback_sha256": "7eaa25e61a84fda636bc80fb77f2236b7e1b877e9079cc20eada729c0bfbf79c",
+  "metal_sha256": "89208039e7d5a4874f5cdabb29b292f999635e69ad1b70c433ae1715e8b7c43d",
+  "turnip_sha256": "e8ab5fc958faaff6639500de30a1a3318fcd3502b99ef8004a20795837aab461",
+  "metal_seal_sha256": "e4156b3ac1216a27337ecb33192e4b62d9045ba0bcc22aa5d0f5c166d5bc3b74",
+  "btctl_sha256": "56af3a76468e30c756d50843b86b41ba4819b6960dbd58b8217e8de3252d4d44",
+  "wland_sha256": "c1dc33e78bb9f172eb279afc7cf3574841ac0db1188e16cf9bda3237f13de3da",
+  "launchd_cache_sha256": "225b1a1b568ef8a7a504f60b2a18512d368506e8f09a81131a54694777298112",
+  "autojoin_status56_sha256": "dd97260f1813e84fb34f488cb637c65248c52ab1b41e2db9f5c23bf6b4c34f4d",
+  "bt_once68_job_sha256": "bbaaca631746105fc513014d1bd07a6ed18fde422aec4fff8887c4821386af86",
+  "sweet_a6xx_o_sha256": "804db09ee79d67765ba74da20954f3b5cbce786d7a836b39cd3f5fd9f4956155",
+  "sweet_gpu_o_sha256": "9ea88ea2d69aea90e6777e446fde5ca41f7f12277ce4ba9d78a5679114e34e77",
+  "framebuffer_cpo_sha256": "389137c4f71403343b9b8359ce236976e1259b453257a46e33ef8158904bf159",
+  "redwood_apple80211_o_sha256": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+  "uipc_socket_o_sha256": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048",
+  "exception_o_sha256": "4da1bdc8ed1a3eb9954ff43c48de8b9f2ced953da05145c5db0ed337fac2e69e",
+  "sweet_cpufreq_o_sha256": "bfbacf2dfc8f157e4522ac39a52ec867b8c28545116cdfdd00750aff6e828ed9",
+  "sweet_amfi_o_sha256": "018d0201f10c85812df0b43fe70be6f6e46946c2bc7a456deaa6483dce1d1f98",
+  "kern_exec_o_sha256": "891bd45fd7f56664988f794106bd49f651589210f0723e5edb6a86b85501d092",
+  "SweetBattery_cpo_sha256": "c9ed3186388ff87a32c7c826430b2e7b9cb43c98aa2231ddc1709ef34127e94e",
+  "attempt": 498,
+  "flashed": true,
+  "device_tested": true,
+  "trial_passed": true,
+  "previous_runtime": "device/renoace/runtime496-20261124.json",
+  "previous_trial_rolled_back": "device/renoace/runtime497-20261124.json",
+  "runtime_record": "device/renoace/runtime498-20261124.json",
+  "receipt_mirror": "out/community-pclm10/combined-native498/runtime498-20261124.json",
+  "boot_image": "out/community-pclm10/combined-native498/candidate-498-from-496/boot-sweet.img",
+  "rollback_image": "out/community-pclm10/combined-native498/rollback-496-from-498/boot-sweet.img",
+  "confirmed_reboot_record": "local-device/ios16-confirmed-reboot-20261124T061726Z/result.json",
+  "flash_record": "local-device/ios16-native-498-20261124T061819Z/result.json",
+  "installer_files": 28,
+  "changed_bootfiles": [],
+  "kernel_changed": true,
+  "changed_kernel_objects": [
+    {
+      "line": 359,
+      "object": "out/community-pclm10/gpu-te-probe498/sweet_gpu498.o",
+      "sha256": "9ea88ea2d69aea90e6777e446fde5ca41f7f12277ce4ba9d78a5679114e34e77",
+      "replaces": "gpu_wait494/sweet_gpu493.o"
+    },
+    {
+      "line": 363,
+      "object": "out/community-pclm10/wifi-ps496/redwood_apple80211496.o",
+      "sha256": "ea5295939cb18071d0387dc37837dde77b0cf98dada1d3299f41e877133fe8f0",
+      "replaces": "wifi-idle450/redwood_apple80211.o"
+    },
+    {
+      "line": 613,
+      "object": "out/community-pclm10/apps-sandbox498/sweet_amfi498.o",
+      "sha256": "018d0201f10c85812df0b43fe70be6f6e46946c2bc7a456deaa6483dce1d1f98",
+      "replaces": "apps-photos491/sweet_amfi491.o"
+    },
+    {
+      "line": 727,
+      "object": "out/community-pclm10/wifi-ps496/uipc_socket496.o",
+      "sha256": "6776add3bca5dfc11a3e86ace722b9714dc2ef844600653a6fddd58547b8c048",
+      "replaces": "xnu-gpu/bsd/kern/uipc_socket.c (stock)"
+    },
+    {
+      "line": 1063,
+      "object": "out/community-pclm10/gpu-te-probe498/SweetFramebuffer498.cpo",
+      "sha256": "389137c4f71403343b9b8359ce236976e1259b453257a46e33ef8158904bf159",
+      "replaces": "display-90hz493/SweetFramebuffer493.cpo"
+    }
+  ],
+  "package_validation": "out/community-pclm10/combined-native498/package-validation.json",
+  "kernel_build": "out/community-pclm10/combined-kernel498/build.json",
+  "gpu_te_probe_build": "out/community-pclm10/gpu-te-probe498/build.json",
+  "sandbox_build": "out/community-pclm10/apps-sandbox498/build.json",
+  "wifi_build": "out/community-pclm10/wifi-ps496/build.json",
+  "bootargs_sha256": "ac4778cc6ab0f58e100f5e6e80c121abf0923246299c73c58a0840268587be9c",
+  "parked_in_live_ios": true,
+  "recovery_reboot_performed": false,
+  "final_device_mode": "ios",
+  "recovery_mode_verified": false,
+  "rollback_runtime_verified": false,
+  "observer": "local-device/ios16-firstboot-20261124T061821Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.1,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "trial498": {
+    "preflight_capture": "local-device/ios16-firstboot-20261124T061638Z/xnu-usb-console.bin",
+    "preflight_capture_sha256": "ccfbfea19e31a79a2b84334e3b8d70288a4c34ad9fdef6039dce8d30b2487c36",
+    "preflight_status_ok": true,
+    "preflight_vbat_mv": 7800,
+    "preflight_soc_percent": 53,
+    "preflight_temp_cc": 3340,
+    "boot_capture": "local-device/ios16-firstboot-20261124T061821Z/xnu-usb-console.bin",
+    "boot_capture_sha256": "1c015e885df5c6245e3cd45ebc02e59182db1538ff7ad6993f70b80596813a11",
+    "installer_committed": "PCLM10 INSTALL: COMMITTED 28 files; calibration/GPT untouched",
+    "gpu_ready": true,
+    "rpmh_poison_count": 0,
+    "device_lost_count": 0,
+    "firstboot_batt495": [
+      "PCLM10 BATT495: grace=2 nack_retry=1"
+    ],
+    "firstboot_batt344_count": 0,
+    "firstboot_gpu498": [
+      "SWEET GPU: PCLM10 GPU498: cold_wake lvl=1->4 khz=499200 kind=2 therm=0 n=1"
+    ],
+    "firstboot_sandbox498": [
+      "PCLM10 SANDBOX498: op15 batches=1 entries=3 mapped=1 tag=4 sample=com.apple.containermanagerd.2",
+      "PCLM10 SANDBOX498: op15 batches=3 entries=3 mapped=1 tag=4 sample=com.apple.TVRemoteUIService",
+      "PCLM10 SANDBOX498: op15 batches=5 entries=3 mapped=1 tag=4 sample=com.apple.AppStore",
+      "PCLM10 SANDBOX498: op15 batches=7 entries=3 mapped=1 tag=4 sample=com.apple.ShortcutsUI"
+    ],
+    "firstboot_dvfs495": "SWEET DVFS495: floor_pwr=300 gpu_min_pct=35 gpu_bst_pct=45 sdp_cap=1400 sdp_tb=0 bat_1t=1804 ddr_low_ms=300",
+    "firstboot_mtlbuffer_adopted": [
+      "MTL2[58 backboardd]: native-metal: MTLBuffer adopted",
+      "MTL2[26 SpringBoard]: native-metal: MTLBuffer adopted"
+    ],
+    "firstboot_crashes_sig6_pluginkit": 0,
+    "firstboot_crashes_sig9_timeout": [
+      "StocksWidget[213] sig 9 reason ns 7 code 0x3: extension check-in timeout",
+      "WeatherWidget[214] sig 9 reason ns 7 code 0x3: extension check-in timeout"
+    ],
+    "firstboot_power": {
+      "meter376_polls": 12,
+      "meter376_elapsed_ms": 56662,
+      "meter376_valid": 12,
+      "pos_zero_neg": [
+        7,
+        0,
+        5
+      ],
+      "raw_ma_sum": -74,
+      "raw_ma_min": -242,
+      "raw_ma_max": 103,
+      "raw_ma_avg": -6,
+      "soc_percent": 53,
+      "temp_cc": 3330,
+      "cap395_word": "792/1518",
+      "cap395_mah": "1584/3036",
+      "vbat_mv_range": [
+        7762,
+        7800
+      ]
+    },
+    "wifi_steady_65s": {
+      "capture": "local-device/ios16-firstboot-20261124T062035Z/xnu-usb-console.bin",
+      "capture_sha256": "c31f845dd7f259de98e38c3d5e8854e7f8c46c16c8a1d96c83b6975553ae4b86",
+      "wifi_link_up": "|wland| [ 33153] bridge: link up 'Xiaomi_B4F4'",
+      "routes_observed": [
+        "SWEET NET: configd en0 add address 192.168.31.109",
+        "SWEET NET: configd route add 0.0.0.0 gw 192.168.31.1 ifindex 0 flags 0x803",
+        "SWEET NET: configd route add 0.0.0.0 gw 192.168.31.251 ifindex 0 flags 0x803",
+        "SWEET NET: configd route add 192.168.31.109 gw 0.0.0.0 ifindex 0 flags 0x901"
+      ],
+      "join278_timeout_count": 0,
+      "rpmh_poison_count": 0,
+      "device_lost_count": 0,
+      "panic_count": 0,
+      "apple80211_sets383_lines": 1,
+      "connectx_necp_lines": 6,
+      "connectx_necp_max_suppressed": 37,
+      "status_ok_count": 3,
+      "meter376_series": [
+        {
+          "polls": 12,
+          "elapsed_ms": 56113,
+          "valid": 11,
+          "pos_zero_neg": [
+            3,
+            0,
+            8
+          ],
+          "raw_ma_avg": -45,
+          "soc_percent": 53,
+          "temp_cc": 3330
+        },
+        {
+          "polls": 12,
+          "elapsed_ms": 56003,
+          "valid": 12,
+          "pos_zero_neg": [
+            0,
+            0,
+            12
+          ],
+          "raw_ma_avg": -92,
+          "soc_percent": 53,
+          "temp_cc": 3340
+        }
+      ],
+      "appex_pluginkit_sig6_total": 60,
+      "appex_pluginkit_sig6_breakdown": {
+        "SiriTTSSynthesizerAU": 16,
+        "MacinTalkAUSP": 16,
+        "KonaSynthesizer": 16,
+        "TipsSpotlightIndexExtension": 4,
+        "MusicCoreSpotlightExtension": 4,
+        "com.apple.mobilenotes.SpotlightIndexExtension": 4
+      },
+      "sandbox498_lines_in_steady_window": 0,
+      "note_sandbox498": "op 15 populated containermanagerd batches=1,3,5,7 (tag=4), keeping StocksWidget/WeatherWidget/ScreenTimeWidgetExtension/mobilenotes.WidgetExtension free of sig 6, while 6 system PlugInKit .appex reported 60 sig 6 with spawn_id=0 and op4_miss=0 -> forwarded to Stage 499"
+    },
+    "maps_3d_pure_touch": {
+      "captures": [
+        "local-device/phone-ui-20261124T062341Z/console.bin",
+        "local-device/phone-ui-20261124T062353Z/console.bin",
+        "local-device/phone-ui-20261124T062407Z/console.bin",
+        "local-device/phone-ui-20261124T062416Z/console.bin",
+        "local-device/phone-ui-20261124T062426Z/console.bin"
+      ],
+      "capture_sha256s": {
+        "062341Z_home": "6d949dc1a3d1a390f7c0df939a7a7cd8574c9c8b24a0e02a9038cca6f1a8602a",
+        "062353Z_tap_maps": "46f4faa8ea6b42a60b92cfad3f5556a782e7075b358cce6b358af0504a609f44",
+        "062407Z_swipe_drag1": "7f61e5e72b034ed4bd4171a5b01d9f90b5273cba3b34620dc5b198b8282fa27d",
+        "062416Z_swipe_drag2": "00669fac664e86c121b29d48825a992f27cc70f8284376dbe43e51e31e9bfce7",
+        "062426Z_home": "6371af4546594722a34bf249e42323396f9873e77aac42e90d88f00df8746614"
+      },
+      "screenshot_or_snapshot_used": false,
+      "mtlbuffer_adopted_processes": [
+        "MTL2[399 Maps]: native-metal: MTLBuffer adopted"
+      ],
+      "buffer_is_not_a_mtlbuffer_count": 0,
+      "crashes_total_across_all_5_ui_windows": 0,
+      "maps_crashes_count": 0,
+      "device_lost_count": 0,
+      "rpmh_poison_count": 0,
+      "fb493_count": 1,
+      "fb493_line": "PCLM10 FB493: multi-layer GPU present layers=2 mask=0x7 active=0x3 swap=368",
+      "gpu258_kind4_slow_count": 0,
+      "launch_mapsgpu484_gmem_ms_avg": 12.195,
+      "launch_mapsgpu484_gmem_ms_range": [
+        7.142,
+        20.628
+      ],
+      "launch_mapsgpu484_tile_load_ms_avg": 0.2,
+      "drag1_mapsgpu484_gmem_ms_avg": 13.766,
+      "drag1_mapsgpu484_gmem_ms_range": [
+        11.796,
+        18.302
+      ],
+      "drag1_mapsgpu484_tile_load_ms_avg": 0.228,
+      "drag2_mapsgpu484_gmem_ms_avg": 14.375,
+      "drag2_mapsgpu484_gmem_ms_range": [
+        12.037,
+        16.215
+      ],
+      "drag2_mapsgpu484_tile_load_ms_avg": 0.251,
+      "unlock_copy_max_us_range": [
+        556,
+        1484
+      ],
+      "launch_copy_max_us_range": [
+        567,
+        3110
+      ],
+      "drag1_copy_max_us_range": [
+        1717,
+        1815
+      ],
+      "drag2_copy_max_us_range": [
+        1415,
+        1729
+      ],
+      "home_copy_max_us_range": [
+        563,
+        2022
+      ]
+    },
+    "te498_ro_probe_status": {
+      "captured_lines_count": 0,
+      "faults_or_panics_from_probe": 0,
+      "root_cause_of_missing_log": "AppleCLCD::vsyncFired() ran TE498 one-shot at tick=1 (~16.6 ms after start(), alongside PCLM10 DISPLAY: fixed deadlines) inside the pre-USB-CDC early drop window (vsync tick=2460 was already reached when 061821Z USB console started streaming); no hardware or SMMU fault occurred. Deferred trigger to fb->fStatPresents >= 1 in Stage 499.",
+      "te498_smmu": null,
+      "te498_smmu_cb": null,
+      "te498_mdp": null,
+      "te498_intf1": null,
+      "te498_preflight": null
+    },
+    "power_at_park": {
+      "vbat_mv": 7787,
+      "vsys_mv": 7825,
+      "soc_percent": 52,
+      "temp_cc": 3340,
+      "cap395_word": "786/1518",
+      "cap395_mah": "1572/3036",
+      "meter376_tail_raw_ma_avg": -164,
+      "meter376_unlock_raw_ma_avg": -17
+    }
+  }
+}

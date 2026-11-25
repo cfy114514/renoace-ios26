@@ -1,0 +1,98 @@
+{
+  "attempt": 317,
+  "flashed": true,
+  "previous_runtime": "device/renoace/runtime315-20261121.json",
+  "runtime_record": "device/renoace/runtime317-20261121.json",
+  "boot_image": "out/community-pclm10/gpu-cpu-util317/candidate-317-from-315/boot-sweet.img",
+  "boot_sha256": "ecbbc751c87b4596e45e81556937fbff6a56fb8a03aa5479472481e92606fda7",
+  "source_boot_sha256": "736fe1ad2d0baa62ff1495b04c8d90ecb41dc152a558bab0c9d45556ecaff781",
+  "rollback_image": "out/community-pclm10/gpu-cpu-util317/rollback-315-from-317/boot-sweet.img",
+  "rollback_sha256": "6cc96f0c5b3a8ad3077cbf090c48fdd0c78b2d1ad0d0fff40d90a274f113f4fa",
+  "changed_bootfiles": [
+    "bootfile,autojoin-status56"
+  ],
+  "flash_record": "local-device/ios16-native-317-20261120T180934Z/result.json",
+  "installer_files": 28,
+  "gpu_build_record": "out/community-pclm10/gpu-active315/build.json",
+  "kernel_sha256": "e7db1dc2a88235712951dc37f42ddca3242cdfbfccb2134a16e2a46ad757d812",
+  "turnip_sha256": "aa3b91a24d53c49e6db61dd73202708c8e0147fe711abc3be5940f97ed40e9df",
+  "metal_sha256": "134d6ec27431aff006e83ab9166a83b19ba3b3bec064651e668daa4a3439e8ce",
+  "wland_sha256": "1e992414a59573e4906fb1986e566279e78884f159c6f3a658af1389600488bc",
+  "observer": "local-device/ios16-firstboot-20261120T180936Z",
+  "observation_complete": true,
+  "observation_elapsed_seconds": 20.0,
+  "installer_commits_observed": true,
+  "panic_marker_observed": false,
+  "utilization": {
+    "passive_capture": "local-device/ios16-scene-capture-20261120T181120Z",
+    "cpu_sample": "CPU317 valid=1 host0=2098333137 host1=2117908124 ms=1019.5 cpus=8 idle=323 user=365 sys=114 nice=0 busy_pct=59.73",
+    "gpu_report": "5s: 4 submits (0 missed), GPU busy 275 ms (0%), longest 137354 us, mean 68829 us; backboardd 2/273ms present 2/1ms",
+    "scene_entry_capture": "local-device/phone-ui-20261120T181111Z",
+    "entry_gpu_reports": [
+      "5s: 473 submits (0 missed), GPU busy 1619 ms (32%), longest 10440 us, mean 3423 us; backboardd 292/1448ms present 181/170ms",
+      "5s: 372 submits (0 missed), GPU busy 2417 ms (48%), longest 140377 us, mean 6498 us; backboardd 153/422ms present 109/104ms MobileSafari 1/0ms com.apple.WebKit 109/1890ms"
+    ],
+    "interpretation": "Eight-core total CPU utilization over one second. GPU reports include completed jobs in a separate event-delimited interval and truncate to an integer percent. The two windows differ.",
+    "compositor_queue_overlap": {
+      "entry": [
+        {
+          "running_fence": 965,
+          "running_kind": 2,
+          "running_gpu_us": 140377,
+          "waiting_fence": 966,
+          "waiting_kind": 3,
+          "queue_us": 139641,
+          "overlap_us": 139640
+        }
+      ],
+      "passive": [
+        {
+          "running_fence": 999,
+          "running_kind": 2,
+          "running_gpu_us": 137354,
+          "waiting_fence": 1000,
+          "waiting_kind": 1,
+          "queue_us": 122337,
+          "overlap_us": 122336
+        },
+        {
+          "running_fence": 999,
+          "running_kind": 2,
+          "running_gpu_us": 137354,
+          "waiting_fence": 1002,
+          "waiting_kind": 1,
+          "queue_us": 158421,
+          "overlap_us": 21389
+        },
+        {
+          "running_fence": 1001,
+          "running_kind": 2,
+          "running_gpu_us": 136080,
+          "waiting_fence": 1002,
+          "waiting_kind": 1,
+          "queue_us": 158421,
+          "overlap_us": 136080
+        }
+      ],
+      "meaning": "Kind 2 includes backboardd and SpringBoard; the two busy summaries name backboardd and no SpringBoard jobs. GPU absolute timestamps share an epoch. These are completed jobs. Overlapping waits for different fences must not be added."
+    }
+  },
+  "safari_reentry": {
+    "return_capture": "local-device/phone-ui-20261120T181645Z",
+    "entry_capture": "local-device/phone-ui-20261120T181651Z",
+    "console_sha256": "6a2db449096b7431b8df3c94f7370a2f58a0046c9da095ca2d5b309d656d8208",
+    "reset_messages": 1,
+    "oldest_webkit_fence": 1140,
+    "fault_rows": [
+      "GPU263: epoch=0 oldest=1140 tracked=1 kind=3 ibs=2 dwords=57657",
+      "GPU264: epoch=0 oldest=1140 stable=1 matches=1 ib=1 words=57504 left=56576 cp-fault=0 cp-int=0 cp-protect=0 cp-status=8107c30e",
+      "GPU275: epoch=0 oldest=1140 stable=1 words=57504 left=56576 roq1=00ec003b words2=12 left2=0 roq2=00000000 prefix=available",
+      "GPU303: epoch=0 fence=1140 estimate=693 fetch=928 pair=1536 prior-blit=690 prior-pair=1536 scan=0",
+      "GPU268: epoch=0 oldest=1140 attempts=18 samples=18 moves=0 stop=0 first-ib=1 first-left=56576 first-ms=101 high-ib=1 low-left=56576 last-ms=958 move-ms=0",
+      "GPU307: reject=wait epoch=0 fence=1140 reason=reset-lost",
+      "GPU301: submit=27 fence=1140 at=3 count=2 total=5 primary=continuation cmd=2 entry=1 known-mask=3 start-mask=2"
+    ],
+    "causal_api_identified": false,
+    "foreground_screenshot_taken": false
+  }
+}
