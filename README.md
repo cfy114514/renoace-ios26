@@ -1,5 +1,13 @@
 # iOS on OPPO Reno Ace — research workspace
 
+## Stage 595 核心内核与安装说明
+
+- [Reno Ace Stage 595 发布说明与内核校验值](device/renoace/RENOACE_STAGE595_RELEASE.md)
+- [Stage 595 内核二进制与源码说明](device/renoace/releases/stage595/README.md)
+- [Reno Ace 安装说明及跨设备限制](device/renoace/RENOACE_INSTALL.md)
+
+Stage 595 已在一台 PCLM10 / OP4A89 上实机验证；其他型号尚未验证。安装文档说明了当前启动链限制，请勿把内核二进制直接刷入 Android 分区。
+
 2026-11-13：当前采用社区 **`shmilylee409-a11y/UniXNU-pclm10@4e9214d` 的 ios-sweet / iOS 16.7.16 路线**。**用户已在本机确认 SpringBoard/UI 启动**；XNU 8796 八核、2816 MiB、HFS+ 根读写挂载和 USB CDC 日志/控制已经观察到。当前手机运行 iOS，未恢复 YAAP。启动卡点修复、工作镜像哈希及回退基线见 [STAGE25](device/renoace/STAGE25.md)。下一步是 Adreno 640、Wi-Fi、蓝牙；当前显示为软件 framebuffer，硬件加速和无线尚未实测通过，源码接入与待执行构建见 [STAGE26](device/renoace/STAGE26.md)。
 
 此前 iOS 26 实验线的本机实测包括专用 XNU 云编译、正式零基址源码修复，以及 P04–P08 的 MMU、真实异常、早期 C、完整 VM 和 Device 映射。P09 条件读取 DWC3.1 身份与状态，P10 完成纯 SMMU-only GR0 双轮/94 行只读观察并恢复 YAAP。这些历史测试自身未实现 USB 枚举/DMA或完整 iOS；当前 iOS16 启动和 USB 结果属于后续独立路线，不能互相混用证明。
