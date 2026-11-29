@@ -3,7 +3,7 @@
 这是面向 OPPO Reno Ace（PCLM10 / OP4A89）的 iOS 移植与硬件适配项目。当前发布基线为 **Stage 595**：XNU 内核已在一台开发用 Reno Ace 真机启动，进入 iOS 16.7.16 用户界面，并通过显示电源轨修复后的桌面交互验证。
 
 > [!IMPORTANT]
-> 目前只在一台 `PCLM10` / `OP4A89`（项目 19081，SM8150 Plus）上验证。Stage 595 内核是单独的 Mach-O 文件，不是完整安装镜像；其他 Reno Ace 型号没有通用启动器、设备签名容器或已验证的刷机路径。请勿把内核直接刷入 Android `boot`、`recovery` 或 `dtbo` 分区。
+> 目前只在一台 `PCLM10` / `OP4A89`（项目 19081，SM8150 Plus）上验证。Stage 595 内核是单独的 Mach-O 文件，不是完整安装镜像；其他 Reno Ace 型号没有通用启动器、设备签名容器或已验证的刷机路径。完整候选镜像还包含设备身份字段及第三方系统/固件组件，因此没有作为公开 Releases 发布。请勿把内核直接刷入 Android `boot`、`recovery` 或 `dtbo` 分区。
 
 ## 当前能做什么
 
